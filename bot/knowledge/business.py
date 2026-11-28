@@ -1,20 +1,21 @@
-"""Running your own work: going self-employed, pricing it, invoicing and getting paid.
+"""Kendi işini kurmak: serbest çalışma, fiyatlandırma, fatura kesme ve ödeme alma süreçleri.
 
-The knowledge base already answers "how do i register as self employed" and "how do i file a
-self assessment". Everything round them was a shrug: what to do first, what to charge, where
-the first client comes from, what an invoice has to say, what to do when a client does not pay,
-whether to register for VAT, whether a business account is needed, sole trader against a limited
-company, and what a contract has to contain.
+Bilgi tabanı zaten "serbest çalışan olarak nasıl kayıt olunur" ve "gelir beyannamesi nasıl verilir" 
+sorularını yanıtlıyor. Ancak şu adımlar eksikti: ilk ne yapılmalı, ne kadar ücret talep edilmeli, 
+ilk müşteri nereden bulunur, faturada neler yer almalı, müşteri ödeme yapmadığında ne yapılır, 
+KDV kaydı gerekli mi, işletme hesabı açılmalı mı, şahıs şirketi mi yoksa limited şirket mi kurulmalı 
+ve bir sözleşmede neler olmalı.
 
-The entries are keyed by the thing being asked about - the step, the document, the payment -
-not by the words "business" and "how", so a line reaches the same answer whichever way it is
-put: "how do i price my work", "what should i charge", "how do i work out a day rate".
+Girişler "işletme" ve "nasıl" kelimeleriyle değil, sorulan konuya göre (adım, belge, ödeme) 
+anahtarlanmıştır; böylece "işimi nasıl fiyatlandırmalıyım", "ne kadar ücret istemeliyim" veya 
+"günlük ücretimi nasıl hesaplarım" soruları aynı yanıta ulaşır.
 
-These are everyday questions from people who have just started selling something, so every
-answer has a number in it: the VAT threshold, the filing date, what counts as one contract,
-what a claim costs. Wording about money is deliberately plain and the numbers are the ones that
-have been stable for years; where a figure moves with the Bank of England it is named as a
-formula rather than as a number, because a stale number is worse than a rule.
+Bunlar genellikle yeni satış yapmaya başlamış kişilerden gelen gündelik sorulardır, bu nedenle 
+her yanıt sayısal bilgiler içerir: KDV eşiği, beyanname tarihleri, neyin tek bir sözleşme sayıldığı, 
+bir talebin maliyeti. Para ile ilgili dil bilinçli olarak sade tutulmuş ve yıllardır değişmeyen 
+rakamlar kullanılmıştır; Merkez Bankası ile değişkenlik gösteren rakamlar ise doğrudan sayı 
+vermek yerine formül olarak belirtilmiştir, çünkü güncelliğini yitirmiş bir rakam, kuraldan daha 
+zararlıdır.
 """
 
 from .lookup import entry
@@ -22,69 +23,66 @@ from .lookup import entry
 ANSWERS = ("money", "work")
 
 
-# Words that name the business itself, so a line about a phone contract, a tenancy or a job
-# offer never reaches these rows. The key words below are ordinary English ("charge", "rate",
-# "contract", "account"), and each of those is a commoner word in some other domain.
+# İşletmenin kendisini tanımlayan kelimeler, böylece telefon kontratı, kira sözleşmesi veya iş 
+# teklifi gibi konular bu satırlara ulaşmaz. Aşağıdaki anahtar kelimeler günlük İngilizce'dir 
+# ("ücret", "oran", "sözleşme", "hesap") ve her biri diğer alanlarda daha yaygın kullanılır.
 NOT_A_BUSINESS = (
-    # a phone, a gym, a tenancy and a subscription are contracts too
-    "phone", "mobile", "sim", "broadband", "energy", "gas", "electric", "electricity",
-    "water", "gym", "tenancy", "landlord", "rent", "mortgage", "lease", "insurance",
-    "car insurance", "pet insurance", "boiler", "council tax", "tv licence", "licence fee",
-    "subscription", "streaming", "netflix", "spotify", "train", "parking", "ticket", "flight",
-    # an employment contract and a job offer are the job's, not the business's
-    "employer", "employee", "employees", "boss", "manager", "colleague", "hr", "job offer",
-    "job interview", "interview", "redundancy", "notice period", "payslip", "paye", "payroll",
-    "apprenticeship", "zero hours", "sick pay", "holiday pay", "maternity", "paternity",
-    # a bill for something already bought, and every consumer refund
-    "refund", "return", "returns", "warranty", "guarantee", "faulty", "shop", "supermarket",
-    "online order", "delivery", "parcel", "courier", "takeaway", "restaurant", "hotel",
+    # Telefon, spor salonu, kira ve abonelikler de birer sözleşmedir
+    "telefon", "mobil", "sim", "geniş bant", "internet", "enerji", "gaz", "elektrik",
+    "su", "spor salonu", "kira", "ev sahibi", "kira sözleşmesi", "ipotek", "leasing", "sigorta",
+    "araç sigortası", "evcil hayvan sigortası", "kombi", "belediye vergisi", "tv lisansı", "lisans ücreti",
+    "abonelik", "yayın", "netflix", "spotify", "tren", "otopark", "bilet", "uçuş",
+    # İş sözleşmeleri ve iş teklifleri iş dünyasının değil, personel ilişkilerinin konusudur
+    "işveren", "çalışan", "personel", "patron", "müdür", "iş arkadaşı", "İK", "İK departmanı", "iş teklifi",
+    "iş görüşmesi", "mülakat", "işten çıkarma", "ihbar süresi", "bordro", "vergi kesintisi", "bordro yönetimi",
+    "çıraklık", "sıfır saat", "hastalık izni", "tatil ücreti", "doğum izni", "babalık izni",
+    # Halihazırda satın alınmış bir şeyin faturası ve tüketici iadeleri
+    "iade", "iade etmek", "garan", "garanti", "kusurlu", "mağaza", "süpermarket",
+    "çevrimiçi sipariş", "teslimat", "paket", "kurye", "paket servis", "restoran", "otel",
 )
 
-# The self-employed sense of "charge", "rate" and "invoice". A line has to name the work, the
-# client or the money it is asking about, or it is somebody else's row: "how much should i
-# charge my phone" is a battery question and "what rate is my boiler" is not a day rate.
+# Serbest çalışanlar için "ücret", "oran" ve "fatura" anlamları. Satırın işi, müşteriyi veya 
+# parasını belirtmesi gerekir, aksi takdirde başka bir satıra gider: "telefonumu ne kadar şarj etmeliyim" 
+# bir batarya sorusudur ve "kombimin oranı nedir" bir günlük ücret sorusu değildir.
 BUSINESS_ASK = (
-    "work", "works", "working", "client", "clients", "customer", "customers", "freelance",
-    "freelancer", "freelancing", "self employed", "self-employed", "sole trader", "business",
-    "businesses", "trade", "trades", "service", "services", "job", "jobs", "project",
-    "projects", "rate", "rates", "day rate", "hourly rate", "hourly", "invoice", "invoices",
-    "invoicing", "quote", "quotes", "charge", "charging", "contract", "contracts", "vat",
-    "company", "limited company", "limited", "ltd", "start up", "startup", "my own",
-    "for myself", "on my own", "as a freelancer", "as a sole trader",
+    "iş", "çalışma", "çalışmak", "müşteri", "müşteriler", "serbest çalışan", "freelance",
+    "freelancer", "serbest meslek", "şahıs şirketi", "işletme", "ticari", "ticaret", "hizmet", 
+    "servis", "iş", "projeler", "proje", "ücret", "oran", "günlük ücret", "saatlik ücret", 
+    "fatura", "faturalandırma", "teklif", "teklifler", "bedel", "şarj", "sözleşme", "kontrat", "kdv",
+    "şirket", "limited şirket", "limited", "lte", "start up", "girişim", "kendi başıma",
+    "kendim için", "tek başıma", "serbest çalışan olarak", "şahıs şirketi olarak",
 )
 
-# The neighbours whose answers are already good and must not move: the start of a job, the
-# employee's own tax, a benefit, a trade's bad workmanship, and the complaint about a shop.
+# Yanıtları zaten iyi olan ve kaydırılmaması gereken komşular: işe başlama, çalışanın kendi 
+# vergileri, sosyal yardımlar, ustalara dair kötü işçilik ve mağaza şikayetleri.
 NOT_THIS = NOT_A_BUSINESS + (
-    "universal credit", "benefits", "child benefit", "pip", "esa", "student loan", "student",
-    "pension", "pensioner", "graduate", "graduate scheme", "internship", "work experience",
-    "cv", "interview", "apprenticeship", "university", "college", "exam", "course",
-    "builder", "plumber", "electrician", "roofer", "decorator", "tradesman", "handyman",
-    "doctor", "gp", "hospital", "nhs", "dentist", "school", "teacher", "nursery", "council",
-    "my ex", "husband", "wife", "partner", "flatmate", "neighbour", "noise",
+    "evrensel kredi", "sosyal yardım", "çocuk yardımı", "pip", "esa", "öğrenci kredisi", "öğrenci",
+    "emeklilik", "emekli", "mezun", "mezun programı", "staj", "iş deneyimi",
+    "cv", "özgeçmiş", "mülakat", "çıraklık", "üniversite", "kolej", "sınav", "kurs",
+    "inşaat ustası", "tesisatçı", "elektrikçi", "çatı ustası", "boyacı", "usta", "tamirci",
+    "doktor", "gp", "hastane", "nhs", "dişçi", "okul", "öğretmen", "kreş", "belediye",
+    "eski eşim", "kocam", "karım", "partnerim", "ev arkadaşım", "komşum", "gürültü",
 )
 
-# A trade word is in the avoid list because "my plumber says the boiler is finished, how much
-# should i charge" is a question about somebody else's work. The same word is the row's own
-# subject when the person is the trade: "i want to start out on my own as a plumber", "how do i
-# go self employed as a builder", "can i be a sole trader and a roofer". Those lines were the
-# search shrug on main, and the first of them was answered with the make-friends card because
-# "on my own" also means lonely. So the going-alone words are read here, and they have to be
-# said: a trade named in any other line still stands the row down.
-TRADES = ("builder", "plumber", "electrician", "roofer", "decorator", "tradesman", "handyman",
-          "plasterer", "carpenter", "joiner", "painter", "landscaper", "locksmith",
-          "gas engineer", "heating engineer")
+# Usta kelimesi engel listesindedir çünkü "tesisatçım dedi ki kombi bitti, ne kadar ücret istemeliyim" 
+# sorusu başkasının işiyle ilgilidir. Ancak kişi kendisi ustaysa, kelime satırın kendi konusudur: 
+# "tesisatçı olarak kendi işimi kurmak istiyorum", "inşaatçı olarak nasıl şahıs şirketi olurum", 
+# "çatı ustası olarak serbest çalışabilir miyim". Bu satırlar eskiden arama boşluğuna düşüyordu 
+# ve "kendi başıma" ifadesi müzik teorisi kartıyla eşleşiyordu. Bu yüzden "kendi başına çıkma" 
+# ifadeleri burada okunur, ancak ustanın adı geçtiğinde diğer satırlar devreye girer.
+TRADES = ("inşaat ustası", "tesisatçı", "elektrikçi", "çatı ustası", "boyacı", "usta", "tamirci",
+           "sıvacı", "marangoz", "mobilyacı", "boyacı", "peyzajcı", "çilingir",
+           "gaz mühendisi", "ısıtma mühendisi")
 _GOING_ALONE = (
-    "my own", "for myself", "self employed", "self-employed", "sole trader", "my own boss",
-    "go it alone", "going solo", "go solo", "freelance", "in business", "working for myself",
+    "kendi başıma", "kendim için", "serbest çalışan", "self-employed", "şahıs şirketi", "kendi patronum",
+    "tek başıma çıkmak", "solo gitmek", "solo", "freelance", "iş kurmak", "kendi hesabıma çalışmak",
 )
-# Everything NOT_THIS says apart from the trade words, for the row that reads a trade as its own
-# subject.
+# Usta kelimeleri hariç NOT_THIS listesindeki her şey, ustanın kendi konusu olduğu satır için geçerlidir.
 NOT_THIS_ELSEWHERE = tuple(word for word in NOT_THIS if word not in TRADES)
 
 
 def _a_trade_is_their_own(understood):
-    """True unless the line is about somebody else's trade work."""
+    """Satırın başkasının usta işiyle ilgili olmadığı sürece True döner."""
     if not isinstance(understood, dict):
         return True
     text = " " + str(understood.get("clean") or understood.get("text") or "").lower() + " "
@@ -94,15 +92,15 @@ def _a_trade_is_their_own(understood):
 
 
 def _the_start_out_names_no_thing(understood):
-    """True unless the line says what it is starting out *into*.
+    """Satır, neye başladığını söylemediği sürece True döner.
 
-    "How do i start out in running" is a question about running, and "how do i start out in
-    photography" about photography: both name a thing, and both were handed the sole-trader
-    answer because the row reads the two words "start out" as a business. A bare "how do i start
-    out" names nothing and is the bare ask ("pick the single next step").
+    "Koşmaya nasıl başlarım" bir koşu sorusudur ve "fotoğrafçılığa nasıl başlarım" fotoğrafçılıkla 
+    ilgili bir sorudur: her ikisi de bir şey belirtir ve her ikisi de serbest çalışan yanıtını 
+    almıştı çünkü satır "başlamak" kelimelerini bir işletme olarak okuyordu. Hiçbir şey belirtmeyen 
+    "nasıl başlarım" ise yalın sorudur ("atılacak tek bir sonraki adım").
 
-    The reader is the memory lane's, so that the row and the start ask are the same question about
-    the same words rather than two lists kept in step.
+    Okuyucu bellek hattınkidir, böylece satır ve başlangıç sorusu aynı soru hakkında aynı kelimeleri 
+    kullandığında birbirlerini tekrar etmezler.
     """
     from ..memory.repeat import _starting_out_names_a_thing
 
@@ -111,384 +109,283 @@ def _the_start_out_names_no_thing(understood):
     text = " " + str(understood.get("clean") or understood.get("text") or "").lower() + " "
     if not _starting_out_names_a_thing(text):
         return True
-    # A line that says the business words as well is still this row's: "start out on my own",
-    # "start out freelance", "start out in business" all name something after "out" and all mean
-    # the going-alone answer, and the loneliness card had "on my own" before this row did.
+    # İşletme kelimelerini söyleyen bir satır hala bu satıra aittir: "kendi başıma başlamak",
+    # "freelance başlamak", "işletme kurmak" gibi ifadeler bir şey söylese de hepsi aynı anlama gelir.
     return any(word in text for word in _GOING_ALONE + (
-        "business", "trade", "company", "firm", "shop", "sole trader"))
+        "işletme", "ticaret", "şirket", "firma", "dükkan", "şahıs şirketi"))
 
 
 def _the_person_is_the_row(understood):
-    """Both guards of the start-a-business row: their own trade, and no thing started out into."""
+    """Sadece kendi ticaretini yapan ve nereye başladığını belirtmeyen kişiler için True döner."""
     return _a_trade_is_their_own(understood) and _the_start_out_names_no_thing(understood)
 
 
 ENTRIES = [
-    # "how do i start a small business" and "how do i set up on my own" were the search shrug:
-    # the registration rows answer the paperwork and nothing answered what to do first.
+    # "Küçük bir işletmeyi nasıl kurarım" ve "kendi başıma nasıl başlarım" soruları eskiden Cevapsızdı: 
+    # kayıt satırları bürokrasiyi yanıtlar, ancak ilk olarak ne yapılması gerektiği yanıtlanmamıştı.
     entry("start-a-business",
-          (("start a business", "start my own business", "starting a business",
-            "start up a business", "set up a business", "set up on my own", "start trading",
-            "start working for myself", "work for myself", "be my own boss", "go it alone",
-            "start a small business", "small business", "new business",
-            # "start out" on its own is not a business: "how do i start out in running" and "how
-            # do i start out in photography" were both handed the sole-trader answer on the two
-            # words "start out", and neither is a question about a business. The phrases that do
-            # carry it are the ones that say what is being started out into.
-            "start out on my own", "start out freelance", "start out self employed",
-            "start out in business", "start out working for myself", "start out selling",
-            # a bare "start out" is the bare ask; what follows it is the subject, and the guard
-            # below stands this row down for those lines
-            "start out",
-            # a business started beside a job is the same first step, and "how do i start a side
-            # business" was a search shrug on main: "start a business" does not match it
-            "side business", "side hustle", "side hustle", "on the side", "second income",
-            "extra income", "start a side", "sell my own", "sell something",
-            "start a company", "set up a company",
-            # a trade says its own name where "business" would go ("how do i start my own
-            # plumbing business"), and the phrase "start my own" is the ask in all of them
-            "start my own", "set up my own", "my own trade", "my own firm", "my own shop",
-            # "im thinking of going self employed" is the same question said as a musing, and it
-            # met a hedge ("worth planning rather than rushing into") on main
-            # not "leave my job" or "quit my job": "im thinking of quittin my job" is the
-            # resignation letter, and the words are the same. The business words carry it.
-            "going self employed", "go self employed", "going solo"),
-           ("how do i", "how to", "where do i start", "what do i need", "first steps",
-            "start", "starting", "begin", "set up", "should i", "do i need", "need to",
-            "thinking of", "thinking about", "considering", "what should i know",
-            "is it worth")),
-          "Sell something before you register anything: one paying customer tells you more than "
-          "a plan, and you can trade as a sole trader from the day you start. Then do three "
-          "things in this order - register as a sole trader with HMRC (by 5 October after the "
-          "end of your first tax year), open a second bank account so business money is not "
-          "mixed with rent and shopping, and keep every receipt and invoice from day one, "
-          "because the expenses are what cut the tax bill. Tell HMRC the date you started, not "
-          "the date you got round to it. A name, a phone number and one clear service are "
-          "enough to begin: a website and a logo can wait until someone is paying you.",
-          avoid=NOT_THIS_ELSEWHERE + ("vat", "limited company", "ltd", "incorporate", "franchise",
-                                      "licence", "premises", "plan", "business plan",
-                                      # growth and marketing are the row below, not the first step
-                                      "market", "marketing", "advertise", "advertising", "grow",
-                                      "growing", "scale", "more customers", "more clients"),
-          ask=BUSINESS_ASK + ("how do i", "how to", "where do i start", "what do i need",
-                              "first steps", "start", "starting", "begin", "set up"),
-          guard=_the_person_is_the_row,
-          bias=1),
+           (("iş kurmak", "kendi işimi kurmak", "işletme başlatmak",
+             "işletme kurmak", "kendi başıma başlamak", "ticarete başlamak", "kendim için çalışmak",
+             "kendi patronum olmak", "tek başıma çıkmak", "küçük bir işletme kurmak", "küçük işletme", 
+             "yeni işletme",
+             # Yalın "başlamak" bir işletme değildir: "koşmaya nasıl başlarım" gibi soruları elemeli, 
+             # ancak belirli kalıpları kabul etmelidir.
+             "kendi başıma başlamak", "freelance başlamak", "serbest çalışan olarak başlamak",
+             "işletme kurarak başlamak", "kendim için çalışmaya başlamak", "satış yaparak başlamak",
+             # Yalın "başlamak" konusu aşağıdaki guard ile ayıklanır.
+             "başlamak",
+             # Yan işler de aynı ilk adımları izler: "yan bir iş kurmak" gibi sorular.
+             "yan iş", "ek gelir", "ek iş", "ekstra gelir", "kendi ürünümü satmak", "bir şeyler satmak",
+             "şirket kurmak", "limited şirket kurmak"),
+           ("nasıl", "nasıl yaparım", "nereden başlarım", "nelere ihtiyacım var", "ilk adımlar",
+             "başlamak", "başlatmak", "kurmak", "yapmalı mıyım", "ihtiyacım var mı", "düşünüyorum",
+             "değer mi", "mantıklı mı"),
+           "Henüz resmi kayıt yapmadan önce bir şeyler satmaya başlayın: ödeyen tek bir müşteri, size "
+           "bir plandan daha fazla şey öğretir ve şahıs şirketi olarak başladığınız gün ticarete "
+           "girmiş sayılırsınız. Ardından şu üç şeyi şu sırayla yapın - Gelir İdaresi'ne şahıs şirketi "
+           "olarak kayıt olun, iş parasıyla kişisel harcamalarınızı (kira ve alışveriş gibi) karıştırmamak "
+           "için ayrı bir banka hesabı açın ve ilk günden itibaren her makbuzu ve faturayı saklayın, "
+           "çünkü giderler vergi yükünüzü azaltır. Kayıt olurken başladığınız gerçek tarihi bildirin, "
+           "kayıt olduğunuz tarihi değil. Bir isim, bir telefon numarası ve sunduğunuz net bir hizmet "
+           "başlamak için yeterlidir: web sitesi ve logo, birileri size ödeme yapmaya başladığında halledilebilir.",
+           avoid=NOT_THIS_ELSEWHERE + ("kdv", "limited şirket", "ltd", "kurumsal", "franchise",
+                                       "lisans", "ofis", "yer", "plan", "iş planı",
+                                       # büyüme ve pazarlama bir sonraki satırdır, ilk adım değildir.
+                                       "pazarlama", "reklam", "tanıtım", "büyüteç", "ölçeklendirme",
+                                       "daha fazla müşteri", "daha fazla danışan"),
+           ask=BUSINESS_ASK + ("nasıl", "nasıl yaparım", "nereden başlarım", "nelere ihtiyacım var",
+                               "ilk adımlar", "başlamak", "başlatmak", "kurmak"),
+           guard=_the_person_is_the_row,
+           bias=1),
 
-    # "how do i grow my business" and "how do i market my small business" were the shrug and
-    # the first-step answer. They are the next question, and the answer is not an advert.
+    # "İşimi nasıl büyütürüm" ve "küçük işletmemi nasıl pazarlarım" soruları strateji gerektirir.
     entry("grow-your-business",
-          (("grow my business", "grow the business", "growing my business", "more customers",
-            "more clients", "market my business", "marketing", "advertise", "advertising",
-            "get more work", "scale up", "expand my business", "bring in more work",
-            "win more work", "repeat business", "referrals",
-            # "how do i scale my business" and "what does scaling a business mean" are this
-            # question in the word people use once the work is steady: "scale" alone was the
-            # search line, and "what is scaling up in business" was answered with the music
-            # theory of a scale because the word stands on its own in "what is".
-            "scale my business", "scale the business", "scale your business",
-            "scaling a business", "scaling my business", "scaling up a business",
-            "scaling up in business", "scale a business", "scale it up",
-            "grow the company", "growing the company", "expand the business"),
-           # the same question asked to be explained: "what is scaling up in business" and
-           # "what does scaling a business mean" found only the music glossary, because a
-           # bare "what is" was enough to reach the ladder of notes
-           ("how do i", "how to", "how do", "where do i", "start", "get", "find", "more",
-            "should", "best way", "what should", "what is", "whats", "what does", "mean",
-            "means", "meaning", "explain")),
-          "The cheapest new work is the client you already have: go back to everyone you worked "
-          "for in the last year with one specific offer - a set number of hours a month, or the "
-          "service you did not offer them last time. A past client is far more likely to say yes "
-          "than a stranger. Then ask each happy client for one name and for a review in writing, "
-          "and put those words where people actually look. Pick one channel and be there "
-          "consistently rather than on four occasionally, and put your prices up 10% on new work "
-          "before you think about hiring anyone.",
-          avoid=NOT_THIS + ("stock market", "shares", "crypto", "plant", "tomato", "hair",
-                            "nails", "garden", "lawn", "child", "baby", "beard",
-                            # "scale up" is also what a kettle, a boiler and a shower head do:
-                            # "how do i stop my kettle scaling up" was this row, and the answer
-                            # was to ring the clients you already have. A machine in the line is
-                            # not a business, so the appliance words stand this row down.
-                            "kettle", "kettles", "limescale", "descale", "descaler", "boiler",
-                            "boilers", "shower head", "showerhead", "shower", "washing machine",
-                            "dishwasher", "tumble dryer", "radiator", "radiators", "tap water",
-                            "water pressure", "central heating", "scale in the", "scale in my",
-                            # and "scale up" is how a recipe grows too: "how do i scale up a recipe
-                            # for 20 people" was the marketing plan
-                            "recipe", "recipes", "cooking", "baking", "oven",
-                            # "how do i unsubscribe from marketing emails" is the inbox row's:
-                            # an unsubscribe link is not a growth channel
-                            "unsubscribe", "mailing list", "newsletter", "newsletters", "inbox",
-                            "spam", "junk mail"),
-          ask=BUSINESS_ASK + ("how do i", "how to", "how do", "where do i", "start", "get",
-                              "find", "more", "should", "best way", "what should",
-                              # "what is scaling up in business" and "what does scaling a
-                              # business mean" are the same question asked to be explained,
-                              # and "what is" was all the music glossary needed: a scale in
-                              # business was answered with the ladder of notes.
-                              "what is", "whats", "what does", "mean", "means", "meaning",
-                              "explain"),
-          bias=1),
+           (("işimi büyütmek", "işletmeyi büyütmek", "işletmeyi büyütmek", "daha fazla müşteri",
+             "daha fazla danışan", "işletmeyi pazarlamak", "pazarlama", "reklam", "tanıtım",
+             "daha fazla iş almak", "ölçeklendirmek", "işletmeyi genişletmek", "yeni işler bulmak",
+             "sadık müşteri", "referanslar",
+             # Ölçeklendirme kelimesi müzik teorisiyle karışabilir, bu yüzden bağlam önemlidir.
+             "işletmeyi ölçeklendirmek", "işi ölçeklendirmek", "ölçek arttırmak",
+             "şirketi ölçeklendirmek", "şirketi büyütmek", "işletmeyi genişletmek"),
+            ("nasıl", "nasıl yaparım", "nereden", "başla", "bul", "daha fazla", "şimdi", "en iyi yol",
+             "ne yapmalı", "Nedir", "ne demek", "açıklamak", "anlamı"),
+           "En ucuz yeni iş, halihazırda sahip olduğunuz müşteridir: Geçen yıl çalıştığınız herkese "
+           "tekrar gidin ve onlara spesifik bir teklif sunun - ayda belli bir saatlik çalışma veya daha "
+           "önce sunmadığınız bir hizmet. Eski bir müşteri, bir yabancıdan çok daha kolay 'evet' der. "
+           "Ardından memnun olan her müşteriden bir isim referansı ve yazılı bir yorum isteyin ve bu "
+           "yorumları insanların gerçekten baktığı yerlere koyun. Dört kanalda seyrek olmak yerine, "
+           "tek bir kanalı tutarlı bir şekilde kullanın ve yeni işler alırken fiyatlarınızı %10 artırın. "
+           "Personel almayı düşünmeden önce karlılığı artırmaya odaklanın.",
+           avoid=NOT_THIS + ("borsa", "hisseler", "kripto", "bitki", "domates", "saç",
+                             "tırnak", "bahçe", "çim", "çocuk", "bebek", "sakal",
+                             # Beyaz eşyaların kireçlenmesi (scale up) ile karıştırılmamalı.
+                             "su ısıtıcı", "kettle", "kireç", "kireç çözücü", "kombi", "duş başlığı",
+                             "çamaşır makinesi", "bulaşık makinesi", "kurutma makinesi", "radyatör",
+                             "musluk", "su basıncı", "merkezi ısıtma", "kireçlenme",
+                             # Tarif ölçeklendirmek yemekle ilgilidir.
+                             "tarif", "yemek", "pişirme", "fırın",
+                             # Bültenlerden çıkmak bir büyüme stratejisi değildir.
+                             "abonelikten çık", "posta listesi", "bülten", "gelen kutusu",
+                             "spam", "gereksiz e posta"),
+           ask=BUSINESS_ASK + ("nasıl", "nasıl yaparım", "nasıl yap", "nereden", "başla", "bul",
+                               "daha fazla", "en iyi yol", "nedir", "ne demek", "anlamı",
+                               "açıklamak"),
+           bias=1),
 
-    # "how do i price my work", "what should i charge" and "how do i work out a day rate" were
-    # all the shrug, and it is the question every new freelancer asks first.
+    # "İşimi nasıl fiyatlandırmalıyım" sorusu her serbest çalışanın ilk sorduğu sorudur.
     entry("price-your-work",
-          (("price my work", "price my services", "pricing", "what should i charge",
-            "how much should i charge", "how much do i charge", "what do i charge",
-            "day rate", "hourly rate", "set my rates", "set my rate", "work out my rate",
-            "charge for my time", "charge for my work", "how much is my time worth",
-            "price myself", "undercharging", "charge more"),
-           BUSINESS_ASK),
-          "Start from the money you need, not from what feels cheeky: add up your yearly costs "
-          "(tools, insurance, software, travel, a phone) and the income you want to take home, "
-          "add about a third on top for tax and quiet weeks, then divide by the days you can "
-          "actually bill - about 220 a year if you work full time, and far fewer if you spend "
-          "half the week on admin and chasing work. That gives a day rate; an hourly rate is "
-          "that divided by six or seven. Then check three people doing the same job and put "
-          "yourself in the middle. Quote a fixed price for a fixed job, not hours, and take a "
-          "deposit of a third or a half up front.",
-          avoid=NOT_THIS + ("how much does it cost", "battery", "boiler", "electricity",
-                            # a fee a shop charged the person is a consumer complaint, not a
-                            # price to set: "i was charged a hidden fee that wasnt in the price"
-                            # was given the day-rate answer, which is advice to the seller rather
-                            # than to the buyer, and `unexpected-fee` says what to do about it
-                            "hidden fee", "hidden fees", "hidden charge", "hidden charges",
-                            "booking fee", "admin fee", "administration fee", "service fee",
-                            "processing fee", "card fee", "surcharge", "extra fee",
-                            "extra charge", "handling fee", "convenience fee", "drip pricing",
-                            # "charged" alone is left out on purpose: "the price on the shelf
-                            # was less than they charged me" is a shop overcharging, and the
-                            # day-rate card stepping aside for it hands the line to the bank's
-                            # overdraft card, which is worse than either
-                            "charged a fee", "charged an extra", "charged me a fee",
-                            "at the checkout", "on the bill", "added a charge", "added a fee",
-                            # telling existing clients about a rise is work.py's own card
-                            "raise my prices", "raise my rates", "put my prices up",
-                            "prices up", "price rise", "raising prices", "increase my rates",
-                            "increase my prices", "tell clients", "tell a client",
-                            "tell my client", "tell my clients",
-                            "petrol", "diesel", "taxi", "uber", "delivery", "postage",
-                            "how much should i charge my phone", "how much should i tip",
-                            # a VAT question is the money domain's: "do i add vat to my prices"
-                            # was this row's day-rate answer on the word "prices"
-                            "vat", "value added tax"),
-          ask=BUSINESS_ASK,
-          bias=1),
+           (("işimi fiyatlandırmak", "hizmetlerimi fiyatlandırmak", "fiyatlandırma", "ne kadar ücret istemeliyim",
+             "ne kadar ücret almalıyım", "ne kadar istemeliyim", "günlük ücret", "saatlik ücret", "ücretlerimi belirlemek",
+             "ücretimi belirlemek", "ücretimi nasıl hesaplarım", "zamanımın bedeli", "işimin bedeli", "kendi değerim",
+             "kendimi fiyatlandırmak", "ucuza çalışmak", "daha fazla ücret istemek"),
+            BUSINESS_ASK),
+           "Hesabı piyasanın ne hissettiğinden değil, sizin neye ihtiyacınız olduğundan başlatın: Yıllık "
+           "yaşam maliyetlerinizi (aletler, sigorta, yazılım, yol) ve kazanmak istediğiniz net tutarı toplayın, "
+           "üzerine vergiler ve boş haftalar için yaklaşık üçte bir ekleyin. Sonra bunu fatura edebileceğiniz "
+           "gün sayısına bölün - tam zamanlı çalışıyorsanız yılda yaklaşık 220 gün, yönetici işleri ve müşteri "
+           "kovalamaca çoksa daha az. Bu size günlük ücretinizi verir; saatlik ücret için bunu altı veya yediye "
+           "bölün. Ardından benzer işi yapan üç kişiyi araştırın ve kendinizi ortaya konumlandırın. Sabit işler "
+           "için saatlik değil, sabit fiyat verin ve işe başlamadan önce toplam tutarın üçte birini veya yarısını "
+           "kaparo olarak alın.",
+           avoid=NOT_THIS + ("ne kadar tutar", "batarya", "kombi", "elektrik",
+                             # Gizli ücretler tüketici şikayetidir.
+                             "gizli ücret", "gizli masraf", "dosya masrafı", "işlem ücreti", "servis bedeli",
+                             "kart ücreti", "ek ücret", "işletim ücreti", "hizmet bedeli", "ekstra ücret",
+                             "ödemede ekleme", "kasada ek ücret",
+                             # Mevcut müşterilere zam yapmak farklı bir konudur.
+                             "fiyatları artırmak", "ücretleri yükseltmek", "zam yapmak", "zam", "ücret artışı",
+                             "müşterilere haber vermek", "müşteriye söylemek",
+                             "benzin", "mazot", "taksi", "uber", "teslimat", "posta",
+                             "telefonu şarj etmek", "bahşiş",
+                             # KDV soruları vergi alanına girer.
+                             "kdv", "katma değerli vergi"),
+           ask=BUSINESS_ASK,
+           bias=1),
 
-    # Whether to go at all comes before how to register and how to price: "should i go
-    # freelance" and "should i become self employed" were the composer's "That's your call, not
-    # mine", and "is it worth going freelance" was the SIPP, which answers a person who has
-    # already decided. This is the decision, and the decision is a money test.
+    # "Freelance çalışmalı mıyım" kararı, birçok kişi için haftalarca süren bir tereddüttür.
     entry("going-freelance",
-          (("go freelance", "going freelance", "become freelance", "be freelance", "freelancing",
-            "go self employed", "go self-employed", "become self employed",
-            "become self-employed", "be my own boss", "work for myself", "go it alone",
-            "leave my job to", "start freelancing", "start out freelance"),
-           ("should", "worth", "is it", "is it worth", "thinking of", "thinking about",
-            "considering", "not sure", "ready", "shall", "how do i know", "signs", "advice",
-            "pros and cons")),
-          "Test it on the money before anything else: work out what you need to live on for a year, add about a third for tax, your own kit and quiet weeks, and check you have one client who will pay it. Most people who last had six months of savings and a signed first job before they left. Start as a sole trader - it is free to register with HMRC, and a limited company can wait until the work is steady.",
-          avoid=NOT_THIS + ("pension", "pensions", "sipp", "retire", "retirement", "tax return",
-                            "self assessment", "register", "registering", "invoice",
-                            "invoice them", "day rate", "first client", "first customer",
-                            "chase an invoice", "when do i pay tax"),
-          bias=1),
+           (("freelance olmak", "serbest çalışmak", "serbest çalışan olmak", "freelance çalışmak", "serbest meslek",
+             "kendi patronum olmak", "kendim için çalışmak", "tek başıma çıkmak", "işten ayrılıp", "serbest çalışmaya başlamak",
+             "freelance kariyeri", "serbest çalışmaya giriş"),
+            ("meli miyim", "meli misin", "mantıklı mı", "değer mi", "düşünüyorum", "emin değilim", "hazır mıyım",
+             "şimdi mi", "tavsiye", "avantaj ve dezavantajlar", "riskler")),
+           "Para mevzusunu her şeyden önce test edin: bir yıllık yaşam maliyetinizi hesaplayın, üzerine vergi, "
+           "ekipman ve boş haftalar için yaklaşık üçte bir ekleyin ve bunu ödeyebilecek imzalı bir ilk müşteri "
+           "bulup bulamadığınıza bakın. En başarılı olanlar genellikle altı aylık tasarruf ve imzalı bir ilk iş "
+           "ile başlayanlardı. Şahıs şirketi olarak başlayın - vergi dairesine kayıt ücretsizdir ve Ltd. şirket "
+           "kurmak ancak işler oturduğunda mantıklı hale gelir.",
+           avoid=NOT_THIS + ("emeklilik", "pension", "sipp", "emekli olmak", "vergi beyannamesi", "gelir vergisi",
+                             "kayıt olmak", "kayıt", "fatura", "faturasız", "günlük ücret", "ilk müşteri", "ilk danışan",
+                             "faturayı kovalamak", "vergiyi ne zaman öderim"),
+           bias=1),
 
-    # "how do i get my first client" is the second question every new freelancer asks, and the
-    # answer is not a marketing plan: it is the people who already know the work.
+    # "İlk müşteriyi nasıl bulurum" sorusu, reklam planından ziyade tanıdıklarla ilgilidir.
     entry("first-clients",
-          (("first client", "first clients", "first customer", "first customers",
-            "get clients", "find clients", "win clients", "get customers", "find customers",
-            "get work", "find work", "more clients", "get more work", "find more clients",
-            "clients from", "customers from"),
-           ("how do i", "how to", "where do i", "where", "how do", "start", "starting",
-            "first", "get", "find")),
-          "The first three clients come from people who already know your work: a former "
-          "employer or colleague, a friend who runs something, the local shop, a group you are "
-          "already in. Pick one service you can name in a sentence, then tell twenty people "
-          "you have started and what you charge - not a general announcement, one message each. "
-          "Offer the first job small and priced so saying yes is easy, do it fast and well, "
-          "and end every job by asking that client who else needs it. Two happy clients who "
-          "recommend you beat any advert you could afford at this stage.",
-          avoid=NOT_THIS,
-          ask=BUSINESS_ASK + ("how do i", "how to", "where do i", "where", "how do",
-                              "start", "starting", "first", "get", "find"),
-          bias=1),
+           (("ilk müşteri", "ilk müşteriler", "ilk danışan", "ilk danışanlar",
+             "müşteri bulmak", "müşteri edinmek", "danışan bulmak", "iş bulmak", "iş almak", "daha fazla müşteri",
+             "daha fazla iş", "müşteri nereden bulunur", "müşteri kaynakları"),
+            ("nasıl", "nasıl yaparım", "nereden", "nereden başlarım", "başla", "başlat", "bulmak", "edinmek")),
+           "İlk üç müşteri genellikle sizin işinizi zaten bilen insanlardan gelir: eski bir işveren veya meslektaş, "
+           "işletme sahibi bir arkadaş, mahallenizdeki bir esnaf veya zaten üyesi olduğunuz bir grup. Tek bir "
+           "hizmeti tek bir cümleyle tanımlayın ve bunu tanıdığınız yirmi kişiye bireysel mesajla anlatın - genel "
+           "duyuru yapmayın. İlk işi, karşı tarafın hayır diyemeyeceği kadar düşük bir fiyatla ve küçük bir hacimle "
+           "alın; işi hızlı ve mükemmel yapın. Ve her iş bittiğinde, mutlu müşteriye 'Bunu isteyen başka kimi tanırsınız?' "
+           "diye sorun. Sizi tavsiye eden iki mutlu müşteri, bu aşamada verebileceğiniz her türlü reklamdan daha etkilidir.",
+           avoid=NOT_THIS,
+           ask=BUSINESS_ASK + ("nasıl", "nasıl yaparım", "nereden", "nereden başlarım", "başla", "başlat",
+                               "ilk", "bulmak", "edinmek"),
+           bias=1),
 
-    # "how do i write an invoice" and "what should an invoice say" were the shrug, and the
-    # answer is a short list of things a court would want to see.
+    # "Fatura nasıl yazılır" sorusunun yanıtı, bir mahkemenin görmek isteyeceği asgari listedir.
     entry("invoice-a-client",
-          (("invoice", "invoices", "invoicing", "bill a client", "bill my client",
-            "bill the client", "send a bill"),
-           ("write", "writing", "written", "how do i", "what should", "what to put",
-            "what do i put", "template", "checklist", "need", "needs", "send", "make",
-            "include", "say",
-            # "what has to be on an invoice" is the same question as "what should one say"
-            "has to be", "has to", "must be", "must have", "got to be", "goes on")),
-          "An invoice needs seven things: your name and address, the client's name and "
-          "address, a number of its own (0001, 0002 - never reused), the date, what you did "
-          "with the dates you did it, the amount with the payment terms on it, and your bank "
-          "details. Add your VAT number once you are registered, and put the terms in words - "
-          "\"payment due within 14 days of the invoice date\" - plus what happens if it is "
-          "late. Keep the same number series for ever and send it the day the work finishes, "
-          "not at the end of the month: an invoice sent a fortnight late is paid a fortnight "
-          "late. A PDF named with the number and the client is enough; a template in a word "
-          "processor is all most people need.",
-          # The chase is the other row's question: `client-not-paying` keys "unpaid" and
-          # "late", and this row keys the bare "invoice" plus the bare "how do i", so
-          # "how do i chase an unpaid invoice" was the same score on both and the earlier entry
-          # won it - the invoice contents, when the person's invoice was written and ignored.
-          # Everything a chasing line says, named here: what to put on an invoice never says
-          # someone has not paid.
-          avoid=NOT_THIS + ("energy", "water", "broadband", "council", "hospital", "nhs",
-                            "unpaid", "chase", "chasing", "chas", "overdue", "not paid",
-                            "not been paid", "hasn't paid", "hasnt paid", "will not pay",
-                            "won't pay", "wont pay", "refuses", "owes me", "owe me",
-                            "late payment", "late payments", "not paying", "remind",
-                            "reminder", "reminders", "still waiting", "never paid",
-                            "ignored", "ignoring", "debt", "debtor", "bad debt",
-                            # how long to KEEP an invoice is a records question (money's
-                            # five-year answer), not what goes on one: the ask list holds the
-                            # bare "need", so "how long do i need to keep invoices" matched
-                            # here and lost the five-year answer (violet-moss, #5946)
-                            "keep", "keeping", "how long", "how many years", "retain",
-                            "records", "archive", "shred", "dispose"),
-          ask=("invoice", "invoices", "invoicing", "bill a client", "bill my client",
-               "bill the client", "send a bill", "what has to be on", "what goes on",
-               "on an invoice", "on a invoice", "what should be on"),
-          bias=1),
+           (("fatura", "faturalar", "faturalandırma", "müşteriye fatura kesmek", "fatura göndermek",
+             "borçlandırmak", "hesap kesmek"),
+            ("yazmak", "yazılış", "nasıl", "ne olmalı", "neler eklenmeli", "şablons", "liste", "ihtiyaç", "göndermek",
+             "yapmak", "dahil etmek", "belirtmek", "yer almalı", "bulunmalı")),
+           "Basit bir işletme için tek sayfa yeterlidir ve altı satır hemen hemen her şeyi kapsar: siz ve müşterinin "
+           "isim ve adresleri, benzersiz bir fatura numarası (0001, 0002 - asla tekrarlanmamalı), tarih, yapılan işin "
+           "ayrıntısı ve tarihleri, toplam tutar ve ödeme şartları, ayrıca banka hesap bilgileriniz. Kayıtlıysanız KDV "
+           "numaranızı ekleyin ve vade tarihini net olarak belirtin - \"fatura tarihinden itibaren 14 gün içinde ödenmelidir\" "
+           "şeklinde. Aynı numara serisini sonsuza kadar kullanın ve faturayı iş bittiği gün gönderin, ay sonunda değil; "
+           "iki hafta geç gönderilen fatura, iki hafta geç ödenir. Numara ve müşteri adı içeren bir PDF yeterlidir; "
+           "çoğu kişi için standart bir kelime işlemci şablonu uygundur.",
+           # Tahsilat takibi farklı bir satırdır.
+           avoid=NOT_THIS + ("enerji", "su", "internet", "belediye", "hastane", "nhs",
+                             "ödenmemiş", "kovalamak", "takip etmek", "gecikmiş", "ödenmedi", "ödemedi", "ödemiyor",
+                             "hatırlatma", "Hatırlatıcı", "bekliyorum", "ödenmedi", "borç", "borçlu",
+                             # Saklama süresi muhasebe konusudur.
+                             "saklamak", "saklama", "ne kadar süre", "kaç yıl", "arşiv", "imha etmek", "yok etmek"),
+           ask=("fatura", "faturalar", "faturalandırma", "müşteriye fatura kesmek", "bill a client",
+                "ne olmalı", "neler olmalı", "ne yazılmalı", "// l_inv"),
+           bias=1),
 
-    # "how do i get paid when a client won't pay" was the shrug, and "what can i do about a
-    # late payment" was the consumer card: a business debt has its own steps and its own law.
+    # "Müşteri ödeme yapmadığında ne yapmalıyım" sorusunun yanıtı profesyonel takipler ve hukukla ilgilidir.
     entry("client-not-paying",
-          (("client", "clients", "customer", "customers", "invoice", "invoices", "bill",
-            "payment", "payments"),
-           ("won't pay", "wont pay", "not paying", "didn't pay", "didnt pay", "hasn't paid",
-            "hasnt paid", "refusing to pay", "refuses to pay", "late payment", "late payments",
-            "overdue", "not been paid", "still not paid", "never paid", "chase the payment",
-            "chasing payment", "owes me", "owe me", "bad debt", "unpaid")),
-          "Chase it in writing and in steps, because the paper is what wins later: on the day "
-          "it is due, one short email with the invoice attached and a new date; a week later, a "
-          "firmer one that says what happens next; after that, a letter before action giving 14 "
-          "days. Then use the money claim online, which handles claims up to £10,000 for a fee "
-          "that is added to what they owe. A business debt also carries statutory interest at "
-          "8% above the Bank of England base rate from the due date, plus a fixed sum of £40 to "
-          "£100 depending on the size of the debt - say so in the letter, because it is enough "
-          "to make most late payers move. Stop doing new work for them the day the first "
-          "payment is missed, and never hand over the finished work before the deposit.",
-          avoid=NOT_THIS + ("refund", "shop", "company owes me", "energy", "broadband",
-                            "friend", "family", "landlord", "rent", "ex", "loan", "borrow"),
-          ask=("client", "clients", "customer", "customers", "invoice", "invoices",
-               "business", "freelance", "freelancer", "self employed", "self-employed",
-               "sole trader", "contractor", "my work"),
-          bias=1),
+           (("müşteri", "müşteriler", "danışan", "danışanlar", "fatura", "faturalar", "ödeme", "ödemeler"),
+            ("ödemiyor", "ödemedi", "ödemek istemiyor", "ödemeyi reddediyor", "gecikmiş ödeme", "gecikmeler",
+             "vakti geçmiş", "ödenmedi", "hala ödenmedi", "hiç ödemedi", "ödemeyi kovalamak", "tahsilat",
+             "borcu var", "kötü borç", "unpaid")),
+           "Tahsilatı yazılı olarak ve kademeli şekilde yapın, çünkü belgeler hukuki süreçte kazandırır: vadenin dolduğu "
+           "gün faturanın ekli olduğu kısa bir hatırlatma e-postası; bir hafta sonra, bir sonraki adımı belirten daha "
+           "kararlı bir mesaj; ondan sonra ise 14 gün süre veren resmi bir ihtarnâme. Ardından online icra veya dava "
+           "başvurusu yapın. Ticari borçlar için yasal faiz işletme hakkınız olduğunu ve belirli tutarlar üzerinde "
+           "sabit tazminat haklarınız olduğunu bildirin; bunu mektupla söylemek genellikle borçluları harekete geçirir. "
+           "İlk ödeme kaçırıldığı gün o müşteri için yeni iş yapmayı durdurun ve bitmiş işi teslim etmeden önce mutlaka "
+           "kaporo alın.",
+           avoid=NOT_THIS + ("iade", "mağaza", "şirketin borcu", "enerji", "internet",
+                             "arkadaş", "aile", "ev sahibi", "kira", "eski sevgili", "borç", "kredi"),
+           ask=("müşteri", "müşteriler", "danışan", "danışanlar", "fatura", "faturalar",
+                "işletme", "serbest çalışan", "freelancer", "şahıs şirketi", "yüklenici", "işim",
+                "tahsilat", "ödeme alma"),
+           bias=1),
 
-    # "do i need to register for vat" was the shrug, and it has a threshold, a date and a
-    # consequence: the price goes up by a fifth.
+    # "KDV kaydı yapmalı mıyım" sorusunun yanıtı eşikler ve sorumluluklarla ilgilidir.
     entry("vat-registration",
-          (("vat", "value added tax", "vat registered", "vat registration", "vat number",
-            "vat return", "vat threshold"),
-           ("register", "registering", "registration", "do i need", "when", "threshold",
-            "how much", "have to", "need to", "charge", "claim", "claim back", "already",
-            "over", "go over", "went over",
-            # "do i add vat to my prices" and "is vat on top of my price" are this row's, and
-            # the pricing card was taking them on the word "prices"
-            "add", "adding", "added", "on top", "include", "including", "included")),
-          "Register when your sales go over £90,000 in any rolling twelve months, or when you "
-          "think they will in the next thirty days; do it within 30 days of the end of the "
-          "month you went over. Registering means you add 20% VAT to your prices and hand it "
-          "over, but you also reclaim the VAT on what you buy for the business, so if your "
-          "customers are other businesses it usually costs you nothing. Returns are normally "
-          "quarterly and have to be filed from digital records. You can ask to deregister if "
-          "your sales fall under £88,000.",
-          # "how much vat do i charge" is the rate, and the money domain answers it with 20%:
-          # this row keys a bare "vat" plus "how much" and "charge", which is how much VAT a
-          # person hands over as well as how much sales a person may make before registering.
-          avoid=NOT_THIS + ("car", "van", "fuel", "receipt", "refund", "shop", "price",
-                            "how much is vat", "what is vat", "how much vat", "vat rate",
-                            "rate of vat", "what rate", "vat on top", "charge vat on"),
-          ask=("vat", "value added tax", "vat registered", "vat registration", "vat number",
-               "vat return", "vat threshold"),
-          bias=1),
+           (("kdv", "katma değerli vergi", "kdv kaydı", "kdv numarası", "kdv beyannamesi", "kdv eşiği"),
+            ("kayıt", "kaydolmak", "kayıt olmak", "kayıt prosedürü", "gerekiyor mu", "ne zaman", "eşik",
+             "ne kadar", "zorunlu mu", "yükümlülük", "şarj etmek", "iade almak", "alındı", "geçmek",
+             "üstüne çıkmak", "geçti",
+             # Fiyatlara KDV eklemek bu satırın konusudur.
+             "eklemek", "eklemek üzere", "üzerine eklemek", "dahil etmek", "dahil", "dahil edilmek")),
+           "Son on iki aylık toplam satışınız 90.000 Sterlin'i (veya ülkenizdeki yerel eşiği) geçtiğinde veya önümüzdeki "
+           "otuz gün içinde geçeceğinizi öngördüğünüzde kayıt olmalısınız. Kayıt olduğunuzda fiyatlarınıza %20 KDV "
+           "ekler ve bunu devlete aktarırsınız; ancak işletmeniz için aldığınız ürünlerin KDV'sini de geri alırsınız. "
+           "Bu nedenle müşterileriniz de işletmeyse, bu işlem cebinizden ekstra para çıkarmaz. Beyannameler genellikle "
+           "üç ayda bir dijital olarak verilir. Satışlarınız 88.000 Sterlin'in altına düşerse kaydı sildirme talebinde "
+           "bulunabilirsiniz.",
+           # "KDV oranı nedir" sorusu genel finans alanındadır.
+           avoid=NOT_THIS + ("araba", "panelvan", "yakıt", "makbuz", "iade", "mağaza", "fiyat",
+                             "kdv oranı nedir", "kdv nedir", "ne kadar kdv", "kdv oranı", "vergi oranı",
+                             "kdv eklemek", "kdv ekle"),
+           ask=("kdv", "katma değerli vergi", "kdv kaydı", "kdv numarası", "kdv beyannamesi", "kdv eşiği"),
+           bias=1),
 
-    # "do i need a business bank account" is asked by everyone in the first month, and the
-    # answer is no-but-yes.
+    # "İşletme hesabı açmalı mıyım" sorusunun yanıtı organizasyonla ilgilidir.
     entry("business-bank-account",
-          (("business bank account", "business account", "separate bank account",
-            "separate account", "second bank account", "bank account for my business",
-            "sole trader account", "business banking", "separate business"),
-           ("need", "do i", "should i", "open", "how", "worth", "have to", "get",
-            "set up", "why")),
-          "As a sole trader you do not legally need one, and you should still open one: a "
-          "separate account means every payment in is income and every payment out is a cost, "
-          "which is most of a tax return done already. Mixing the two is the reason people "
-          "spend a weekend with a shoebox. Free business banking for 12 to 18 months is normal "
-          "at the moment, so compare two or three before you pick, and check the monthly fee "
-          "afterwards and the cost of paying cash in. A second personal account works if no "
-          "bank will take you yet. A limited company does have to have its own account.",
-          avoid=NOT_THIS + ("switch", "switching", "overdraft", "joint", "savings",
-                            "isa", "child", "student", "basic"),
-          ask=("business bank account", "business account", "separate bank account",
-               "separate account", "second bank account", "bank account for my business",
-               "sole trader account", "business banking", "business", "sole trader",
-               "self employed", "company", "ltd"),
-          bias=1),
+           (("işletme banka hesabı", "işletme hesabı", "ayrı banka hesabı",
+             "ayrı hesap", "ikinci banka hesabı", "işim için banka hesabı",
+             "şahıs şirketi hesabı", "ticari bankacılık", "ayrı ticari hesap"),
+            ("ihtiyaç", "gerekiyor mu", "meli miyim", "açmak", "nasıl", "değer mi", "zorunlu mu", "alma",
+             "kurmak", "neden")),
+           "Şahıs şirketi olarak yasal olarak zorunda değilsiniz, ancak yine de açmalısınız: ayrı bir hesap, her girişi "
+           "gelir ve her çıkışı gider olarak görmenizi sağlar, böylece yıl sonunda vergi beyannamesi hazırlarken "
+           "bir ayakkabı kutusuyla uğraşmazsınız. Şu an birçok banka 12-18 ay boyunca ücretsiz ticari hesap sunuyor, "
+           "bu yüzden birkaç tanesini karşılaştırın; daha sonra aylık ücretleri ve nakit yatırma maliyetlerini kontrol edin. "
+           "Bankalar henüz sizi kabul etmiyorsa, geçici olarak ikinci bir kişisel hesap da iş görebilir. Limited şirketlerin "
+           "ise kendi hesaplarına sahip olması zorunludur.",
+           avoid=NOT_THIS + ("geçiş", "hesap taşıma", "kredili mevduat", "ortak hesap", "birikim",
+                             "BES", "çocuk hesabı", "öğrenci hesabı", "temel hesap"),
+           ask=("işletme banka hesabı", "işletme hesabı", "ayrı banka hesabı",
+                "ayrı hesap", "ikinci banka hesabı", "işim için banka hesabı",
+                "şahıs şirketi hesabı", "ticari bankacılık", "işletme", "şahıs şirketi",
+                "serbest çalışan", "şirket", "ltd"),
+           bias=1),
 
-    # "should i be a limited company" is the decision people get stuck on for weeks.
+    # "Limited şirket mi şahıs şirketi mi" kararı, birçok girişimcinin takıldığı noktadır.
     entry("limited-or-sole-trader",
-          (("limited company", "limited companies", "ltd", "incorporate", "incorporating",
-            "limited or sole trader", "sole trader or limited", "company or sole trader",
-            "sole trader or a company", "register a company", "set up a limited company",
-            # "start" is the same verb as "set up", and "how do i start a limited company" was a
-            # search shrug on main
-            "start a limited company", "start a ltd", "start a limited", "start my own company"),
-           ("should i", "which", "difference", "worth", "better", "set up", "become",
-            "be a", "choose", "why", "do i need", "when",
-            # "start" is the same verb as "set up" here
-            "start", "starting", "how do i",
-            # "what is a sole trader" is the front door to the same decision
-            "what is", "what does", "mean", "plain english")),
-          "A sole trader is the simplest thing that works: you and the business are the same "
-          "person, you file a self assessment, your accounts stay private, and if it goes wrong "
-          "you are personally on the hook for the debts. A limited company is a separate legal "
-          "person, so your own money is mostly protected, but you file accounts at Companies "
-          "House where anyone can read them, pay corporation tax on profits (19% to 25%), and "
-          "take money out as a salary through payroll and as dividends, which means an "
-          "accountant is worth having. It costs about £50 to set one up and a few hundred a "
-          "year to run. Most people start as a sole trader and move over when profits are "
-          "steady, when they take on a contract with real risk, or when they hire someone.",
-          avoid=NOT_THIS + ("company car", "company name", "dissolve", "strike off",
-                            "close my company", "company pension", "shares"),
-          ask=("limited company", "limited companies", "ltd", "incorporate", "incorporating",
-               "limited or sole trader", "sole trader or limited", "company or sole trader",
-               "sole trader or a company", "register a company", "set up a limited company",
-               "start a limited company", "start a ltd", "start a limited",
-               "limited company", "ltd",
-               "business", "self employed", "sole trader"),
-          bias=1),
+           (("limited şirket", "limited şirketler", "ltd", "kurumsallaşma", "şirketleşme",
+             "limited mi şahıs şirketi mi", "şahıs şirketi mi limited mi", "şirket mi şahıs şirketi mi",
+             "şahıs şirketi mi yoksa limited mi", "şirket kurmak", "limited şirket kurmak",
+             # "Sektöre girmek" ifadesi karar mekanizmasında yer alır.
+             "limited şirket kurmak", "ltd kurmak", "limited kurmak", "kendi şirketini kurmak"),
+            ("meli miyim", "hangisi", "fark", "değer mi", "daha iyi", "kurmak", "olmak",
+             "seçmek", "neden", "zorunlu mu", "ne zaman",
+             # "Başlamak" fiili burada kuruluş anlamındadır.
+             "başlamak", "başlatmak", "nasıl", "ne", "nedir", "ne demek", "açıklamak")),
+           "Şahıs şirketi en basitidir: Siz ve işletme aynı kişisinizdir, gelir beyannamesini kendiniz verirsiniz, "
+           "hesaplarınız gizli kalır ancak borçlardan kişisel olarak sorumlusunuzdur. Limited şirket ise ayrı bir "
+           "tüzel kişiliktir; kişisel mal varlığınız büyük oranda korunur ancak hesaplarınızı Ticaret Sicili'ne bildirmeniz "
+           "gerekir ve herkes görebilir. Kar üzerinden kurumlar vergisi ödersiniz ve maaş/temettü sistemini yönetmek için "
+           "bir muhasebeciye ihtiyaç duyursunuz. Genellikle düşük hacimlerle şahıs şirketi olarak başlanır ve kârlar "
+           "istikrar kazandığında veya riskli sözleşmeler yapıldığında limited şirkete geçilir.",
+           avoid=NOT_THIS + ("şirket arabası", "şirket ismi", "şirketi tasfiye", "kapatmak",
+                             "şirketi kapatmak", "şirket emekliliği", "hisseler"),
+           ask=("limited şirket", "limited şirketler", "ltd", "kurumsallaşma", "kurumsal", "limited mi şahıs şirketi mi",
+                "şahıs şirketi mi limited mi", "şirket mi şahıs şirketi mi",
+                "şahıs şirketi mi yoksa limited mi", "şirket kurmak", "limited şirket kurmak",
+                "limited şirket kurmak", "ltd kurmak", "limited kurmak",
+                "limited şirket", "ltd",
+                "işletme", "serbest çalışan", "şahıs şirketi"),
+           bias=1),
 
-    # "how do i write a contract for a client" was the shrug, and for a one-person business a
-    # contract is a page, not a document from a solicitor.
+    # "Müşteri için nasıl sözleşme hazırlarım" sorusu, tek kişilik işletmeler için basit bir rehberdir.
     entry("client-contract",
-          (("contract", "contracts", "agreement", "write a contract", "simple contract",
-            "client agreement", "terms of business", "scope of work", "quote for a job"),
-           ("client", "clients", "customer", "customers", "freelance", "freelancer",
-            "business", "self employed", "my work", "job", "write", "need", "simple",
-            "how do i", "what should")),
-          "One page is enough for a one-person business, and six lines cover almost everything: "
-          "who you both are, exactly what you will do and by when, what it costs and when it is "
-          "paid, what is included and what costs extra, who owns the finished work, and how "
-          "either of you can end it. Add what happens if they change their mind - a set hourly "
-          "rate for changes is the line that saves the job - and ask for a deposit of a third or "
-          "half before you start. A quote they answer with \"yes, go ahead\" in an email is a "
-          "contract already, so keep that email; you do not need a solicitor for a job worth a "
-          "few hundred pounds, only for premises, staff or work that could hurt someone.",
-          avoid=NOT_THIS + ("tenancy", "employment contract", "employment", "workplace",
-                            "settlement", "nda", "lease", "mobile", "gym", "wedding",
-                            "divorce", "prenup", "marriage"),
-          ask=("client", "clients", "customer", "customers", "freelance", "freelancer",
-               "business", "self employed", "sole trader", "contractor", "my work",
-               "what should be in", "what goes in", "in a contract", "what to put in",
-               "what should a contract", "contract template", "contract clauses"),
-          bias=1),
+           (("sözleşme", "sözleşmeler", "anlaşma", "sözleşme yazmak", "basit sözleşme",
+             "müşteri anlaşması", "iş şartları", "iş tanımı", "iş teklifi"),
+            ("müşteri", "müşteriler", "danışan", "danışanlar", "freelance", "serbest çalışan",
+             "işletme", "serbest meslek", "işim", "iş", "yazmak", "ihtiyaç", "basit",
+             "nasıl", "ne yazmalı")),
+           "Tek kişilik bir işletme için tek sayfa yeterlidir ve altı madde hemen hemen her şeyi kapsar: siz ve müşterinin "
+           "kimlik bilgileri, tam olarak neyi ne zamana kadar yapacağınız, ücret ve ödeme tarihleri, nelerin dahil olduğu "
+           "ve nelerin ekstra maliyet getireceği, bitmiş işin mülkiyet hakları ve tarafların nasıl ayrılacağı. Kayıtlıysanız "
+           "KDV numaranızı ekleyin ve vadeyi net ifadelerle belirtin - \"fatura tarihinden itibaren 14 gün içinde "
+           "ödenmelidir\" gibi. Aynı numara serisini kullanın ve faturayı iş biter bitmez gönderin, ay sonunda değil; "
+           "geç gönderilen fatura geç ödenir. Numara ve müşteri adının olduğu bir PDF yeterlidir.",
+           avoid=NOT_THIS + ("kira", "iş sözleşmesi", "istihdam", "çalışma yeri",
+                             "uzlaşma", "gizlilik sözleşmesi", "nda", "kira sözleşmesi", "mobil", "spor salonu", "düğün",
+                             "boşanma", "evlilik sözleşmesi"),
+           ask=("müşteri", "müşteriler", "danışan", "danışanlar", "freelance", "serbest çalışan",
+                "işletme", "serbest meslek", "şahıs şirketi", "yüklenici", "işim",
+                "ne olmalı", "neler olmalı", "nasıl yazılır", "sözleşmede ne yer alır", "sözleşme şablonu", "sözleşme maddeleri"),
+           bias=1),
 ]

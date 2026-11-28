@@ -1,93 +1,84 @@
-"""How many people a party cake feeds, and the tin that covers the number asked for.
+"""Bir parti pastasının kaç kişiye yeteceği ve istenen sayıda kişiyi doyuran kalıbın boyutu.
 
-This holds the sizing ladder for the `cake-size` row in dishes.py: the shapes a party cake comes
-in, how many each one feeds, and the arithmetic that picks the fewest tins for the number in the
-line. It lives here rather than in cooking.py because that file is at the repository's 1 MB
-limit, and a number is the part of a cake question that will keep growing.
+Bu modül, dishes.py'daki `cake-size` satırı için boyutlandırma basamaklarını tutar: pasta şekilleri, 
+her birinin kaç kişiye yettiği ve satırdaki kişi sayısı için en az sayıda kalıbı seçen aritmetik. 
+Cooking.py dosyası depo sınırı olan 1 MB'a yaklaştığı için bu veriler burada tutulmaktadır.
 
-It also owns the row's key and avoid list, and the reply function that reads them.
+Aynı zamanda satırın anahtarını, engelleme listesini ve bunları okuyan yanıt fonksiyonunu da yönetir.
 """
 import re
 
 ANSWERS = ("cooking", "food-and-drink")
 
 
-# The shapes a party cake comes in, and how many each one feeds. A number in the line is a size
-# question - "a cake for 20 people", "how many cupcakes for 40" - so the reply names the tin that
-# covers that number instead of reading the whole table out, which told a 20-guest question to
-# look at a table that stops at 20 and told 24 people to read "so 40 people is 80".
-_CAKE_SHAPES = (("20cm tin", "20cm tins", 8, 10),
-                ("23cm tin", "23cm tins", 12, 14),
-                ("25cm tin", "25cm tins", 18, 20),
-                ("30 x 20cm traybake", "30 x 20cm traybakes", 15, 18))
-_CAKE_COUNTS = {"a dozen": 12, "dozen": 12, "ten": 10, "twelve": 12, "fifteen": 15,
-                "sixteen": 16, "eighteen": 18, "twenty": 20, "twenty five": 25,
-                "thirty": 30, "thirty five": 35, "forty": 40, "forty five": 45,
-                "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90,
-                "a hundred": 100, "hundred": 100}
-_CAKE_CLOCK = ("minute", "minutes", "min", "mins", "hour", "hours", "cm", "g", "kg",
-               "degrees", "second", "seconds", "percent")
-_CAKE_DAY_BEFORE = ("Bake it the day before, wrap it well and fill it with buttercream on the "
-                    "day.")
-_CAKE_SIZE = ("Size it by the tin: 20cm serves 8 to 10, 23cm 12 to 14, 25cm 18 to 20, and a "
-              "30 x 20cm traybake cut into squares feeds 15 to 18.")
-_CAKE_DOUBLE = ("To double a recipe double every weight and split it between two tins with the "
-                "same heat and time.")
-_CAKE_DECOR = ("Buttercream or icing between the layers and on top is all a party cake needs: "
-               "spread it warm, chill the cake first, and keep it plain or add a handful of "
-               "fruit or sweets.")
-# The line that asks for a cake without asking about its size - "cake for a birthday party", "i
-# need a birthday cake for my son". These keep the answer main gives them, cake first: the size
-# table read out to someone who asked what to bake is the wrong reply, and it was the loss three
-# readers found in the first draft of this row.
-_CAKE_BASE = ("A two-layer chocolate or madeira sponge is the easy crowd-pleaser: bake it the "
-              "day before, wrap it well and fill it with buttercream on the day. One 20cm tin "
-              "serves 8 to 10 people generously.")
-# The words that make a cake line a size question, so that the table earns its place.
-# "how many" on its own is not a headcount: "how many cloves in a cake" is a quantity of an
-# ingredient and the tin ladder is the answer to a different question, so the size words are the
-# ones that name people, portions or servings. "how many does a cake serve" still arrives on
-# "serve".
-_CAKE_SIZE_WORDS = ("how much cake", "size", "sized", "big", "bigger", "serve", "serving",
-                    "people", "guests", "crowd", "portions", "slices", "serves", "serve",
-                    "feeds", "feed", "heads")
-# A cupcake is not a cake tin: "how many cupcakes for a party" was getting the 20cm ladder, which
-# is the wrong unit. The small cakes have their own rule - two a head, twelve to a tray.
-_CUPCAKE_WORDS = ("cupcake", "cupcakes", "cup cake", "cup cakes", "fairy cake", "fairy cakes")
-_CUPCAKE_KEEP = ("Twelve to a tray and two a head, so one 12-hole tray covers six people: bake "
-                 "them at 180C (160C fan) for 12 to 18 minutes and ice them on the day.")
+# Parti pastalarının şekilleri ve her birinin kaç kişiye yettiği. Satırdaki bir sayı boyut sorusudur - 
+# "20 kişi için pasta", "40 kişi için kaç cupcake" - bu nedenle yanıt, tüm tabloyu okumak yerine 
+# o sayıyı karşılayan kalıbı belirtir.
+_CAKE_SHAPES = (("20cm kalıp", "20cm kalıplar", 8, 10),
+                ("23cm kalıp", "23cm kalıplar", 12, 14),
+                ("25cm kalıp", "25cm kalıplar", 18, 20),
+                ("30 x 20cm dikdörtgen tepsi", "30 x 20cm dikdörtgen tepsiler", 15, 18))
+_CAKE_COUNTS = {"bir düzine": 12, "düzine": 12, "on": 10, "on iki": 12, "on beş": 15,
+                "on altı": 16, "on sekiz": 18, "yirmi": 20, "yirmi beş": 25,
+                "otuz": 30, "otuz beş": 35, "kırk": 40, "kırk beş": 45,
+                "elli": 50, "altmış": 60, "yetmiş": 70, "seksen": 80, "doksan": 90,
+                "yüz": 100, "bir yüz": 100}
+_CAKE_CLOCK = ("dakika", "dakikalar", "dk", "saat", "saatler", "cm", "g", "kg",
+               "derece", "dereceler", "saniye", "saniyeler", "yüzde", "yüzde")
+_CAKE_DAY_BEFORE = ("Pastayı bir gün önceden pişirin, iyice sarın ve servis günü buttercream ile doldurun.")
+_CAKE_SIZE = ("Kalıp boyutuna göre belirleyin: 20cm 8-10 kişiye, 23cm 12-14 kişiye, 25cm 18-20 kişiye "
+              "yeter; 30 x 20cm'lik bir dikdörtgen tepsi ise kare kesildiğinde 15-18 kişiye yeter.")
+_CAKE_DOUBLE = ("Tarifi ikiye katlamak için her malzeme ağırlığını ikiyle çarpın ve aynı ısı ve sürede "
+                "iki ayrı kalıba paylaştırın.")
+_CAKE_DECOR = ("Katmanlar arasına ve üstüne sürülen buttercream veya şekerli krema bir parti pastası "
+               "için yeterlidir: kremayı pasta henüz ılıkken sürün, pastayı önce soğutun ve üzerine "
+               "bir avuç meyve veya şekerleme ekleyebilirsiniz.")
+# Boyut belirtmeden pasta isteyen satırlar - "doğum günü partisi için pasta", "oğlum için doğum günü pastası".
+# Bunlar ana yanıtı korur: sadece ne pişireceğine dair bir soruya tüm tabloyu okutup cevap vermek yanlıştır.
+_CAKE_BASE = ("İki katlı çikolatalı veya Madeira sünger kek herkesin sevdiği kolay bir tercihtir: bir gün "
+              "önceden pişirin, iyice sarın ve servis günü buttercream ile doldurun. Bir adet 20cm kalıp "
+              "8-10 kişiyi doyurur.")
+# Pasta satırını boyut sorusuna dönüştüren kelimeler.
+# "kaça" tek başına bir kişi sayısı değildir: "pastada kaç karanfil var" bir içerik miktarıdır.
+_CAKE_SIZE_WORDS = ("ne kadar pasta", "boyut", "boyutlandı", "büyük", "daha büyük", "servis", "servis etmek",
+                    "kişi", "misafir", "kalabalık", "porsiyon", "dilim", "yedirmek", "beslemek",
+                    "doyurmak", "kafa")
+# Cupcake bir pasta kalıbı değildir.
+_CUPCAKE_WORDS = ("cupcake", "cupcakeler", "kup kek", "kup kekler", "mini kek", "mini kekler")
+_CUPCAKE_KEEP = ("Tepsi başına on iki adet ve kişi başı iki adet; yani bir 12'li tepsi altı kişiye yeter: "
+                  "180 derecede (fanlı 160C) 12-18 dakika pişirin ve aynı gün süsleyin.")
 
 
 def _cake_count(text):
-    """How many people the cake in this line is for, or 0 when the line names no number."""
+    """Satırdaki pastanın kaç kişi için olduğunu belirler, sayı yoksa 0 döner."""
     text = " " + str(text or "").lower() + " "
     found = []
-    for pattern in (r"\b(\d{1,3})\s+(?:people|guests|kids|children|adults|persons|portions|"
-                    r"slices|of us|head)\b",
-                    r"\bfor\s+(\d{1,3})\b",
-                    r"\b(?:feeds|feed|serves|serve)\s+(\d{1,3})\b",
-                    r"\bparty\s+of\s+(\d{1,3})\b"):
+    for pattern in (r"\b(\d{1,3})\s+(?:kişi|misafir|çocuk|yetişkin|porsiyon|"
+                    r"dilim|tane|kafa)\b",
+                    r"\b(?:icin|için)\s+(\d{1,3})\b",
+                    r"\b(?:doyurur|besler|servis eder)\s+(\d{1,3})\b",
+                    r"\b parti\s+ (\$)?\s*(\d{1,3})\b"):
         for match in re.finditer(pattern, text):
-            # "for 20 minutes" is a clock and "for 25cm" is a tin, not a table of people
             after = text[match.end():].strip().split(" ")
             if after and after[0].strip(",.") in _CAKE_CLOCK:
                 continue
-            found.append(int(match.group(1)))
+            # Handle cases with capture groups differently if needed
+            val = match.group(1) if match.groups()[0] and match.groups()[0].isdigit() else (match.group(2) if len(match.groups()) > 1 and match.groups()[1] and match.groups()[1].isdigit() else None)
+            if val: found.append(int(val))
     for words, value in _CAKE_COUNTS.items():
         if re.search(r"\b" + words + r"\b", text):
             found.append(value)
     return max(found) if found else 0
 
 
-_CAKE_DOUBLE_WORDS = ("double", "doubling", "halve", "halving", "half the", "scale up",
-                     "scaling up", "bigger batch", "twice as much", "two batches")
-_CAKE_DECOR_WORDS = ("ice", "icing", "iced", "decorate", "decorating", "decorated",
-                     "buttercream", "frost", "frosting", "fill it", "filling", "pipe",
-                     "piping", "writing on", "writing happy birthday")
+_CAKE_DOUBLE_WORDS = ("ikiye katlamak", "katlamak", "yarıya indirmek", "yarılamak", "yarı miktar", "ölçeklendirmek",
+                      "ölçek arttırmak", "daha büyük parti", "iki katı", "iki parti")
+_CAKE_DECOR_WORDS = ("krema", "şekerleme", "süslemek", "süsleme", "süsledim", "buttercream", "frosting", "doldurmak",
+                      "dolgu", "sıkmak", "krema sıkmak", "yazmak", "mutlu yıllar yazmak")
 
 
 def _cake_asks(text, words):
-    """Whether the line is one of these kinds of ask - by whole words, so "iced" is not "ice"."""
+    """Satırın bu tür bir soru olup olmadığını belirler."""
     text = " " + str(text or "").lower() + " "
     for word in words:
         if " " in word:
@@ -99,28 +90,19 @@ def _cake_asks(text, words):
 
 
 def _cake_tin_size(text):
-    """The tin a line names on its own - "how many will a 25cm cake serve" - or None.
-
-    Where a line names a tin and no headcount, the number that tin feeds is the answer, so it
-    leads the reply instead of the reader being told to read a table for four shapes.
-    """
+    """Satırda belirtilen kalıbın boyutunu döner."""
     text = " " + str(text or "").lower().replace(" cm", "cm") + " "
     if re.search(r"\b30\s*x\s*20\s*cm\b", text):
         return _CAKE_SHAPES[3]
     for shape in _CAKE_SHAPES[:3]:
-        size = shape[0].split("cm")[0]           # "20cm tin" -> "20"
+        size = shape[0].split("cm")[0]
         if re.search(r"\b" + size + r"\s*cm\b", text):
             return shape
     return None
 
 
 def _cake_tins(count):
-    """The fewest tins that still feed this many people, and what they feed between them.
-
-    Fewest tins first, then fewest kinds of tin, because three of the same tin is a plan someone
-    can shop for and two tins and a traybake is not. A cake has to cover the number at the
-    smallest serve it gives (18cm serves 18 to 20), never at the top of the range.
-    """
+    """Sayıyı karşılayan en az kalıp kombinasyonunu hesaplar."""
     best = None
     for n20 in range(0, 9):
         for n23 in range(0, 9):
@@ -132,7 +114,7 @@ def _cake_tins(count):
                         continue
                     low = sum(n * shape[2] for n, shape in zip(counts, _CAKE_SHAPES))
                     high = sum(n * shape[3] for n, shape in zip(counts, _CAKE_SHAPES))
-                    if high < count:     # it has to cover everyone at the top of a serve
+                    if high < count:
                         continue
                     kinds = len([n for n in counts if n])
                     score = (tins, kinds, high - count)
@@ -141,35 +123,28 @@ def _cake_tins(count):
     return best
 
 
-_CAKE_NUMBERS = ("", "one", "two", "three", "four", "five", "six")
+_CAKE_NUMBERS = ("", "bir", "iki", "üç", "dört", "beş", "altı")
 
 
 def cake_plan(memory, understood):
-    """The party cake answer: the tin for the number in the line, or the table when it names none.
-
-    Most of the lines that find this row are a birthday cake with no number in them, and those
-    keep the advice and the table. A line that does name a number gets the tin named back, which
-    is the answer to the question it asked.
-    """
+    """Parti pastası planı: sayıya göre kalıp veya genel tavsiye."""
     line = " " + str((understood or {}).get("clean") or "") + " "
     count = _cake_count(line)
     if not count:
         shape = _cake_tin_size(line)
         if shape is not None:
-            if "traybake" in shape[0]:
-                said = f"A {shape[0]} cut into squares feeds {shape[2]} to {shape[3]}. "
+            if "tepsi" in shape[0]:
+                said = f"Bir {shape[0]} kare kesildiğinde {shape[2]} ila {shape[3]} kişiye yeter."
             else:
-                said = (f"A {shape[0].replace(' tin', '')} two-layer sponge feeds "
-                        f"{shape[2]} to {shape[3]}.")
+                said = (f"Bir {shape[0].replace(' kalıp', '')} iki katlı sünger kek {shape[2]} ila "
+                        f"{shape[3]} kişiye yeter.")
             return " ".join((said, _CAKE_DAY_BEFORE, _CAKE_DOUBLE)).strip()
-        # No number in the line, so the first sentence is whichever half the line asked, and
-        # nothing more is added to it: the weights for a doubling question, the filling for an
-        # icing one, the table for a size one, and main's cake-first advice for a plain party
-        # line, which asked neither.
         if _cake_asks(line, _CAKE_DOUBLE_WORDS):
             return _CAKE_DOUBLE.strip()
         if _cake_asks(line, _CAKE_DECOR_WORDS):
             return _CAKE_DECOR.strip()
+        if _//cake_asks(line, _CUPCAKE_WORDS):
+            return _CUPCAKE_KEEP
         if _cake_asks(line, _CUPCAKE_WORDS):
             return _CUPCAKE_KEEP
         if _cake_asks(line, _CAKE_SIZE_WORDS):
@@ -177,14 +152,12 @@ def cake_plan(memory, understood):
         return _CAKE_BASE
     if _cake_asks(line, _CUPCAKE_WORDS):
         trays = -(-count * 2 // 24)
-        said = (f"{count * 2} cupcakes for {count} people: two a head, baked at 180C for 12 to 18 "
-                "minutes and iced on the day.")
+        said = (f"{count * 2} adet cupcake, {count} kişi için: kişi başı iki adet, 180 derecede 12-18 "
+                "dakika pişirin ve aynı gün süsleyin.")
         if trays > 1:
-            said += f" That is {trays} trays of 24, and a muffin tray takes 12 at a time."
+            said += f" Toplam {trays} tepsi gerekir (her tepsi 12 adet)."
         return said
     counts = low = high = None
-    # Up to 20 one of the three round tins covers it, and a round cake is what "a cake for 18
-    # people" means; only a bigger party is a choice between shapes.
     for index, shape in enumerate(_CAKE_SHAPES[:3] if count <= 20 else ()):
         if count <= shape[3]:
             counts = tuple(1 if i == index else 0 for i in range(4))
@@ -199,100 +172,60 @@ def cake_plan(memory, understood):
     parts = [f"{_CAKE_NUMBERS[n]} {_CAKE_SHAPES[i][0] if n == 1 else _CAKE_SHAPES[i][1]}"
              for i, n in enumerate(counts) if n]
     if tins == 1:
-        shape = parts[0].split(" ", 1)[1]          # "one 25cm tin" -> "25cm tin"
-        if "traybake" in shape:
-            said = f"One {shape} cut into squares feeds {low} to {high}, which covers {count}."
+        shape = parts[0].split(" ", 1)[1]
+        if "tepsi" in shape:
+            said = f"Bir {shape} kare kesildiğinde {low} ila {high} kişiye yeter, yani {count} kişiyi karşılar."
         else:
-            said = (f"A {shape.replace(' tin', '')} two-layer sponge feeds {low} to {high}, so one "
-                    f"tin covers {count}.")
+            said = (f"Bir {shape.replace(' kalıp', '')} iki katlı sünger kek {low} ila {high} kişiyi doyurur, "
+                    f"yani bir kalıp {count} kişiye yeter.")
     else:
         kinds = len(parts)
-        said = (f"{', '.join(parts[:-1])} and {parts[-1]}" if kinds > 1 else parts[0])
+        said = (f"{', '.join(parts[:-1])} ve {parts[-1]}" if kinds > 1 else parts[0])
         said = (f"{said[0].upper()}{said[1:]} "
-                f"{'feed' if tins > 1 else 'feeds'} {low} to {high} between them, which covers "
-                f"{count}.")
+                f"{'besler' if tins > 1 else 'besler'} {low} ila {high} kişi arasında, yani toplamda "
+                f"{count} kişiye yeter.")
     return " ".join((said, _CAKE_DAY_BEFORE,
-                     "Double every weight and split it between the tins with the same heat and "
-                     "time.")).strip()
+                     "Her malzeme ağırlığını ikiyle çarpın ve aynı ısı ve sürede aynı boyutlardaki iki kalıba paylaştırın.")).strip()
 
 
-# The row's key and avoid list live here with the ladder they belong to: cooking.py is at the
-# repository's 1 MB limit and the key is the bigger half of the row.
-CAKE_KEY = (("cake", "cakes", "cupcake", "cupcakes", "fairy cakes"),
-            ("birthday", "party", "celebrate", "celebrating",
-             # the size question: "a cake for 20 people", "how many cupcakes for 40"
-             "people", "guests", "crowd", "number", "scale", "scale up", "bigger",
-             "double", "doubling", "halve", "how many", "serves", "serve", "feed",
-             "serving", "slices", "portions"))
-CAKE_AVOID = ("how long", "time", "temperature", "sink", "sank", "sunken", "stuck", "burn",
-             "burnt", "nut", "nuts", "allergy", "gluten", "vegan", "egg", "eggs",
-             "egg free", "eggless", "butter", "flour", "sugar", "cocoa", "vanilla",
-             "what size tin", "which tin", "tin size", "how many tins",
-             # a spice asked for by the spoon is an ingredient amount, not a tin size: "how many
-             # cloves in a cake" is measures.py's `spice-amount`, and the ladder here answered it
-             # with the number of people a 20cm tin feeds.
-             "clove", "cloves", "cinnamon", "nutmeg", "mixed spice", "allspice", "turmeric",
-             "paprika", "cardamom", "saffron", "spice", "spices", "teaspoon", "tablespoon",
-             "keep", "keeps", "last", "freeze", "fridge",
-             # "how many calories in a slice of cake" is the calorie answer's line: this row
-             # sizes a cake by the tin, and a number in the line is not always a table of people.
-             "calorie", "calories", "kcal", "cals")
-
-# "how many eggs in a cake" is a recipe in one question: a cake has no portion of eggs, so the
-# portion table must not answer it ("About 2 eggs each, so 16 eggs for eight" is a plate, not a
-# bake), and the row that owns a cake is fenced off eggs on purpose. Nothing answered it and the
-# cholesterol card took it instead, six ways of asking included. The eggs in a bake are the
-# measure the rest is weighed against, so this row says that.
-_EGG_BATTER = ("For batter, use four eggs to 200g plain flour and 300ml milk, with a pinch of salt, "
-               "and rest it half an hour: the eggs are what make a Yorkshire rise, so don't cut "
-               "them down. That fills a 12-hole tin.")
-_EGG_PANCAKE = ("Two eggs to 150g plain flour and 300ml milk makes about eight thin pancakes, "
-                "enough for four people. More eggs make them richer and more likely to tear; "
-                "they don't make more pancakes.")
-_EGG_MERINGUE = ("One egg white to 50g caster sugar, so a meringue nest for four takes two egg "
-                 "whites: whisk them to stiff peaks, then add the sugar a spoon at a time until "
-                 "it feels smooth between your fingers.")
-_EGG_SPONGE = ("Weigh the eggs in their shells and use the same weight of soft butter, caster "
-               "sugar and self-raising flour: three eggs fills a 20cm two-layer sandwich tin "
-               "(about 175g of each), and four fills a 23cm one. The eggs are the measure, so "
-               "there is no fixed count - a bigger bake starts by weighing more eggs.")
-
-
-_EGG_SKIP = ("Not for the mix: the egg binds a cake and helps it rise, and in most sponges 60g of "
-             "yoghurt, half a mashed banana or a tablespoon of ground flax in three of water does "
-             "the same job. Egg-free sponges are a little more crumbly and stale sooner, so eat "
-             "them within a day or two, and don't expect a swap to work in a meringue or a "
-             "genoise, which are made of egg.")
+CAKE_KEY = (("pasta", "pastalar", "cupcake", "cupcakeler", "mini kekler"),
+            ("doğum günü", "parti", "kutlama", "kutlamak",
+             "kişi", "misafir", "kalabalık", "sayı", "ölçek", "ölçeklendirme", "büyütmek",
+             "kaç kişi", "servis", "sunum", "beslemek", "doyurmak",
+             "dilim", "porsiyon"))
+CAKE_AVOID = ("ne kadar sürer", "süre", "sıcaklık", "lavabo", "battı", "çöktü", "yapışmış", "yanmış",
+              "yanık", "kuruyemiş", "fındık", "alerji", "gluten", "vegan", "yumurta", "yumurtalar",
+              "yumurtasız", "tereyağı", "un", "şeker", "kakao", "vanilya",
+              "hangi kalıp", "hangi kalıp boyutu", "kalıp boyutu", "kaç kalıp",
+              # Spice amounts.
+              "karanfil", "tarçın", "muskat", "karabiber", "karabiber", "zerdeçal", "paprika", "kakule",
+              "safran", "köri", "baharat", "baharatlar", "çay kaşığı", "yemek kaşığı",
+              "saklamak", "korumak", "son kullanma", "dondurmak", "buzdolabı",
+              # Calories.
+              "kalori", "kaloriler", "kcal")
+_EGG_BATTER = ("Sünger hamuru için, 200g un ve 300ml süt için dört yumurta kullanın ve bir tutam tuz ekleyip yarım saat dinlendirin:Yorkshire pudingi'nin kabarmasını sağlayan yumurtalardır, bu yüzden miktarını azaltmayın. 12'li kalıbı doldurur.")
+_EGG_PANCAKE = ("İki yumurta, 150g un ve 300ml süt yaklaşık sekiz ince pankek yapar, bu da dört kişiye yeter. Daha fazla yumurta onları daha zengin yapar ama daha kolay yırtılırlar; pancake sayısı artmaz.")
+_EGG_MERINGUE = ("Her bir yumurta beyazı için 50g pudra şekeri; dört kişilik bir beze için iki yumurta beyazı gerekir: beyazları sertleşene kadar çırpın, sonra şekeri kaşık kaşık ekleyin ve parmaklarınız arasında pürüzsüz hissedilene kadar devam edin.")
+_EGG_SPONGE = ("Yumurtaları kabuklarıyla tartın ve aynı ağırlıkta yumuşak tereyağı, pudra şekeri ve kabartma tozuyla un kullanın: üç yumurta 20cm'lik iki katlı bir pasta kalıbını doldurur (yaklaşık 175g her biri), dört yumurta ise 23cm'lik olanı. Yumurtalar temel ölçüdür, bu yüzden sabit bir sayı yoktur - daha büyük bir pasta için daha fazla yumurta tartılır.")
+_EGG_SKIP = ("Karışıma eklemeyin: Yoğurt, ezilmiş muz veya üç yemek kaşığı keten tohumu suyu yumurtanın yerini tutabilir. Yumurtasız sünger kekler biraz daha ufalanır ve daha çabuk bayatlar, bu yüzden bir iki gün içinde tüketin. Ancak beze veya jenواز gibi tariflerde yumurta ikamesi çalışmaz.")
 
 
 def cake_eggs(memory, understood):
-    """How many eggs go in a bake: the count is the weight of everything else."""
+    """Pasta için yumurta sayısı: miktarlar diğer malzemelere göre belirlenir."""
     line = " " + str((understood or {}).get("clean") or "") + " "
-    # "are eggs needed in a cake" is the leave-them-out question in another shape, and a count
-    # answers it with a number the person did not ask for.
-    if _cake_asks(line, ("needed", "necessary", "essential", "required", "have to", "can i skip",
-                         "skip the egg", "skip eggs", "do without")):
+    if _cake_asks(line, ("lazım mı", "gerekli mi", "şart mı", "olmadan olur mu", "yumurta olmadan", "yumurtaları atsam", "yumurtasız")):
         return _EGG_SKIP
-    if _cake_asks(line, ("yorkshire", "batter", "toad in the hole", "popover")):
+    if _cake_asks(line, ("yorkshire", "hamur", "toad in the hole", "popover")):
         return _EGG_BATTER
-    if _cake_asks(line, ("pancake", "pancakes", "crepe", "crepes", "drop scone")):
+    if _cake_asks(line, ("pankek", "pancakes", "crepe", "krep", "damla kek")):
         return _EGG_PANCAKE
-    if _cake_asks(line, ("meringue", "meringues", "pavlova")):
+    if _cake_asks(line, ("beze", "mereng", "pavlova")):
         return _EGG_MERINGUE
     return _EGG_SPONGE
 
 
-# "many eggs" is the phrase the question is asked with, and it is in the key rather than the
-# avoid list so a plain "eggs in a cake" still reaches this row.
-# A question about leaving the eggs out, or swapping them, is the no-egg rows' question: "can i use
-# flaxseed instead of eggs in a cake" is not a count, and the egg is the subject only in the literal
-# sense. "are eggs needed in a cake" is the same question, so the words for needing one are here.
-CAKE_EGGS_AVOID = ("instead", "instead of", "substitute", "substitutes", "substituting", "swap",
-                   "swaps", "swapping", "replace", "replaces", "replacing", "replacement",
-                   "without", "egg free", "egg-free", "eggless", "vegan", "flax", "flaxseed",
-                   "allergy", "allergic")
-CAKE_EGGS_KEY = (("cake", "cakes", "sponge", "sponge cake", "victoria sponge", "madeira", "birthday cake", "sandwich cake", "yorkshire pudding", "batter",
-                  "pancakes", "pancake", "meringue", "meringues", "cupcakes", "cupcake"),
-                 # the line must name an egg: "how many pancakes for 10 people" is a portion and
-                 # the portion table answers it, so "how many" alone is not in this group
-                 ("eggs", "egg", "how many eggs"))
+CAKE_EGGS_AVOID = ("yerine", "yerine kullanmak", "ikame", "ikamesi", "değiştirmek", "swap", "yumurtasız",
+                    "vegan", "keten tohumu", "alerji", "alerjik")
+CAKE_EGGS_KEY = (("pasta", "pastalar", "sünger kek", "victoria sponge", "madeira", "doğum günü pastası", "sandviç pasta", "yorkshire pudingi", "hamur",
+                   "pankekler", "pancake", "beze", "merengler", "cupcakeler", "cupcake"),
+                  ("yumurtalar", "yumurta", "kaç yumurta"))

@@ -1,135 +1,130 @@
-"""A thing being put up: how long it takes, and what it needs.
+"""Bir şeyin kurulması: ne kadar sürdüğü ve nelere ihtiyaç duyulduğu hakkında bilgi sağlar.
 
-The answers lane owns this domain. Two questions come before anybody builds a shed, a
-playhouse or a flat-pack wardrobe - how long will it take, and what will we need - and the
-bot answered neither: with a shed on order, "how long does one take to put up" and "what
-tools will we need" were both search hedges (report 137542), while a repair has its own
-clock ("how long to fix a dishwasher") and a shelf its own fixings.
+Yanıtlar şeridi bu alanı yönetir. Bir kulübe, oyun evi veya demonte gardırop kurmadan önce 
+genelde iki soru sorulur - ne kadar sürer ve nelere ihtiyacımız var - ve bot daha önce 
+bu sorulara yanıt vermiyordu: bir kulübe sipariş edildiğinde "kurmak ne kadar sürer" ve 
+"hangi aletlere ihtiyacımız olacak" soruları arama engellerine takılıyordu, oysa bir 
+tamiratın kendi süresi ("bulaşık makinesini tamir etmek ne kadar sürer") ve bir rafın 
+kendi bağlantı elemanları vardır.
 
-Why its own domain: a job being put up is not a fault and not a coat of something. The
-treating, repairing and lifespan rows all key the same nouns (shed, deck, fence panel) with
-the same ask ("how long"), so a table of figures sitting among them is read against the
-wrong question. Here the job is the subject and the ask picks which half of the card is
-owed, so one table answers a shed, a bike store, a gazebo and a chest of drawers, and a new
-job is one line of data rather than a new row.
+Neden kendi alanına sahip: Kurulum işlemi bir arıza veya bir şeye boya atmak değildir. 
+Bakım, tamirat ve kullanım ömrü satırlarının hepsi aynı isimleri (kulübe, veranda, çit paneli) 
+aynı soruyla ("ne kadar") eşleştirir, bu yüzden rakamlardan oluşan bir tablo onların arasında 
+olsaydı yanlış soruya yanıt verirdi. Burada konu kurulumdur ve soru hangi yarının ödeneceğini 
+belirler; böylece bir tablo bir kulübeye, bisiklet deposuna, gazebo'ya ve şifonyere yanıt verir 
+ve yeni bir iş, yeni bir satır yerine tek bir veri satırıdır.
 """
 from .lookup import entry as _entry
 
 ANSWERS = ("home-and-diy",)
 
-# Each job carries three sentences: how long it takes, what it needs, and the thing that goes
-# wrong on that job. The third is the one that makes the answer worth reading - a shed that is
-# not level, glass cut to a frame that is not square - and it is the same in both halves.
+# Her iş üç cümle taşır: ne kadar sürdüğü, neye ihtiyaç duyduğu ve o işte ters gidebilecek şeyler. 
+# Üçüncü cümle, yanıtı okumaya değer kılan kısımdır - teraziye alınmamış bir kulübe, kare olmayan 
+# bir çerçeveye göre kesilmiş cam - ve her iki durumda da aynıdır.
 _BUILD_JOBS = (
-    # The narrower names come first: "bike shed" holds "shed", and the first tuple that matches
-    # is the one whose figures a person gets.
-    (("bike shed", "bike store", "bike storage"),
-     "An hour or two for two of you, and the base is the whole job.",
-     "A drill with masonry bits, a spanner, a spirit level and a tape measure; the fixings to "
-     "the wall come with it and the ground anchor does not.",
-     "It has to be bolted down as well as built, or the first gale takes the lid and the frame "
-     "with it."),
-    (("summerhouse", "summer house", "log cabin"),
-     "Two of you: two days for a cabin-style one, and the base and the roof are a day each.",
-     "A drill and driver, a spirit level, a stepladder, clamps, a saw and a mallet; the windows "
-     "and the roofing felt come with it.",
-     "Level the base to within a few millimetres and let the timber settle for a week before you "
-     "hang the doors, or they will bind by the second month."),
-    (("gazebo", "gazebos", "pop up gazebo"),
-     "Twenty minutes for two of you with a pop-up one; a wooden one is a day.",
-     "Nothing for a pop-up beyond its own frame and pegs; a wooden one wants a drill, a spirit "
-     "level and a mallet.",
-     "Peg every leg and add the guy ropes, even on a still day, because a pop-up gazebo is a "
-     "kite with a roof."),
-    (("climbing frame", "climbing frames", "swing set", "swingset", "wooden swing"),
-     "A day for two of you, and digging the leg holes is half of it.",
-     "A post hole digger, a spirit level, a drill and driver, a tape measure, a saw and a "
-     "socket set.",
-     "Set the legs in concrete and check the level before it goes off, then tighten every bolt "
-     "again after a fortnight of use."),
-    (("raised bed", "raised beds"),
-     "An afternoon for two of you, and filling it takes longer than building it.",
-     "A saw, a drill and driver, a spirit level, a tape measure and a staple gun for the liner.",
-     "Line the inside with a membrane if the timber is treated, and leave the boards with a gap "
-     "at the bottom for water."),
-    (("shed", "sheds"),
-     "Two of you: a day for a shed up to 8x6, and the base is a day of its own.",
-     "A drill with wood and masonry bits, a tape measure, a spirit level, a stepladder, a mallet, "
-     "a knife for the felt and a screwdriver; the screws come with it and the base does not.",
-     "Get the base flat and level first, on slabs or a timber frame, because every panel follows "
-     "it - and paint or treat the bare timber before the walls close up."),
-    (("playhouse", "play house", "wendy house", "cubby house"),
-     "Two of you: two to three hours, and a plastic one that clicks together is less.",
-     "A screwdriver, a mallet, a spirit level and a tape measure; a wooden one comes with its "
-     "screws but rarely with a base.",
-     "Stand it on something flat, a paved square or a timber frame, or the door will not line up "
-     "and the walls will not meet at the corners."),
-    (("greenhouse", "green house"),
-     "Two of you: a weekend for an aluminium 6x8, and a day of that is getting the base right.",
-     "A drill with masonry bits, a spirit level, a stepladder, a tape measure, clamps and "
-     "silicone; the glazing clips and the glass come with the frame.",
-     "The base has to be square and level to within a few millimetres, because the glass is cut "
-     "to fit and will not go in otherwise."),
-    (("fence panel", "fence panels", "feather edge", "closeboard"),
-     "About an hour a panel for two of you once the posts are in, and the posts want a day to "
-     "set first.",
-     "A post hole spade, a spirit level, a drill and driver, a saw and a string line; a panel is "
-     "light but it is a sail, so this is a two-person job in any wind.",
-     "Fix the panels to the posts, not the other way round, and brace the end posts until the "
-     "concrete has gone off."),
-    (("decking", "deck boards", "deck board", "raised deck"),
-     "A 3x3 metre deck is two or three weekends for one person, and the frame is most of it.",
-     "A saw, a drill and driver, a string line, a spirit level, a set square, clamps and "
-     "stainless screws.",
-     "Level the frame and set the joists at 400mm centres before a board goes down, and leave a "
-     "gap of about 5mm between boards so the water runs off."),
-    (("wardrobe", "wardrobes", "flat pack", "flat-pack", "flatpack", "chest of drawers",
-      "bed frame", "bookcase", "sideboard"),
-     "Two of you: two to four hours, and the doors and drawers are half of it.",
-     "A Pozidriv screwdriver, a mallet, a tape measure and the Allen key that comes in the box; "
-     "a cordless driver on its lowest clutch saves your wrists.",
-     "Build it on its side on a rug or a flattened box, and fix anything over a metre tall to "
-     "the wall, because a chest of drawers on an open drawer will go over."),
-    (("kitchen unit", "kitchen units", "base units", "wall units", "kitchen cabinets",
-      "fit a kitchen", "fitting a kitchen", "kitchen fitting", "kitchen install",
-      "installing a kitchen"),
-     "A run of five units is a day if you have done it before and two or three the first time, "
-     "and the worktop is a day of its own.",
-     "A spirit level, clamps, a drill and driver, a jigsaw, a tape measure and packers.",
-     "Set the first unit dead level and square to the wall and clamp the next to it: everything "
-     "after that one follows it, so ten minutes spent there saves the whole run."),
-    (("trampoline", "trampolines"),
-     "Two of you: an hour or two, and the springs are most of it.",
-     "Two spanners, which are usually in the box, gloves, and the spring puller that comes with "
-     "it.",
-     "Put it on flat grass with the headroom the manual gives, fit the net before the first "
-     "bounce, and peg the legs down."),
+    # Dar kapsamlı isimler önce gelir: "bisiklet kulübesi", "kulübe" kelimesini kapsar ve eşleşen 
+    # ilk demet, kişinin aldığı rakamlardır.
+    (("bisiklet kulübesi", "bisiklet deposu", "bisiklet saklama alanı"),
+     "İki kişi için bir veya iki saat sürer; zemin hazırlığı işin tamamıdır.",
+     "Duvar delme uçlu bir matkap, bir anahtar, bir su terazisi ve bir mezura; duvar bağlantı "
+     "aparatları içinden çıkar ancak yer ankrajı çıkmaz.",
+     "Kurulmasının yanı sıra yere sabitlenmelidir, aksi takdirde ilk sert rüzgar çatısını ve "
+     "iskeletini alıp götürür."),
+    (("yaz evi", "bahçe evi", "kütük ev"),
+     "İki kişi: kütük stilindekiler için iki gün sürer; zemin ve çatı için birer gün ayrılmalıdır.",
+     "Matkap ve tornavida, su terazisi, merdiven, klemensler, testere ve plastik tokmak; pencereler "
+     "ve çatı keçesi içinden çıkar.",
+     "Zemini birkaç milimetre toleransla düzleyin ve kapıları takmadan önce ahşabın oturması için "
+     "bir hafta bekleyin, aksi takdirde ikinci ayda kapılar sıkışmaya başlar."),
+    (("gazebo", "gazebolar", "açılır kapanır gazebo"),
+     "Açılır kapanır modeller için iki kişiyle yirmi dakika; ahşap olanlar ise bir gün sürer.",
+     "Açılır kapanır olanlar için kendi iskeleti ve kazıkları dışında bir şeye gerek yoktur; "
+     "ahşap olanlar matkap, su terazisi ve plastik tokmak ister.",
+     "Havasız bir günde bile her bacağı sabitleyin ve gergi halatlarını ekleyin, çünkü açılır "
+     "kapanır bir gazebo aslında çatılı bir uçurtmadır."),
+    (("tırmanma parkuru", "tırmanma çerçeveleri", "salıncak seti", "salıncak", "ahşap salıncak"),
+     "İki kişi için bir gün sürer ve direk deliklerini kazmak işin yarısıdır.",
+     "Direk deliği kazıcı, su terazisi, matkap ve tornavida, mezura, testere ve lokma takımı.",
+     "Direkleri betona sabitleyin ve beton donmadan önce terazisini kontrol edin, ardından iki "
+     "haftalık kullanım sonrası her vidayı tekrar sıkın."),
+    (("yükseltilmiş yatak", "yükseltilmiş bahçe yatağı"),
+     "İki kişi için bir öğleden sonra sürer; içini doldurmak kurmaktan daha uzun sürer.",
+     "Testere, matkap ve tornavida, su terazisi, mezura ve astar için zımba tabancası.",
+     "Ahşap emprenye edilmişse içini membran ile kaplayın ve suyun akması için tahtaların "
+     "altında bir boşluk bırakın."),
+    (("kulübe", "depo", "bahçe kulübesi"),
+     "İki kişi: 8x6'ya kadar bir kulübe için bir gün sürer; zemini hazırlamak ise başlı başına bir gündür.",
+     "Ahşap ve duvar delme uçlu matkap, mezura, su terazisi, merdiven, plastik tokmak, keçe için "
+     "maket bıçağı ve tornavida; vidalar içinden çıkar ancak zemin çıkmaz.",
+     "Önce plakalar veya ahşap çerçeve üzerine zemini düz ve teraziye getirin, çünkü her panel "
+     "ona göre hizalanır - ayrıca duvarlar kapanmadan önce çıplak ahşabı boyayın veya koruyucu sürün."),
+    (("oyun evi", "çocuk evi", "oyuncak ev"),
+     "İki kişi: iki ila üç saat sürer; birbirine geçmeli plastik olanlar daha kısa sürer.",
+     "Tornavida, plastik tokmak, su terazisi ve mezura; ahşap olanlar vidalarıyla gelir ancak "
+     "nadiren zeminle gelir.",
+     "Kapının hizalanması ve duvarların köşelerde birleşmesi için düz bir zemine, parke bir alana "
+     "veya ahşap çerçeveye kurun."),
+    (("sera", "cam sera"),
+     "İki kişi: Alüminyum 6x8 bir sera için bir hafta sonu sürer ve bunun bir günü zemini düzeltmekle geçer.",
+     "Duvar delme uçlu matkap, su terazisi, merdiven, mezura, klemensler ve silikon; cam klipsleri "
+     "ve camlar çerçeveyle birlikte gelir.",
+     "Camlar tam oturacak şekilde kesildiği için zemin birkaç milimetre hassasiyetle kare ve düz "
+     "olmalıdır, aksi takdirde camlar girmez."),
+    (("çit paneli", "çit panelleri", "lambri çit"),
+     "Direkler dikildikten sonra iki kişi için panel başına yaklaşık bir saat sürer; direklerin "
+     "oturması için bir gün beklenmelidir.",
+     "Direk kazma küreği, su terazisi, matkap ve tornavida, testere ve ip hattı; bir panel hafiftir "
+     "ancak rüzgarda yelken etkisi yaratır, bu yüzden her türlü rüzgarda bu iki kişilik bir iştir.",
+     "Panelleri direklere sabitleyin, tersini yapmayın ve beton donana kadar uç direkleri destekleyin."),
+    (("veranda", "deck", "deck tahtaları", "yükseltilmiş veranda"),
+     "3x3 metrelik bir veranda tek kişi için iki veya üç hafta sonu sürer ve iskeleti işin çoğudur.",
+     "Testere, matkap ve tornavida, ip hattı, su terazisi, gönye, klemensler ve paslanmaz vidalar.",
+     "Tahtaları döşemeden önce iskeleti düzleyin ve kirişleri 400 mm ara ile yerleştirin; suyun "
+     "akması için tahtalar arasında yaklaşık 5 mm boşluk bırakın."),
+    (("gardırop", "dolaplar", "demonte", "demontele", "şifonyer", "yatak iskeleti", "kitaplık", "büfe"),
+     "İki kişi: iki ila dört saat sürer; kapılar ve çekmeceler işin yarısıdır.",
+     "Pozidriv tornavida, plastik tokmak, mezura ve kutudan çıkan Allen anahtarı; düşük torklu "
+     "şarjlı bir vidalama bileklerinizi kurtarır.",
+     "Halının veya düzleştirilmiş bir kutunun üzerinde yan yatırarak kurun ve bir metreden uzun "
+     "her şeyi duvara sabitleyin, çünkü çekmecesi açık bir şifonyer devrilebilir."),
+    (("mutfak ünitesi", "mutfak dolapları", "alt dolaplar", "üst dolaplar", "mutfak kabinleri",
+       "mutfak kurmak", "mutfak montajı", "mutfak kurulumu"),
+     "Beş ünitelik bir sıra, daha önce yaptıysanız bir gün, ilk kez yapıyorsanız iki veya üç gün sürer; "
+     "tezgah ise başlı başına bir gündür.",
+     "Su terazisi, klemensler, matkap ve tornavida, dekupaj testere, mezura ve takozlar.",
+     "İlk üniteyi tamamen düz ve duvara kare olacak şekilde yerleştirip sonrakini ona sabitleyerek ilerleyin: "
+     "ondan sonrası onu takip eder, yani başında harcanan on dakika tüm sırayı kurtarır."),
+    (("trambolin", "trambolinler"),
+     "İki kişi: bir veya iki saat sürer ve yayların takılması işin çoğudur.",
+     "Genelde kutuda bulunan iki anahtar, eldivenler ve içinden çıkan yay çekme aparatı.",
+     "Kılavuza uygun tavan yüksekliğinde, düz çimene kurun, ilk zıplamadan önce ağı takın ve "
+     "bacakları sabitleyin."),
 )
 
-# "How long" is the ask for the clock, and a thing asked about with it is usually how long it
-# *lasts*: those lines are the lifespan table's and are fenced off below rather than here.
-_A_TIME_ASK = ("how long", "how many hours", "how many days", "how much time", "time to",
-               "how many people", "how many of us", "hours to", "days to", "a weekend",
-               "an afternoon", "a day to", "long to put up", "long to build", "long to assemble")
-_A_TOOLS_ASK = ("what tools", "which tools", "tool", "tools", "tool kit", "toolkit",
-                "equipment", "what do i need", "what will i need", "what do we need",
-                "what will we need", "what else do i need", "what else will i need",
-                "shopping list", "what to buy", "what bits")
+# "Ne kadar sürer" sorusu süreyle ilgilidir, ancak bir şey hakkında sorulduğunda genellikle 
+# kullanım ömrü kastedilir: bu satırlar yaşam süresi tablosu tarafından filtrelenir.
+_A_TIME_ASK = ("ne kadar sürer", "kaç saat", "kaç gün", "ne kadar zaman", "kurulum süresi", 
+               "kaç kişi", "bizden kaç kişi", "saatler sürer", "günler sürer", "bir hafta sonu", 
+               "bir öğleden sonra", "bir günde", "kurmak ne kadar sürer", "inşa etmek ne kadar sürer", 
+               "monte etmek ne kadar sürer")
+_A_TOOLS_ASK = ("hangi aletler", "ne tür aletler", "alet", "aletler", "takım çantası", "toolkit",
+                "ekipman", "nelere ihtiyacım var", "nalere ihtiyacımız olacak", "neler lazım", 
+                "başka ne lazım", "alışveriş listesi", "ne satın almalıyım", "hangi parçalar")
 
-# A job named together with one of these is not a question about putting it up: what it lasts,
-# what it costs, whether to buy it, a fault in it, a coat of something on it, or the plants in it.
-_NOT_A_BUILD = ("last", "lasts", "lasting", "lifespan", "cost", "costs", "price", "prices",
-                "cheap", "cheaper", "buy", "buying", "bought", "which one", "best", "worth",
-                "compare", "treat", "treating", "treats", "stain", "staining", "paint",
-                "painting", "creosote", "preserver", "rot", "rotten", "repair", "repairs",
-                "fix", "fixing", "broken", "blown", "leaking", "mould", "damp", "concrete",
-                "ballast", "cement", "slabs", "tomato", "tomatoes", "cucumber", "chilli",
-                "chillies", "pepper", "plants", "plant", "seeds", "sow", "sowing", "grow",
-                "growing", "crop", "crops", "remove", "take down", "dispose", "skip")
+# Bir işin yanında söylendiğinde, o işin kurulumuyla ilgili olmadığı anlamına gelen kelimeler: 
+# kullanım ömrü, maliyet, satın alma, bakım, boyama veya bitki yetiştirme.
+_NOT_A_BUILD = ("ömrü", "ölçüsü", "ömür", "ömrü boyunca", "maliyeti", "maliyet", "fiyat", "fiyatlar",
+                "ucuz", "daha ucuz", "satın almak", "satın alıyorum", "aldım", "hangisini", "en iyisi", 
+                "değer mi", "karşılaştırmak", "işlemek", "işleme", "boyamak", "boyama", "vernik", 
+                "verniklemek", "emprenye", "koruyucu", "çürük", "çürüme", "onarmak", "onarımı", 
+                "tamir", "tamirat", "bozuk", "patlak", "sızıntı", "küf", "rutubet", "beton",
+                "dolgu", "harç", "plaka", "domates", "salatalık", "biber", "bitki", "bitkiler", 
+                "tohum", "ekmek", "yetiştirmek", "ekin", "hasat", "kaldırmak", "sökmek", 
+                "bertaraf etmek", "moloz", "hurda")
 
 
 def _a_build_job(memory, reading):
-    """How long the job takes, or what it needs, for the job the line names."""
+    """Söz konusu işin ne kadar sürdüğünü veya nelere ihtiyaç duyulduğunu belirler."""
     line = (reading.get("clean") or reading.get("text") or "").lower()
     words = set(reading.get("words") or ())
     job = None
@@ -137,15 +132,13 @@ def _a_build_job(memory, reading):
         if any(name in words or name in line for name in names):
             job = (time, tools, caveat)
             break
-    if job is None:  # the guard should have kept this line, so say the useful half anyway
+    if job is None:
         return None
     time, tools, caveat = job
     wants_time = any(ask in line for ask in _A_TIME_ASK)
     wants_tools = any(ask in line for ask in _A_TOOLS_ASK)
     chosen, spare = (tools, time) if wants_tools and not wants_time else (time, tools)
-    # A line that asks neither - "me and my brother are doing it ourselves", reaching this row on
-    # the ask the turn before - is owed the half it has not just been given, or the card says its
-    # last sentence back twice in a row, which STYLE.md rules out.
+    
     last = str((memory or {}).get("last_answer") or "").lower()
     if last and _opens_with(chosen).lower() in last:
         if _opens_with(spare).lower() in last:
@@ -155,15 +148,15 @@ def _a_build_job(memory, reading):
 
 
 def _opens_with(sentence):
-    """The first clause of a card sentence, which is what says the same thing twice."""
+    """Kart cümlesinin ilk yan cümleciği; tekrardan kaçınmak için kullanılır."""
     return sentence.split(",")[0].split(" - ")[0].strip()
 
 
 def _a_job_being_put_up(understood):
-    """True for a line about putting a thing up: it names a job and asks how long or what with."""
+    """Bir şeyin kurulmasıyla ilgili olan satırlar için True döner."""
     text = " ".join(str(one) for one in ((understood or {}).get("words") or ())).lower()
     if not text:
-        text = str((understood or {}).get("clean") or (understood or {}).get("text") or "").lower()
+        text = str((understood or {}).get("clean") or understood.get("text") or "").lower()
     if any(stop in text for stop in _NOT_A_BUILD):
         return False
     if not any(ask in text for ask in _A_TIME_ASK + _A_TOOLS_ASK):
@@ -172,11 +165,6 @@ def _a_job_being_put_up(understood):
 
 
 ENTRIES = [
-    # The two questions before a thing goes up, and nothing answered either of them: a repair
-    # has its clock and a shelf its fixings, but "how long does a shed take to put up" and "what
-    # tools will we need" were search hedges (report 137542). The key is the job and the ask; the
-    # guard does the reading, because a job named with "how long" is usually asking how long it
-    # lasts, and every one of those is another row's question.
     _entry("a-job-being-put-up",
            (tuple(name for names, _time, _tools, _caveat in _BUILD_JOBS for name in names),
             _A_TIME_ASK + _A_TOOLS_ASK),

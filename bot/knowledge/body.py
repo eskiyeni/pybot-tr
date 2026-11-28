@@ -38,31 +38,26 @@ THING_AFTER_THE_WORD = frozenset((
     "control", "controls", "thermostat", "thermostats", "stat"))
 
 
-# A nail is a piece of metal as often as it is a fingernail. The nail rows in the health and
-# routines domains key `nail` with the words of a how-to, so "how do i nail two bits of wood
-# together" was answered "keep them short and filed, because a ragged edge is what a tooth
-# finds", and "how do i put a nail in the wall" got the toenail-cutting rules. The workshop
-# nouns below are what separate the two readings: nobody hammers a fingernail into a joist.
+# Bir tırnak, metal bir parça olabileceği gibi tırnak da olabilir. Sağlık ve rutin alanlarındaki tırnak satırları, 
+# nasıllarıyla anahtarlanmıştır; böylece "iki tahta parçasını nasıl çivilerim" sorusu, tırnakların kısa ve törpülü 
+# tutulması yanıtını almaz ve "duvara nasıl çivi çakarım" sorusu ayak tırnağı kesme kurallarıyla karşılaşmaz. 
+# Aşağıdaki atölye isimleri bu iki okumayı birbirinden ayırır: hiç kimse bir tırnağı kirişe çakmaz.
 _WORKSHOP_NOUNS = (
-    "wood", "wooden", "plank", "planks", "planking", "joist", "joists", "batten", "battens",
-    "floorboard", "floorboards", "skirting", "moulding", "molding", "fence", "fencing", "gate",
-    "shed", "decking", "worktop", "shelf", "shelves", "shelving", "cabinet", "wardrobe",
-    "wall", "walls", "brick", "bricks", "plasterboard", "stud wall",
-    # the words a fixing is asked about with, not only the words the fixing is done in: a shelf
-    # on a plasterboard wall, a mirror over a fireplace, a bracket on masonry. "what nails for a
-    # mirror" is the same metal nail as "how do i put a nail in the wall", and without these the
-    # fungal-nail card took it.
-    "stud", "studs", "mirror", "mirrors", "bracket", "brackets", "picture", "pictures",
-    "concrete", "masonry", "tile", "tiles", "block wall", "stone wall", "curtain rail",
-    "curtain pole", "anchor", "anchors", "hollow wall", "cavity wall",
-    "picture hook",
-    "picture hooks", "picture frame", "hanging a picture", "hang a picture", "hang the picture",
-    "hammer", "hammers", "hammering", "drill", "drills", "drilling", "screw", "screws",
-    "screwed", "screwing", "rawlplug", "rawlplugs", "wall plug", "wall plugs", "carpentry",
-    "diy", "doorframe", "door frame",
-    # a nail through a tyre is the same piece of metal, and "how do i get a nail out of a tyre"
-    # was reaching the nail-biting and nail-growth rows before it reached the puncture row
-    "tyre", "tyres", "tire", "tires", "wheel", "wheels", "puncture", "punctured",
+    "ahşap", "odun", "tahta", "kalas", "kalaslar", "kiriş", "kirişler", "çıta", "çıtalar",
+    "yer döşemesi", "parke", "süpürgelik", "çıtalama", "çit", "çitleme", "kapı",
+    "kulübe", "teras", "tezgah", "raf", "raflar", "raf sistemi", "dolap", "gardırop",
+    "duvar", "duvarlar", "tuğla", "tuğlalar", "alçıpan", "ara duvar",
+    # Sabitleme ile ilgili kelimeler: rafla ilgili bir soru, aynayla ilgili bir soru...
+    "vida", "vidalar", "ayna", "aynalar", "braket", "destek", "resim", "resimler",
+    "beton", "yığma", "fayans", "karolar", "blok duvar", "taş duvar", "perde rayı",
+    "perde borusu", "dübel", "dübeller", "boşluklu duvar", "kavite duvar",
+    "resim kancası",
+    "resim kancaları", "resim çerçevesi", "resmi asmak", "resmi as", "resmi asmak",
+    "çekiç", "çekiçler", "çakmak", "matkap", "matkaplar", "delmek", "vida", "vidalamak",
+    "vidalanmış", "vidalamak", "dübel", "dübeller", "duvar dübeli", "marangozluk",
+    " Kendin Yap", "DIY", "kapı çerçevesi", "kapı kasası",
+    # Lastik üzerindeki çivi: "lastiğimdeki çiviyi nasıl çıkarırım" sorusu temizlik işidir...
+    "lastik", "lastikler", "tekerlek", "tekerlekler", "patlak", "patlamış",
 )
 _WORKSHOP = re.compile(r"\b(?:" + "|".join(re.escape(word) for word in _WORKSHOP_NOUNS) + r")\b")
 
@@ -277,53 +272,28 @@ def the_stomach_is_what_it_is_about(understood):
     return isinstance(understood, dict) and bool(
         understood.get("body") == "stomach" or understood.get("own_output") is not None)
 
-# The words that turn a part into a complaint. A part on its own ("i'll be back", "my leg
-# of the journey") is not this entry: the matcher needs two words, so the part plus one of
-# these is the smallest line that answers.
-HURT = ("hurt", "hurts", "hurting", "ache", "aches", "aching", "achy", "pain", "pains",
-        "painful", "sore", "stiff", "killing me", "kills", "twinge", "twinges", "throbbing",
-        "agony", "soreness",
-        # "my back is thumping after the gym" and "my back is pounding" are the same complaint as
-        # "my back is throbbing", which was here, and both got "That's a nuisance to be carrying
-        # round" because the region never saw a word for hurting in them.
-        "thumping", "thumps", "pounding", "pounds",
-        # What people say instead of "hurts" about a part that is bad today: "my knee is playing
-        # up" was a question back, "my hip gives me jip" was the echo ("Got it - your hip gives
-        # you jip"), and "my shoulder is acting up" the same. Main answers "my knee has been bad
-        # for months" already, through the weeks entries, so "bad" is deliberately not here: a
-        # word added to this tuple would take those lines off it.
-        "playing up", "playing me up", "acts up", "acting up", "giving me jip", "giving me gyp",
-        "giving me grief", "gives me jip", "gives me gyp", "gives me grief",
-        # A sprain is the same complaint named by what happened to it: "i sprained my ankle" and
-        # "how long does a sprained ankle take to heal" name the part and the injury and no hurt
-        # word at all, so the region table never saw either line.
-        "sprain", "sprained", "sprains", "strain", "strained", "strains", "twisted", "tweak",
-        "tweaked", "pulled a muscle", "pulled my", "torn", "went over on", "rolled", "pulled", "tore", "ripped",
-        # The injury named as the thing that happened, with no word for pain: "i injured my
-        # shoulder at rugby" and "i've done my shoulder in" both name the part and the injury
-        # and neither says hurt, so the region table never saw the part and both were a
-        # question back ("How long has that been the case?"). "done my" and "did my" are the
-        # way people say it about a part out loud; the region still has to be named, so
-        # "i've done my exercises" is not a shoulder.
-        "injured", "injury", "injuries", "done my", "did my", "done in", "did in",
-        "put my back out", "put my shoulder out", "put my knee out",
-        # The other way people say a part is bad today: an opinion of it rather than a pain word.
-        # "my back is a joke today" was "That sounds rough", "my knee is in bits" was "Thanks for
-        # telling me", "my shoulder is wrecked" was "I'm listening", and "my hip is banjaxed" was
-        # "Got it. Is there anything you'd like a hand with?" - the part was named in all of them and
-        # the region table never saw a word for hurting, because the hurt was said as a verdict on
-        # the part. "thats a joke" is the joke told back, "work is a nightmare" and "the bus is a
-        # joke" are not parts, "the chair is wrecked" is the furniture's, so the region still has to
-        # be named for any of these to fire. "knackered" is deliberately not here: it means tired,
-        # and "im knackered" is not a back. Bare "at me" is not here either, for the reason above:
-        # "my boss shouted at me" is not a part.
-        "a joke", "in bits", "wrecked", "banjaxed", "a nightmare", "torture", "is at me",
-        "in a state", "a state", "hanging off me", "in agony", "giving me trouble",
-        # The complaint said as what it stops you doing: "driving at night is hard because of my
-        # back" is a back question, and the part was named with no word for hurting in the line,
-        # so the region table never fired and the night-driving card answered it with headlights.
-        # "because of my" only fires beside a named part.
-        "because of my", "because of her", "because of his")
+# Ağrıyı veya rahatsızlığı ifade eden kelimeler. Bir bölgenin tek başına söylenmesi ("geri döneceğim", "yolculuğun bacağı") 
+# bu girişle eşleşmez; en az bir bölge ve buradan bir kelime gerekir.
+HURT = ("acıyor", "ağrıyor", "sızlıyor", "zonkluyor", " sancı", "ağrı", "ağrılı", "hassas", "tutulmuş", 
+        "öldürüyor", "mahvetmiş", "twinge", "twinges", "thropbing", "zulüm", "sızlama",
+        # Spor sonrası ağrılar veya spor salonundaki olaylar...
+        "küt küt vuruyor", "vuruyor", "pound", "pounds",
+        # "dizim beni zorluyor", "kalçam canımı yakıyor" gibi deyimsel ifadeler.
+        "beni zorluyor", "canımı yakıyor", "naz yapıyor", "sorun çıkarıyor", "huzursuz", "rahatsız", 
+        "cezalandırıyor", "eziyet ediyor", "beni bitirdi", "pestilimi çıkardı",
+        # Zorlanma, burkulma, yırtılma.
+        "burkulma", "burkulmuş", "burkulmalar", "zorlanma", "zorlanmış", "zorlanmalar", "ters hareket", 
+        "ters yapmış", "ters yaptı", "incitti", "incinme", "yırtık", "yırtıldı", "kopma", "koptu", 
+        "çıkık", "çıkmış", "yerinden oynadı", "ezildi", "ezilme",
+        # Yaralanma durumu.
+        "yaralandı", "yaralanma", "yaralanmalar", "belini kırdı", "belini verdi", "omzunu verdi", 
+        "dizini verdi", "incitti", "zarar gördü", "hasar aldı",
+        "belini sakatladı", "belini çıkardı", "omzunu sakatladı", "dizini sakatladı",
+        # Verdicts on the part.
+        "şaka gibi", "perişan", "bitmiş", "rezalet", "felaket", "mahvolmuş", "paramparça", 
+        "bir felaket", "inanılmaz kötü", "dayanılmaz", "işkence gibi", "perişan halde", "dağılmış",
+        # Complaint by limitation.
+        "yüzünden", "nedeniyle", "sayesinde", "başıma bela oldu", "engel oluyor", "zorluyor")
 
 # A part that hurts somewhere else in the body is a different answer: chest pain is an
 # emergency, a sore throat, a tooth and an ear belong to the entries that know them, and a

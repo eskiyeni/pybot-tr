@@ -1,64 +1,64 @@
-"""The energy a person has, which is not the energy they buy.
+"""Bir kişinin sahip olduğu enerji, satın alınan enerji (elektrik/gaz) değildir.
 
-The answers lane owns this domain. Everything here is data: the row is keyed by meaning (the
-dip after lunch, and the tiredness that comes with it) and phrased the way a sensible friend
-would answer.
+Bu alanı yanıtlar şeridi yönetir. Buradaki her şey veridir: satırlar anlamla anahtarlanır 
+(öğle yemeğinden sonraki durgunluk ve beraberinde gelen yorgunluk) ve sağduyulu bir arkadaşın 
+vereceği şekilde ifade edilir.
 
-Why the row is here rather than in `sleep` or `home`: the tariff answer (`cheapest-hours`) keys
-the word `energy` beside the hours of the day, because on a two-rate tariff the night is
-cheaper and people ask when to run a machine. So "how do i keep my energy up in the afternoon"
-and "i have no energy in the afternoons" were answered with Economy 7 and a tumble dryer - the
-single most confident wrong answer in the knowledge base. `sleep` has `afternoon-slump` and it
-says the right thing, but no line carrying the word `energy` could reach it while the tariff
-row scored on the same afternoon.
+Neden `sleep` veya `home` içinde değil de burada olduğu: Tarife yanıtı (`cheapest-hours`), 
+`energy` kelimesini günün saatleriyle eşleştirir, çünkü iki kademeli tarifelerde gece daha ucuzdur 
+ve insanlar makineleri ne zaman çalıştırmaları gerektiğini sorarlar. Dolayısıyla "öğleden sonra 
+enerjimi nasıl yüksek tutabilirim" ve "öğleden sonraları hiç enerjim kalmıyor" gibi sorulara 
+Ekonomi 7 ve kurutma makinesiyle yanıt verilmişti - bu, bilgi tabanındaki en özgüvenli yanlış yanıttı. 
+`sleep` modülünde `afternoon-slump` vardır ve doğruyu söyler, ancak `energy` kelimesini taşıyan hiçbir 
+satır, tarife satırı aynı öğleden sonradan puan aldığı sürece oraya ulaşamazdı.
 
-So this row takes the body's energy as its own subject, and the guard keeps the tariff, the
-bill, the meter and the appliances out of it.
+Bu yüzden bu satır vücut enerjisini kendi konusu olarak alır ve koruyucu (guard) fonksiyonu sayesinde 
+tarifeler, faturalar, sayaçlar ve beyaz eşyaları dışarıda tutar.
 """
 import re
 
 from .lookup import entry
 
-# The topics this domain answers, as ids from bot/understanding/topics.py.
+# Bu alanın yanıtladığı konular, bot/understanding/topics.py'daki id'ler olarak belirlenmiştir.
 ANSWERS = ("sleep", "health")
 
-# The energy a body has, rather than the energy a house buys: "no energy" and "keep my energy
-# up" are how people say it, and the meter never is. Only the word `energy` is here, because a
-# line about being sleepy after lunch is answered well already, by `sleep`'s `afternoon-slump`,
-# and taking it would be a change of words rather than a change of answer.
+# Evin enerjisi değil, vücudun enerjisidir: "enerjim yok" ve "enerjimi yükseltmek" 
+# insanların bunu söyleme şeklidir; sayaçlar burada yer almaz. Öğle yemeğinden sonra 
+# uykulu hissetmek zaten `sleep` modülünün `afternoon-slump` satırı tarafından güzelce yanıtlanır, 
+# bu yüzden o konuyu çalmak yerine sadece `energy` kelimesine odaklanıyoruz.
 _A_BODYS_ENERGY = (
-    "no energy", "energy up", "keep my energy", "keep energy", "my energy", "energy levels",
-    "energy level", "more energy", "less energy", "low energy", "lack of energy",
-    "energy crash", "energy dip", "energy slump", "energy drops", "energy goes",
-    "energy down", "energy left", "energy back", "energy all day",
+    "enerjim yok", "enerjiyi yükseltmek", "enerjimi korumak", "enerji seviyeleri", 
+    "enerji düzeyi", "daha fazla enerji", "daha az enerji", "düşük enerji", 
+    "enerji eksikliği", "enerji çöküşü", "enerji düşüşü", "enerji durgunluğu", 
+    "enerji azalması", "enerjim kalmadı", "enerjimi geri kazanmak", "tüm gün enerji",
 )
 
-# The time of day the dip is about. The tariff row is asking about hours too, which is why the
-# guard, and not this list, is what separates them.
+# Durgunluğun günün hangi saatinde olduğuyla ilgili kelimeler. Tarife satırı da saatleri sorgular, 
+# bu yüzden onları ayıran şey liste değil, koruyucu fonksiyondur.
 _IN_THE_DAY = (
-    "afternoon", "afternoons", "after lunch", "after my lunch", "after eating lunch",
-    "midday", "mid-afternoon", "middle of the day", "in the day", "daytime", "after work",
-    "2pm", "3pm", "4pm", "3 o'clock", "2 o'clock", "4 o'clock", "post-lunch", "lunchtime",
-    "every afternoon", "most afternoons", "all afternoon",
+    "öğleden sonra", "öğle sonrası", "öğle yemeğinden sonra", "yemekten sonra", 
+    "öğle vakti", "gün ortası", "gün içinde", "gündüz", "işten sonra", 
+    "saat 14:00", "saat 15:00", "saat 16:00", "saat ikide", "saat üçte", "saat dörtte", 
+    "yemek sonrası", "öğle arası", "her öğleden sonra", "çoğu öğleden sonra", "tüm öğleden sonra",
 )
 
-# The house's energy: a tariff, a bill, a meter, an appliance, a radiator. Any of these and the
-# line is about money or machinery, whatever else it says.
+# Evin enerjisi: tarife, fatura, sayaç, beyaz eşya, radyatör. Bunlardan herhangi biri 
+# varsa, konu para veya makinelerdir.
 _THE_HOUSE = re.compile(
-    r"\b(?:tariff|tariffs|economy\s*7|off-?peak|peak|kwh|kilowatt|meter|metre|reading|"
-    r"bill|bills|billed|standing charge|direct debit|supplier|switch|tariffs|"
-    r"electric|electricity|gas|heating|boiler|radiator|immersion|"
-    r"washing machine|washer|tumble dryer|dryer|dishwasher|immersion|charge|charging|"
-    r"battery|car|van|cheapest|cheaper|cheap|price|prices|cost|costs|unit rate)\b",
+    r"\b(?:tarife|tarifeler|ekonomi\s*7|indirimli\s*saat|pik\s*saat|kwh|kilovat|sayaç|metre|endeks|okuma|"
+    r"fatura|faturalandırılmış|sabit\s*ücret|otomatik\s*ödeme|tedarikçi|değiştirmek|"
+    r"elektrik|gaz|ısıtma|kombi|kazan|radyatör|şofben|termosifon|"
+    r"çamaşır\s*makinesi|yıkama\s*makinesi|kurutma\s*makinesi|kurutucu|bulaşık\s*makinesi|şarj|ücret|"
+    r"batarya|pil|araba|panelvan|en\s*ucuz|daha\s*ucuz|ucuz|fiyat|maliyet|birim\s*fiyat)\b",
     re.IGNORECASE)
 
 
 def _the_energy_is_the_bodys(understood):
-    """Whether the energy in the line is the person's, not the house's.
+    """Satırdaki enerjinin evin değil, kişinin enerjisi olup olmadığını belirler.
 
-    True means this row may answer. A line about a tariff, a bill, a meter, an appliance or a
-    cheaper hour stands down here and keeps the answer it had, and so does a line about charging
-    a car or a phone.
+    True dönerse bu satır yanıt verebilir. Tarife, fatura, sayaç veya beyaz eşyayla 
+    ilgili bir satır burada elenir ve kendi yanıtını korur; aynı şekilde araba veya telefon 
+    şarjı ile ilgili satırlar da elenir.
     """
     reading = understood or {}
     words = " ".join(str(one) for one in (reading.get("words") or ()))
@@ -68,12 +68,13 @@ def _the_energy_is_the_bodys(understood):
 
 ENTRIES = [
     entry("the-afternoon-dip",
-          (_A_BODYS_ENERGY, _IN_THE_DAY),
-          "That dip after lunch is your body clock, not laziness or a lack of willpower, and it "
-          "passes. Eat a lunch with protein and fibre rather than a big plate of white carbs, "
-          "then get ten minutes of daylight and a short walk at the low point instead of another "
-          "coffee. Drink water, keep the caffeine to before 2pm so it does not cost you tonight, "
-          "and if you can, take a 15-minute nap rather than a long one.",
-          bias=2,
-          guard=_the_energy_is_the_bodys),
+           (_A_BODYS_ENERGY, _IN_THE_DAY),
+           "Öğle yemeğinden sonraki o halsizlik biyolojik saatinizden kaynaklanır; tembellik veya "
+           "iradesizlik değildir ve geçicidir. Büyük bir tabak beyaz karbonhidrat tüketmek yerine "
+           "protein ve lif içeren bir öğle yemeği yiyin; ardından enerjinizin en düşük olduğu anda "
+           "bir fincan daha kahve içmek yerine on dakika gün ışığına çıkın ve kısa bir yürüyüş yapın. "
+           "Bol su için, kafein alımını saat 14:00'ten öncesine çekin ki geceleri uykunuz etkilenmesin "
+           "ve eğer imkanınız varsa uzun bir uyku yerine 15 dakikalık kısa bir kestirme yapın.",
+           bias=2,
+           guard=_the_energy_is_the_bodys),
 ]

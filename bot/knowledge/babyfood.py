@@ -492,6 +492,6 @@ _WATER_OVER_ONE = (
     "ve rahatça doldurun. Altı ay altına hiç verilmemesinin sebebi mineral dengesini bozmasıydı, "
     "doktorunuz söylemedikçe bu döneme geri dönmeyin.")
 _WATER_NO_AGE = (
-    "Suyu her öğünde ve istek üzerine verin: Günlük yaklaşık bir litre, okul çağına kadar olan子供lar "
+    "Suyu her öğünde ve istek üzerine verin: Günlük yaklaşık bir litre, okul çağına kadar olançocuklar "
     "için uygun bir rakamdır. Suya erişimi kolay olsun. Ancak altı ay altındaki bebeklere, doktora "
     "danışmadan su vermekten kaçının.")
