@@ -74,10 +74,10 @@ A_REFERS_BACK = re.compile(
     r"|\bas i (?:said|mentioned|told you)\b")
 
 NOTHING_BEFORE_IT = (
-    "There's nothing before this line for me to go on - say what it was about and I'll pick it up.",
-    "I haven't said anything yet, so give me the thing itself: what are we going back to?",
-    "Nothing on my side yet - tell me what it was and I'll take it from there.",
-    "That's the first thing you've said to me, so I'll need it in full: what was it about?",
+    "Burada gidebileceğim bir şey yok - ne hakkında olduğunu söyleyin, oradan devam edeyim.",
+    "Henüz bir şey söylemedim, so give me the thing itself: neye geri dönüyoruz?",
+    "Benim tarafımda henüz bir şey yok - bana ne olduğunu söyleyin, oradan devralayım.",
+    "Bu bana söylediğiniz ilk şey, bu yüzden detaylıca anlatmanız gerekiyor: konu neydi?",
 )
 
 

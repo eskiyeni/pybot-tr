@@ -1,71 +1,73 @@
-"""Saying no to something you cannot afford: the invitation, not the price.
+"""Karşılayamayacağınız bir şeye hayır demek: fiyata değil, davete odaklanın.
 
-The answers lane owns this domain. Everything here is data: the row is keyed by meaning (an
-invitation that costs more than the person has) and phrased the way a sensible friend would
-answer, not the way the money or the event happens to be worded.
+Yanıt yolu (answers lane) bu alanı yönetir. Buradaki her şey veridir: satırlar anlamlarına göredir
+(kişinin sahip olduğundan daha fazla maliyetli olan bir davet) ve mantıklı bir arkadaşın
+vereceği şekilde ifade edilmiştir; paranın veya etkinliğin nasıl adlandırıldığıyla ilgili değildir.
 
-Why the row is here rather than in `money` or `family`: those two domains already hold
-`gift-budget`, which keys `friend` beside `afford` because it answers what a present should
-cost. Any line that says "I cannot afford it" and names a friend therefore reads as a question
-about a price, and the answer a person got was "Roughly £10 to £15 covers a secret santa or a
-colleague" - a figure, to somebody who has just said they cannot go. `family`'s
-`friend-cant-afford-wedding` is the right card and answered weddings only. This row is the
-other half of the subject in one place, so a holiday, a stag, a hen, a birthday dinner and a
-share of a trip all reach the same answer, the price rows keep their own lines, and a wedding
-keeps `friend-cant-afford-wedding`, which already says it well.
+Bu satırların neden `money` veya `family` alanlarında değil de burada olduğu şudur: o iki alan zaten
+`gift-budget` konusuna sahiptir, ki bu konu `friend` (arkadaş) ile `afford` (karşılamak) kavramlarını,
+bir hediyenin ne kadar tutması gerektiğini yanıtladığı için yan yana getirir. Dolayısıyla,
+"bunu karşılayamam" diyen ve bir arkadaştan bahseden herhangi bir cümle fiyat hakkında bir soru olarak
+algılanır ve alınan yanıt genellikle "Gizli Noel Baba veya bir meslektaş için yaklaşık 10 ila 15 sterlin
+yeterlidir" şeklinde bir rakam olur - ki bu, az önce gelemeyeceğini söylemiş birine verilen yanıttır.
+`family` altındaki `friend-cant-afford-wedding` doğru karttır ve sadece düğünleri yanıtlar. Bu satır ise
+konunun diğer yarısını tek bir yerde toplar; böylece tatiller, bekarlığa vedalar, doğum günü yemekleri ve
+ortak seyahatlerin tamamı aynı cevaba ulaşır. Fiyat satırları kendi ifadelerini korurken, düğün konusu
+zaten bunu iyi açıklayan `friend-cant-afford-wedding` kısmında kalır.
 """
 import re
 
 from .lookup import entry
 
-# The topics this domain answers, as ids from bot/understanding/topics.py.
+# Bu alanın yanıtladığı konular, bot/understanding/topics.py'daki id'ler olarak verilmiştir.
 ANSWERS = ("friends-and-relationships", "money", "family-and-parenting")
 
-# The money not being there, said the ways people type it: the apostrophe comes and goes, and
-# so does the pronoun after "afford". These are the words that make the line a refusal rather
-# than a question about prices.
+# Paranın orada olmadığı durumlar, insanların yazdığı şekilleriyle belirlenmiştir: kesme işaretleri değişebilir,
+# "afford" kelimesinden sonra gelen zamirler farklılık gösterebilir. Bunlar, cümleyi bir fiyat sorusundan ziyade
+# bir reddedişe dönüştüren kelimelerdir.
 _NO_MONEY = (
-    "cant afford", "can't afford", "cannot afford", "couldnt afford", "couldn't afford",
-    "cant go", "can't go", "cant come", "can't come", "too expensive for me",
-    "too expensive for us", "thats too expensive", "that's too expensive",
-    "expensive things", "expensive stuff", "priced out", "money is tight", "moneys tight",
-    "money's tight", "no money for", "cant stretch to", "can't stretch to",
+    "karşılayamam", "gücüm yetmiyor", "param yetmiyor", "ödeyemem", "karşılayamadım",
+    "gidemem", "katılamam", "gelemiyorum", "çok pahalı", "fazla pahalı",
+    "benim için çok pahalı", "bizim için çok pahalı", "bu çok pahalı",
+    "pahalı şeyler", "lüks şeyler", "bütçemi aşar", "para sıkıntısı var", "bütçem dar",
+    "elim dar", "parası yok", "param yok", "gücüm yetmez", "çarşıya uymuyor",
 )
 
-# The thing the money was for: an invitation and what it costs to accept one. A rent, a car, a
-# bill and a present are deliberately absent - each has its own answer.
+# Paranın ne için olduğu: bir davet ve kabul etmenin maliyeti. Kira, araba, fatura ve hediye
+# kasıtlı olarak hariç tutulmuştur - her birinin kendi yanıtı vardır.
 _THE_OCCASION = (
-    "holiday", "holidays", "trip", "trips", "weekend away", "long weekend", "city break",
-    "stag", "stag do", "stags", "hen", "hen do", "hens",
-    "birthday dinner", "birthday meal", "birthday drinks", "birthday do", "birthday party",
-    "dinner", "meal", "night out", "party", "parties", "bridesmaid", "best man", "godparent",
-    "to come", "to go", "come along", "be there", "my share", "my half", "the share",
-    "my ticket", "the ticket", "inviting me", "invited me", "invites me", "invitation",
+    "tatil", "tatiller", "seyahat", "seyahatler", "gezi", "geziler", "hafta sonu kaçamağı", "uzun hafta sonu", "şehir gezisi",
+    "bekarlığa veda", "erkek erkeğe", "kız kıza",
+    "doğum günü yemeği", "kutlama yemeği", "doğum günü içkileri", "doğum günü kutlaması", "doğum günü partisi",
+    "yemek", "akşam yemeği", "gece eğlencesi", "parti", "partiler", "nedime", "sağdıç", "vasi",
+    "gelmek", "gitmek", "eşlik etmek", "orada olmak", "payıma düşen", "yarısı", "ortak pay",
+    "biletim", "bilet", "beni davet etti", "beni çağırdı", "davet ediyor", "davetiye", "davet",
 )
 
-# Who the line is about. An invitation names a person or is about coming; a bill is about the
-# bill, and "i cant afford a holiday this year" is a question about finding a cheaper one, so
-# the person (or the being-invited) has to be in the line for this row to answer at all.
+# Cümlenin kimin hakkında olduğu. Bir davet bir kişi belirtir veya gelmekle ilgilidir; bir fatura
+# faturayla ilgilidir ve "bu yıl tatile çıkacak param yok" ifadesi daha ucuzu bulmaya yönelik bir sorudur,
+# bu nedenle bu satırın yanıt verebilmesi için cümlede kişinin (veya davetli olunan tarafın) geçmesi gerekir.
 _A_PERSON_OR_AN_INVITATION = re.compile(
-    r"\b(?:friend|friends|mate|mates|pal|pals|mum|mam|mom|mother|dad|father|sister|brother|"
-    r"sibling|cousin|colleague|workmate|family|she|he|they|her|him|them|"
-    r"invit(?:e|es|ed|ing|ation|ations)|asking me|asked me|keep asking|"
-    r"to come|to go|come along|be there|my share|my half)\b", re.IGNORECASE)
+    r"\b(?:arkadaş|dost|kanka|ahbap|anne|valide|baba|peder|kız kardeş|erkek kardeş|kardeş|"
+    r"kuzen|iş arkadaşı|meslektaş|aile|o|onlar|"
+    r"davet|davetiye|Çağıran|Soran|sordu|istedi|"
+    r"gelmek|gitmek|eşlik etmek|orada olmak|payıma düşen|yarısı)\b", re.IGNORECASE)
 
-# A line that is planning the thing, or asking what it should cost, is a different question and
-# belongs to `gift-budget`, `wedding-budget` or the travel rows.
+# Planlama yapan veya ne kadar tutacağını soran bir cümle farklı bir sorudur ve
+# `gift-budget`, `wedding-budget` veya seyahat satırlarına aittir.
 _PLANNING = re.compile(
-    r"\b(?:planning|guest list|how much should|how much do i|budget(?:ing)? for|"
-    r"cheapest|cheap|save for|saving for|my own wedding|our wedding|we are getting married|"
-    r"afford a holiday|afford a trip|afford a wedding)\b", re.IGNORECASE)
+    r"\b(?:planlama|konuk listesi|misafir listesi|ne kadar tutar|kaç para olur|bütçe|bütçe planı|"
+    r"en ucuz|ucuz|biriktirmek|kenara atmak|kendi düğünüm|bizim düğünümüz|evleniyoruz|"
+    r"tatil karşılamak|gezi karşılamak|düğünü karşılamak)\b", re.IGNORECASE)
 
 
 def _an_invitation_is_what_they_cannot_afford(understood):
-    """Whether the money that is not there was for something somebody asked them to.
+    """Olmayan paranın, birinin onları istediği bir şey için olup olmadığını belirler.
 
-    True means this row may answer. A line with no "cant afford" in it is untouched, so every
-    other way of saying the money is short keeps whatever row it had. A line with one has to
-    name the person or the invitation, and must not be a line about planning or pricing.
+    True, bu satırın yanıt verebileceği anlamına gelir. İçinde "karşılayamam" (ve benzerleri) olmayan bir
+    cümleye dokunulmaz, böylece paradan bahsetmeyen diğer tüm cümleler mevcut satırlarını korur.
+    Bir tane içeren cümle ise kişinin adını veya daveti belirtmeli ve planlama ya da fiyatlandırma
+    hakkında bir cümle olmamalıdır.
     """
     reading = understood or {}
     words = " ".join(str(one) for one in (reading.get("words") or ()))
@@ -78,19 +80,19 @@ def _an_invitation_is_what_they_cannot_afford(understood):
 ENTRIES = [
     entry("an-invitation-you-cannot-afford",
           (_NO_MONEY, _THE_OCCASION),
-          "Say it early, to the person who asked you, and keep it about the money rather than "
-          "about them: 'I'd love to be there, and I can't do the whole thing this year.' Offer "
-          "the part you can do - the meal, the one night, a smaller gift - and name a number if "
-          "you have one. Don't invent a reason and don't leave it to the week before: one "
-          "honest no, said kindly, is much easier to hear than a yes you cannot afford.",
+          "Erken söyleyin, sizi çağıran kişiye karşı dürüst olun ve konuyu karşı tarafa değil paraya getirin: "
+          "'Orada olmayı çok isterdim ama bu yıl bütçem buna el vermiyor.' Yapabileceğiniz kısmı teklif edin - "
+          "sadece yemek, tek bir gece veya daha mütevazı bir hediye gibi - eğer belli bir rakam varsa onu belirtin. "
+          "Bahane uydurmayın ve durumu son haftaya bırakmayın: nezaketle söylenen dürüst bir 'hayır', "
+          "gücünüzün yetmediği bir 'evet'ten çok daha kolay karşılanır.",
           bias=2,
           guard=_an_invitation_is_what_they_cannot_afford,
-          # A present has a price and a bill has a due date: both are asked about in the same
-          # words ("i cant afford it"), and neither is somebody invited to something.
-          avoid=("wedding", "weddings", "bride", "groom", "bridesmaid", "best man",
-                 "godparent",
-                 "present", "presents", "gift", "gifts", "secret santa", "christmas", "xmas",
-                 "rent", "mortgage", "bill", "bills", "energy", "electric", "gas", "council tax",
-                 "insurance", "car", "van", "petrol", "fuel", "childcare", "nursery",
-                 "school trip", "uniform", "food", "shopping", "dental", "dentist", "glasses")),
+          # Hediye bir fiyata, fatura ise bir son ödeme tarihine sahiptir: her ikisi de aynı sözcüklerle
+          # sorulur ("bunu karşılayamam") ancak hiçbiri bir yere davet edilen biri değildir.
+          avoid=("düğün", "düğünler", "gelin", "damat", "nedime", "sağdıç",
+                 "vasi",
+                 "hediye", "armağan", "çekiliş hediyesi", "Noel", "Yılbaşı",
+                 "kira", "ipotek", "fatura", "faturalar", "enerji", "elektrik", "gaz", "emlak vergisi",
+                 "sigorta", "araba", "panelvan", "benzin", "yakıt", "çocuk bakımı", "kreş",
+                 "okul gezisi", "üniforma", "yemek", "yiyecek", "alışveriş", "diş", "dişçi", "gözlük")),
 ]

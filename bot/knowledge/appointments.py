@@ -1,10 +1,10 @@
-"""What to do before an appointment, asked either way round.
+"""Randevu öncesi hazırlıklar hakkında bilgi sağlar.
 
-A domain of its own because the question is about the visit rather than about the body: the same
-"do i need to do anything before i go" wants the dentist's answer after a dentist and the fasting
-rule after a blood test, and it reaches nothing at all if the kind of visit is not part of the
-key. It answers health, so a follow-up in a health conversation can find it - a domain that does
-not declare health is never searched with the line before it.
+Bu modül, vücutla ilgili genel sorulardan ziyade ziyaret sürecine odaklanır: Örneğin,
+"gitmeden önce bir şey yapmam gerekiyor mu?" sorusuna, önceki konuşmada dişçiden bahsedildiyse
+dişçi cevabını, kan testinden bahsedildiyse açlık kuralı cevabını verir. Eğer ziyaret türü 
+belirlenememişse cevap vermez. Sağlık alanı altında değerlendirildiği için sağlık konulu 
+konuşmaların devamında bulunabilir.
 """
 import re
 
@@ -12,97 +12,75 @@ from .lookup import entry
 
 ANSWERS = ("health", "food-and-drink")
 
-# What to do before an appointment is a health question, and every way of asking it was reaching
-# nothing: "do i need to do anything before i go" after "i have a dentist appointment tomorrow"
-# was the search hedge, "should i eat before" ahead of a scan was a refusal, and "what should i
-# bring" was an offer to make a list. The appointment itself is the first group, the preparing is
-# the second, and one card answers the lot because the answer differs only in the detail.
+# Randevu öncesi yapılacaklar sağlıkla ilgili bir sorudur. "Gitmeden önce bir şey yapmam gerekiyor mu?"
+# sorusu tek başına hiçbir yere ulaşmadığı için randevu türünü ve hazırlık aşamasını gruplandırıyoruz.
 _APPOINTMENT_KINDS = (
-    "appointment", "appointments", "appt", "appts", "dentist", "dental", "hygienist",
-    "doctor", "gp", "surgery", "health centre", "health centre", "clinic", "hospital",
-    "consultant", "specialist", "physio", "physiotherapy", "chiropodist", "optician",
-    "eye test", "check up", "checkup", "scan", "scans", "x-ray", "xray", "x ray", "ultrasound",
-    "mri", "ct scan", "mammogram", "colonoscopy", "endoscopy", "blood test", "blood tests",
-    "referral", "outpatients",
+    "randevu", "randevular", "dişçi", "diş hekimi", "dental", "hijyenist",
+    "doktor", "tabip", "muayene", "muayenehane", "sağlık merkezi", "klinik", "hastane",
+    "konsültan", "uzman", "fizyoterapist", "fizyoterapi", "podolog", "optisyen",
+    "göz testi", "göz muayenesi", "kontrol", "check-up", "tarama", "film", "röntgen", "x-ray", 
+    "ultrason", "mri", "mr", "bt taraması", "bt", "mamografi", "kolonoskopi", "endoskopi", 
+    "kan testi", "kan tahlili", "sevk", "poliklinik",
 )
 
 _BEFORE_IT = (
-    "before", "beforehand", "in advance", "the day before", "night before", "before i go",
-    "before it", "before i come in", "prepare", "preparing", "prep", "get ready", "be ready",
-    "anything i should do", "anything i need", "anything i should", "is there anything",
-    "do i need to do", "do i need to", "need to do anything", "what do i need", "what do i do",
-    "what should i do", "what should i bring", "what do i bring", "bring", "bring with me",
-    "take with me", "fast", "fasting", "should i eat", "should i drink", "eat before",
-    "empty stomach", "how early", "what time should i",
+    "öncesinde", "önceden", "gitmeden önce", "bir gün önce", "bir gece önce", "gelmeden önce",
+    "hazırlanmak", "hazırlık", "hazırlık yapmak", "hazır olmak",
+    "yapmam gereken bir şey", "gereken bir şey", "yapmalı mıyım", "yapmam gerekiyor mu",
+    "ne yapmalıyım", "ne getirmeliyim", "yanımda ne götürmeliyim", "yanıma ne almalıyım",
+    "getirmek", "götürmek", "aç kalmak", "oruç tutmak", "yemek yemeli miyim", "içmeli miyim",
+    "yemek öncesi", "aç karnına", "ne kadar erken", "saat kaçta gelmeliyim",
 )
 
-# The giving-up rows, the nerves rows and the pain rows own their own lines, and a line about a
-# bill or about getting registered is not a question about how to present yourself on the day.
+# Vazgeçme, sinirlilik ve ağrı satırları kendi başlarına yanıtlanır; ayrıca fatura veya 
+# kayıt işlemleri günün hazırlığıyla ilgili değildir.
 _NOT_ABOUT_GETTING_READY = (
-    "cancel", "cancelling", "canceling", "cancelled", "canceled", "reschedule", "rescheduling",
-    "rebook", "rebooking", "postpone", "postponing", "call off", "didnt turn up", "did not turn up",
-    "missed", "no show", "nervous", "scared", "afraid", "frightened", "terrified", "dread",
-    "anxious", "anxiety", "phobia", "hate the dentist", "hate going",
-    "toothache", "tooth ache", "pain", "hurts", "hurting", "abscess", "broken tooth", "chipped",
-    "knocked out", "bleeding", "emergency", "a&e", "999", "urgent", "same day",
-    "how much", "cost", "costs", "price", "free", "nhs", "register", "registering", "sign up",
-    "find a dentist", "find a doctor", "take new patients", "waiting list",
-    "how long will it take", "how long does it take", "how long will i be", "how long will it last",
-    "after my appointment", "after the appointment", "afterwards", "what happens at",
-    "what happens during", "results", "my results", "test results",
-    "see a doctor", "see the doctor", "see a gp", "go to the doctor", "call a doctor",
-    "should i go", "worth seeing",
-    # A visitor and a person being brought something are the visiting and the gift rows: bare
-    # "bring" is in _BEFORE_IT, so "can i bring visitors to the hospital" and "what do i bring
-    # her" were read as an appointment to get ready for.
-    "visitors", "visiting", "visiting hours", "bring her", "bring him", "bring them",
-    "bring a gift", "bring flowers", "bring something", "bring to my friend",
-    "bring to my mum", "bring to my dad", "bring to see",
-    # the dentist's own work has its own answers, and the dentist is not in the "see a" list
-    # above: "how do i prepare for a dental implant" is the implant card
-    "see a dentist", "see the dentist", "see an optician", "feel sick", "feeling sick",
-    "nauseous", "implant", "extraction", "root canal", "crown", "dentures", "braces",
-    "wisdom tooth",
+    "iptal", "iptal etmek", "erteleme", "ertelemek", "başka tarihe almak", "yeniden randevu",
+    "gidemedim", "katılamadım", "kaçırdım", "gergin", "heyecanlı", "korkuyorum", "korkmak", 
+    "endişeli", "anksiyete", "fobi", "dişçiden nefret ederim", "gitmekten nefret ediyorum",
+    "diş ağrısı", "ağrı", "acıyor", "apse", "kırık diş", "çatlak",
+    "düşmüş diş", "kanama", "acil", "acil servis", "ivedi", "aynı gün",
+    "ne kadar", "maliyet", "ücret", "fiyat", "bedava", "sgk", "kayıt", "kayıt yaptırmak",
+    "nasıl bulurum", "hasta kabul ediyor mu", "bekleme listesi",
+    "ne kadar sürer", "ne kadar vakit alır", "orada ne kadar kalırım",
+    "randevudan sonra", "işlemden sonra", "sonrasında", "orada neler oluyor",
+    "sırasında neler olur", "sonuçlar", "tahlil sonuçlarım", "test sonuçları",
+    "doktora görünmek", "doktora gitmek", "doktora danışmak", "gitmeli miyim", "görmeye değer mi",
+    # Ziyaretçi ve eşya getirme konuları başka satırlar tarafından karşılanır.
+    "ziyaretçi", "ziyaret", "ziyaret saatleri", "ona getirmek", "onlara getirmek",
+    "hediye getirmek", "çiçek getirmek", "bir şeyler getirmek", "arkadaşıma getirmek",
+    "anneme getirmek", "babama getirmek", "görmeye getirmek",
+    # Diş tedavilerinin özel yanıtları vardır.
+    "diş implanti", "diş çekimi", "kanal tedavisi", "kaplama", "protez", "tel taktırmak",
+    "yirmi yaş dişi",
 )
 
-_ITS_A_BLOOD_TEST = ("blood test", "blood tests", "blood sample", "bloods", "venepuncture",
-                     "cholesterol test", "thyroid test", "hba1c", "glucose test")
-_ITS_A_SCAN = ("scan", "scans", "x-ray", "xray", "x ray", "ultrasound", "mri", "ct scan",
-               "mammogram", "colonoscopy", "endoscopy", "imaging", "radiographer")
-_ITS_THE_DENTIST = ("dentist", "dental", "hygienist", "check up", "checkup", "filling")
-_ITS_THE_OPTICIAN = ("optician", "opticians", "eye test", "sight test", "optometrist")
-# "surgery" is the GP's building and also the operation, and "do i need to fast before surgery"
-# is the second one: its answer is the hospital's fasting rule, not "most appointments need
-# nothing".
-_ITS_AN_OPERATION = ("surgery", "an operation", "operating", "anaesthetic", "anesthetic",
-                     "anaesthesia", "pre-op", "pre op", "preoperative", "theatre")
-# "do i need to shave before surgery" is a question about the operation, and the fasting card
-# answered it with six hours of no food: the reason is a wound-infection rule about nicks in the
-# skin, which is the ward's instruction, not eating. The honest punt is better than a confident
-# answer to a different question, so these stand the fasting card down and the line keeps
-# whatever else it had. The rest of the operation lines, the prep, the tablets and the lift home
-# included, are what this card is for.
-_NOT_THE_FASTING = ("shave", "shaving", "shaved", "hair removal", "wax", "waxing", "nail varnish",
-                    "nail polish", "make up", "makeup", "deodorant", "jewellery", "jewelry")
-# "should i take my medication before surgery" and "can i take my blood pressure tablets before
-# surgery" are questions about a dose, and the fasting card answered them with six hours of no
-# food. A tablet question is the one to hand to a pharmacist, so the row stands down and the line
-# keeps the answer it had - except when the thing named is a list to carry in, which is what the
-# preparation card is for and what "should i bring my medication list to the hospital" asks.
-_MEDICINE_NAMED = ("medication", "medications", "medicine", "medicines", "meds", "tablet",
-                   "tablets", "pills", "inhaler", "insulin", "blood thinner", "blood thinners",
-                   "warfarin", "statins", "antibiotic", "antibiotics", "painkiller",
-                   "painkillers")
-_A_LIST_TO_CARRY = ("list", "lists", "boxes", "packet", "pack", "bring", "brings", "carry",
-                    "with me", "along", "prescription")
+_ITS_A_BLOOD_TEST = ("kan testi", "kan tahlili", "kan örneği", "kan verme", "venepunksiyon",
+                     "kolesterol testi", "tiroit testi", "hba1c", "glukoz testi")
+_ITS_A_SCAN = ("tarama", "film", "röntgen", "ultrason", "mri", "mr", "bt taraması", "bt",
+               "mamografi", "kolonoskopi", "endoskopi", "görüntüleme", "radyografer")
+_ITS_THE_DENTIST = ("dişçi", "diş hekimi", "dental", "hijyenist", "kontrol", "dolgu")
+_ITS_THE_OPTICIAN = ("optisyen", "gözcü", "göz testi", "göz muayenesi", "optometrist")
+# "Surgery" hem muayenehane hem operasyon demektir. Operasyon söz konusuysa hastane 
+# açlık kuralları geçerlidir.
+_ITS_AN_OPERATION = ("ameliyat", "operasyon", "cerrahi", "anestezi", "anestezi altı",
+                     "pre-op", "ameliyat öncesi", "ameliyathane")
+# Bazı hazırlıklar (tıraş vb.) açlıkla ilgili değildir ve bunlar cerrahi hattı tarafından karşılanır.
+_NOT_THE_FASTING = ("tıraş", "tıraş olmak", "tüy alma", "epilasyon", "oje", "oje sürmek", 
+                    "makyaj", "deodorant", "takı", "mücevher")
+# İlaç kullanımı hakkındaki sorular eczacıya yönlendirilir, ancak ilaç listesini getirmek
+# hazırlık kapsamında değerlendirilir.
+_MEDICINE_NAMED = ("ilaç", "medikal", "hap", "tablet", "pastil", "inhaler", "insülin", 
+                   "kan sulandırıcı", "warfarin", "statin", "antibiyotik", "ağrı kesici")
+_A_LIST_TO_CARRY = ("liste", "listeler", "kutular", "paket", "getirmek", "taşımak",
+                    "yanımda", "beraberimde", "reçete")
 
 
 def _a_dose_is_the_question(line):
-    """A tablet question rather than a fasting one, and not a list to carry in.
+    """Açlık durumu yerine ilaç dozajıyla ilgili bir soru olup olmadığını belirler.
 
-    The verb is what divides them: "should i take my medication before surgery" is a dose, and
-    "should i bring my medication list to the hospital" is a thing to put in a bag, which is what
-    the preparation card answers.
+    Fiil ayrımı yapar: "Ameliyattan önce ilacımı almalı mıyım" bir doz sorusudur;
+    "İlaç listemi hastaneye getirmeli miyim" ise çantaya konulacak bir eşya sorusudur.
     """
     if not any(word in line for word in _MEDICINE_NAMED):
         return False
@@ -110,15 +88,10 @@ def _a_dose_is_the_question(line):
 
 
 def _the_line_before(memory, reading):
-    """The user's last line, or "" - read from whatever the runtime hands a card.
+    """Kullanıcının son yazdığı satırı döner.
 
-    The understanding only hands the earlier line back as `leans_on` when the new line points at
-    nothing of its own, and "should i eat before" names food, so the lean is None exactly on the
-    follow-ups that need it most. The card reads the chat itself instead, and it reads it several
-    ways, because a card is passed a memory whose shape is the runtime's business: a helper that
-    moved, a turn that spells the user's line differently, or a copy of the memory with no turns
-    are all things a later change can do, and each one used to turn this card silently back into
-    the general one.
+    Bazı takip soruları ("yemeli miyim?") önceki satıra bağımlıdır. Bu fonksiyon
+    hafızadan veya sohbet geçmişinden son kullanıcı girdisini ayıklar.
     """
     if isinstance(reading, dict):
         for key in ("context", "last_user", "earlier_line"):
@@ -144,30 +117,20 @@ def _the_line_before(memory, reading):
     return ""
 
 
-# The hours a person goes without food is the fasting row's question, and the line says so: it
-# names the fast (or the food it cannot have) and asks how long. Kept as the reading health.py
-# uses, so the two agree on which lines are the fasting ones.
+# Açlık süresi sorgulamaları sağlık.py tarafından karşılanır.
 _A_FAST_LENGTH_ASK = re.compile(
-    r"\bhow long\b[^.?]*(?:fast|fasting|fasted|without food|no food|nothing to eat|empty stomach)"
-    r"|(?:fast|fasting|fasted)\b[^.?]*\bhow long\b"
-    r"|\bhow many hours\b[^.?]*(?:fast|fasting|fasted|without food|no food|nothing to eat)",
+    r"\bne kadar süre\b[^.?]*(?:aç|aç kalmak|yemek yemeden|aç karnına)",
     re.IGNORECASE)
 
-# "how long does a fasting blood test take" is about the visit, and this card says five minutes
-# in the chair, so that line stays here even though it names the fast.
+# "Kan testi ne kadar sürer" sorusu ziyaretle ilgilidir ve burada yanıtlanır.
 _A_TEST_THAT_TAKES = re.compile(
-    r"\b(?:test|tests|appointment|appointments)\s+(?:take|takes|took|last|lasts)\b", re.IGNORECASE)
+    r"\b(?:test|randevu|muayene)\s+(?:sürer|sürdü|alır|vakit alır)\b", re.IGNORECASE)
 
 
 def _the_line_wants_a_length(line, reading):
-    """Whether the line asks how long to go without food, which is the hours and not this advice.
+    """Satırın yemek yemeden geçecek süreyle ilgili olup olmadığını belirler.
 
-    `memory["understood"]["wants"]` is the shared reading of the shape of answer a line asks for,
-    written once by bot/modules/intent.py, and "time" is a length. This card has no length in it,
-    so on a fasting question it stands aside and the row in health.py that opens with "eight to
-    twelve hours without food" answers. The card keeps every line it can answer itself: "do i
-    need to fast", "what should i do before a blood test", "what should i bring", and "how long
-    does a fasting blood test take", whose five minutes in the chair are here.
+    Eğer öyleyse, detaylı süre bilgisi içeren health.py satırı devreye girer.
     """
     if str((reading or {}).get("wants") or "").strip().lower() != "time":
         return False
@@ -177,119 +140,97 @@ def _the_line_wants_a_length(line, reading):
 
 
 def _before_an_appointment(memory, reading):
-    """The card for the kind of appointment the line is about, or the general one."""
+    """Hangi randevu türünün söz konusu olduğuna göre uygun yanıtı seçer."""
     line = " ".join(str((reading or {}).get("text") or "").split()).lower()
     leans = (reading or {}).get("leans_on")
     before = ""
     if isinstance(leans, dict) and leans.get("text"):
-        # The kind is often in the line before: "i have a dentist appointment tomorrow" then
-        # "do i need to do anything before I go".
         before = " ".join(str(leans.get("text") or "").split()).lower()
     if not before or not any(word in line for word in _APPOINTMENT_KINDS):
-        # The card reads the chat when the line names no visit of its own. When it does name one,
-        # the line wins: "should i eat before a scan" after a dentist appointment is still the
-        # scan's question.
         earlier = _the_line_before(memory, reading)
         if earlier and earlier not in line:
             before = (before + " " + earlier).strip()
     if before:
         line += " " + before
-    # A meeting at the bank or the job centre is an appointment and none of this applies to it:
-    # the row turns it down so the line keeps the answer it had (the packing and paperwork list).
     if any(word in line for word in _NOT_A_MEDICAL_VISIT) \
             and not any(word in line for word in _STILL_MEDICAL):
         return None
     if any(word in line for word in _ITS_AN_OPERATION) and _a_dose_is_the_question(line):
-        # Ask a pharmacist: the honest punt the line had beats six hours of no food told to
-        # someone who asked whether to swallow their tablets.
         return None
     if any(word in line for word in _ITS_AN_OPERATION) \
             and not any(word in line for word in _NOT_THE_FASTING) \
-            and not any(word in line for word in ("gp surgery", "the surgery", "at the surgery",
-                                                  "surgery hours", "surgery number")):
-        return ("The hospital sets this one and you should not guess: usually nothing to eat for "
-                "six hours before an anaesthetic and nothing clear to drink for two, and the "
-                "letter or the pre-op call gives you the exact times. Ask about your regular "
-                "tablets at the pre-op rather than deciding yourself, because most are continued "
-                "but blood thinners are often stopped for a few days. Arrange for someone to "
-                "bring you home, as you cannot drive or go home alone after a general "
-                "anaesthetic.")
+            and not any(word in line for word in ("aile hekimi", "muayenehane", "randevu saati", "telefon numarası")):
+        return ("Hazırlıkları hastane belirler ve tahmin yürütmemelisiniz: genellikle anestezi öncesi "
+                "altı saat boyunca hiçbir şey yenmemeli ve iki saat önce su dahil tüm sıvılar kesilmelidir. "
+                "Kesin saatleri size gönderilen mektuptan veya ameliyat öncesi aramadan öğrenebilirsiniz. "
+                "Düzenli kullandığınız ilaçlar hakkında karar vermek yerine ameliyat öncesi görüşmede "
+                "sorunuz; çünkü çoğu devam ederken, kan sulandırıcılar birkaç gün önceden kesilebilir. "
+                "Genel anestezi sonrası araç kullanamayacağınız veya yalnız dönemeyeceğiniz için "
+                "sizi eve götürecek birini ayarlayın.")
     if any(word in line for word in _ITS_A_BLOOD_TEST):
-        # "how long do i need to fast before a blood test" asks for the hours, and there are none
-        # in this card: it stands aside and the fasting row answers, where the visit and the counts
-        # were given to a line that asked how long.
         if _the_line_wants_a_length(line, reading):
             return None
-        return ("Only fast if the letter or the person who booked it told you to: most blood tests "
-                "need no fasting at all, and water is fine even when they do. Wear something with "
-                "a short or loose sleeve so the arm is easy to get at, and keep your hands warm on "
-                "the way in, which makes the vein easier to find. Keep taking your medicines as "
-                "usual unless the letter says otherwise - thyroid and blood pressure tablets are "
-                "meant to be taken, so ring the surgery rather than skipping one.")
+        return ("Yalnızca mektupta belirtilmişse veya randevuyu alan kişi söylediyse aç kalın: çoğu kan testi "
+                "için açlığa gerek yoktur ve su içmekte sakınca yoktur. Kolun kolayca erişilebilir olması için "
+                "kısa kollu veya bol bir kıyafet giyin ve gelirken ellerinizi sıcak tutun; bu, damarın daha "
+                "kolay bulunmasını sağlar. Mektupta aksi belirtilmedikçe ilaçlarınızı almaya devam edin - "
+                "tiroit ve tansiyon ilaçları genellikle alınmalıdır; tereddüt ederseniz ilacı atlamak yerine "
+                "doktorunuzu arayın.")
     if any(word in line for word in _ITS_A_SCAN):
-        return ("Follow the letter rather than a general rule, because what to do differs: a "
-                "plain x-ray needs nothing, an ultrasound often wants a full bladder, some scans "
-                "want an empty stomach for a few hours, and a colonoscopy is the bowel prep it "
-                "gives you plus nothing to eat after the time it names. Leave metal at home for "
-                "an MRI - jewellery, keys, an underwired bra - and tell them if you have a "
-                "pacemaker, a metal implant or could be pregnant. Take the letter with you and "
-                "ring the department if any of it is unclear or you cannot make the time.")
+        return ("Genel bir kural yerine size gelen mektuba uyun çünkü her tetkikte farklılık gösterir: basit "
+                "bir röntgen için hazırlık gerekmez, ultrasonda genellikle idrara sıkışık (dolu mesane) olunması "
+                "ister, bazı taramalarda birkaç saat açlık istenir, kolonoskopide ise verilen bağırsak temizliği "
+                "hazırlığı uygulanır ve belirlenen saatten sonra yemek yenmez. MR için mücevher, anahtar veya "
+                "metalli sutyen gibi metalleri evde bırakın; kalp pili, metal implantınız varsa veya hamile olma "
+                "olasılığınız varsa mutlaka bildirin. Mektubunuzu yanınıza alın ve anlamadığınız bir nokta olursa "
+                "ilgili bölümü arayın.")
     if any(word in line for word in _ITS_THE_DENTIST):
-        return ("For a check-up there is nothing to prepare: brush as usual and eat normally. "
-                "Bring the names of the medicines you take, and say if you are on a blood thinner "
-                "or have had a heart valve replaced, because they may want to check before "
-                "treatment; tell them early if you are nervous, since they can plan the visit "
-                "around it. Arrive a few minutes early, as the paperwork at a practice you have "
-                "not been to before takes longer than the appointment.")
+        return ("Kontrol randevuları için herhangi bir hazırlığa gerek yoktur: her zamanki gibi dişlerinizi "
+                "fırçalayın ve normal şekilde beslenin. Kullandığınız ilaçların isimlerini yanınıza alın ve "
+                "kan sulandırıcı kullanıyorsanız veya kalp kapazı değişimi geçirdiyseniz bunu belirtin, çünkü "
+                "tedavi öncesi kontrol etmek isteyebilirler; eğer gergin hissediyorsanız bunu erkenden söyleyin ki "
+                "ziyareti ona göre planlayabilsinler. Daha önce gitmediğiniz bir klinikse, kayıt işlemleri "
+                "randevudan uzun sürebileceği için birkaç dakika erken gelin.")
     if any(word in line for word in _ITS_THE_OPTICIAN):
-        return ("Take your current glasses, or the prescription if you have it, and any eye drops "
-                "you use, and write down what you have noticed - blurring at a distance, trouble "
-                "reading, glare at night - because the test is quicker when they know what to "
-                "look for. Say if you drive: dilating drops blur your vision for a few hours, so "
-                "you may want someone with you or the bus.")
-    return ("Read the letter or the text reminder first, because it says what to do before this "
-            "one and most appointments need nothing. Worth doing every time: write down the two "
-            "or three things you want to raise, most worrying first, and take the list of "
-            "medicines you are on, or the boxes themselves. Arrive ten minutes early for a place "
-            "you have not been to, and ring if you cannot make it - a missed slot usually means a "
-            "long wait for the next one.")
+        return ("Güncel gözlüklerinizi, varsa reçetenizi ve kullandığınız göz damlalarını yanınıza alın. "
+                " Ayrıca fark ettiğiniz belirtileri (uzağı görememe, okuma zorluğu, gece kamaşması gibi) "
+                "not edin; neye bakacaklarını bilirlerse test daha hızlı ilerler. Araç kullandığınızı belirtin: "
+                "Göz bebeğini büyüten damlalar görüşünüzü birkaç saat bulanıklaştıracağı için yanınızda birinin "
+                "olması veya toplu taşıma kullanmanız iyi olabilir.")
+    return ("Önce size gelen mektubu veya hatırlatma mesajını okuyun, çünkü orada ne yapmanız gerektiği yazar "
+            "ve çoğu randevu için özel bir hazırlık gerekmez. Yine de şunları yapmak faydalıdır: Danışmak istediğiniz "
+            "iki üç konuyu önem sırasına göre not edin ve kullandığınız ilaçların listesini veya kutularını yanınıza "
+                "alın. Gitmediğiniz bir yerse on dakika erken gelin ve gelemezseniz mutlaka haber verin; boş kalan "
+                "kontenjanın tekrar dolması bazen uzun sürebilir.")
 
 
-# The ask on its own, after the line that named the appointment: "i have a scan on thursday" and
-# then "should i eat before" has no appointment word in it at all, so a row keyed only on the
-# appointment is found only when the earlier line is searched with it. These are the two halves
-# of that ask - what the line wants to know, and the preparing shape it asks in - and the guard
-# below means the row answers only when the line before it named a kind of appointment, so
-# "should i eat" after a barbecue and "what should i bring" after a visit from a brother are
-# left to their own answers.
+# Takip soruları: "Perşembe günü taramam var" ardından "Yemek yemeli miyim?" şeklinde geldiğinde.
 _PREPARING_SUBJECT = (
-    "eat", "eating", "drink", "drinking", "food", "water", "fast", "fasting", "empty stomach",
-    "bring", "bring with me", "take with me", "get ready", "prepare", "preparing",
-    "anything i should", "anything i need",
+    "yemek", "yiyorum", "içmek", "içiyorum", "beslenme", "su", "aç kalmak", "oruç", "aç karnına",
+    "getirmek", "götürmek", "hazırlanmak", "hazırlık",
+    "yapmam gereken", "lazım olan",
 )
 _PREPARING_ASK = (
-    "before", "beforehand", "in advance", "day before", "night before", "before i go",
-    "before i come in", "do i need to", "should i", "can i", "am i allowed", "what should i",
-    "what do i", "what to", "what time", "how early", "is there anything",
+    "öncesinde", "önceden", "gitmeden önce", "bir gün önce", "geceden", "gelmeden önce",
+    "yapmalı mıyım", "zorunda mıyım", "edebilir miyim", "izin var mı", "ne yapmalıyım",
+    "ne yaparım", "ne lazım", "saat kaçta", "ne kadar erken", "herhangi bir şey var mı",
 )
 
 
-# An appointment is not always a medical one, and the preparing card is about the body: a meeting
-# at the bank or the job centre wants the paperwork, not the list of medicines and the fasting
-# rule, so those lines keep the answer they had.
+# Banka veya iş kurumu randevuları tıbbi değildir ve ilaç listesi/açlık kuralı gerektirmez.
 _NOT_A_MEDICAL_VISIT = (
-    "bank", "building society", "job centre", "jobcentre", "benefits office", "council",
-    "solicitor", "lawyer", "interview", "vet", "garage", "mot", "hairdresser", "barber",
-    "estate agent", "letting agent", "landlord", "passport", "immigration", "school",
-    "university", "mortgage", "tax office", "hmrc", "dwp",
+    "banka", "kredi birliği", "iş kurumu", "iş merkezi", "sosyal yardım", "belediye",
+    "avukat", "hukuk", "mülakat", "veteriner", "tamirhane", "muayene", "kuaför", "berber",
+    "emlakçı", "ev sahibi", "pasaport", "göçmenlik", "okul",
+    "üniversite", "mortgage", "vergi dairesi", "maliye", "sigorta",
 )
-_STILL_MEDICAL = ("dentist", "dental", "gp", "doctor", "hospital", "clinic", "nurse", "surgery",
-                  "health", "physio", "optician", "scan", "blood", "medical", "consultant",
-                  "midwife", "pharmacy", "a&e", "nhs")
+_STILL_MEDICAL = ("dişçi", "dental", "doktor", "hekim", "hastane", "klinik", "hemşire", "muayene",
+                   "sağlık", "fizyo", "optisyen", "tarama", "kan", "tıbbi", "uzman",
+                   "ebe", "eczane", "acil", "sgk")
 
 
 def _follows_an_appointment(understood):
-    """Whether this line is a question about an appointment the line before it named."""
+    """Bu satırın, bir önceki satırda adı geçen randevuyla ilgili bir soru olup olmadığını belirler."""
     if not isinstance(understood, dict):
         return False
     leans = understood.get("leans_on")
@@ -311,11 +252,7 @@ ENTRIES = [entry(
     _before_an_appointment,
     ask=_APPOINTMENT_KINDS,
     avoid=_NOT_ABOUT_GETTING_READY)]
-# The same question with the appointment only in the line before it. The row above needs the
-# appointment in the line, which is right for "should i eat before a scan" and misses the
-# follow-up shape, so the pairing is done here: the preparing words are the key, the earlier line
-# has to name the visit, and the reply is the same card the line would get if it named the visit
-# itself.
+
 ENTRIES.append(entry(
     "before-an-appointment-follow-up",
     (_PREPARING_SUBJECT, _PREPARING_ASK),

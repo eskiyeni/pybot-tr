@@ -1,59 +1,60 @@
-"""A sound a machine makes, said with a word the machine's own card did not know by name.
+"""Bir makinenin çıkardığı ses, makinenin kendi kartının ismiyle tanımadığı bir kelimeyle ifade edildiğinde kullanılır.
 
-"The radiator is clattering" and "my laptop fan is making a racket" are the same faults as "the
-radiator is noisy" and "my laptop fan is loud", and until now only the second pair got the card:
-the first pair came back as a reflection of the line ("Got it - the radiator is clattering").
+"Radyatör takırdıyor" ve "laptop fanı çok gürültü yapıyor" ifadeleri, "radyatör gürültülü" ve "laptop fanı yüksek sesli"
+ifadeleriyle aynı hataları tanımlar; ancak şu ana kadar sadece ikinci çift kart üzerinden yanıt alabiliyordu:
+ilk çift girdiği gibi geri yansıtılıyordu ("Anladım - radyatör takırdıyor").
 
-The radiator card and the laptop fan card live in two files that every lane is editing, and a
-change inside their word lists is always a conflict. These two rows are the same cards keyed on
-the plain words for a sound, so they are here as their own domain and nothing hot has to move. The
-machine still has to be named and the words are about a sound, so a leaking radiator, a bleeding
-one, a cold top, a thermostat, a quarrel and a room fan all keep the answers they had.
+Radyatör kartı ve laptop fanı kartı, her kanalın düzenlediği iki farklı dosyada bulunur ve kelime listelerindeki
+bir değişiklik her zaman çatışmaya (conflict) yol açar. Bu iki satır, sesin yalın kelimelerine göre anahtarlanmış
+aynı kartlardır, bu yüzden burada kendi alanlarını oluştururlar ve kritik bir dosyayı hareket ettirmeye gerek kalmaz.
+Makinenin hala isimlendirilmesi gerekir ve kelimelerin bir ses hakkında olması şarttır; böylece sızdıran bir radyatör,
+havasını almak gereken bir cihaz, soğuk tepe, termostat, tartışma veya oda fanı gibi durumlar eski yanıtlarını korurlar.
 
-Each row mirrors one card and says which: `radiator-plain-noise` is the pipes answer of
-`radiator-noise` in `home.py`, and `laptop-fan-plain-noise` is the vents answer of
-`laptop-fan-loud` in `technology.py`. If either card's wording is rewritten, its row here has to
-follow, which is the price of not editing the hot files.
+Her satır bir kartı aynalar ve hangisi olduğunu belirtir: `radiator-plain-noise`, `home.py` içindeki
+`radiator-noise` yanıtının borular versiyonudur; `laptop-fan-plain-noise` ise `technology.py` içindeki
+`laptop-fan-loud` yanıtının havalandırmalar versiyonudur. Kartlardan birinin ifadesi yeniden yazılırsa, buradaki
+satırın da onu takip etmesi gerekir; bu, kritik dosyaları düzenlememenin bedelidir.
 """
 from .lookup import entry
 
 ANSWERS = ("home-and-diy", "technology")
 
-# the plain words for a sound: what a person says when the machine is audible and they do not
-# know the name of the part that is doing it
-_NOISE = ("clatter", "clatters", "clattering", "racket", "racketing", "din", "drone", "droning",
-          "thunderous", "deafening", "palaver", "rattling", "roaring", "howling")
+# Sesin yalın kelimeleri: makine duyulabilir olduğunda ve kişi hangi parçanın buna neden olduğunu
+# bilmediğinde kullanılan kelimeler.
+_NOISE = ("gürültü", "takırtı", "takırdamak", "gürültü koparmak", "uğultu", "uğuldamak",
+          "sağır edici", "gürültülü", "titretmek", "kükremek", "uluma", "patırtı", "kakofoni")
 
-_PIPES = ("Ticking and clicking is the pipes expanding as they heat, which is normal and stops "
-          "once the system is warm. Banging or gurgling means air or trapped water: bleed the "
-          "radiators and check the boiler pressure sits between 1 and 1.5 bar. If a radiator "
-          "clatters or drones while the heating is running, the valve may be part open or the "
-          "pump set too fast: open the valve fully and turn the pump down a step.")
+_PIPES = ("Tıkırtı ve klik sesleri, boruların ısınırken genleşmesidir; bu normaldir ve sistem ısındığında durur. "
+          "Darbe veya gurultu sesleri hava veya hapsolmuş su olduğu anlamına gelir: radyatörlerin havasını alın "
+          "ve kazan basıncının 1 ile 1,5 bar arasında olduğunu kontrol edin. Isıtma çalışırken radyatör takırdıyor "
+          "veya uğulduysa, vana yarı açık olabilir veya pompa çok hızlı ayarlanmış olabilir: vanayı tamamen açın "
+          "ve pompayı bir kademe düşürün.")
 
-_VENTS = ("It is cooling itself because it is hot, so clear the vents with a can of air and check "
-          "what is using the processor in Task Manager or Activity Monitor. A four-year-old laptop "
-          "often just needs the dust out and new thermal paste (about £40 at a repair shop); if "
-          "the noise continues at idle, the fan bearing is going.")
+_VENTS = ("Sıcak olduğu için kendini soğutmaya çalışıyor, bu yüzden havalandırmaları bir hava spreyiyle temizleyin "
+           "ve Görev Yöneticisi veya Etkinlik Monitörü'nden işlemciyi neyin kullandığını kontrol edin. Dört yıllık "
+           "bir dizüstü bilgisayarın genellikle sadece tozlarının temizlenmesi ve yeni termal macun sürülmesi "
+           "(bir tamir dükkanında yaklaşık 40 sterlin civarı) yeterlidir; eğer gürültü boştayken de devam ediyorsa, "
+           "fan rulmanı gidiyordur.")
 
 ENTRIES = [
-    entry("radiator-plain-noise", (("radiator", "radiators"), _NOISE),
+    entry("radiator-plain-noise", (("radyatör", "radyatörler"), _NOISE),
           _PIPES,
-          # a radiator that leaks, a top that stays cold, a thermostat and a bleed question are
-          # each a different job with its own row, and none of them is about a sound
-          avoid=("leak", "leaks", "leaking", "leaked", "cold", "colder", "bleed", "bleeding",
-                 "bled", "thermostat", "valve", "valves", "pressure", "bar", "not working",
-                 "doesnt work", "doesn't work", "wont heat", "won't heat", "radiator paint",
-                 "painting", "remove", "take off", "replace", "size", "how many")),
+          # Sızdıran bir radyatör, üstü soğuk kalan, termostat ve hava alma sorularının her biri farklı bir iştir
+          # ve bunların hiçbiri sesle ilgili değildir.
+          avoid=("sızıntı", "sızdırmak", "sızıyor", "sızdırdı", "soğuk", "daha soğuk", "hava almak", "havasını almak",
+                 "havasını aldı", "termostat", "vana", "vanalar", "basınç", "bar", "çalışmıyor",
+                 "çalışmıyor", "çalışmıyor", "ısıtmıyor", "ısıtmayacak", "radyatör boyası",
+                 "boyama", "boyamak", "çıkarmak", "sökmek", "değiştirmek", "boyut", "ebat", "kaç tane")),
 
-    entry("laptop-fan-plain-noise", (("laptop", "laptops", "macbook", "notebook"), _NOISE),
+    entry("laptop-fan-plain-noise", (("laptop", "laptoplar", "macbook", "dizüstü bilgisayar", "dizüstü bilgisayarlar", "notebook", "notebooklar"), _NOISE),
           _VENTS,
-          # a bare "my fan" is a room fan that hums, and every other machine's noise has its own
-          # row: this one only answers when the line named a laptop
-          avoid=("my fan", "fan heater", "ceiling", "desk fan", "pedestal", "floor fan",
-                 "tower fan", "box fan", "wall fan", "room fan", "bathroom", "kitchen",
-                 "extractor", "cooker hood", "oven", "fridge", "freezer", "boiler", "radiator",
-                 "washer", "washing machine", "dishwasher", "tumble", "dryer", "car", "van",
-                 "engine", "console", "playstation", "ps5", "ps4", "xbox", "nintendo",
-                 "computer fan", "pc fan", "desktop", "tower", "not charging", "won't turn on",
-                 "wont turn on", "black screen", "slow", "overheat")),
+          # Yalın bir "fanım" ifadesi vınlayan bir oda fanıdır ve diğer makinelerin gürültülerinin kendi satırları vardır:
+          # bu satır sadece cümle bir laptop belirttiğinde yanıt verir.
+          avoid=("fanım", "fanlı ısıtıcı", "tavan", "masa fanı", "ayaklı fan", "yer fanı",
+                 "kule tipi fan", "kutu fan", "duvar fanı", "oda fanı", "banyo", "mutfak",
+                 "aspiratör", "davlumbaz", "fırın", "buzdolabı", "dondurucu", "kazan", "kombi", "radyatör",
+                 "çamaşır makinesi", " bulaşık makinesi", "kurutma makinesi", "araba", "panelvan",
+                 "motor", "konsol", "playstation", "ps5", "ps4", "xbox", "nintendo",
+                 "bilgisayar fanı", "pc fanı", "masaüstü", "kasa", "şarj olmuyor", "açılmıyor",
+                 "açılmıyor", "siyah ekran", "yavaş", "aşırı ısınma")),
 ]

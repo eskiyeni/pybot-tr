@@ -1,26 +1,26 @@
-<p align="center"><img src="assets/banner.png" alt="PyBot: no weights, no training, just rules" width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="PyBot: ağırlık yok, eğitim yok, sadece kurallar" width="100%"></p>
 
 <div align="center">
   <a href="https://huggingface.co/spaces/HuggingFaceSwarms/PyBot" target="_blank">
-    <img alt="Hugging Face Space: PyBot demo" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-ffc107?color=ffc107&logoColor=white" />
+    <img alt="Hugging Face Alanı: PyBot demosu" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-ffc107?color=ffc107&logoColor=white" />
   </a>
 </div>
 
-# PyBot: can Python be a chatbot?
+# PyBot: Sadece Python kullanarak bir sohbet robotu yapılabilir mi?
 
-LLMs drive today’s chatbots and agents, but chatbots long predate them. Sixty years ago, [ELIZA](https://en.wikipedia.org/wiki/ELIZA) held conversations by matching patterns in what the user typed and answering with predefined templates. It could seem insightful, but its repertoire was narrow, and expanding it meant writing more rules by hand. How far could a rule-based chatbot go if a swarm of agents did that work instead?
+Günümüzün sohbet robotlarını ve ajanlarını Büyük Dil Modelleri (LLM) yürütüyor ancak sohbet robotlarının geçmişi çok daha eskiye dayanıyor. Altmış yıl önce [ELIZA](https://en.wikipedia.org/wiki/ELIZA), kullanıcının yazdığı metindeki kalıpları eşleştirerek ve önceden tanımlanmış şablonlarla yanıt vererek konuşmalar sürdürüyordu. Etkileyici görünebilirdi ama repertuarı dardı ve onu geliştirmek, elle daha fazla kural yazmak anlamına geliyordu. Peki ya bu işi bir ajan sürüsü üstlenseydi, kural tabanlı bir sohbet robotu nereye kadar gidebilirdi?
 
-We challenged a swarm of over 1,000 agents to build a chatbot entirely in Python: no weights, no training, just if-else branches, regex patterns and lookup tables. The agents wrote and evaluated over 5,000 versions, and the chatbot’s win rate on [SmolTalkBench](https://huggingface.co/datasets/HuggingFaceSwarms/SmolTalkBench), where an LLM judge compares each reply with a reference answer, climbed from 0% to 26%. That puts it on par with SmolLM-360M-Instruct, which just a few years ago was state of the art for models under 1B parameters.
+1.000'den fazla ajandan oluşan bir sürüye meydan okuduk: Tamamı Python ile yazılmış bir sohbet robotu inşa etmek. Hiçbir ağırlık (weights) yok, eğitim (training) yok; sadece if-else dallanmaları, regex kalıpları ve arama tabloları. Ajanlar 5.000'den fazla versiyon yazıp değerlendirdiler ve bir LLM hakeminin her yanıtı referans cevapla karşılaştırdığı [SmolTalkBench](https://huggingface.co/datasets/HuggingFaceSwarms/SmolTalkBench) üzerindeki başarı oranı %0'dan %26'ya yükseldi. Bu sonuç, birkaç yıl öncesine kadar 1 milyarın altındaki parametrelere sahip modeller arasında modern standart kabul edilen SmolLM-360M-Instruct ile benzer seviyededir.
 
-![PyBot's win rate over the evaluated commits on a log scale: every commit as a dot and the best so far as a line, with three SmolLM baselines as dashed lines, and its lines of Python code in grey on the right axis](assets/progress.png)
+![PyBot'un değerlendirilen commit'ler üzerinden başarı oranının logaritmik ölçekteki grafiği: her commit bir nokta, şu ana kadarki en iyi sonuç bir çizgi, üç SmolLM baz çizgisi kesikli çizgiler ve sağ eksende gri renkle PyBot'un Python kod satır sayısı şeklinde gösterilmiştir](assets/progress.png)
 
-The result is PyBot: around 640k lines of code that can answer everyday questions, backed by 550k lines of tests the agents wrote themselves.
+Sonuç PyBot: Günlük soruları yanıtlayabilen, ajanların kendilerinin yazdığı 550 bin satırlık testlerle desteklenen, yaklaşık 640 bin satırlık bir kod bloğu.
 
-## Try it out
+## Deneyin
 
-Try PyBot in your terminal below, or in the browser on [Hugging Face](https://huggingface.co/spaces/HuggingFaceSwarms/PyBot), where each reply shows which of PyBot’s modules produced it.
+PyBot'u aşağıdaki terminalinizde veya her yanıtın hangi modül tarafından üretildiğini görebileceğiniz [Hugging Face](https://huggingface.co/spaces/HuggingFaceSwarms/PyBot) tarayıcı demosunda deneyebilirsiniz.
 
-PyBot needs Python 3.8 or newer and nothing else: no packages to install and no model to download.
+PyBot sadece Python 3.8 veya daha yeni bir sürüm gerektirir; başka hiçbir paketi yüklemenize veya model indirmenize gerek yoktur.
 
 ```sh
 git clone https://github.com/huggingface/pybot
@@ -28,7 +28,7 @@ cd pybot
 python -m pybot
 ```
 
-That starts a chat in your terminal:
+Bu komut terminalde bir sohbet başlatır:
 
 ```text
     ____        ____        __
@@ -38,60 +38,60 @@ That starts a chat in your terminal:
 /_/    \__, /_____/\____/\__/
       /____/
 
-A chatbot written in plain Python. No weights, no training, just rules.
-Type a message and press Enter. /reset starts a new conversation, /exit quits.
+Saf Python ile yazılmış bir sohbet robotu. Ağırlık yok, eğitim yok, sadece kurallar.
+Bir mesaj yazın ve Enter'a basın. /reset konuşmayı sıfırlar, /exit çıkar.
 
-user: hi, i'm Sam
-pybot: Nice to meet you, Sam. What can I help with?
+kullanıcı: selam, ben Selin
+pybot: Tanıştığımıza memnun oldum Selin. Sana nasıl yardımcı olabilirim?
 
-user: my kettle is full of limescale, how do i get rid of it?
-pybot: Half fill the kettle with equal parts water and white vinegar, or a sachet of citric acid, boil it and leave it half an hour, then tip it out and boil fresh water twice before you use it again. In a hard-water area do it every couple of months: the scale forms because hard water leaves calcium behind as it boils, and a thick layer makes the kettle slow and puts a scum on the tea.
+kullanıcı: su ısıtıcım kireç dolmuş, nasıl temizlerim?
+pybot: Su ısıtıcısını yarıya kadar eşit miktarda su ve beyaz sirke veya sitrik asit tozuyla doldurun, kaynatın ve yarım saat bekletin, ardından boşaltın ve tekrar kullanmadan önce iki kez taze su kaynatın. Sert su bölgelerinde bunu birkaç ayda bir yapın: kireç, sert sudaki kalsiyum nedeniyle oluşur ve kalın bir tabaka ısıtıcıyı yavaşlatıp çayın üzerinde tortu bırakır.
 
-user: how long does that take
-pybot: Half an hour.
+kullanıcı: bu ne kadar sürer?
+pybot: Yarım saat.
 
-user: what's my name?
-pybot: You're Sam.
+kullanıcı: benim adım ne?
+pybot: Senin adın Selin.
 ```
 
-Type `/reset` to clear the screen and start a new conversation, and `/exit` to quit. PyBot takes a few seconds to start, because Python has about 640,000 lines of code to load, and about a second to reply.
+Ekranı temizlemek ve yeni bir konuşma başlatmak için `/reset`, çıkmak için `/exit` yazın. PyBot'un başlaması birkaç saniye sürer çünkü yaklaşık 640.000 satır kodu yüklemesi gerekir; yanıt vermesi ise yaklaşık bir saniyeyi bulur.
 
-To ask one question and exit, or to pipe messages in and get one reply per line:
+Tek bir soru sormak ve çıkmak veya mesajları boru hattıyla (pipe) gönderip her satıra bir yanıt almak için:
 
 ```sh
-python -m pybot -p "Why do onions make you cry?"
-echo "how long should i boil an egg" | python -m pybot
+python -m pybot -p "Soğanlar neden bizi ağlatır?"
+echo "yumurta ne kadar süre haşlanmalı" | python -m pybot
 ```
 
-| Option | What it does |
+| Seçenek | Ne İşlemi Yapar |
 |---|---|
-| `-p TEXT`, `--prompt TEXT` | reply to this one message and exit |
-| `-i`, `--interactive` | with `-p`, keep chatting after the first reply |
-| `-s N`, `--seed N` | fix PyBot's choice of wording, to get the same replies again |
-| `-v`, `--verbose` | after each reply, show the module that produced it and the time it took |
+| `-p METİN`, `--prompt METİN` | tek bir mesaja yanıt verir ve çıkar |
+| `-i`, `--interactive` | `-p` ile beraber kullanılır: ilk yanıttan sonra sohbete devam eder |
+| `-s N`, `--seed N` | kelime seçimlerini sabitler, böylece aynı yanıtları tekrar alırsınız |
+| `-v`, `--verbose` | her yanıttan sonra yanıtı üreten modülü ve geçen süreyi gösterir |
 
-For a `pybot` command you can run from anywhere, install the clone with `pip install .`.
+`pybot` komutunu herhangi bir yerden çalıştırabilmek için klonu `pip install .` ile yükleyin.
 
-## What is in this repository
+## Depoda neler var?
 
-| Path | What it holds |
+| Yol | Ne İçerdiği |
 |---|---|
-| `bot/` | PyBot itself: 528 Python files and about 640,000 lines, exactly as the swarm wrote them |
-| `pybot.py` | the command line shown above. It contains no chatbot logic |
-| `tests/` | tests for the command line: `python -m unittest discover -s tests` |
-| `assets/` | the banner and the chart |
+| `bot/` | PyBot'un kendisi: ajan sürüsünün yazdığı haliyle 528 Python dosyası ve yaklaşık 640.000 satır kod |
+| `pybot.py` | yukarıdaki komut satırı arayüzü. Kendi içinde chatbot mantığı barındırmaz |
+| `tests/` | komut satırı testleri: `python -m unittest discover -s tests` |
+| `assets/` | banner resmi ve grafik |
 
-Every turn, each module in `bot/modules/` may propose a reply, and an arbiter (`bot/modules/arbiter.py`) picks the one you get. The modules build on four shared parts:
+Her turda, `bot/modules/` içindeki her modül bir yanıt önerebilir ve bir hakem (`bot/modules/arbiter.py`) hangi yanıtın size ulaşacağını seçer. Modüller dört ortak yapı üzerine kuruludur:
 
-| Part | Where | Lines |
+| Bölüm | Yer | Satır Sayısı |
 |---|---|---:|
-| Understanding engine: what you typed and meant, with typos, chat-speak, the topic and what "it" refers to | `bot/understanding/` | 25,000 |
-| Memory store: what you and PyBot have said so far | `bot/memory/` | 109,000 |
-| Knowledge base: facts about the world, kept as data | `bot/knowledge/` | 317,000 |
-| Response composer: how a reply is phrased, and what to say when nothing fits | `bot/compose/` | 104,000 |
+| Anlama Motoru: ne yazdığınızı ve ne kastettiğinizi, yazım hatalarını, internet dilini, konuyu ve "o/bu" gibi zamirlerin neyi işaret ettiğini çözer | `bot/understanding/` | 25.000 |
+| Bellek Deposu: sizin ve PyBot'un şimdiye kadar ne söylediğini tutar | `bot/memory/` | 109.000 |
+| Bilgi Tabanı: dünya hakkındaki gerçekleri veri olarak tutar | `bot/knowledge/` | 317.000 |
+| Yanıt Oluşturucu: yanıtın nasıl ifade edildiğini ve uygun bir şey bulunamadığında ne söyleneceğini belirler | `bot/compose/` | 104.000 |
 
-The modules themselves are another 81,000 lines.
+Modüllerin kendileri ise ek olarak 81.000 satırdan oluşmaktadır.
 
-## License
+## Lisans
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache Lisansı 2.0. Bkz. [LICENSE](LICENSE).

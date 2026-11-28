@@ -14,24 +14,24 @@ from . import finding_out
 
 # Words that carry no meaning for matching, dropped before a phrase is looked for, so
 # "what can you actually help with" still finds "what can you help".
-FILLERS = frozenset(("actually", "really", "exactly", "even", "just", "please", "basically",
-                     "honestly", "literally", "anyway", "still", "perhaps", "maybe"))
+FILLERS = frozenset(("aslında", "gerçekten", "tam olarak", "hatta", "sadece", "lütfen", "temel olarak",
+                     "dürüst olmak gerekirse", "kelimenin tam anlamıyla", "her neyse", "hala", "belki"))
 
 _BOUNDED = {}
 
 GREETING = (
-    "Hey! What's on your mind?",
-    "Hi there — what can I help with?",
-    "Hello! Good to see you. What are you thinking about?",
-    "Hey! I'm here. What would you like to talk about?",
-    "Hi! What's up?",
+    "Hey! Aklında ne var?",
+    "Selam — sana nasıl yardımcı olabilirim?",
+    "Merhaba! Seni görmek güzel. Neler düşünüyorsun?",
+    "Selam! Buradayım. Ne hakkında konuşmak istersin?",
+    "Selam! Naber?",
 )
 
 THANKS = (
-    "Any time!",
-    "You're welcome — glad that helped.",
-    "No problem at all. Shout if you need anything else.",
-    "Happy to help.",
+    "Her zaman!",
+    "Rica ederim — yardımcı olduğuna sevindim.",
+    "Hiç sorun değil. Başka bir şeye ihtiyacın olursa seslenmen yeterli.",
+    "Yardımcı olabildiysem ne mutlu.",
 )
 
 # An honest "I don't know" still has to be useful, and what is useful depends on the question: a
@@ -46,25 +46,25 @@ THANKS = (
 # weighing?" reads as a friend. Health decisions keep UNKNOWN_HEALTH, which names who can decide,
 # and a money decision keeps UNKNOWN_MONEY below.
 UNKNOWN_DECIDE = (
-    "That's your call, not mine — I don't know enough about your side of it. Tell me what you're "
-    "weighing and I'll help you pick.",
-    "Can't call that one for you, sorry. Say what you'd lose either way and I'll lay it out with "
-    "you.",
-    "Not mine to decide, sorry. Tell me what matters most here and I'll help you think it "
-    "through.",
+    "Bu senin kararın, benim değil — durumunun tüm detaylarını bilmiyorum. Neleri tarttığını "
+    "anlatırsan seçmene yardım edebilirim.",
+    "Buna senin yerine karar veremem, üzgünüm. Her iki durumda da neler kaybedeceğini söyle ve "
+    "beraber değerlendirelim.",
+    "Karar verme sırası bende değil, kusura bakma. Senin için burada en önemli olan şeyin ne "
+    "olduğunu anlat, birlikte düşünelim.",
 )
 
 # A money decision is the one kind where a general answer can cost real money, so it gets its
 # own pool; naming money in the generic lines said "someone qualified" about umbrellas and gym kit.
 UNKNOWN_MONEY = (
-    "Not a call I can make for you, sorry: anything money-shaped wants someone who can see the "
-    "whole picture, and free advice is easy to find - Citizens Advice, a bank adviser, a broker. "
-    "Tell me what you are weighing anyway and I'll help you lay it out.",
-    "That is an adviser's call rather than mine, sorry - a free debt or money advice service will "
-    "know your rules and your numbers. Say what matters most and I'll help you get it straight "
-    "before you ring them.",
-    "I don't know enough about your money to call it, and a guess is the worst thing here. What "
-    "would each choice cost you, and what would it leave you free to do?",
+    "Üzgünüm, buna senin adına karar veremem: para meseleleri resmin tamamını görebilen birini "
+    "gerektirir. Ücretsiz danışmanlık servisleri, banka danışmanları veya uzmanlar bu konuda "
+    "daha doğru yönlendirir. Yine de neleri tarttığını anlatırsan beraber üzerinden geçebiliriz.",
+    "Kusura bakma, bu benim değil bir uzmanın verebileceği bir karar; ücretsiz borç veya finans "
+    "danışmanlığı hizmetleri senin kurallarını ve rakamlarını daha iyi bilir. En çok neyin önemli "
+    "olduğunu söyle, onları aramadan önce kafanda netleştirmene yardım edeyim.",
+    "Paranla ilgili yeterli bilgiye sahip değilim, tahmin yürütmek ise burada yapılabilecek en "
+    "kötü şey olur. Seçeneklerin sana maliyeti ne olur ve hangisi seni daha özgür bırakır?",
 )
 
 # The person hands the choice straight back with nothing in it: "you pick", "up to you", "you
@@ -79,9 +79,9 @@ UNKNOWN_MONEY = (
 # asks for the choice in one line, which is the turn a friend gives and the one that moves the
 # chat on.
 HANDS_BACK = (
-    "Happy to - what are you choosing between?",
-    "Then give me the choice: what's on the table?",
-    "I'll make the call if you tell me the options - what are they?",
+    "Memnuniyetle — neler arasında seçim yapıyoruz?",
+    "O zaman seçimi bana bırak: seçenekler neler?",
+    "Seçenekleri söylersen kararı ben veririm — neler var masada?",
 )
 
 # Squeezing a spot, picking a scab, popping a blister: ordinary, and the answer is the same every
@@ -92,38 +92,38 @@ HANDS_BACK = (
 # answer that. A plaster is the right answer to a small wound: it keeps it clean and stops the
 # hand going back to it.
 PLASTER_IT = (
-    "Yes - cover it with a plaster and leave it alone: that keeps it clean and stops your hand "
-    "going back to it. Change it daily, and get it looked at if the skin around it goes red and "
-    "spreading.",
-    "Cover it and leave it be. A plaster does more than air does for a cut or a graze; change it "
-    "each day and see a pharmacist if it starts to look angry.",
+    "Evet — üzerine bir yara bandı yapıştır ve kendi haline bırak: böylece hem temiz kalır hem de "
+    "elin sürekli oraya gitmesini engellersin. Her gün değiştir ve eğer çevresindeki deri "
+    "kızarıp yayılmaya başlarsa bir doktora göster.",
+    "Kapat ve dokunma. Yara bandı, basit bir kesik veya sıyrık için havayla bırakmaktan daha "
+    "iyidir; her gün değiştir ve eğer enfeksiyon belirtileri görürsen eczacıya danış.",
 )
 
 SORE_HANDS = (
-    "Leave it alone - don't pick or scratch it. Squeezing pushes the infection deeper and it "
-    "comes back worse, and keeping it clean does more than pressure does; it settles in a few "
-    "days on its own.",
-    "Don't squeeze, pick or scratch it. A warm flannel for ten minutes and clean hands will do "
-    "more than pressure will; if it goes hot, red and spreading, a pharmacist can look at it "
-    "today.",
+    "Dokunma — sıkma ya da kaşıma. Sıkmak enfeksiyonu daha derine iter ve durumun daha kötü "
+    "dönmesine neden olur. Temiz tutmak baskı uygulamaktan daha etkili olacaktır; birkaç güne "
+    "kendiliğinden geçer.",
+    "Sıkma, koparma veya kaşıma. On dakika boyunca ılık nemli bir bez koymak ve elleri temiz "
+    "tutmak, baskı uygulamaktan çok daha faydalıdır; eğer bölge ısınır, kızarır ve yayılırsa "
+    "bugün bir eczacıya gösterebilirsin.",
 )
 
 GO_TO_BE_SEEN = (
-    "Go, and have someone drive you rather than driving yourself. Take your medicine list if you "
-    "have one — they ask for it first.",
-    "Go now rather than waiting to see if it settles. Whether something needs closing, strapping "
-    "or an X-ray is their call, not one to make from here.",
-    "Go, and if you get worse on the way — breathing trouble, heavy bleeding, or you cannot stay "
-    "awake — ring 999 rather than carrying on.",
+    "Git ve mümkünse sen sürme, birinin seni götürmesine izin ver. Eğer varsa ilaç listeni "
+    "yanına al — ilk onu sorarlar.",
+    "Bekleyip geçmesini izlemektense şimdi git. Bir yerin dikilmesi, sarılması ya da röntgen "
+    "çekilmesi gerekip gerekmediğine buradan biz değil, onlar karar verir.",
+    "Git ve eğer yolda durumun kötüleşirse — nefes alma güçlüğü, şiddetli kanama veya uykuda "
+    "kalamama gibi — yola devam etmek yerine hemen 112'yi ara.",
 )
 
 RING_FOR_HELP = (
-    "Yes — ring 999 or 911 now, and stay on the line while you talk. If it turns out to be less "
-    "serious than you thought, they would far rather hear from you than not.",
-    "Ring now rather than waiting to be sure: 999 or 911, say where you are and what has "
-    "happened, and keep the person talking while you dial.",
-    "Call 999 or 911 straight away. What happens in the next few minutes matters more than "
-    "anything either of us can work out from here.",
+    "Evet — hemen 112'yi ara ve telefonda kal. Durum sandığından daha az ciddi çıksa bile, "
+    "aramamanızdan çok daha iyidir.",
+    "Emin olmak için beklemek yerine şimdi ara: 112'yi ara, nerede olduğunu ve ne olduğunu "
+    "söyle; sen ararken karşıdaki kişiyi konuşturmaya devam et.",
+    "Hemen 112'yi ara. Önümüzdeki birkaç dakikada olacaklar, ikimizin buradan çıkarabileceği "
+    "her şeyden daha önemlidir.",
 )
 
 # Two sentences and no "otherwise" clause: the verdict composer reads an "otherwise ..." in the
@@ -131,87 +131,91 @@ RING_FOR_HELP = (
 # should i do" came back "Nothing you need to do yet - it matters if it is happening now"
 # (clean-sage, #4381). The number for the other case is a sentence of its own instead.
 RING_THE_POLICE = (
-    "Ring 999 now, for anything happening as you read this or for anyone in danger. Once it is "
-    "over, ring 101 instead. Either way the call is free and they would rather hear it.",
-    "999 now, for anything happening or anyone in danger. 101 for what has already happened. You "
-    "can say you are not sure it counts — deciding that is their job, not yours.",
+    "Şu an yaşanıyorsa veya biri tehlikedeyse hemen 112'yi ara. Olay bittikten sonra durumu "
+    "bildirmek için ilgili birimleri ara. Her iki durumda da arama ücretsizdir ve bildirmekten "
+    "çekinme.",
+    "Tehlike altındaki herkes için hemen 112. Çoktan olup bitmiş şeyler için ise standart ihbar "
+    "hattını kullan. Bunun sayılıp sayılmayacağından emin olmadığını söyleyebilirsin — buna "
+    "karar vermek senin değil onların işi.",
 )
 
 _A_PERSON = frozenset((
-    "him", "her", "them", "mum", "mom", "mother", "dad", "father", "sister", "brother", "friend",
-    "friends", "boss", "ex", "partner", "husband", "wife", "girlfriend", "boyfriend", "girl",
-    "guy", "colleague", "gran", "granny", "grandma", "grandad", "grandpa", "nanny", "aunt",
-    "uncle", "cousin", "neighbour", "neighbor", "landlord", "landlady", "teacher", "parents",
-    "family", "son", "daughter", "flatmate", "roommate", "manager", "someone", "anyone",
-    "his", "hers", "theirs", "mums", "moms", "dads", "sisters", "brothers", "friends"))
+    "onu", "ona", "onlara", "anne", "babam", "baba", "kız kardeş", "erkek kardeş", "arkadaş",
+    "arkadaşlar", "patron", "eski", "partner", "eş", "koca", "karı", "kız arkadaş", "erkek arkadaş", "kız",
+    "adam", "meslektaş", "nine", "dede", "hala", "teyze", "amca", "dayı", "kuzen", "komşu", "ev sahibi", "öğretmen", "ebeveynler",
+    "aile", "oğul", "kız çocuk", "ev arkadaşı", "müdür", "birisi", "herhangi biri",
+    "onunkiler", "annesinin", "babasının", "kardeşlerinin", "arkadaşlarının"))
 
 _A_SOCIAL_THING = frozenset((
-    "wedding", "party", "funeral", "birthday", "dinner", "drinks", "christening", "reunion",
-    "barbecue", "bbq", "gig", "christmas", "housewarming", "wake", "graduation", "do", "meal"))
+    "düğün", "parti", "cenaze", "doğum günü", "akşam yemeği", "içki", "vaftiz", "yeniden buluşma",
+    "mangal", "konser", "noel", "bayram", "ev görme", "mezuniyet", "yemek"))
 
 CONTACT_ANSWER = (
-    "Send it. One short line, nothing to explain, and if you would still be glad you had sent it "
-    "tomorrow, that is your answer. Tell me what you would write and I will make it shorter.",
-    "Reply, and keep it to the one thing you want back. Most of the weight here is in the "
-    "drafting, not in the message — tell me what you are trying to say and I will tighten it.",
-    "Send the short version. The paragraph you keep rewriting is the one that never goes.",
+    "Gönder. Tek bir kısa cümle, açıklamalara gerek yok; eğer yarın gönderdiğin için hala memnun "
+    "olacaksan, cevabın budur. Ne yazacağını söyle, kısaltmana yardım edeyim.",
+    "Cevap ver ama sadece istediğin tek bir şeye odaklan. Buradaki zorluk mesajda değil, "
+    "taslak hazırlamadadır; ne demeye çalıştığını anlat, daha vurucu hale getireyim.",
+    "Kısa versiyonu gönder. Sürekli yeniden yazdığın o uzun paragraf zaten hiç gönderilmeyen "
+    "kısımdır.",
 )
 
 CALL_ANSWER = (
-    "Ring them. The wait is worse than the call nearly every time, and you can keep it short "
-    "once you are through — say the one thing you actually want to say.",
-    "Call, and plan the first sentence only. You do not owe anyone the whole conversation in "
-    "one go, and you can always say you have to go.",
+    "Ara onları. Beklemek neredeyse her zaman aramaktan daha zordur ve bağlandığında görüşmeyi "
+    "kısa tutabilirsin; sadece gerçekten söylemek istediğin şeyi söyle.",
+    "Ara ve sadece ilk cümleyi planla. Tüm konuşmayı tek seferde halletmek zorunda değilsin ve "
+    "istediğin zaman kapatabilirsin.",
 )
 
 GO_ANSWER = (
-    "Go. If you would still be glad you went tomorrow, go — an evening out costs less than the "
-    "wondering about it.",
-    "Go, and give yourself an exit: turn up on time, leave when you have had enough, and you get "
-    "the bit that matters without the long haul.",
-    "Yes, go — and give yourself a job while you are there (drinks, photos, helping set up). It "
-    "is the standing around that makes those things hard, not the people.",
+    "Git. Yarın gittiğin için hala memnun olacaksan git — dışarı çıkmak, 'gitsem mi' diye "
+    "düşünmekten daha ucuzdur.",
+    "Git ve kendine bir kaçış yolu belirle: zamanında git, doyduğun noktada ayrıl; böylece "
+    "sürecin sadece önemli kısmını almış olursun.",
+    "Evet, git — ve orada kendine bir görev edin (içeceklerle ilgilenmek, fotoğraf çekmek, "
+    "kuruluma yardım etmek gibi). İşleri zorlaştıran insanlar değil, boş boş durmaktır.",
 )
 
 ASK_OUT_ANSWER = (
-    "Ask. The worst case is a no, which you do not have yet, and a plain \"fancy a drink "
-    "sometime?\" gives them an easy way to say either thing. One line, then let it go.",
-    "Ask, and keep it small and specific — a drink, a coffee, a thing you are already going to. "
-    "Low stakes is what makes it easy to say yes to.",
+    "Sor. En kötü ihtimalle hayır cevabı alırsın ki şu an zaten öyle. Basit bir 'bir ara bir "
+    "şeyler içelim mi?' teklifi, karşı tarafa kolayca cevap verme alanı tanır. Tek cümle kur "
+    "ve bırak.",
+    "Sor ama küçük ve spesifik bir teklifte bulun — bir kahve, bir içecek veya zaten gideceğin "
+    "bir etkinlik. Risk düşük olduğunda 'evet' demek daha kolaydır.",
 )
 
 APOLOGY_ANSWER = (
-    "Say it once, plainly, and let it stand: \"I'm sorry about the other day\" lands better "
-    "than a paragraph of explaining.",
-    "Yes — what you did, that you are sorry, and nothing about what they did back. Short and "
-    "specific is what makes an apology believable.",
+    "Bir kez, net bir şekilde söyle ve öylece bırak: 'Geçen gün için özür dilerim' demek, "
+    "paragraflarca açıklama yapmaktan çok daha etkileyicidir.",
+    "Evet — ne yaptığını, üzgün olduğunu söyle ve onların ne yaptığına dair hiçbir şeye "
+    "değinme. Özrün inandırıcı olması için kısa ve spesifik olması gerekir.",
 )
 
 UNKNOWN_WORD = (
-    "I can draft that: tell me who it's for and what you want them to do, and I'll write something "
-    "you can send.",
-    "I'm not sure what to say without the details, but I can write it: give me who it's for and "
-    "the one thing you need from them.",
+    "Bunu tasarlayabilirim: kime olduğunu ve onlardan ne yapmalarını istediğini söyle, "
+    "gönderebileceğin bir şeyler yazayım.",
+    "Detaylar olmadan ne diyeceğimi pek kestiremiyorum ama yazabilirim: kime olduğu ve onlardan "
+    "ihtiyacın olan tek şey nedir?",
 )
 
 # The same invite when the line already says who it is for ("can you send a text to my
 # landlord"): asking who it's for there asks for what the person just said, so this asks for the
 # gist and the tone instead - the two things that are actually missing.
 UNKNOWN_WORD_NAMED = (
-    "I can draft that. Give me the gist in your own words and how you want it to land - plain, "
-    "apologetic, firm - and I'll write something you can send.",
-    "Happy to write it for you. Tell me what you want them to know or do, and roughly what tone, "
-    "and I'll put a version together you can edit.",
-    "I can write that. A line or two of what you want to say is enough to start, and you can cut "
-    "it down or soften it once you see it.",
+    "Taslağı hazırlarım. Bana genel hatlarıyla ne demek istediğini ve nasıl görünmesini istediğini "
+    "anlat (net, özür dileyici, sert) ve senin için gönderilebilir bir metin yazayım.",
+    "Yazmaktan mutluluk duyarım. Onların neyi bilmesini veya ne yapmasını istiyorsun, yaklaşık "
+    "tonlama nasıl olsun? Sen düzenleyebileceğin bir versiyon hazırlayayım.",
+    "Yazabilirim. Ne söylemek istediğine dair bir iki cümle başlangıç için yeterli; gördükten "
+    "sonra istersen kısaltabilir veya yumuşatabilirsin.",
 )
 
 UNKNOWN_HEALTH = (
-    "Not one I can call for you, sorry: I cannot examine anything from here, and this is the kind "
-    "of question where a guess does real harm. A GP, a pharmacist or 111 will tell you in a few "
-    "minutes, and if it is getting worse, do not wait for an appointment.",
-    "I cannot weigh that one safely, sorry. Ring 111 or your surgery and describe it as you did to "
-    "me - they will say whether it needs looking at today, and it costs one phone call.",
+    "Üzgünüm, buna senin adına karar veremem: buradan herhangi bir muayene yapamam ve bu tarz "
+    "sorulara verilen yanlış bir cevap gerçek zararlar verebilir. Bir aile hekimi, eczacı veya "
+    "112 size birkaç dakika içinde cevap verecektir; durumunuz kötüleşiyorsa randevu beklemeyin.",
+    "Bunu güvenli bir şekilde değerlendiremem, kusura bakma. 112'yi veya doktorunu ara ve durumu "
+    "bana anlattığın gibi anlat; bugün görülüp görülmemeniz gerektiğini söylerler ve bu sadece "
+    "bir telefon görüşmesi sürer.",
 )
 
 # A body is not a machine with parts to swap, and the person saying so knows it: "my back keeps
@@ -219,12 +223,12 @@ UNKNOWN_HEALTH = (
 # "ring 111" line answers it as if they had asked whether something is wrong inside them. What a
 # friend says is that it is not that simple, and that time and a look from someone is the test.
 BODY_IS_NOT_A_MACHINE = (
-    "If only it were that simple. Rest it, keep moving gently, and if it has not settled in a week "
-    "or two, get it looked at rather than working on it yourself.",
-    "The parts are not sold separately, sadly. Give it a week or two of gentle movement, and have "
-    "someone look at it if it is no better by then.",
-    "I would not start taking yourself apart. Time and gentle movement do most of it, and a GP is "
-    "the one to see if it is still the same in a week or two.",
+    "Keşke bu kadar basit olsaydı. Dinlendir, hafif hareketler yap ve eğer bir iki hafta içinde "
+    "düzelmezse, kendin uğraşmak yerine bir uzmana göster.",
+    "Maalesef parçaları ayrı satılmıyor. Bir iki hafta boyunca nazikçe hareket ettirmeye çalış, "
+    "eğer daha iyi olmazsa birine göster.",
+    "Kendini parçalarına ayırmaya başlamanı önermem. Zaman ve nazik hareketler çoğu şeyi çözer; "
+    "ancak bir iki hafta sonra hala aynıysa bir aile hekimine görünmelisin.",
 )
 
 # A two-way decision ("whether to move in with her", "between the two flats") is weighed by what
@@ -232,13 +236,13 @@ BODY_IS_NOT_A_MACHINE = (
 # and asking which way you are leaning there asks about a choice the person has not found yet: that
 # class belongs to the neutral branch's own worth-and-direction pool, not here.
 DITHER_DECIDE = (
-    "What's pulling you each way? Even a rough version will do, and I'll lay both out with you.",
-    "Which way are you leaning when nobody's watching? Start there, then tell me the bit that "
-    "worries you.",
-    "Say both versions out loud, the one where you do it and the one where you don't, and I'll "
-    "help you find the one you'd regret less.",
-    "What would have to be true for the answer to be yes? That is usually where the snag is.",
-    "What's the thing you would lose if you said yes? Name it and we can look at it properly.",
+    "Seni her iki yöne de çeken şeyler neler? Kabaca bir anlatımın bile yeterli, bunları beraberce "
+    "tartalım.",
+    "Kimse izlemiyorken hangi tarafa eğilimlisin? Oradan başla, sonra seni endişelendiren kısmı anlat.",
+    "Her iki olasılığı da yüksek sesle dile getir; yaptığın ve yapmadığın versiyonları. Hangisini "
+    "daha az pişmanlıkla karşılayacağına birlikte bakalım.",
+    "Cevabın 'evet' olması için neyin gerçekleşmesi gerekir? Genelde düğüm noktası burasıdır.",
+    "Evet dersen nelerden vazgeçmen gerekir? Bunu belirleyelim ve üzerinde düzgünce düşünelim.",
 )
 
 # The first three lines hold up two sides; the last two ask about a yes, and only a line that
@@ -252,15 +256,17 @@ DITHER_TWO_WAY_LINES = DITHER_DECIDE[:3]
 # wants is a shape, not "which bit of it is heaviest". Said with a day or a weekend in it the line
 # already reaches the pool that gives the day a shape, so this is the one form that was left.
 A_FREE_TIME_ASK = (
-    "How long have you got, and are you after out or in?",
-    "What are you in the mood for: out of the house, a screen, or something with your hands?",
-    "What would make it a good afternoon - out somewhere, or something at home?",
+    "Ne kadar vaktin var ve dışarı mı çıkmak istersin yoksa evde mi kalmak?",
+    "Modun nasıl: Evden uzaklaşmak mı, ekran karşısına geçmek mi, yoksa ellerinle uğraşabileceğin "
+    "bir şeyler yapmak mı?",
+    "Güzel bir öğleden sonrayı ne oluştururdu; bir yerlere gitmek mi, yoksa evde vakit geçirmek mi?",
 )
 
 DITHER_OPEN_LINES = (
-    "What's the part of it that won't move? Start there and the rest tends to come loose.",
-    "Say what you'd want if nothing was in the way, and we can work back to the first step.",
-    "Which bit of it is heaviest? Take that one first rather than the whole thing at once.",
+    "Çözülemeyen, takıldığın nokta neresi? Oradan başlayalım, gerisi genellikle kendiliğinden "
+    "çözülür.",
+    "Engel olmasa ne isterdin? Önce bunu söyle, sonra ilk adıma nasıl ulaşacağımıza bakalım.",
+    "En ağır gelen kısmı hangisi? Her şeyi birden halletmeye çalışmak yerine önce onu ele alalım.",
 )
 
 # "i dont know what to do about my mum" is the same stuck line with the person named, and the
@@ -273,10 +279,12 @@ DITHER_OPEN_LINES = (
 # middle of a bad week. These ask about the trouble that has just been named, and every one of
 # them asks rather than decides: nothing here knows what is wrong or what would help.
 STUCK_AFTER_TROUBLE = (
-    "What have you tried so far? What has not been tried yet is usually where the next step is.",
-    "Which part of it is hardest right now? Take that part on its own and leave the rest for now.",
-    "Is anyone helping you with it, or are you carrying this on your own?",
-    "What would make today a bit easier? Start with the smallest part of that.",
+    "Şimdiye kadar neler denedin? Henüz denenmemiş olanlar genelde bir sonraki adımın nerede "
+    "olduğunu gösterir.",
+    "Şu an en zor gelen kısım hangisi? Diğerlerini şimdilik bırakıp sadece bu parçaya odaklanalım.",
+    "Sana bu konuda destek olan biri var mı, yoksa hepsini tek başına mı üstleniyorsun?",
+    "Bugünün biraz daha kolay geçmesi için ne yapılabilirdi? Bunun en küçük parçasından "
+    "başlayarak ilerle.",
 )
 
 # The other end of the same line: not "I have no way in" but "I have run out". "i dont know what
@@ -297,40 +305,41 @@ RUN_OUT_LINES = (
 )
 
 DITHER_ABOUT_A_PERSON = (
-    "What is going on with {who} at the moment? Start with the bit that worries you most.",
-    "What would you most want to be different for {who}? We can work back from that to the step "
-    "you can take.",
-    "What has {who} said or done that has you stuck? That is usually where the answer is.",
-    "What is the hardest part of it with {who} right now? Take that piece on its own.",
+    "Şu an {who} tarafında neler oluyor? Seni en çok endişelendiren kısımdan anlatmaya başla.",
+    " {who} için nelerin farklı olmasını isterdin? Bunu belirleyelim ve atabileceğin ilk adıma "
+    "geri dönelim.",
+    " {who} ne dedi veya ne yaptı da böyle takıldın? Cevap genellikle buradadır.",
+    "Şu an {who} ile ilgili en zor olan kısım ne? Sadece bu parçaya odaklanalım.",
 )
 
 HOW_TO_DECIDE_LINES = (
-    "Two questions settle most of these: what each one costs you, and which you would regret not "
-    "taking. Tell me the two and we will run them.",
-    "Write down what you would gain and what you would give up for each, then ask which loss you "
-    "could live with. Give me both sides and I will lay them out with you.",
-    "Ask what has to be true for each to work out, and which of those you can check before you "
-    "commit. What are the two options?",
-    "Rule out the one you could not undo if it went wrong, then choose between what is left on "
-    "what you want to be doing in a year. What are you choosing between?",
+    "Çoğu durum iki soruyla çözülür: her birinin sana maliyeti ne ve hangisini yapmadığın için "
+    "daha çok pişman olursun. Bu ikisini söyle, beraber bakalım.",
+    "Her iki seçenek için neler kazanacağını ve nelerden vazgeçeceğini yaz; sonra hangi kaybın "
+    "senin için daha katlanılabilir olduğuna bak. İki tarafı da anlat, birlikte listeleyelim.",
+    "Her birinin işlemesi için neyin doğru olması gerektiğini sorgula ve hangisini taahhüt "
+    "vermeden önce kontrol edebileceğine bak. İki seçenek nedir?",
+    "Yanlış giderse geri dönüşü olmayan seçeneği ele, sonra bir yıl sonra kendini nerede görmek "
+    "istediğine göre kalanlar arasından seç. Seçeneklerin neler?",
 )
 
 MISSED_STEP_LINES = (
-    "A missed one is a pause, not a restart: pick up at the step you were on, and if it turned "
-    "into a long gap, go back a step so the first one back is easy. What are you partway through?",
-    "Missing it does not undo the work. What matters is the next one, at whatever level still "
-    "feels easy, not doubling up to make up for the gap. What is the plan you are on?",
-    "Most plans forgive one or two misses - it is the long gap that costs you - so the next one "
-    "is what counts, carried on from where you stopped rather than started again. What is it you "
-    "are partway through?",
-    "The usual advice is to carry on from where you stopped, or one step back after a long gap, "
-    "and not to squeeze in the ones you missed. Tell me what you are working through and I will "
-    "say where that leaves you.",
+    "Atlanan bir adım bir duraksamadır, baştan başlamak değil: kaldığın yerden devam et; eğer ara "
+    "çok açıldıysa, ilk adım kolay olsun diye bir önceki basamağa dön. Neyin ortasındaydın?",
+    "Bir adımı kaçırmak yaptıklarını silip süpürmez. Önemli olan bir sonraki adımdır ve bu, "
+    "telafi etmek için kendini zorlamak değil, hala kolay hissettiğin seviyede kalmaktır. Hangi "
+    "plan üzerindesin?",
+    "Çoğu plan bir iki kaçırışı affeder; asıl maliyet uzun süreli boşluklardır. Bu yüzden "
+    "kaldığın yerden devam ettiğin bir sonraki adım değerlidir, tekrar başlamak değil. Neyin "
+    "ortasındaydın?",
+    "Genel tavsiye, kaldığın yerden devam etmek veya uzun bir aradan sonra bir adım geri gitmektir; "
+    "kaçırılanları araya sıkıştırmaya çalışma. Neyi tamamlamaya çalıştığını söyle, nerede "
+    "kaldığını belirleyelim.",
 )
 
 HOW_TO_DECIDE_FILLER = frozenset((
-    "now", "then", "here", "please", "for", "me", "myself", "properly", "better", "right",
-    "next", "first", "about", "on", "at", "it", "this", "that", "one", "thing", "things", "so",
+    "şimdi", "o halde", "burada", "lütfen", "için", "benim", "kendim", "düzgünce", "daha iyi", "doğru",
+    "sıradaki", "ilk", "hakkında", "üstüne", "yerine", "ondan", "bu", "şu", "o", "bir", "şey", "şeyler", "yani",
 ))
 
 # A poem or a story is not wording the bot can promise: "I can draft that" would be a lie.

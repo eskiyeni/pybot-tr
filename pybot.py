@@ -29,18 +29,18 @@ LOGO = r"""
 /_/    \__, /_____/\____/\__/
       /____/
 """.strip("\n")
-TAGLINE = "A chatbot written in plain Python. No weights, no training, just rules."
+TAGLINE = "Plain Python ile yazılmış bir sohbet robotu. Model yok, ağırlık yok, sadece kurallar."
 
 # What the interactive chat puts in front of each turn.
-USER_PREFIX = "user: "
+USER_PREFIX = "kullanıcı: "
 BOT_PREFIX = "pybot: "
 
-HINT = "Type a message and press Enter. /reset starts a new conversation, /exit quits."
+HINT = "Mesajınızı yazıp Enter'a basın. /reset konuşmayı sıfırlar, /exit çıkar."
 
-HELP = """Commands:
-  /reset   clear the screen and start again (PyBot forgets what was said)
-  /help    show this help
-  /exit    quit (Ctrl+D works too)"""
+HELP = """Komutlar:
+  /reset   ekranı temizler ve baştan başlar (PyBot söylenenleri unutur)
+  /help    bu yardım mesajını gösterir
+  /exit    çıkar (Ctrl+D tuşu da çalışır)"""
 
 
 def load_bot():
@@ -64,10 +64,10 @@ def answer(runtime, text, memory):
     start = time.perf_counter()
     try:
         result = runtime.turn(text, memory)
-        reply = " ".join(str(result["reply"]).split()) or "Hello!"
+        reply = " ".join(str(result["reply"]).split()) or "Merhaba!"
         module = result.get("module")
     except Exception:  # noqa: BLE001 - keep the bot's interface: always one reply
-        reply, module = "Hello!", None
+        reply, module = "Merhaba!", None
     return reply, module, time.perf_counter() - start
 
 
@@ -162,17 +162,17 @@ def chat(runtime, args):
 def main(argv=None):
     parser = argparse.ArgumentParser(
         prog="pybot",
-        description="Chat with PyBot, a chatbot written in plain Python: no model, no weights.",
-        epilog="With no options, PyBot starts an interactive chat. "
-               "When input is piped in, it prints one reply per input line.")
-    parser.add_argument("-p", "--prompt", metavar="TEXT",
-                        help="reply to this one message and exit")
+        description="PyBot ile sohbet edin. Plain Python ile yazılmış bir robot: model yok, ağırlık yok.",
+        epilog="Herhangi bir seçenek belirtilmediğinde PyBot etkileşimli sohbeti başlatır. "
+               "Giriş yönlendirildiğinde ise her satıra bir yanıt verir.")
+    parser.add_argument("-p", "--prompt", metavar="METİN",
+                        help="bu tek mesaja yanıt verir ve çıkar")
     parser.add_argument("-i", "--interactive", action="store_true",
-                        help="with -p: keep chatting after the first reply")
+                        help="-p ile birlikte kullanılır: ilk yanıttan sonra sohbete devam eder")
     parser.add_argument("-s", "--seed", type=int, metavar="N",
-                        help="seed for PyBot's choice of wording, to get the same replies again")
+                        help="kelime seçimlerini sabitlemek için başlangıç değeri (aynı yanıtları almak için)")
     parser.add_argument("-v", "--verbose", action="store_true",
-                        help="after each reply, show the module that produced it and the time it took")
+                        help="her yanıttan sonra onu üreten modülü ve geçen süreyi gösterir")
     parser.add_argument("--version", action="version",
                         version="pybot %s (bot at commit %s)" % (__version__, SOURCE_COMMIT[:12]))
     args = parser.parse_args(argv)
@@ -181,10 +181,10 @@ def main(argv=None):
         random.seed(args.seed)
     interactive = (args.prompt is None and sys.stdin.isatty()) or (args.prompt is not None and args.interactive)
     if interactive:
-        print("Loading PyBot...", end="", file=sys.stderr, flush=True)
+        print("PyBot yükleniyor...", end="", file=sys.stderr, flush=True)
     runtime = load_bot()
     if interactive:
-        print("\r" + " " * 16 + "\r", end="", file=sys.stderr, flush=True)
+        print("\r" + " " * 19 + "\r", end="", file=sys.stderr, flush=True)
         chat(runtime, args)
     elif args.prompt is not None:
         one_shot(runtime, args)
