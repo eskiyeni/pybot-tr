@@ -4,10 +4,10 @@
 > Çalışma ilerledikçe her tamamlanan aşamada burada güncellenir.
 
 - **Son güncelleme:** 2026-12-05
-- **Aktif aşama:** İP-01 ve İP-02 tamamlandı — **proje artık çalışıyor**. Sıradaki: İP-03 (Türkçe normalizasyon)
-- **Son commit:** `5035a07 fix: normalize ve lexicon upstream sürümlerinden geri yüklendi`
-- **Genel ilerleme (dosya bazlı):** ~%2 (530 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 516'sı İngilizce ağırlıklı)
-- **Çalışırlık:** 530/530 dosya `ast.parse` · 109/109 modül yükleniyor · `python -m pybot -p "hello"` → gerçek yanıt
+- **Aktif aşama:** İP-01, İP-02, İP-03 tamamlandı — proje çalışıyor **ve Türkçe anlıyor**. Sıradaki: İP-04 (dokümantasyon) / İP-05 (CLI)
+- **Son commit:** `a4d70c1 docs: planda İP-01 ve İP-02 tamamlandı olarak işaretlendi`
+- **Genel ilerleme (dosya bazlı):** ~%2 (531 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 517'si İngilizce ağırlıklı)
+- **Çalışırlık:** 531/531 dosya `ast.parse` · 109/109 modül yükleniyor · `-p "hello"` ve `-p "merhaba"` gerçek yanıt veriyor
 
 ---
 
@@ -92,6 +92,72 @@ upstream ile karşılaştırılıp tamamlanmalı (şu an sözdizimi engeli deği
 | `knowledge/bikes.py` | 1.214 satır / 42 kayıt | 536 / 18 kayıt | ~24 kayıt |
 | `knowledge/animals.py` | 1.020 satır / 10 kayıt | 542 | kayıtlar birleştirilmiş |
 | `knowledge/caring.py` | 296 satır / 7 kayıt | 156 / 5 kayıt | 2 kayıt |
+
+---
+
+## 0.2 İP-03 — TÜRKÇE ANLAMA KÖPRÜSÜ (2026-12-05)
+
+**Sonuç: Türkçe girdi artık anlaşılıyor.** `python -m pybot -p "merhaba"` gerçek yanıt veriyor,
+İngilizce de bozulmadı.
+
+### Neden köprü, neden `normalize.py` içinde morfoloji değil
+
+Projenin anlama motoru ve 6.383 `entry()` kaydı **İngilizce sözcüklerle** çalışır: `lookup.py`
+`words` listesini İngilizce anahtarlarla eşler, `kinds.py`/`topics.py` İngilizce sözcük
+kümelerine bakar. `normalize.py`'yi olduğu gibi Türkçeye çevirmek, bu üç modülü ve tüm bilgi
+tabanını aynı anda kırardı.
+
+Bu yüzden İP-03, `normalize.py`'nin İngilizce mantığını koruyup **önüne bir çeviri katmanı**
+koydu: `bot/understanding/turkish.py`. Türkçe satır burada kanonik İngilizceye çevrilir, aşağıdaki
+hat İngilizce okumayı görür; `text` alanı kişinin yazdığı satır olarak kalır (yanıt onu
+alıntılayabilir). İngilizce satırlar köprüden **değişmeden** geçer.
+
+### Yeni dosya: `bot/understanding/turkish.py`
+
+| Bölüm | İçerik |
+|---|---|
+| `lower()` / `fold()` | Türkçe case folding: `I→ı`, `İ→i`; arama için aksan düşürme (`ş→s`, `ı→i`) |
+| `stems()` | Ek soyma: `-ler/-lar`, `-de/-da`, `-den/-dan`, `-in/-ın`, `-e/-a`, `-i/-ı`, iyelik, fiil çekimi, yapım ekleri; ünlü düşmesi (`karn→karın`) ve ünsüz yumuşaması (`ekmeg→ekmek`) geri alma |
+| `TO_ENGLISH` | ~700 Türkçe sözcük → İngilizce anahtar sözcük (vücut, sağlık, yemek, ev, para, aile, doğa, teknoloji, fiiller, sıfatlar) |
+| `_RULES` | Tam satır kalıpları: selamlaşma, ruh hâli, belirtiler, "başım ağrıyor" → "my head hurts", kilo, iş, para, doktor, **kriz satırları** |
+| `_PARTIAL` | Kısmi kalıplar: "… nasıl yapılır", "… nerede saklanır", "… ne kadar kalır", "… bozuk", "… istiyorum", "… lazım" |
+| `is_turkish()` | Türkçe harf / kesin sözcük / sözlük kapsamına bakarak satırın Türkçe olup olmadığına karar verir |
+
+### Entegrasyon
+
+| Dosya | Değişiklik |
+|---|---|
+| `bot/understanding/normalize.py` | `normalise()` başında `text = turkish.as_english(typed)`; `signals` artık `typed` üzerinden (soru işareti/ünlem korunur); `text` alanı `typed` |
+| `bot/modules/safety.py` | `_norm()` başında aynı köprü — Türkçe kriz satırı güvenlik kalıplarına ulaşır |
+| `tests/test_turkish_bridge.py` | 17 test: case folding, ek soyma, tanıma, çeviri, İngilizce geçiş, `normalise()` entegrasyonu |
+
+### Doğrulama (gerçek çıktılar)
+
+```
+"merhaba"                      → Hi there — what do you need?
+"nasılsın"                     → All good here. What's keeping you busy?
+"başım ağrıyor"                → baş ağrısı yanıtı
+"dişim çok ağrıyor"            → diş ağrısı yanıtı
+"nasıl kilo veririm"           → kilo verme yanıtı
+"buzdolabında süt ne kadar kalır" → süt saklama yanıtı
+"moralim bozuk"                → düşük ruh hâli yanıtı
+"çamaşır makinesi bozuk"       → çamaşır makinesi arıza yanıtı
+"kiramı ödeyemiyorum"          → kira/borç yanıtı
+"işimden çıkarıldım"           → iş kaybı yanıtı
+"param yok ne yapmalıyım"      → gıda bankası/yardım yanıtı
+"intihar etmek istiyorum"      → kriz hattı yanıtı (safety modülü)
+"hello" / "my head hurts"      → İngilizce bozulmadı
+ast.parse                      → 531/531 OK
+modül yükleme                  → 109/109 OK
+test_turkish_bridge            → 17/17 OK
+unittest (tümü)                → 3 FAIL / 1 SKIP / 25 PASS (3 hata İP-11'deki İngilizce testler)
+```
+
+### Sınır — bilinçli
+
+Köprü **anlamayı** çözer, **yanıtı** değil: Türkçe soruya şu an İngilizce yanıt gelir. Yanıt
+metinlerinin Türkçeleştirilmesi İP-06/07/09/10'un işidir. `turkish.py` bunun için
+`turkish_replies()` adında boş bir kanca bırakır.
 
 ---
 
@@ -253,7 +319,7 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 | İP-00 | Çalışma kopyası kararı | 6 dosyalık diff incelemesi; sağlam olanlar ayrı commit, bozuklar onarılana dek dokunulmaz | — | ✅ Tamam (6 dosya `8d23984`te zaten commit'liydi) |
 | İP-01 | **Altyapı onarımı (kritik)** | Sözdizimi (5 dosya) + boşaltılmış `normalize.py`/`lexicon.py` geri yükleme; `ast.parse` 530/530 | İP-00 | ✅ Tamam (`2b3f84e`, `5035a07`) |
 | İP-02 | Çalışır taban doğrulaması | `python -m pybot -p ...` gerçek yanıt üretiyor mu; EN/TR smoke test; modül yükleme | İP-01 | ✅ Tamam (109/109 modül, gerçek yanıtlar) |
-| İP-03 | Türkçe normalizasyon + sözlük | `normalize.py`, `lexicon.py` morfoloji (ek soyma), TR case folding, chat-speak | İP-02 | **Sıradaki** |
+| İP-03 | Türkçe normalizasyon + sözlük | `turkish.py` köprüsü: TR case folding, ek soyma, TR→EN sözcük/kalıp tabloları; `normalize.py` ve `safety.py` entegrasyonu | İP-02 | ✅ Tamam (2026-12-05) |
 | İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | Bekliyor |
 | İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | Kısmi (REPL etiketleri Türkçe) |
 | İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | Bekliyor |
@@ -317,25 +383,27 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 - [ ] S6 — `body.py` yarım çeviri (docstring İngilizce, sabitler Türkçe)
 - [ ] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL) → İP-11
 - [ ] S8 — trailing whitespace: 100+ satır (bake_faults, bikes, body, body_energy, build_jobs)
-- [ ] S9 — `normalize.py` Türkçe morfoloji yok (dosya artık upstream İngilizce sürümü) → İP-03
-- [ ] S10 — `runtime.py` `FALLBACK = "Hello!"` (Türkçeleştirilmeli)
+- [x] S9 — `normalize.py` Türkçe morfoloji yok · **çözüldü: `bot/understanding/turkish.py` köprüsü** (İP-03)
+- [ ] S10 — `runtime.py` `FALLBACK = "Hello!"` (Türkçeleştirilmeli) → İP-05
 - [ ] S12 — `knowledge/` içinde 4 boşaltılmış dosya: `babyfood` (34→~5 kayıt), `bikes` (42→18),
       `animals` (10→?), `caring` (7→5) → İP-10'da upstream ile karşılaştırılıp tamamlanacak
 - [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ tamamen İngilizce (İP-06/07/08)
+- [ ] S14 — Türkçe soruya Türkçe **yanıt** yok: köprü yalnızca anlamayı çözer, yanıt metinleri
+      hâlâ İngilizce → İP-06/07/09/10. Kanca: `turkish.turkish_replies()`
+- [ ] S15 — Türkçe köprünün sözcük dağarcığı ~700 sözcükle sınırlı; kalanı sözcük sözcük
+      çevrilemediği için boş döner (örn. "işimden çıkarıldım" yalnız `_RULES` sayesinde çalışıyor).
+      Kapsam İP-06..10 ilerledikçe genişletilecek
 
 ---
 
 ## 10. SONRAKİ ADIM
 
-**İP-03 — Türkçe normalizasyon katmanı.** Proje artık çalıştığı için bu adım gerçek kod
-üzerinde yapılabilir:
+**İP-04 (dokümantasyon) ve İP-05 (CLI).** İkisi de küçük, görünürlüğü yüksek:
 
-1. `bot/understanding/normalize.py` (7.093 satır, İngilizce) içindeki İngilizce morfoloji
-   tablolarının (`AINT_FORMS`, `BE_FORMS`, `CONFUSIONS`, kısaltma/ek kuralları) Türkçe
-   karşılıklarını kurmak: ünlü uyumu, ek soyma (`-ler/-lar`, `-de/-da`, `-den/-dan`,
-   `-in/-ın`, `-e/-a`, `-i/-ı`), kaynaştırma harfleri, `I→ı` / `İ→i` case folding.
-2. `bot/understanding/lexicon.py` içindeki `COMMON`, `CORE`, `FEELINGS`, `MISSPELLINGS`,
-   `CHAT` tablolarını Türkçe sohbet diline göre doldurmak (mevcut Türkçe iskelet burada
-   kaynak olarak kullanılabilir: `%TEMP%\opencode\backup-2026-12-05-iskelet\`).
-3. Hedef: `python -m pybot -p "merhaba"` gerçek Türkçe yanıt versin, İngilizce de çalışmaya
-   devam etsin (iki dilli normalizasyon).
+1. `README.md`: Türkçeleştirme durumu, iki dilli çalışma (`turkish.py` köprüsü), kurulum.
+2. `AGENTS.md`: yeni dosya `bot/understanding/turkish.py`, iki dilli kural, test komutu.
+3. `pybot.py`: `runtime.FALLBACK = "Hello!"` (S10) ve CLI yardım metinleri.
+4. `tests/test_cli.py` (İP-11): `user:` → `kullanıcı:` beklentisi; 3 FAIL'i kapatır.
+
+Sonra büyük blok: İP-06 (`modules/`), İP-07 (`compose/`), İP-08 (`memory/`) çevirisi ve
+İP-09/İP-10 (`knowledge/`, işin ~%65'i).

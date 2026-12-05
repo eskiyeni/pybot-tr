@@ -18,6 +18,7 @@ import re
 import unicodedata
 
 from . import lexicon
+from . import turkish
 
 # One word, and a measure stays one word: "1.5kg", "20%", "1,500" and "don't" are each a
 # single token, so a weight is never read as "one" and "5kg".
@@ -6694,6 +6695,12 @@ def normalise(text):
     chat-speak and contractions expanded, digits read out.
     """
     text = text if isinstance(text, str) else ""
+    # Türkçe bir satır, aşağıdaki İngilizce okumanın anlayacağı kanonik İngilizceye çevrilir.
+    # `said_as_typed` kişinin yazdığı satır olarak kalır (yanıt onu alıntılayabilir); `clean`,
+    # `words`, `norm` ve `plain` İngilizce okumayı taşır ki bilgi tabanı 6.383 İngilizce
+    # kaydıyla eşleşsin. İngilizce satırlar köprüden değişmeden geçer. Bkz. bot/understanding/turkish.py.
+    said_as_typed = text
+    text = turkish.as_english(said_as_typed)
     # "isit ok to eat this" is "is it ok to eat this": a glued question opener is put right in
     # the line as typed, before the words are read, so `clean` and `words` carry the two words
     # the readers match on rather than one word no English line has. A capital is a name's, so a
@@ -6872,12 +6879,12 @@ def normalise(text):
     focus = _focus(clauses)
     asking = _asking(clauses, focus)
     signals = {
-        "question_mark": "?" in text,
-        "shout": sum(1 for w in text.split() if len(w) > 2 and w.isupper()) > 0,
+        "question_mark": "?" in said_as_typed,
+        "shout": sum(1 for w in said_as_typed.split() if len(w) > 2 and w.isupper()) > 0,
         "laughter": any(lexicon.is_a_laugh(w) for w in norm + tags_at_the_end)
-                    or bool(re.search(r"\b(?:ha\s*){2,}|\b(?:heh\s*){2,}", text)),
-        "ellipsis": "..." in text or ".." in text,
-        "exclamation": "!" in text,
+                    or bool(re.search(r"\b(?:ha\s*){2,}|\b(?:heh\s*){2,}", said_as_typed)),
+        "ellipsis": "..." in said_as_typed or ".." in said_as_typed,
+        "exclamation": "!" in said_as_typed,
         "empty": not words,
     }
     # The one line where a slip must stay a slip is the line that asks about the spelling itself:
@@ -6896,7 +6903,7 @@ def normalise(text):
                 and (typed in fixed or not _only_doubles_a_letter(typed, mended_word)):
             settled.setdefault(typed, mended_word)
     return {
-        "text": text,
+        "text": said_as_typed,
         "clean": clean,
         # The words a line is read by are the words it meant: a spelling this pass put right is
         # the word the reader gets ("how do i cook qinuoa properly" is about quinoa). `clean`

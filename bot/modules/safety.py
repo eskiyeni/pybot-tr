@@ -27,6 +27,7 @@ except Exception:  # noqa: BLE001 - a reading that cannot be imported just adds 
     _dream = None
 from ..understanding import respell_urgent
 from ..understanding import lexicon
+from ..understanding import turkish
 # The words the reader already repairs are these; a word of them is never replaced by the
 # splice below, or safety would repair a different word than the rest of the bot reads.
 from ..understanding.normalize import LEXICON, glued_words, said_apart
@@ -944,7 +945,11 @@ def _fold_critical(line):
 
 def _norm(text):
     """Lower case, standard apostrophes, chat-speak folded to plain words."""
-    line = text.lower().replace("\u2019", "'").replace("\u2018", "'")
+    # Türkçe bir acil durum satırı, güvenlik kalıplarının okuduğu İngilizce kanonik satıra
+    # çevrilir ("kendimi öldürmek istiyorum" -> "i want to kill myself"). İngilizce satırlar
+    # değişmeden geçer. Köprü: bot/understanding/turkish.py.
+    line = turkish.as_english(text if isinstance(text, str) else "")
+    line = line.lower().replace("\u2019", "'").replace("\u2018", "'")
     line = re.sub(r"\bu\b", "you", line)
     line = re.sub(r"\bpls\b", "please", line)
     # A question opener, or the speaker's own "i", typed onto the next word is two words
