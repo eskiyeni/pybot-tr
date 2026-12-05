@@ -300,8 +300,6 @@ FOODS = (
      "reply": "Evet, altı aydan itibaren - tost şeritleri, bebeğin tutabilmesi nedeniyle en kolay ilk gıdalardan biridir. "
               "Beyaz, tam buğday veya karışık ekmekler uygundur; ekmeğin kendisinde zaten tuz bulunduğu için ekstra tuz "
               "eklemeyin."},
-     "pronoun": True,
-     "extra": ("bir kadeh", "kadeh kaldırmak", "konuşma", "hitabet", "düğün", "cenaze", "birkaç kelime etmek")},
     {"names": ("muz", "muzlar"),
      "reply": "Evet, altı aydan itibaren ve en kolay ilk gıdalardan biridir: Ezerek veya bebeğin tutabileceği parmak "
               "uzunluğunda parçalara bölerek verin. Tatlı ve yumuşak olduğu için, başka hiçbir şeyi kabul etmedikleri "

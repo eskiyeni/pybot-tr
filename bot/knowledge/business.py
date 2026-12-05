@@ -139,7 +139,7 @@ ENTRIES = [
              "şirket kurmak", "limited şirket kurmak"),
            ("nasıl", "nasıl yaparım", "nereden başlarım", "nelere ihtiyacım var", "ilk adımlar",
              "başlamak", "başlatmak", "kurmak", "yapmalı mıyım", "ihtiyacım var mı", "düşünüyorum",
-             "değer mi", "mantıklı mı"),
+             "değer mi", "mantıklı mı")),
            "Henüz resmi kayıt yapmadan önce bir şeyler satmaya başlayın: ödeyen tek bir müşteri, size "
            "bir plandan daha fazla şey öğretir ve şahıs şirketi olarak başladığınız gün ticarete "
            "girmiş sayılırsınız. Ardından şu üç şeyi şu sırayla yapın - Gelir İdaresi'ne şahıs şirketi "
@@ -156,7 +156,7 @@ ENTRIES = [
            ask=BUSINESS_ASK + ("nasıl", "nasıl yaparım", "nereden başlarım", "nelere ihtiyacım var",
                                "ilk adımlar", "başlamak", "başlatmak", "kurmak"),
            guard=_the_person_is_the_row,
-           bias=1),
+            bias=1),
 
     # "İşimi nasıl büyütürüm" ve "küçük işletmemi nasıl pazarlarım" soruları strateji gerektirir.
     entry("grow-your-business",
@@ -168,7 +168,7 @@ ENTRIES = [
              "işletmeyi ölçeklendirmek", "işi ölçeklendirmek", "ölçek arttırmak",
              "şirketi ölçeklendirmek", "şirketi büyütmek", "işletmeyi genişletmek"),
             ("nasıl", "nasıl yaparım", "nereden", "başla", "bul", "daha fazla", "şimdi", "en iyi yol",
-             "ne yapmalı", "Nedir", "ne demek", "açıklamak", "anlamı"),
+             "ne yapmalı", "Nedir", "ne demek", "açıklamak", "anlamı")),
            "En ucuz yeni iş, halihazırda sahip olduğunuz müşteridir: Geçen yıl çalıştığınız herkese "
            "tekrar gidin ve onlara spesifik bir teklif sunun - ayda belli bir saatlik çalışma veya daha "
            "önce sunmadığınız bir hizmet. Eski bir müşteri, bir yabancıdan çok daha kolay 'evet' der. "
@@ -190,7 +190,7 @@ ENTRIES = [
            ask=BUSINESS_ASK + ("nasıl", "nasıl yaparım", "nasıl yap", "nereden", "başla", "bul",
                                "daha fazla", "en iyi yol", "nedir", "ne demek", "anlamı",
                                "açıklamak"),
-           bias=1),
+            bias=1),
 
     # "İşimi nasıl fiyatlandırmalıyım" sorusu her serbest çalışanın ilk sorduğu sorudur.
     entry("price-your-work",

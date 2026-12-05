@@ -319,7 +319,7 @@ ENTRIES = [
                    "şarj tutmuyor", "menzil", "ne kadar uzağa",
                    "kaybediyor", "dayanmak", "batarya", "motor", "güç", "kış", "saklamak",
                    "bakım", "bakmak", "değiştirmek",
-                   "maliyet", "fiyat", "ne kadar", "yeni batarya", "yedek")),
+                   "maliyet", "fiyat", "ne kadar", "yeni batarya", "yedek"))),
             _bike_battery,
             ask=_IS_A_BIKE,
             avoid=_NOT_A_BIKE + ("patlak", "patlaklar", "patlamış", "lastik indi", "iç lastik", "lastik tamiri", "yama"),
@@ -395,7 +395,7 @@ ENTRIES = [
              "fren kablosu koptu", "kablo koptu", "tel koptu", "kablo kırık"),
             _bike(("koptu", "kopma", "kırıldı", "kırık", "yıpranmış", "gevşek", "tamir", "değiştir",
                    "ayar", "zor", "zorlayıcı", "kolay", "nasıl", "kablo", "fren", "frenler",
-                   "ön", "arka", "arka")),
+                   "ön", "arka", "arka"))),
             "Tamir edilene kadar bisikleti sürmeyi bırakın: Bir kablo koptuğunda elinizde sadece tek bir fren kalır "
             "ve tek bir fren, özellikle ıslak zeminde tekerleği çok daha kolay kitler. Yeni bir iç kablo oldukça "
             "ucuzdur ve bir servis bunu dakikalar içinde takabilir. Bir Allen anahtarı ve yeni bir iç kablo ile "
@@ -485,7 +485,7 @@ ENTRIES = [
             _bike(("en iyi yol", "nasıl", "nerede", "güvenli", "garanti", "çalınan", "çaldı", "benimkini çaldılar",
                    "çalınmak", "çalınma ihtimali", "hırsızlık", "hırsız", "hırsızlar", "hangisi", "meli",
                    "kilit",
-                   "birisi", "bir kimse", "gitti", "dün gece", "çalındı", "çalındı", "çalınmıştı")),
+                   "birisi", "bir kimse", "gitti", "dün gece", "çalındı", "çalındı", "çalınmıştı"))),
             "Kadroyu ve bir tekerleği, yere sabitlenmiş bir nesneye D-kilit ile sabitleyin; ön tekerleği veya "
             "mandallı sistemini kilitli değilse yanınıza alın. Kilidi yerden yüksekte tutun ve bisikleti insanların "
             "geçtiği bir yere park edin; sessiz bir sokak ve bir avuç taşlama makinesi çoğu bisikletin çalınma "
@@ -525,7 +525,7 @@ ENTRIES = [
                     "boyun", "bilek", "bilekler", "eller", "uyuşma", "uyuşukluk", "sızı", "sızıların",
                     "ağrı", "ağrılar", "ağrıyor", "acı", "acılı", "rahatsız", "konforlu",
                     "pozisyon", "ayar", "nasıl", "meli", "malı", "doğru",
-                    "hibrit bisiklet", "hybrid")),
+                    "hibrit bisiklet", "hybrid"))),
             "Sele yüksekliğini ilk olarak ayarlayın: Pedal en alt noktadayken topuğunuz pedalın üzerinde olduğunda "
             "bacağınız tam düz olmalıdır; böylece ayağınızın ön tarafı pedaldayken diziniz hafif kırık kalır. "
             "Çok alçak sele dizin ön kısmını ağrıtır, çok yüksek sele ise kalçayı sarsar ve diz arkasını incitebilir. "
