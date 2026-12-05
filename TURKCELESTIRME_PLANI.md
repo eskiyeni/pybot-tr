@@ -4,13 +4,17 @@
 > Çalışma ilerledikçe her tamamlanan aşamada burada güncellenir.
 
 - **Son güncelleme:** 2026-12-05
-- **Aktif aşama:** Aşama 0 tamamlandı; plan depoya taşındı ve `origin/main`e push edildi (uygulama henüz başlamadı)
-- **Son commit:** `5e41478 docs: Türkçeleştirme ilerleme ve uygulama planı eklendi`
+- **Aktif aşama:** İP-01 ve İP-02 tamamlandı — **proje artık çalışıyor**. Sıradaki: İP-03 (Türkçe normalizasyon)
+- **Son commit:** `5035a07 fix: normalize ve lexicon upstream sürümlerinden geri yüklendi`
 - **Genel ilerleme (dosya bazlı):** ~%2 (530 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 516'sı İngilizce ağırlıklı)
+- **Çalışırlık:** 530/530 dosya `ast.parse` · 109/109 modül yükleniyor · `python -m pybot -p "hello"` → gerçek yanıt
 
 ---
 
-## 0. YÖNETİCİ ÖZETİ — KRİTİK BULGULAR
+## 0. YÖNETİCİ ÖZETİ — AŞAMA 0 BULGULARI (tarihsel)
+
+> Aşağıdaki 1–7 numaralı bulgular Aşama 0 anındaki durumu anlatır. Bunlardan
+> 1, 2, 3 ve 7 numaralılar İP-01/İP-02'de çözüldü; güncel durum için § 0.1'e bakın.
 
 1. **Proje şu an hiç çalışmıyor.** `python -m pybot -p "merhaba"` → `Hello!`. İngilizce girdi
    (`hello`) dâhil her girdi `Hello!` dönüyor; `candidates=0`.
@@ -30,6 +34,64 @@
 7. **Yarım kalmış çalışma kopyası:** 6 dosyada commit edilmemiş değişiklik var; 2'si sözdizimi
    hatası içeriyor (`babyfood`, `bikes`), ayrıca Çince karakter sızıntısı (`子供lar`) ve
    100+ satırda trailing whitespace.
+
+---
+
+## 0.1 İP-01 / İP-02 — YAPILANLAR (2026-12-05)
+
+**Sonuç: proje çalışıyor.** Aşama 0'da "sözdizimi hatası" sanılan kök neden aslında iki
+katmanlıydı ve ikinci katman çok daha büyüktü.
+
+### Katman 1 — sözdizimi (İP-01)
+
+| Dosya | Sorun | Çözüm |
+|---|---|---|
+| `bot/knowledge/bikes.py` | 4 kayıtta `_bike(...)` kapanış parantezi eksik (L322, 398, 488, 528) | birer `)` eklendi |
+| `bot/knowledge/business.py` | `start-a-business` ve `grow-your-business` kayıtlarında 2. argüman grubu kapanmıyordu | `)` eklendi |
+| `bot/knowledge/babyfood.py` | ekmek kaydına başka kayıttan sızmış `pronoun`/`extra` satırları | 2 satır kaldırıldı |
+| `bot/understanding/lexicon.py` | 15 yerde `""")` (bloklar `COMMON += """` ile açılıyor), 2 yerde `»)` bozulması, dosya sonunda sahipsiz `"""` | hepsi düzeltildi |
+| `bot/understanding/normalize.py` | L96 `」。`, L97 `frozenset(...).split()` | düzeltildi |
+
+### Katman 2 — boşaltılmış motor (İP-01, asıl iş)
+
+`lexicon.py` ve `normalize.py` **çevrilmemiş, içi boşaltılmıştı**:
+
+| Dosya | Upstream (`7d63c7f`) | Boşaltılmış hâli | Kayıp |
+|---|---:|---:|---|
+| `bot/understanding/normalize.py` | 7.093 satır / 566 açık isim | 405 satır / 121 isim | **275 isim** |
+| `bot/understanding/lexicon.py` | 2.012 satır / 56 isim | 278 satır / 15 isim | **37 isim** |
+
+`kinds.py` (7.294), `topics.py` (4.114), `body.py` (671) ve `references.py` upstream ile
+birebir aynıydı ve 275 ismi `normalize.py`'den import ediyordu; bu yüzden `bot.understanding`
+hiç import edilemiyordu. Karar: **iki dosya `7d63c7f` sürümüne geri yüklendi** (çalışan tek
+sürüm). Türkçeleştirme İP-03'te bu gerçek kod üzerinde yapılacak. Boş iskeletler
+`%TEMP%\opencode\backup-2026-12-05-iskelet\` altında yedeklendi.
+
+### Doğrulama (İP-02)
+
+```
+ast.parse          530/530 dosya OK
+modül yükleme      109/109 OK (0 hata)
+"hello"            → Hi there — what do you need?
+"i feel sad"       → (gerçek, uzun yanıt)
+"how do i bake bread" → (gerçek tarif yanıtı)
+"what is 2+2"      → That's 4.
+"merhaba"          → I'm listening — say more if it helps.   ← Türkçe henüz tanınmıyor (İP-03)
+unittest           3 FAIL / 1 SKIP / 8 PASS — 3 hata testlerin İngilizce metne kilitli olmasından
+                   (CLI zaten "kullanıcı:" yazıyor); İP-11'de güncellenecek
+```
+
+### Yeni tespit: `knowledge/` içinde de boşaltılmış dosyalar var
+
+Bunlar artık **parse ediyor** ama upstream'e göre ciddi içerik kaybı var. İP-10'da
+upstream ile karşılaştırılıp tamamlanmalı (şu an sözdizimi engeli değiller):
+
+| Dosya | Upstream | Şimdi | Kayıp |
+|---|---:|---:|---|
+| `knowledge/babyfood.py` | 2.333 satır / 34 kayıt | 495 | ~29 kayıt |
+| `knowledge/bikes.py` | 1.214 satır / 42 kayıt | 536 / 18 kayıt | ~24 kayıt |
+| `knowledge/animals.py` | 1.020 satır / 10 kayıt | 542 | kayıtlar birleştirilmiş |
+| `knowledge/caring.py` | 296 satır / 7 kayıt | 156 / 5 kayıt | 2 kayıt |
 
 ---
 
@@ -58,16 +120,19 @@ Saf Python 3.8+, **sıfır bağımlılık**, ağırlık/eğitim yok — tamamen 
 
 ---
 
-## 2. GIT DURUMU (Aşama 0 anı)
+## 2. GIT DURUMU
 
 ```
-HEAD: 5e41478 docs: Türkçeleştirme ilerleme ve uygulama planı eklendi
-8d23984 feat: localize additional knowledge base files
-2c2ec91 feat: initialize Turkish localization foundations
-7d63c7f Merge pull request #11 (üst akış: huggingface/pybot)
+HEAD: 5035a07 fix: normalize ve lexicon upstream sürümlerinden geri yüklendi
+      2b3f84e fix: knowledge dosyalarındaki sözdizimi hataları giderildi
+      a25ca1b docs: plandaki git durumu güncellendi
+      5e41478 docs: Türkçeleştirme ilerleme ve uygulama planı eklendi
+      8d23984 feat: localize additional knowledge base files
+      2c2ec91 feat: initialize Turkish localization foundations
+      7d63c7f Merge pull request #11 (üst akış: huggingface/pybot)
 ```
 
-> **Güncelleme (2026-12-05):** Aşama 0'da görülen 6 dosyalık commit edilmemiş çalışma kopyası, `origin/main` üzerindeki `8d23984` commit'inde zaten kayıtlıydı (önceki oturum push etmişti). Yerel `main`, `origin/main` üzerine rebase edildi ve plan commit'i push edildi; çalışma kopyası artık temiz. Aynı commit'te `business.py`, `cakes.py`, `caring.py` de Türkçeleştirilmiş durumda. Güvenlik için `stash@{0}` korundu (içeriği HEAD ile aynı; `git stash drop` ile silinebilir).
+> **Güncelleme (2026-12-05):** Aşama 0'da görülen 6 dosyalık commit edilmemiş çalışma kopyası, `origin/main` üzerindeki `8d23984` commit'inde zaten kayıtlıydı (önceki oturum push etmişti). Yerel `main`, `origin/main` üzerine rebase edildi; çalışma kopyası temiz. Güvenlik için `stash@{0}` duruyor (içeriği HEAD ile aynı; `git stash drop` ile silinebilir).
 
 **Durum (2026-12-05): 6 dosya artık `8d23984` commit'inde kayıtlı.** Aşağıdaki tablo, o commit'in
 Aşama 0 sırasında ölçülen içerik durumunu gösterir; "Çalışma" sütunu güncel HEAD ile aynıdır.
@@ -87,9 +152,10 @@ Aşama 0 sırasında ölçülen içerik durumunu gösterir; "Çalışma" sütunu
 
 **HEAD'de bozuk (doğrulandı):** `bot/knowledge/babyfood.py` (L304),
 `bot/understanding/lexicon.py` (L15 — fazladan `)`), `bot/understanding/normalize.py` (L96 — `」。`).
+→ Hepsi İP-01'de giderildi (bkz. § 0.1).
 
 **Test durumu:** `python -m unittest discover -s tests` → **3 FAIL, 1 SKIP, 8 PASS**.
-Kalan 3 hata Türkçeleştirmenin doğal sonucu (etiket/tagline İngilizce bekliyor).
+Kalan 3 hata Türkçeleştirmenin doğal sonucu (etiketler Türkçe, testler İngilizce bekliyor) → İP-11.
 
 ---
 
@@ -114,15 +180,15 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 |---|---:|---|
 | `knowledge/a_plain_noise_word_on_a_machine.py` | 0.09 | Tamamlanmış |
 | `knowledge/animals.py` | 0.11 | Tamamlanmış (1.496→545 satır) |
-| `knowledge/bake_faults.py` | 0.20 | Çalışma kopyasında, sağlam |
-| `understanding/lexicon.py` | 0.22 | Türkçe ama **bozuk**, 1.733 satır silinmiş |
-| `knowledge/body_energy.py` | 0.24 | Çalışma kopyasında, sağlam |
-| `knowledge/bikes.py` | 0.25 | Çalışma kopyasında, **bozuk** |
+| `knowledge/bake_faults.py` | 0.20 | Çevrilmiş ve sağlam (`8d23984`) |
+| `understanding/lexicon.py` | 0.22 | ~~Türkçe iskelet~~ → **upstream İngilizce sürüme döndü** (İP-03'te Türkçeleştirilecek) |
+| `knowledge/body_energy.py` | 0.24 | Çevrilmiş ve sağlam (`8d23984`) |
+| `knowledge/bikes.py` | 0.25 | Çevrilmiş, sözdizimi düzeltildi; ~24 kayıt eksik (İP-10) |
 | `knowledge/affording.py` | 0.27 | Tamamlanmış |
-| `knowledge/babyfood.py` | 0.32 | Kısmi, **bozuk** |
-| `knowledge/build_jobs.py` | 0.36 | Çalışma kopyasında, sağlam |
+| `knowledge/babyfood.py` | 0.32 | Kısmi, sözdizimi düzeltildi; ~29 kayıt eksik (İP-10) |
+| `knowledge/build_jobs.py` | 0.36 | Çevrilmiş ve sağlam (`8d23984`) |
 | `knowledge/appointments.py` | 0.64 | Kısmi |
-| `understanding/normalize.py` | 0.93 | **Çökertilmiş** (7.093→405 satır; morfoloji yok) |
+| `understanding/normalize.py` | 0.93 | **upstream İngilizce sürüme döndü** (7.093 satır, çalışıyor; İP-03'te Türkçeleştirilecek) |
 
 \* skor = İngilizce kelime / (İngilizce + Türkçe) — düşük = daha Türkçe.
 
@@ -184,18 +250,18 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 
 | İP | Ad | Kapsam | Önkoşul | Durum |
 |---|---|---|---|---|
-| İP-00 | Çalışma kopyası kararı | 6 dosyalık diff incelemesi; sağlam olanlar ayrı commit, bozuklar onarılana dek dokunulmaz | — | Bekliyor |
-| İP-01 | **Altyapı onarımı (kritik)** | `lexicon.py` L15, `normalize.py` L96, `babyfood.py` L304, `bikes.py` L536 sözdizimi; `ast.parse` 530/530 | İP-00 | Bekliyor |
-| İP-02 | Çalışır taban doğrulaması | `python -m pybot -p ...` gerçek yanıt üretiyor mu; EN/TR smoke test; modül yükleme 110/110 | İP-01 | Bekliyor |
-| İP-03 | Türkçe normalizasyon + sözlük | `normalize.py`, `lexicon.py` morfoloji (ek soyma), TR case folding, chat-speak | İP-02 | Bekliyor |
+| İP-00 | Çalışma kopyası kararı | 6 dosyalık diff incelemesi; sağlam olanlar ayrı commit, bozuklar onarılana dek dokunulmaz | — | ✅ Tamam (6 dosya `8d23984`te zaten commit'liydi) |
+| İP-01 | **Altyapı onarımı (kritik)** | Sözdizimi (5 dosya) + boşaltılmış `normalize.py`/`lexicon.py` geri yükleme; `ast.parse` 530/530 | İP-00 | ✅ Tamam (`2b3f84e`, `5035a07`) |
+| İP-02 | Çalışır taban doğrulaması | `python -m pybot -p ...` gerçek yanıt üretiyor mu; EN/TR smoke test; modül yükleme | İP-01 | ✅ Tamam (109/109 modül, gerçek yanıtlar) |
+| İP-03 | Türkçe normalizasyon + sözlük | `normalize.py`, `lexicon.py` morfoloji (ek soyma), TR case folding, chat-speak | İP-02 | **Sıradaki** |
 | İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | Bekliyor |
-| İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | Bekliyor |
+| İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | Kısmi (REPL etiketleri Türkçe) |
 | İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | Bekliyor |
 | İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | Bekliyor |
 | İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | Bekliyor |
 | İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | Bekliyor |
-| İP-10 | `knowledge/` — kalan | 156 dosya, alan alan (aile, seyahat, para, bilim…) | İP-09 | Bekliyor |
-| İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | Bekliyor |
+| İP-10 | `knowledge/` — kalan | 156 dosya + boşaltılmış 4 dosyanın (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanması | İP-09 | Bekliyor |
+| İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | Bekliyor (3 FAIL bu yüzden) |
 | İP-12 | Bütünlük taraması | Kalan İngilizce metin, mojibake, yarım çeviri, interpolasyon kontrolü | İP-06..10 | Bekliyor |
 | İP-13 | Son test + rapor | Tam test, smoke, dökümantasyon | İP-12 | Bekliyor |
 
@@ -242,19 +308,34 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 
 ## 9. BİLİNEN SORUNLAR
 
-- [ ] S1 — `lexicon.py` L15 sözdizimi hatası (HEAD) → tüm import zinciri çökük
-- [ ] S2 — `normalize.py` L96 bozuk karakter (HEAD)
-- [ ] S3 — `babyfood.py` L304 sözdizimi (HEAD) + `子供lar` Çince sızıntısı
-- [ ] S4 — `bikes.py` L536 sözdizimi (`8d23984`te commit edildi, hâlâ bozuk)
+- [x] S1 — `lexicon.py` L15 sözdizimi hatası → tüm import zinciri çöküktü · **çözüldü (`5035a07`)**
+- [x] S2 — `normalize.py` L96 bozuk karakter · **çözüldü (`5035a07`)**
+- [x] S3 — `babyfood.py` L304 sözdizimi + yabancı karakter sızıntısı · **çözüldü (`2b3f84e`)**
+- [x] S4 — `bikes.py` L536 sözdizimi · **çözüldü (`2b3f84e`)**
+- [x] S11 — `business.py` L391 sözdizimi (İP-01'de yeni bulundu) · **çözüldü (`2b3f84e`)**
 - [ ] S5 — `pybot.py` tagline mojibake (kaynak UTF-8 sağlam; görüntü terminal kodlaması)
 - [ ] S6 — `body.py` yarım çeviri (docstring İngilizce, sabitler Türkçe)
-- [ ] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL)
+- [ ] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL) → İP-11
 - [ ] S8 — trailing whitespace: 100+ satır (bake_faults, bikes, body, body_energy, build_jobs)
-- [ ] S9 — `normalize.py` morfoloji yok: `_inflections` yalnızca `-ler/-lar`
+- [ ] S9 — `normalize.py` Türkçe morfoloji yok (dosya artık upstream İngilizce sürümü) → İP-03
 - [ ] S10 — `runtime.py` `FALLBACK = "Hello!"` (Türkçeleştirilmeli)
+- [ ] S12 — `knowledge/` içinde 4 boşaltılmış dosya: `babyfood` (34→~5 kayıt), `bikes` (42→18),
+      `animals` (10→?), `caring` (7→5) → İP-10'da upstream ile karşılaştırılıp tamamlanacak
+- [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ tamamen İngilizce (İP-06/07/08)
 
 ---
 
 ## 10. SONRAKİ ADIM
 
-İP-00 → İP-01. Uygulama moduna geçilmesi gerekiyor (Plan modunda dosya değiştirilmiyor).
+**İP-03 — Türkçe normalizasyon katmanı.** Proje artık çalıştığı için bu adım gerçek kod
+üzerinde yapılabilir:
+
+1. `bot/understanding/normalize.py` (7.093 satır, İngilizce) içindeki İngilizce morfoloji
+   tablolarının (`AINT_FORMS`, `BE_FORMS`, `CONFUSIONS`, kısaltma/ek kuralları) Türkçe
+   karşılıklarını kurmak: ünlü uyumu, ek soyma (`-ler/-lar`, `-de/-da`, `-den/-dan`,
+   `-in/-ın`, `-e/-a`, `-i/-ı`), kaynaştırma harfleri, `I→ı` / `İ→i` case folding.
+2. `bot/understanding/lexicon.py` içindeki `COMMON`, `CORE`, `FEELINGS`, `MISSPELLINGS`,
+   `CHAT` tablolarını Türkçe sohbet diline göre doldurmak (mevcut Türkçe iskelet burada
+   kaynak olarak kullanılabilir: `%TEMP%\opencode\backup-2026-12-05-iskelet\`).
+3. Hedef: `python -m pybot -p "merhaba"` gerçek Türkçe yanıt versin, İngilizce de çalışmaya
+   devam etsin (iki dilli normalizasyon).
