@@ -4,8 +4,8 @@
 > Çalışma ilerledikçe her tamamlanan aşamada burada güncellenir.
 
 - **Son güncelleme:** 2026-12-05
-- **Aktif aşama:** Aşama 0 — tamamlandı (uygulama başlamadı)
-- **Son commit:** `2c2ec91 feat: initialize Turkish localization foundations`
+- **Aktif aşama:** Aşama 0 tamamlandı; plan depoya taşındı ve `origin/main`e push edildi (uygulama henüz başlamadı)
+- **Son commit:** `5e41478 docs: Türkçeleştirme ilerleme ve uygulama planı eklendi`
 - **Genel ilerleme (dosya bazlı):** ~%2 (530 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 516'sı İngilizce ağırlıklı)
 
 ---
@@ -61,11 +61,16 @@ Saf Python 3.8+, **sıfır bağımlılık**, ağırlık/eğitim yok — tamamen 
 ## 2. GIT DURUMU (Aşama 0 anı)
 
 ```
-HEAD: 2c2ec91 feat: initialize Turkish localization foundations
-      (üst akış: 7d63c7f Merge pull request #11, huggingface/pybot)
+HEAD: 5e41478 docs: Türkçeleştirme ilerleme ve uygulama planı eklendi
+8d23984 feat: localize additional knowledge base files
+2c2ec91 feat: initialize Turkish localization foundations
+7d63c7f Merge pull request #11 (üst akış: huggingface/pybot)
 ```
 
-**Commit edilmemiş (6 dosya, hepsi `bot/knowledge/`):**
+> **Güncelleme (2026-12-05):** Aşama 0'da görülen 6 dosyalık commit edilmemiş çalışma kopyası, `origin/main` üzerindeki `8d23984` commit'inde zaten kayıtlıydı (önceki oturum push etmişti). Yerel `main`, `origin/main` üzerine rebase edildi ve plan commit'i push edildi; çalışma kopyası artık temiz. Aynı commit'te `business.py`, `cakes.py`, `caring.py` de Türkçeleştirilmiş durumda. Güvenlik için `stash@{0}` korundu (içeriği HEAD ile aynı; `git stash drop` ile silinebilir).
+
+**Durum (2026-12-05): 6 dosya artık `8d23984` commit'inde kayıtlı.** Aşağıdaki tablo, o commit'in
+Aşama 0 sırasında ölçülen içerik durumunu gösterir; "Çalışma" sütunu güncel HEAD ile aynıdır.
 
 | Dosya | HEAD | Çalışma | Değişim | Değerlendirme |
 |---|---|---|---|---|
@@ -76,8 +81,9 @@ HEAD: 2c2ec91 feat: initialize Turkish localization foundations
 | `body_energy.py` | ✓ | ✓ | 48/47 | **Sağlam çeviri**, trailing whitespace |
 | `build_jobs.py` | ✓ | ✓ | 118/130 | **Sağlam çeviri**, trailing whitespace |
 
-> **Not:** Bu değişiklikler önceki bir ajanın yarım işi gibi görünüyor. Kullanıcı kararı:
-> **"önce incele, sonra karar ver"** — karar İP-00'da verilecek. **Hiçbiri silinmeyecek.**
+> **Karar (2026-12-05):** Bu değişiklikler `origin/main`de zaten commit edilmiş olduğu için
+> İP-00 kapsamında geri alınacak bir şey yok; yalnızca içerikteki sözdizimi hataları ve
+> yarım çeviriler (bikes, babyfood, body) İP-01/İP-10'da ele alınacak. **Hiçbiri silinmeyecek.**
 
 **HEAD'de bozuk (doğrulandı):** `bot/knowledge/babyfood.py` (L304),
 `bot/understanding/lexicon.py` (L15 — fazladan `)`), `bot/understanding/normalize.py` (L96 — `」。`).
@@ -239,7 +245,7 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 - [ ] S1 — `lexicon.py` L15 sözdizimi hatası (HEAD) → tüm import zinciri çökük
 - [ ] S2 — `normalize.py` L96 bozuk karakter (HEAD)
 - [ ] S3 — `babyfood.py` L304 sözdizimi (HEAD) + `子供lar` Çince sızıntısı
-- [ ] S4 — `bikes.py` L536 sözdizimi (çalışma kopyası)
+- [ ] S4 — `bikes.py` L536 sözdizimi (`8d23984`te commit edildi, hâlâ bozuk)
 - [ ] S5 — `pybot.py` tagline mojibake (kaynak UTF-8 sağlam; görüntü terminal kodlaması)
 - [ ] S6 — `body.py` yarım çeviri (docstring İngilizce, sabitler Türkçe)
 - [ ] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL)
