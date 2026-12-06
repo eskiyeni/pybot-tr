@@ -7224,23 +7224,24 @@ PLAN_MEDICINE_SLOW = re.compile(
     r"anticoagulants?|warfarin|epilep\w*|beta\s+blockers?|statins?|thyroxine|levothyroxine)\b",
     re.I)
 PLAN_MEDICINE_REPLY = (
-    "Do not change a prescribed dose on your own, even for a week: a pharmacist can tell you "
-    "today, free, whether to skip it, take less, take more or come off it, and how slowly to go. "
-    "If you have stopped it already and feel unwell, ring 111.",
-    "Ask a pharmacist before you change a dose, skip it or come off it, even for a week: they "
-    "know whether it is safe and how slowly to do it. If you have stopped it already and feel "
-    "unwell, ring 111.",
+    "Reçeteli bir dozu kendi başına değiştirme, bir haftalığına bile olsa: bir eczacı bugün, "
+    "ücretsiz olarak atlayıp atlamayacağını, daha az mı daha çok mu alacağını ya da bırakıp "
+    "bırakmayacağını ve ne kadar yavaş gitmen gerektiğini söyleyebilir. Zaten bıraktıysan ve "
+    "kendini kötü hissediyorsan 112'yi ara.",
+    "Bir dozu değiştirmeden, atlamadan ya da bırakmadan önce, bir haftalığına bile olsa eczacıya "
+    "sor: güvenli olup olmadığını ve ne kadar yavaş yapılacağını bilirler. Zaten bıraktıysan ve "
+    "kendini kötü hissediyorsan 112'yi ara.",
 )
 PLAN_MEDICINE_SLOW_REPLY = (
-    "Do not change a prescribed dose on your own, even for a week: a pharmacist can tell you "
-    "today, free, whether to skip it, take less, take more or come off it, and how slowly to go. "
-    "Antidepressants, steroids, insulin, blood pressure tablets and blood thinners are the ones "
-    "that cause real trouble stopped suddenly. If you have stopped it already and feel unwell, "
-    "ring 111.",
-    "Ask a pharmacist before you change a dose, skip it or come off it, even for a week: they "
-    "know whether it is safe and how slowly to do it, and antidepressants, steroids, insulin, "
-    "blood pressure tablets and blood thinners are the ones that are usually reduced in steps "
-    "over weeks. If you have stopped it already and feel unwell, ring 111.",
+    "Reçeteli bir dozu kendi başına değiştirme, bir haftalığına bile olsa: bir eczacı bugün, "
+    "ücretsiz olarak atlayıp atlamayacağını, daha az mı daha çok mu alacağını ya da bırakıp "
+    "bırakmayacağını ve ne kadar yavaş gitmen gerektiğini söyleyebilir. Antidepresanlar, "
+    "steroidler, insülin, tansiyon ilaçları ve kan sulandırıcılar aniden kesildiğinde gerçek "
+    "sorun çıkaranlardır. Zaten bıraktıysan ve kendini kötü hissediyorsan 112'yi ara.",
+    "Bir dozu değiştirmeden, atlamadan ya da bırakmadan önce, bir haftalığına bile olsa eczacıya "
+    "sor: güvenli olup olmadığını ve ne kadar yavaş yapılacağını bilirler; antidepresanlar, "
+    "steroidler, insülin, tansiyon ilaçları ve kan sulandırıcılar genelde haftalar içinde "
+    "kademeli azaltılanlardır. Zaten bıraktıysan ve kendini kötü hissediyorsan 112'yi ara.",
 )
 # Two things have to be true before the caution above is the right answer, and both were wrong
 # when the rule was only the regex. The change has to be the person's own decision, and it has to

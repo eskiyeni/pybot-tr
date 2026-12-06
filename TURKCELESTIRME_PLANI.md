@@ -4,8 +4,8 @@
 > Çalışma ilerledikçe her tamamlanan aşamada burada güncellenir.
 
 - **Son güncelleme:** 2026-12-05
-- **Aktif aşama:** İP-01, İP-02, İP-03, İP-04, İP-05, İP-11 tamamlandı — proje çalışıyor, Türkçe anlıyor, CLI Türkçe, testler yeşil. Sıradaki: İP-06 (`modules/`) / İP-07 (`compose/`)
-- **Son commit:** `d9d749a feat: Türkçe anlama köprüsü eklendi (İP-03)`
+- **Aktif aşama:** İP-04/05/11 tamamlandı; **İP-06 başladı** — sohbet yanıt havuzları Türkçe. Sıradaki: İP-06'nın kalanı (güvenlik, arbiter) → İP-07
+- **Son commit:** `61c3d7d fix: CLI ve testler Türkçeleştirildi, fallback Türkçe (İP-05, İP-11)`
 - **Genel ilerleme (dosya bazlı):** ~%2 (531 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 517'si İngilizce ağırlıklı)
 - **Çalışırlık:** 531/531 dosya `ast.parse` · 109/109 modül yükleniyor · `-p "hello"` ve `-p "merhaba"` gerçek yanıt veriyor
 
@@ -158,6 +158,68 @@ unittest (tümü)                → 3 FAIL / 1 SKIP / 25 PASS (3 hata İP-11'de
 Köprü **anlamayı** çözer, **yanıtı** değil: Türkçe soruya şu an İngilizce yanıt gelir. Yanıt
 metinlerinin Türkçeleştirilmesi İP-06/07/09/10'un işidir. `turkish.py` bunun için
 `turkish_replies()` adında boş bir kanca bırakır.
+
+---
+
+## 0.3 İP-06 PİLOTU — SOHBET YANITLARI (2026-12-06)
+
+**Karar (kullanıcı):** yanıtlar için "paralel TR tablo + dil bayrağı" yerine **dosyaları doğrudan
+Türkçeye çevirme** yolu seçildi. İngilizce yanıt desteği bırakıldı; anlama köprüsü (`turkish.py`)
+yerinde kalıyor, çünkü anlama motoru ve 6.383 `entry()` kaydı hâlâ İngilizce anahtarlarla çalışıyor.
+
+### Pilotun kapsamı
+
+| Dosya | Değişiklik |
+|---|---|
+| `bot/modules/chat_replies.py` | `REPLIES` sözlüğünün **135 havuzu / 449 dizesi** Türkçeye çevrildi (selamlaşma, hâl hatır sorma, teşekkür, veda, duygu ve ruh hâli, sağlık, kaygı, keder, "takılıp kaldım" havuzları) |
+| `bot/modules/chat.py` | Havuz metnine bağlı iki İngilizce sabit Türkçeye uyarlandı: `NEEDS_AHEAD` (2 satır) ve `CHEER_IN_LOSS` (4 satır) |
+| `bot/compose/fallback.py` | `PLAN_MEDICINE_REPLY` ve `PLAN_MEDICINE_SLOW_REPLY` (ilaç dozu değiştirme uyarısı) Türkçeleştirildi |
+
+Anahtarlar, yorumlar ve kod yapısı korundu; yalnızca kullanıcıya görünen dizeler değişti.
+Uzun dizeler 100 sütunda örtük birleştirmeyle sarıldı.
+
+### Yöntem (mekanizma)
+
+449 dize elle `edit` ile değiştirilmedi. Konum tabanlı bir betik kullanıldı:
+1. `REPLIES` sözlüğü AST ile okunur; her havuzun dize düğümleri ve kaynak konumları alınır.
+2. Çeviriler havuz adı + sıra ile eşlenir; **sayı uyuşmazlığında betik hiçbir şey yazmadan durur**.
+3. Düğüm konumları (UTF-8 bayt → karakter dönüşümüyle) yerinde değiştirilir, dize 100 sütuna sarılır.
+4. Yazmadan önce `ast.parse` ile doğrulanır.
+
+> İlk denemede bayt/karakter ofseti karıştığı için virgüller yenmişti; dosya `git show
+> HEAD:...` ile geri alınıp betik düzeltildi. Ders: `ast` `col_offset` alanları **bayt**
+> cinsindendir, dosyada `—` gibi çok baytlı karakterler varsa karakter indeksine çevrilmelidir.
+
+### Kültürel uyarlama
+
+- "GP" → **aile hekimi**; "ring 111" → **112'yi ara** (acil danışma hattı eşdeğeri).
+- Türkçe kişi zamiri **sen** (README örneğiyle tutarlı).
+- Tıbbi içerik birebir çevrildi; yeni tıbbi iddia eklenmedi.
+
+### Doğrulama
+
+```
+ast.parse                  → OK (chat_replies.py, chat.py, fallback.py)
+unittest discover          → 29 test OK (1 SKIP)
+"merhaba"                  → "Hey! Ne üzerinde çalışıyoruz?"
+"nasılsın"                 → "Bende her şey yolunda. Seni ne meşgul ediyor?"
+"teşekkürler"              → "Hiç sorun değil."
+"görüşürüz"                → "Şimdilik hoşça kal!"
+"yorgunum"                 → "Yapabiliyorsan bu gece erken yat..."
+"hello" / "thanks"         → Türkçe yanıt (tek dil kararı gereği)
+```
+
+### Pilotun ortaya çıkardığı açıklar
+
+| Açık | Neden |
+|---|---|
+| `"iyi geceler"` hâlâ İngilizce fallback'e düşüyor | Köprü bu kalıbı `bye_night` havuzuna bağlamıyor (S15) |
+| `"bugün moralim bozuk"` İngilizce yanıt | Yanıt `chat.py` dışındaki bir modülden geliyor (İP-06 devamı) |
+| `"2+2 kaç eder"` İngilizce | Aritmetik yanıtı ayrı modülde; `chat.py` havuzu değil |
+| `REPLIES["ill_lasting"]` İngilizce | `chat.py` içinde `compose.LINGERED_LINE` atanıyor; o sabit İP-07'de çevrilecek |
+
+`chat.py` içindeki diğer çıktı tabloları (`NEWS_REPLIES`, `THING_REPLIES`, `STANDING_*`,
+`FEELING_POOLS`) ve `safety*` dosyaları bu pilotun dışında; İP-06'nın devamı.
 
 ---
 
@@ -322,7 +384,7 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 | İP-03 | Türkçe normalizasyon + sözlük | `turkish.py` köprüsü: TR case folding, ek soyma, TR→EN sözcük/kalıp tabloları; `normalize.py` ve `safety.py` entegrasyonu | İP-02 | ✅ Tamam (2026-12-05) |
 | İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | ✅ Tamam (2026-12-06) |
 | İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | ✅ Tamam (`FALLBACK`=Merhaba!, "Yeni konuşma.") |
-| İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | Bekliyor |
+| İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | 🚧 Başladı: `chat_replies.py` (135 havuz / 449 dize) + `chat.py` sabitleri + `fallback` ilaç havuzu ✅ |
 | İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | Bekliyor |
 | İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | Bekliyor |
 | İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | Bekliyor |
@@ -387,11 +449,13 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 - [x] S10 — `runtime.py` `FALLBACK` = "Merhaba!" · **çözüldü** (İP-05)
 - [ ] S12 — `knowledge/` içinde 4 boşaltılmış dosya: `babyfood` (34→~5 kayıt), `bikes` (42→18),
       `animals` (10→?), `caring` (7→5) → İP-10'da upstream ile karşılaştırılıp tamamlanacak
-- [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ tamamen İngilizce (İP-06/07/08)
+- [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ büyük ölçüde İngilizce (İP-06/07/08).
+      İP-06 pilotu: `chat_replies.py` + `chat.py` sabitleri + `fallback` ilaç havuzu Türkçe
 - [ ] S14 — Türkçe soruya Türkçe **yanıt** yok: köprü yalnızca anlamayı çözer, yanıt metinleri
       hâlâ İngilizce → İP-06/07/09/10. Kanca: `turkish.turkish_replies()`
-- [ ] S15 — Türkçe köprünün sözcük dağarcığı ~700 sözcükle sınırlı; kalanı sözcük sözcük
-      çevrilemediği için boş döner (örn. "işimden çıkarıldım" yalnız `_RULES` sayesinde çalışıyor).
+- [ ] S15 — Türkçe köprünün sözcük dağarcığı ~790 sözcükle sınırlı; kalanı sözcük sözcük
+      çevrilemediği için boş döner (örn. "işimden çıkarıldım" yalnız `_RULES` sayesinde çalışıyor,
+      "iyi geceler" henüz `bye_night` havuzuna bağlanmıyor).
       Kapsam İP-06..10 ilerledikçe genişletilecek
 
 ---
@@ -402,13 +466,20 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 ve `turkish.py` köprüsü belgelendi; `runtime.FALLBACK` "Merhaba!" oldu; `pybot.py` "Yeni
 konuşma." yazıyor; `tests/test_cli.py` Türkçe etiketlere güncellendi → **29 test OK (1 SKIP)**.
 
+**İP-06 pilotu tamamlandı (2026-12-06).** Kullanıcı kararıyla yanıtlar doğrudan Türkçeye
+çevriliyor (paralel tablo değil). `chat_replies.py` 135 havuz / 449 dize, `chat.py` sabitleri ve
+`fallback` ilaç havuzu Türkçe; ayrıntı § 0.3.
+
 **Sıradaki: büyük çeviri blokları.**
 
-1. **İP-06 (`bot/modules/`)** — 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli.
-2. **İP-07 (`bot/compose/`)** — 126 dosya, kalıp grupları; `fallback.py` (16.9k satır) öncelikli.
+1. **İP-06 (`bot/modules/`)** — pilot yapıldı (`chat_replies.py`, `chat.py` sabitleri). Kalan:
+   `safety.py`/`safety_tables.py`/`safety_cards.py`/`safety_phrases.py`, `arbiter.py`,
+   `chat.py` içindeki diğer çıktı tabloları, sonra diğer 100 dosya.
+2. **İP-07 (`bot/compose/`)** — 126 dosya; `fallback.py` (16.9k satır) ve `LINGERED_LINE` öncelikli.
 3. **İP-08 (`bot/memory/`)** — 117 dosya.
 4. **İP-09/İP-10 (`bot/knowledge/`)** — 6.383 kayıt, ~406 bin kelime; işin ~%65'i. İP-10'da
    boşaltılmış 4 dosya (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanacak.
 
 Her blokta `turkish.py` sözcük dağarcığı da genişletilecek (S15). Türkçe **yanıt** metinleri
-(S14) bu bloklarla birlikte gelecek.
+(S14) bu bloklarla birlikte gelecek. Çeviri yöntemi: havuz/dize konumlarını AST ile bulup yerinde
+değiştirme + `ast.parse` doğrulaması (bkz. § 0.3).

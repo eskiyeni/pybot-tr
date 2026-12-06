@@ -5357,8 +5357,8 @@ AHEAD = re.compile(
     r"|test|interview|results?|match|game|flight|moving|graduation|show|gig|appointment"
     r"|driving test|scan|check-?up|first day|performance|audition|presentation)\b", re.I)
 NEEDS_AHEAD = (
-    "Love that. Anything nice planned to go with it?",
-    "Nerves before something big are normal. Slow breaths for a minute genuinely help.",
+    "Buna sevindim. Yanına güzel bir plan var mı?",
+    "Büyük bir şeyden önce heyecan normaldir. Bir dakika yavaş nefes almak gerçekten işe yarar.",
 )
 # Being pleased with yourself is not the same as having good news, and it has no plan in it.
 # A line that rules the pride out ("im not proud of what i did", "nothing to be proud of") is the
@@ -5384,10 +5384,10 @@ PROUD_OF_ANOTHER = re.compile(
 # "my house plant died" are jokes and gadget news, and they keep their laugh. "my dog had to be
 # put down" is a death, and it gets the same flat warmth as a person's.
 CHEER_IN_LOSS = (
-    "I'm glad there's something good in the week - it's been a heavy one for you.",
-    "Good to hear it. You've had a lot to carry lately.",
-    "That's good to hear, and I'm still sorry about your loss.",
-    "Glad of that. How are you doing in yourself, with everything else?",
+    "Haftada güzel bir şey olmasına sevindim — senin için ağır bir haftaydı.",
+    "Duymak güzel. Son zamanlarda taşıdığın çok şey vardı.",
+    "Bunu duymak güzel, kaybın için hâlâ üzgünüm.",
+    "Buna sevindim. Diğer her şeyle birlikte, kendini nasıl hissediyorsun?",
 )
 # The pools that celebrate, including the laugh, since a laugh in a bereaved thread reads the
 # same way as "that's great news!": "lol" after a death is not the bot's joke landing.
