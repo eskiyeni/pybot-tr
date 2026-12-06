@@ -1018,59 +1018,52 @@ REPLIES = {
         "Bu kadar yüksek bir ateş bugün görülmeyi gerektirir: hemen ALO 182'yi ara; uykulu, gevşek, "
         "hızlı nefes alıyorsa ya da bardak altında solmayan bir döküntüsü varsa 112'yi ara. Sıvı "
         "ver ve sıkı sıkı giydirme.",
-        "Ring 111 today and say the number you just gave me; if they are drowsy, floppy or hard to "
-        "wake, that is 999 or 911 instead. While you wait, keep them cool, offer sips of water and "
-        "check the rash with a glass.",
+        "Bugün ALO 182'yi ara ve az önce verdiğin sayıyı söyle; uykulu, gevşek ya da uyandırmak "
+        "zorsa bunun yerine 112'yi ara. Beklerken serin tut, azar azar su içir ve döküntüyü bir "
+        "bardakla kontrol et.",
     ),
     # A child who found the bottle is the poison call, whatever the family calls it.
     "child_drank": (
-        "That is a 999 or 911 call now: say what they drank and roughly how much, and don't try to "
-        "make them sick. Keep them sitting up, keep the bottle for the crew, and watch their "
-        "breathing until they arrive.",
-        "Ring 999 or 911 straight away and tell them the drink and the amount - alcohol in a small "
-        "child is an emergency even if they seem fine. Don't leave them alone, don't give them food, "
-        "and don't try to make them sick.",
+        "Bu şimdi 112 demektir: ne içtiklerini ve yaklaşık ne kadarını söyle ve kusturmaya çalışma. "
+        "Oturur hâlde tut, şişeyi ekip için sakla ve gelene kadar nefeslerini izle.",
+        "Hemen 112'yi ara ve içeceği ve miktarı söyle - küçük bir çocukta alkol, iyi görünse bile "
+        "acil bir durumdur. Yalnız bırakma, yemek verme ve kusturmaya çalışma.",
     ),
     # A fit that just happened is still an ambulance; the family's known epilepsy is a story.
     "recent_fit": (
-        "A first or unexplained fit is a 999 or 911 call now, and if it happens again time it and "
-        "ring again. Put them on their side on the floor, nothing in their mouth, and stay with "
-        "them until they are properly awake.",
-        "Ring 999 or 911 and say they have had a fit and for how long. Lie them on their side, move "
-        "hard things away, time it on your phone, and don't hold them down or put anything in "
-        "their mouth.",
+        "İlk ya da açıklanamayan bir nöbet şimdi 112 demektir; tekrarlarsa süresini ölç ve yeniden "
+        "ara. Yerde yan yatır, ağzına bir şey koyma ve iyice uyanana kadar yanında kal.",
+        "112'yi ara ve nöbet geçirdiklerini ve ne kadar sürdüğünü söyle. Yan yatır, sert cisimleri "
+        "uzaklaştır, süreyi telefonunda ölç ve tutma ya da ağzına bir şey koyma.",
     ),
     # The same fit, said to the person who had it: no "lie them on their side", no "time it on your
     # phone". A first fit is still the ambulance, and the things they can do alone are the ones in
     # it - not driving, not being alone, not a bath.
     "recent_fit_self": (
-        "Ring 999 or 911 now and say it was your first fit and how long it lasted: a first fit is "
-        "checked the same day, not next week. Don't drive, don't have a bath or shower on your own, "
-        "and ask someone to stay with you while you wait.",
-        "That was a fit, and a first one is a 999 or 911 call - say what happened and how long it "
-        "went on. Sit down somewhere safe, don't drive, and don't be on your own until you have "
-        "been seen; ring again if it starts up again.",
-        "Ring 999 or 911 and tell them you have just had a fit and how long it lasted. Nothing to "
-        "eat or drink yet, no driving, and keep someone with you - if it comes back before they "
-        "arrive, say so on the call.",
+        "Hemen 112'yi ara ve ilk nöbetin olduğunu ve ne kadar sürdüğünü söyle: ilk nöbet bu hafta "
+        "değil aynı gün kontrol edilir. Araba kullanma, yalnız duş ya da banyo yapma ve beklerken "
+        "yanında biri kalsın.",
+        "Bu bir nöbetti ve ilki 112 demektir - ne olduğunu ve ne kadar sürdüğünü söyle. Güvenli bir "
+        "yerde otur, araba kullanma ve görülene kadar yalnız kalma; yeniden başlarsa tekrar ara.",
+        "112'yi ara ve az önce nöbet geçirdiğini ve ne kadar sürdüğünü söyle. Henüz yemek, içecek "
+        "yok, araba kullanmak yok ve yanında biri olsun - gelmelerinden önce tekrarlarsa aramada "
+        "söyle.",
     ),
     # Grunting is the sound of a chest working too hard, and it is easy to miss on a phone.
     "grunting_baby": (
-        "Grunting is a 999 or 911 call now - it means a small chest is working hard. Keep them "
-        "upright and calm, don't feed them while they are like this, and watch their breathing "
-        "until the crew arrives.",
-        "Ring 999 or 911 and say the baby is grunting when they breathe. Stay with them, keep them "
-        "warm and upright, and if they go blue, limp or stop breathing start CPR and say so on "
-        "the call.",
+        "Hırıltılı inleme şimdi 112 demektir - küçük bir göğsün zorlandığı anlamına gelir. Dik ve "
+        "sakin tut, bu hâldeyken besleme ve ekip gelene kadar nefesini izle.",
+        "112'yi ara ve bebeğin nefes alırken inlediğini söyle. Yanında kal, sıcak ve dik tut; "
+        "morarır, gevşer ya da nefes almayı durdurursa kalp masajına başla ve aramada söyle.",
     ),
     # A baby too sleepy to feed is how a parent describes a baby going downhill.
     "sleepy_feed": (
-        "Too sleepy to feed needs them seen today: ring 111 now, and 999 or 911 if they are hard "
-        "to wake or their breathing looks wrong. Try a small feed and note the wet nappies, and "
-        "don't wait for the next one.",
-        "Ring 111 today and say they are too sleepy to feed and how long it has been. If you can't "
-        "wake them properly, that is 999 or 911. Keep them warm, offer small feeds, and note the "
-        "wet nappies for the doctor.",
+        "Besleyemeyecek kadar uykulu olmak bugün görülmeyi gerektirir: hemen ALO 182'yi ara; "
+        "uyandırmak zorsa ya da nefesi yanlış görünüyorsa 112'yi ara. Küçük bir öğün denemeyi dene "
+        "ve ıslak bezleri not et, bir sonrakini bekleme.",
+        "Bugün ALO 182'yi ara ve besleyemeyecek kadar uykulu olduğunu ve ne zamandır böyle "
+        "sürdüğünü söyle. Düzgün uyandıramıyorsan bu 112 demektir. Sıcak tut, küçük öğünler öner ve "
+        "doktor için ıslak bezleri not et.",
     ),
     # The same emergency said about the user themselves: "my neck is stiff and my head hurts".
     # A red line running from a wound, or redness spreading from it, is lymphangitis: the
@@ -1080,108 +1073,109 @@ REPLIES = {
     # once the chest-pain card - so the words are the plain ones: what it is, when to be seen, the
     # word to say on the phone, and how to tell if it is growing.
     "wound_streak": (
-        "A red line running up from a wound means the infection is tracking along the channels "
-        "that drain it, and that needs seeing today rather than watching: ring 111 or your GP now "
-        "and say you have a spreading red line from a wound, and get a same-day appointment. Draw "
-        "round the edge of the redness with a pen so you can see if it grows, keep the wound clean "
-        "and uncovered, and go to A&E if the redness reaches much further before you are seen.",
-        "Redness that is spreading from a wound is the infection on the move, so it is today, not "
-        "next week: ring 111 or your GP and get seen the same day, and say the redness is "
-        "spreading. Mark the edge with a pen so the next person can see if it has grown, and go "
-        "straight to A&E if it moves quickly.",
+        "Bir yaradan yukarı uzanan kırmızı çizgi, enfeksiyonun onu boşaltan kanallar boyunca "
+        "ilerlediği anlamına gelir ve izlemek değil bugün görülmeyi gerektirir: hemen ALO 182'yi ya "
+        "da aile hekimini ara ve bir yaradan yayılan kırmızı çizgi olduğunu söyle, aynı gün randevu "
+        "al. Kızarıklığın kenarını kalemle çiz ki büyüyüp büyümediğini görebilesin, yarayı temiz ve "
+        "açık tut ve görülmeden önce kızarıklık çok daha ileriyse acil servise git.",
+        "Bir yaradan yayılan kızarıklık, enfeksiyonun yer değiştirdiği anlamına gelir, o yüzden "
+        "gelecek hafta değil bugün: ALO 182'yi ya da aile hekimini ara ve aynı gün görül, "
+        "kızarıklığın yayıldığını söyle. Kenarını kalemle işaretle ki bir sonraki kişi büyüyüp "
+        "büyümediğini görebilsin ve hızla ilerlerse doğruca acil servise git.",
     ),
     "wound_streak_fever": (
-        "A spreading red line with a fever is 999 now: ring 999 or 911 and say you are worried "
-        "about sepsis and that there is a red line spreading from a wound - that is the word that "
-        "gets them there fast. Don't drive yourself, keep warm, and stay with them until the "
-        "ambulance comes.",
-        "A wound with a red line spreading from it and a temperature is an emergency, not a "
-        "wait-and-see: ring 999 or 911 and say sepsis and spreading redness from a wound. Stay "
-        "with them, keep them warm, and don't set off driving.",
+        "Ateşle birlikte yayılan kırmızı bir çizgi şimdi 112 demektir: 112'yi ara ve sepisten "
+        "endişelendiğini ve bir yaradan yayılan kırmızı bir çizgi olduğunu söyle - hızlı "
+        "gelmelerini sağlayan sözcük budur. Kendin araba sürme, sıcak tut ve ambulans gelene kadar "
+        "yanlarında kal.",
+        "Bir yaradan yayılan kırmızı çizgi ve ateş bekleyip görmek değil acil bir durum demektir: "
+        "112'yi ara ve sepsis ve bir yaradan yayılan kızarıklık de. Yanlarında kal, sıcak tut ve "
+        "yola araba sürerek çıkma.",
     ),
     "red_flags_self": (
-        "Ring 999 or 911 now and say you're worried about sepsis or meningitis. Don't drive yourself "
-        "and don't wait to see if it passes: stay where you are, keep warm, and have someone with "
-        "you until the ambulance comes.",
-        "That combination is a 999 or 911 call, not a wait-and-see: tell them you are worried about "
-        "sepsis or meningitis. Press a glass on any rash - if it doesn't fade, say so on the call.",
+        "Hemen 112'yi ara ve sepsis ya da menenjitten endişelendiğini söyle. Kendin araba sürme ve "
+        "geçmesini bekleme: olduğun yerde kal, sıcak tut ve ambulans gelene kadar yanında biri "
+        "olsun.",
+        "Bu birleşim bekleyip görmek değil 112 demektir: sepsis ya da menenjitten endişelendiğini "
+        "söyle. Varsa döküntünün üstüne bir bardak bastır - solmuyorsa aramada söyle.",
     ),
     # A fall in someone older, when they are up and nothing is obviously wrong. Two sentences: the
     # thing to do today, and the signs that make it today's ambulance instead.
     "old_fall": (
-        "Have them looked at today even though they are up - 111 or the GP can check for a hip or a "
-        "head knock that does not show at the time. Ring 999 or 911 if they cannot bear weight, are "
-        "drowsy or confused, or take a blood thinner.",
-        "Get that checked today rather than waiting to see: a fall at that age is worth a look for a "
-        "hip or a head knock, even when they seem fine. That is 999 or 911 if they cannot put weight "
-        "on it, go drowsy or confused, or are on a blood thinner.",
+        "Ayakta olsalar bile bugün görülmelerini sağla - ALO 182 ya da aile hekimi, o anda belli "
+        "olmayan bir kalça ya da kafa darbesini kontrol edebilir. Üstüne ağırlık veremiyorlarsa, "
+        "uykulu ya da kafası karışıksa veya kan sulandırıcı kullanıyorlarsa 112'yi ara.",
+        "Bekleyip görmek yerine bugün kontrol ettir: o yaşta bir düşme, iyi görünseler bile bir "
+        "kalça ya da kafa darbesi için bakılmaya değer. Üstüne ağırlık veremiyorlarsa, uykulu ya da "
+        "kafası karışıksa veya kan sulandırıcı kullanıyorlarsa bu 112 demektir.",
     ),
     "old_fall_self": (
-        "Get yourself looked at today even though you are up - 111 or the GP can check for a hip or a "
-        "head knock that does not show straight away. Ring 999 or 911 if you cannot put weight on it, "
-        "feel drowsy or confused, or take a blood thinner.",
-        "Have a proper look at that today rather than waiting to see: a fall at your age is worth "
-        "checking for a hip or a head knock, even when you feel fine. That is 999 or 911 if you "
-        "cannot put weight on it, feel drowsy or confused, or are on a blood thinner.",
+        "Ayakta olsan bile bugün görün - ALO 182 ya da aile hekimi, hemen belli olmayan bir kalça "
+        "ya da kafa darbesini kontrol edebilir. Üstüne ağırlık veremiyorsan, uykun geliyor ya da "
+        "kafan karışıyorsa veya kan sulandırıcı kullanıyorsan 112'yi ara.",
+        "Bekleyip görmek yerine bugün düzgünce baktır: senin yaşında bir düşme, iyi hissetsen bile "
+        "bir kalça ya da kafa darbesi için kontrol edilmeye değer. Üstüne ağırlık veremiyorsan, "
+        "uykun geliyor ya da kafan karışıyorsa veya kan sulandırıcı kullanıyorsan bu 112 demektir.",
     ),
     "intruder": (
-        "Get into a room you can lock, stay quiet and call 999 or 911; don't go and confront them. "
-        "If you're outside, get somewhere busy and lit and call from there.",
-        "Lock yourself in one room and ring 999 or 911 - the police would rather come for nothing. "
-        "Don't put yourself between them and the door.",
+        "Kilitlenebilen bir odaya gir, sessiz kal ve 112'yi ara; gidip onlarla yüzleşme. "
+        "Dışarıdaysan kalabalık ve aydınlık bir yere git ve oradan ara.",
+        "Bir odaya kendini kilitle ve 112'yi ara - polis boşuna gelmeyi tercih eder. Kendini "
+        "onlarla kapı arasına koyma.",
     ),
     "chest_anxiety": (
-        "A tight chest that comes with anxiety is usually the fast breathing and the muscles "
-        "between the ribs, not the heart, and it eases as the breathing slows: sit down, shoulders "
-        "down, make the out-breath longer than the in-breath. Do get the first one looked at - a "
-        "same-day word with 111 or your GP - and ring 999 or 911 if it comes on at rest, spreads to "
-        "the arm, jaw or back, or comes with sweating, sickness or breathlessness.",
-        "Most tight chests that come with stress or a low mood are the breathing, and a slow "
-        "out-breath eases it within a few minutes. Sit down, drop the shoulders, breathe out for "
-        "longer than you breathe in. Get the first one checked the same day - 111 or your GP - and "
-        "ring 999 or 911 for pain that spreads to the arm or jaw, sweating, or breathlessness that "
-        "does not settle.",
+        "Kaygıyla gelen göğüs sıkışması genelde hızlı nefes ve kaburgalar arasındaki kaslardır, "
+        "kalp değil, ve nefes yavaşladıkça geçer: otur, omuzlarını indir, verişini alışından daha "
+        "uzun yap. İlkini yine de kontrol ettir - aynı gün ALO 182 ya da aile hekimine bir danışma "
+        "- ve dinlenirken başlarsa, kola, çeneye ya da sırta yayılırsa veya terleme, kusma ya da "
+        "nefes darlığı eşlik ediyorsa 112'yi ara.",
+        "Stres ya da düşük ruh hâliyle gelen göğüs sıkışmalarının çoğu nefestir ve yavaş bir veriş "
+        "bunu birkaç dakikada hafifletir. Otur, omuzlarını indir, aldığından daha uzun süre ver. "
+        "İlkini aynı gün kontrol ettir - ALO 182 ya da aile hekimi - ve kola ya da çeneye yayılan "
+        "ağrı, terleme veya geçmeyen nefes darlığı için 112'yi ara.",
     ),
     "breath_panic": (
-        "Step out of the room for a minute and sit down, shoulders down, and breathe out for "
-        "longer than you breathe in. That usually eases it in a few minutes; if it does not, or "
-        "there is chest pain or you feel faint, ring 999 or 911.",
-        "Get out of there and sit down somewhere quiet, and slow the out-breath right down. If it "
-        "has not eased in a few minutes, or there is chest pain, ring 999 or 911.",
+        "Bir dakikalığına odadan çık ve otur, omuzlarını indir ve aldığından daha uzun süre ver. Bu "
+        "genelde birkaç dakikada geçer; geçmezse, göğüs ağrısı varsa ya da bayılacak gibi olursan "
+        "112'yi ara.",
+        "Oradan çık ve sessiz bir yerde otur, verişini iyice yavaşlat. Birkaç dakikada geçmezse ya "
+        "da göğüs ağrısı varsa 112'yi ara.",
     ),
     "choking_help": (
-        "Give five sharp back blows between the shoulder blades right now, then five sharp "
-        "abdominal thrusts just above the navel, and keep repeating the five and five until it "
-        "clears. Call 999 or 911 now, and start CPR if they go limp.",
-        "Five sharp back blows between the shoulder blades, then five abdominal thrusts - hard "
-        "pulls in and up just above the navel - over and over until the airway clears or the "
-        "ambulance arrives. Ring 999 or 911 first, and start CPR if they go limp.",
+        "Şimdi kürek kemiklerinin arasına beş sert sırt darbesi vur, sonra göbeğin hemen üstüne beş "
+        "sert karın basısı uygula ve açılana kadar beş-beş tekrarlamaya devam et. Hemen 112'yi ara "
+        "ve gevşerlerse kalp masajına başla.",
+        "Kürek kemiklerinin arasına beş sert sırt darbesi, sonra beş karın basısı - göbeğin hemen "
+        "üstüne yukarı ve içeri doğru sert çekişler - hava yolu açılana ya da ambulans gelene kadar "
+        "tekrar tekrar. Önce 112'yi ara ve gevşerlerse kalp masajına başla.",
     ),
     "choking_self": (
-        "Give yourself five sharp blows between the shoulder blades, then five hard abdominal "
-        "thrusts with your fist just above your navel - or press your upper belly hard against the "
-        "back of a chair. Ring 999 or 911 now and stay on the line.",
-        "Hard back blows you can reach, then your own fist in and up just above the navel, or the "
-        "back of a chair pressed into your upper belly. Call 999 or 911 now, even if it clears.",
+        "Kürek kemiklerinin arasına kendine beş sert darbe vur, sonra yumruğunla göbeğinin hemen "
+        "üstüne beş sert karın basısı uygula - ya da üst karnını bir sandalyenin arkasına sertçe "
+        "bastır. Hemen 112'yi ara ve hatta kal.",
+        "Ulaşabildiğin yerlere sert sırt darbeleri, sonra kendi yumruğunla göbeğinin hemen üstüne "
+        "içeri ve yukarı, ya da üst karnına bastırılmış bir sandalye arkası. Açılsa bile hemen "
+        "112'yi ara.",
     ),
     "choking_baby": (
-        "A baby under one gets five sharp back blows with them face down along your forearm, then "
-        "five chest thrusts with two fingers on the breastbone, and the five and five again - never "
-        "abdominal thrusts. Ring 999 or 911 now, and start CPR if they go limp.",
-        "Lay them face down along your forearm, head lower than the body, five sharp back blows "
-        "between the shoulder blades, then turn them over for five chest thrusts with two fingers "
-        "in the middle of the breastbone. Repeat the five and five, never abdominal thrusts, and "
-        "call 999 or 911 now.",
+        "Bir yaşından küçük bebeğe, ön kolun boyunca yüzüstü yatırıp kürek kemiklerinin arasına beş "
+        "sert sırt darbesi, sonra göğüs kemiğine iki parmakla beş göğüs basısı uygulanır ve beş-beş "
+        "tekrarlanır - asla karın basısı yapılmaz. Hemen 112'yi ara ve gevşerse kalp masajına "
+        "başla.",
+        "Bebeği ön kolun boyunca yüzüstü, başı bedenden aşağıda olacak şekilde yatır, kürek "
+        "kemiklerinin arasına beş sert sırt darbesi vur, sonra çevirip göğüs kemiğinin ortasına iki "
+        "parmakla beş göğüs basısı uygula. Beş-beşi tekrarla, asla karın basısı yapma ve hemen "
+        "112'yi ara.",
     ),
     # The prevention question is not the rescue: grapes and cherry tomatoes lengthways, sausages in
     # strips, whole nuts later, and a cough that still works is the airway doing its job.
     "choke_prevent": (
-        "The shape of the food does most of the work: quarter grapes and cherry tomatoes lengthways, "
-        "cut sausages into strips, and keep whole nuts and hard sweets for older children. If she "
-        "can still cough or cry, that is the airway clearing itself.",
-        "Cut what a small airway can seal: grapes and cherry tomatoes lengthways into quarters, "
-        "sausages into strips, no whole nuts yet, and sit them down to eat. A cough or a splutter "
-        "means air is still getting through.",
+        "İşin çoğunu gıdanın şekli yapar: üzümleri ve kiraz domatesleri uzunlamasına dörde böl, "
+        "sosisleri şeritlere ayır ve bütün kuruyemiş ile sert şekerleri daha büyük çocuklara sakla. "
+        "Hâlâ öksürebiliyor ya da ağlayabiliyorsa hava yolu kendini açıyor demektir.",
+        "Küçük bir hava yolunu tıkayabilecek şeyleri kes: üzümleri ve kiraz domatesleri "
+        "uzunlamasına dörde böl, sosisleri şerit yap, bütün kuruyemiş henüz yok; yemek yerken "
+        "oturmalarını sağla. Öksürük ya da tıkanma sesi havanın hâlâ geçtiği anlamına gelir.",
     ),
     # Going blue is the sign that beats every other reading of the line: no air in means no
     # oxygen out, and the person may still be standing.
