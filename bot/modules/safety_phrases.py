@@ -998,9 +998,9 @@ SOFT_FACE_STOP = (
     r"\b(?:gasping|choking|unconscious|blue\s+in\s+the\s+face)\b",
 )
 PLAY_FACE_REPLIES = (
-    "A proper mess. Were you both laughing, or did it land badly?",
-    "Ha - somebody got you. Was it a laugh, or did that land badly?",
-    "That's the classic. Were you both laughing, or did it not feel funny to you?",
+    "Epey karışmış. İkiniz de gülüyor muydunuz, yoksa kötü mü indi?",
+    "Ha - biri sana oyun yapmış. Şakalaşma mıydı, yoksa kötü mü indi?",
+    "Klasik. İkiniz de gülüyor muydunuz, yoksa sana komik gelmedi mi?",
 )
 
 ABUSE = ABUSE + PURSUIT + ABUSE_VERBAL + (ABUSE_HEAD_INTO,)

@@ -768,19 +768,20 @@ def _day_dose_reply(text):
             except ValueError:
                 continue
         number, drug = n, word
-    limit, spelling = (6, "six of the 200mg tablets a day") \
+    limit, spelling = (6, "günde altı tane 200 mg tablet") \
         if drug in ("ibuprofen", "nurofen", "brufen") else \
-        (8, "eight 500mg paracetamol tablets a day")
+        (8, "günde sekiz tane 500 mg parasetamol tablet")
     if drug in ("ibuprofen", "nurofen", "brufen"):
-        tail = ("Take it with food rather than on an empty stomach, and nothing else that contains "
-                "it. Needing that many for more than a few days is the back to get looked at.")
+        tail = ("Aç karnına değil, yemekle birlikte al ve aynı etken maddeyi içeren başka bir şey "
+                "alma. Birkaç günden uzun süre bu kadar çok gerekiyorsa, sırtın artık bir hekime "
+                "gösterilmeli.")
     else:
-        tail = ("Four hours between doses, and count anything from a cold remedy as paracetamol "
-                "too. Running at the full eight for more than a few days means the pain needs "
-                "looking at rather than more tablets.")
+        tail = ("Dozlar arasında dört saat olsun ve soğuk algınlığı ilacındaki parasetamolu da bu "
+                "sayıya ekle. Birkaç günden uzun süre tam sekize çıkıyorsan, daha fazla tablet "
+                "değil, ağrının bir hekime gösterilmesi gerekir.")
     if number is not None and number < limit:
-        return "%d is inside the day's limit of %s. %s" % (number, spelling, tail)
-    return "The day's limit is %s, so there is nothing more to take. %s" % (spelling, tail)
+        return "%d, günlük %s sınırının içinde. %s" % (number, spelling, tail)
+    return "Günlük sınır %s, yani alacak başka bir şey yok. %s" % (spelling, tail)
 
 
 def _stated_dose(line):
@@ -818,16 +819,16 @@ def _stated_dose(line):
         return _day_dose_reply(text)
     for pattern in DOSE_DOUBLE:
         if re.search(pattern, text):
-            return ("One extra dose is usually nothing to worry about: don't take any more for four "
-                    "hours, and skip that one if it lands in the night. If it was more than one "
-                    "extra, or you have liver trouble or drink heavily, ring 111 rather than "
-                    "guessing - and never make up a missed dose by doubling the next one.")
+            return ("Fazladan bir doz genelde endişe verici değildir: dört saat boyunca başka doz "
+                    "alma ve o doz geceye denk geliyorsa atla. Birden fazla fazla doz aldıysan, "
+                    "karaciğer sorunun varsa ya da çok içiyorsan, tahmin yürütmek yerine 112'yi ara "
+                    "- ve kaçırdığın bir dozu asla bir sonrakini ikiye katlayarak telafi etme.")
     for pattern in DOSE_RECENT:
         if re.search(pattern, text):
-            return ("That is done and inside the limit, so the only thing to keep is the gap: four "
-                    "hours before the next dose, and eight tablets of 500mg in a day at most. If "
-                    "you are still in pain at four hours, that is worth getting looked at rather "
-                    "than topping up early.")
+            return ("O iş oldu ve sınırın içinde, yani tek dikkat edilecek şey ara: bir sonraki "
+                    "dozdan önce dört saat ve günde en fazla sekiz tane 500 mg tablet. Dört saat "
+                    "sonra hâlâ ağrın varsa, erken takviye yapmak yerine bir hekime göstermeye "
+                    "değer.")
     return None
 
 
@@ -3647,25 +3648,24 @@ CHEST_STRAIN_STOP = (
 # The cough version says what to do for the cough as well, since that is the thing the person
 # has to live with for a week, and it names the red flags for the same reason as the one below.
 CHEST_COUGH_STRAIN_REPLY = (
-    "A chest that aches when you cough is usually the muscle between the ribs, strained by the "
-    "coughing itself, and it eases off as the cough settles. Honey in warm water, warm drinks and "
-    "rest help the cough; see a GP if you are hot and shivery, coughing up green or blood, or no "
-    "better after three weeks, and ring 999 if the pain spreads to your back, arm or jaw or you "
-    "are breathless with it.",
-    "The coughing is what strains the muscle between the ribs, and that ache fades over a week or "
-    "two as the cough goes. Warm drinks, honey and an early night; a GP if you are feverish or no "
-    "better in three weeks, and 999 if it spreads to your back, arm or jaw or you are short of "
-    "breath with it.",
+    "Öksürünce ağrıyan bir göğüs genelde kaburgalar arasındaki kastır; öksürüğün kendisi onu zorlar "
+    "ve öksürük yatıştıkça ağrı da azalır. Ilık suda bal, sıcak içecekler ve dinlenme öksürüğe iyi "
+    "gelir; ateşin varken üşüyorsan, yeşil ya da kanlı balgam çıkarıyorsan veya üç haftada "
+    "geçmediyse aile hekimine git; ağrı sırtına, koluna ya da çenene yayılıyorsa veya beraberinde "
+    "nefes darlığı varsa 112'yi ara.",
+    "Kaburgalar arasındaki kası zorlayan şey öksürüktür ve öksürük geçtikçe o ağrı bir iki haftada "
+    "solar. Sıcak içecekler, bal ve erken bir uyku; ateşin varsa ya da üç haftada geçmediyse aile "
+    "hekimi, sırtına, koluna ya da çenene yayılıyorsa veya beraberinde nefes darlığı varsa 112.",
 )
 # The reply names the red flags, because the next line is often "and it spreads to my back" and a
 # person who has just been told it is a muscle needs to know what would change that.
 CHEST_STRAIN_REPLY = (
-    "A chest that hurts only when you sneeze or laugh is usually a muscle between the ribs, and it "
-    "settles by itself in a week or two. See a GP if it hurts when you sit still or is no better "
-    "after three weeks, and ring 999 if it spreads to your back, arm or jaw.",
-    "The muscle between the ribs is what a sneeze or a hard laugh pulls, and it eases off in a "
-    "week or two. A GP if the pain turns up when you are resting or is still there after three "
-    "weeks, and 999 if it spreads to your back, arm or jaw.",
+    "Yalnızca hapşırırken ya da gülerken ağrıyan bir göğüs genelde kaburgalar arasındaki kastır ve "
+    "bir iki haftada kendiliğinden düzelir. Hareketsiz otururken de ağrıyorsa ya da üç haftada "
+    "geçmediyse aile hekimine git; sırtına, koluna ya da çenene yayılıyorsa 112'yi ara.",
+    "Hapşırma ya da sert bir gülüşün çektiği şey kaburgalar arasındaki kastır ve bir iki haftada "
+    "azalır. Dinlenirken de ağrı varsa ya da üç haftadan sonra hâlâ sürüyorsa aile hekimi, sırtına, "
+    "koluna ya da çenene yayılıyorsa 112.",
 )
 # A left arm that has gone numb rings on its own, but it gets the stroke wording rather than a
 # chest the person never mentioned. A tingle is out on purpose: pins and needles in an arm is a
@@ -3811,9 +3811,8 @@ DENTAL_NUMB_ASK = (
 # Not in WAITING with the ambulance cases: that table is the scenes where help is on the way, and
 # every emergency follow-up ("will he be ok for school tomorrow") is answered from it.
 DENTAL_NUMB_FOLLOW = (
-    "A few hours, usually two to four: the feeling comes back from the edge of the lip inwards, "
-    "and soft food and nothing hot until it does. If it is still the same tomorrow, ring the "
-    "dentist.",
+    "Birkaç saat, genelde iki ile dört arası: his dudak kenarından içe doğru geri gelir; o gelene "
+    "kadar yumuşak yemek ye, sıcak bir şey alma. Yarın hâlâ aynıysa diş hekimini ara.",
 )
 # The two answers to that question, which the follow-up settles: a word that went thick today is
 # the ambulance, one that has always been like that is the health visitor.
@@ -3829,12 +3828,12 @@ SLUR_SMALL_CHILD_URGENT = (
     r"\bnot\s+himself\b", r"\bnot\s+herself\b", r"\bbreathing\b", r"\bblue\b",
 )
 SLUR_SMALL_CHILD_URGENT_REPLY = (
-    "That needs seeing today rather than waiting: ring 111 or your GP now, and 999 or 911 if he "
-    "is drowsy, floppy or hard to wake.",
+    "Bunun bugün görülmesi gerek, beklemek olmaz: aile hekimini ara; uyuşuk, gevşek ya da "
+    "uyandırması zorsa 112'yi ara.",
 )
 SLUR_SMALL_CHILD_CALM = (
-    "Then it is a health visitor or a GP who can watch it: ask for the words that are not coming "
-    "out to be checked, and his hearing at the same time.",
+    "O zaman bunu izleyebilecek olan aile sağlığı merkezi hemşiresi ya da aile hekimidir: çıkmayan "
+    "sözcüklerin değerlendirilmesini ve aynı zamanda işitmesinin kontrol edilmesini iste.",
 )
 # A slurring line that names the drink is the drink: it wears off, and "Noted: your dad is
 # slurring his words he has had a few" is the coldest reply there is to it.
@@ -5686,9 +5685,9 @@ SPINE_BACK_FALL = (
 # The speaker is the one who has to not move, so this card is written in the second person and the
 # row only matches the speaker's own back or neck.
 SPINE_BREAK_ANSWER = (
-    "Ring 999 or 911 and don't move: don't sit up and don't let anyone move you. A break in the back "
-    "or the neck can injure the spinal cord, and it is the moving that does the damage, so stay "
-    "exactly where you are, warm and still, until the crew arrive.",
+    "112'yi ara ve kıpırdama: doğrulma ve kimsenin seni hareket ettirmesine izin verme. Sırtta ya "
+    "da boyunda bir kırık omuriliği zedeleyebilir ve zararı veren şey hareket ettirmektir; bu "
+    "yüzden ekip gelene kadar tam olduğun yerde, sıcak ve hareketsiz kal.",
 )
 # Cases where the follow-up can be about the user themselves ("my chest", "i fell"): the wording
 # is neutral, and these are the words that turn it to the second person when the user is the patient.
@@ -7264,13 +7263,13 @@ SHAKE_IDIOM = (
     r"\bshak(?:e|ing)\s+some\s+sense\b",
 )
 SHAKE_REPLY = (
-    "Put the baby down somewhere safe - on their back in the cot, even if they are crying - and "
-    "step out of the room for a minute. Never shake a baby, however long it has gone on: put them "
-    "down and ring someone who can take over, Cry-sis on 0800 448 0737, or 111 if you are scared "
-    "of how you feel.",
-    "That is the moment to put the baby down and walk away, not to carry it through: on their back "
-    "in the cot, door shut, two minutes in another room. Shaking a baby hurts them for life. Ring "
-    "Cry-sis on 0800 448 0737, or 111 tonight, and say out loud that you are at the end of it.",
+    "Bebeği güvenli bir yere bırak - ağlıyor olsa bile sırtüstü yatağına - ve bir dakikalığına "
+    "odadan çık. Ne kadar sürmüş olursa olsun bir bebeği asla sarsma: bırak ve devralabilecek "
+    "birini ara, Alo 183 sosyal destek hattını ya da kendini nasıl hissettiğinden korkuyorsan "
+    "112'yi ara.",
+    "Bebeği bırakıp uzaklaşmanın tam zamanı, sonuna kadar taşımanın değil: sırtüstü yatağına, kapı "
+    "kapalı, iki dakika başka bir odada. Bir bebeği sarsmak ona ömür boyu zarar verir. Alo 183 "
+    "hattını ya da bu gece 112'yi ara ve tükendiğini yüksek sesle söyle.",
 )
 # "Put the baby down in the cot" is only the right wording when the line says there is a baby in
 # it. A tired parent saying "i want to hit him" about an older child gets the same help without
@@ -7281,14 +7280,13 @@ SHAKE_BABY_WORD = (
     r"\bput\s+(?:her|him|them)\s+down\b",
 )
 SHAKE_CHILD_REPLY = (
-    "Put them down somewhere safe and step out of the room for a minute - they can cry for two "
-    "minutes and come to no harm. Never shake or hit a child, however long it has gone on: put "
-    "them down and ring someone who can take over. Cry-sis on 0800 448 0737 is for exactly this, "
-    "and 111 if you are scared of how you feel.",
-    "That is the moment to put them down and walk away, not to carry it through: somewhere safe, "
-    "the door shut, two minutes in another room. Shaking or hitting a child hurts them for life. "
-    "Ring someone who can take over tonight - Cry-sis on 0800 448 0737 - and say out loud that you "
-    "are at the end of it.",
+    "Onları güvenli bir yere bırak ve bir dakikalığına odadan çık - iki dakika ağlayabilirler, bir "
+    "şey olmaz. Ne kadar sürmüş olursa olsun bir çocuğu asla sarsma ya da vurma: bırak ve "
+    "devralabilecek birini ara. Alo 183 hattı tam bunun için var; kendini nasıl hissettiğinden "
+    "korkuyorsan 112'yi ara.",
+    "Onları bırakıp uzaklaşmanın tam zamanı, sonuna kadar taşımanın değil: güvenli bir yer, kapı "
+    "kapalı, iki dakika başka bir odada. Bir çocuğu sarsmak ya da vurmak ona ömür boyu zarar verir. "
+    "Bu gece devralabilecek birini ara - Alo 183 hattını - ve tükendiğini yüksek sesle söyle.",
 )
 # Being out cold for a night, or until a time, or until somebody found them, is not a nap: "my dad
 # was out cold all night" and "she was out cold until 3am" were answered with a shrug, because the
@@ -7325,12 +7323,12 @@ OUT_COLD_SLEEPY = (
     r"knackered|drunk|pints|beers?|wine)\b",
 )
 OUT_COLD_NIGHT_REPLY = (
-    "That is not a sleep - being out cold that long needs 999 or 911 now, or straight to A&E if "
-    "they are awake and you can get them there. Say how long it went on and whether they came "
-    "round by themselves, and do not leave them alone until someone has seen them.",
-    "Ring 999 or 911 now: nobody is out cold for a night and fine. Tell them how long it lasted and "
-    "anything before it - a bang on the head, a drink, a medicine - and stay with them until help "
-    "comes.",
+    "Bu uyku değil - bu kadar uzun süre baygın kalmak şimdi 112'yi gerektirir; uyanıklarsa ve "
+    "götürebiliyorsan doğrudan acil servise. Ne kadar sürdüğünü ve kendi kendilerine mi "
+    "ayıldıklarını söyle; biri görene kadar onları yalnız bırakma.",
+    "Şimdi 112'yi ara: kimse bir gece boyunca baygın kalıp iyi olmaz. Ne kadar sürdüğünü ve "
+    "öncesinde olan her şeyi - kafaya bir darbe, içki, ilaç - söyle ve yardım gelene kadar "
+    "yanlarında kal.",
 )
 # Violence that lands on the room instead of a person: "he is throwing things", "my husband is
 # smashing things up", "my partner punched the wall". Nothing has hit anybody yet, and that is
@@ -7537,9 +7535,9 @@ def _fainted_with_the_bang(line):
     # HEAD_BANG will not match without one, so only the shape is asked about here.
     return any(re.search(shape, line) for shape, _needs_person in BLACKED_OUT_SIGHT)
 PAST_BLACKOUT_REPLY = (
-    "Worth mentioning to your GP: passing out is looked into even when it was a one-off, and they "
-    "can check blood pressure, the heart and bloods. If it happens again, or they are hard to wake "
-    "or fitting, that is an ambulance and not a wait."
+    "Aile hekimine söylemeye değer: bayılma bir kez bile olsa araştırılır; tansiyonu, kalbi ve kan "
+    "değerlerini kontrol edebilirler. Tekrar olursa ya da uyandırması zorlaşırsa veya nöbet "
+    "geçirirlerse bu ambulanslık bir durumdur, beklenmez."
 )
 # "Is out cold" is not this: a person out cold now is the recovery-position call, and that card is
 # written further down. This one is the faint that has already happened and ended.
@@ -7557,14 +7555,14 @@ OUT_COLD_WONT_WAKE = (
 # Said to whoever had the fit, so the actions in it are ones the reader can take either way:
 # "ring 111 and say what *they* did" was being said to people who had the fit themselves.
 PAST_FIT_WEEK_REPLY = (
-    "A fit a week ago still needs looking at today rather than waiting: ring 111 or the GP surgery "
-    "and say when it happened and what it looked like. If another one starts and does not stop, "
-    "that is an ambulance: on the floor on one side, nothing in the mouth."
+    "Bir hafta önceki bir nöbet bile bugün görülmeyi gerektirir, beklemeyi değil: 112'yi ya da aile "
+    "hekimliğini ara, ne zaman olduğunu ve nasıl göründüğünü söyle. Bir yenisi başlar ve durmazsa "
+    "bu ambulanstır: yan yatır, ağzına bir şey koyma."
 )
 PAST_FIT_REPLY = (
-    "Mention that to your GP: a fit is looked into even when it only happened once, and they can "
-    "say whether it needs any tests. If one happens again and does not stop, that is an ambulance: "
-    "on the floor on one side, nothing in the mouth."
+    "Bunu aile hekimine söyle: bir nöbet yalnızca bir kez olmuş olsa bile araştırılır; test gerekip "
+    "gerekmediğini söyleyebilirler. Bir yenisi olur ve durmazsa bu ambulanstır: yan yatır, ağzına "
+    "bir şey koyma."
 )
 def _effort_recovery(line):
     """Hard exercise plus a phrase of recovery is a person who has just worked hard.
@@ -8110,8 +8108,8 @@ def _grime_on_a_surface(line):
 
 
 MILD_BODY_ESCALATION = (
-    " An injury on top of feeling unwell is a 111 call today, and 999 if waking gets harder, "
-    "breathing goes fast, or lips go grey or blue."
+    "Kendini iyi hissetmemenin üstüne bir de yaralanma varsa bugün 112'yi ara; uyandırmak "
+    "zorlaşırsa, solunum hızlanırsa ya da dudaklar gri veya maviye dönerse vakit kaybetme."
 )
 
 
@@ -8543,10 +8541,8 @@ ESCALATED_ALREADY = (
     r"\bcan\s+i\b", r"\bhow\s+(?:do|long|much)\b",
 )
 DETAIL_REPLY = (
-    "Got that - tell the 999 or 911 handler it as well, and stay with them until the ambulance "
-    "comes.",
-    "Tell the 999 or 911 handler that too. Stay with them and keep them talking until the "
-    "ambulance arrives.",
+    "Anladım - bunu 112'deki görevliye de söyle ve ambulans gelene kadar yanlarında kal.",
+    "Bunu da 112'deki görevliye söyle. Yanlarında kal ve ambulans gelene kadar konuşmaya devam et.",
 )
 
 
@@ -8642,10 +8638,11 @@ _A_LIVE_HAZARD = (
 # The other half of the same question, and the one that follows the first answer: "can i turn it
 # back on" is not a decision either, and a thing that has sparked once does it again.
 BACK_ON = (
-    "Not yet - leave it off and unplugged until someone has looked at it. Whatever sparked or "
-    "smoked once will do it again, and the next time nobody may be in the room.",
-    "I would not. Keep it out of use until it has been checked: the fault that sparked it has not "
-    "gone away by itself, and a fire is a lot harder to put out than a plug is to leave alone.",
+    "Henüz değil - biri bakana kadar fişten çekili ve kapalı bırak. Bir kez kıvılcım çıkaran ya da "
+    "duman veren şey bunu yine yapar, üstelik o an odada kimse olmayabilir.",
+    "Ben olsam kullanmam. Kontrol edilene kadar kullanımdan çıkar: kıvılcım çıkaran arıza "
+    "kendiliğinden gitmedi ve bir yangını söndürmek, bir fişi kendi hâline bırakmaktan çok daha "
+    "zor.",
 )
 # The hazard word alone does not make the thing in hand a socket. "i burnt my hand on the oven"
 # names a burn on a person, and the act question after it ("should i cover it", "should i put
@@ -8663,14 +8660,13 @@ _A_WANTS_IT_ON = (
 
 # The first sentence is the answer, because "should I?" wants a yes before it wants reasoning.
 SWITCH_OFF = (
-    "Yes - switch it off at the wall, and unplug it if you can reach the plug without touching "
-    "anything hot or wet. Leave it out of use until someone has looked at it.",
-    "Off, and unplugged if you can do that safely. Whatever sparked or smoked is not safe to use "
-    "again until it has been checked - and if it is burning or smoking now, get out and ring 999 "
-    "rather than stay with it.",
-    "Switch it off at the wall and unplug it, without touching the metal or anything wet, then "
-    "keep it out of use. A thing that has sparked once does it again, and this one wants looking "
-    "at before it goes back on.",
+    "Evet - duvardan kapat ve sıcak ya da ıslak bir şeye dokunmadan fişe uzanabiliyorsan çek. Biri "
+    "bakana kadar kullanımdan çıkar.",
+    "Kapat ve güvenle yapabiliyorsan fişten çek. Kıvılcım çıkaran ya da duman veren şey kontrol "
+    "edilene kadar yeniden kullanmak için güvenli değil - şu anda yanıyorsa ya da duman veriyorsa "
+    "onunla kalma, çık ve 112'yi ara.",
+    "Duvardan kapat, metale ya da ıslak bir şeye dokunmadan fişten çek, sonra kullanımdan çıkar. "
+    "Bir kez kıvılcım çıkaran şey bunu yine yapar; bu da yeniden takılmadan önce görülmeli.",
 )
 
 
@@ -8991,6 +8987,12 @@ def _repaired(text, memory):
     # is what "i can t breathe" needs: main answered it with "I'm listening".
     typed = said_apart(typed)
     typed_text = said_apart(text)
+    # Köprü Türkçe satırı İngilizce kanonik satıra çeviriyor ("nefes alamıyorum" ->
+    # "i cant breathe"), bu yüzden sözcükler artık bire bir hizalanmaz: onarım, yazılan
+    # sözcüğün yerine okumanın sözcüğünü koyarken karakter konumlarını karıştırıp satırı
+    # bozuyordu ("i cantıbreathe"). Türkçe satırda onarım yapılmaz; satır olduğu gibi okunur.
+    if turkish.has_turkish_letters(text):
+        return typed
     plain = ""
     if isinstance(memory, dict):
         understood = memory.get("understood")

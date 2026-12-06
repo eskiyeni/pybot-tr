@@ -528,80 +528,80 @@ SELF_HARM_HABIT = (
 
 HEAL_TIME = {
     "sprain": (
-        "It depends how bad it is. A mild sprain is usually much better in one to two weeks and "
-        "normal again in four to six; a bad one with a lot of bruising can take eight to twelve "
-        "weeks, and the first 48 hours of rest, ice and keeping it raised are what set that up. "
-        "Start gentle movement and walking on it as the pain allows rather than staying off it, "
-        "and get it seen if you cannot put weight on it at all, it is very swollen, or it is no "
-        "better after a week.",
-        "Most sprains are much better in one to two weeks and properly right in four to six; a bad "
-        "one can take a couple of months. Ice and rest for the first two days, then gentle walking "
-        "and moving it as far as it lets you. A joint you cannot put weight on, or one that is no "
-        "better after a week, is worth having looked at."),
+        "Ne kadar kötü olduğuna bağlı. Hafif bir burkulma genelde bir iki haftada çok daha iyi "
+        "olur, dört ile altı haftada tamamen düzelir; çok morarmış kötü bir burkulma sekiz ile on "
+        "iki hafta sürebilir ve bunu belirleyen şey ilk 48 saatteki dinlenme, buz ve ayağı yukarıda "
+        "tutmadır. Üstüne hiç basamıyorsan, çok şişmişse ya da bir haftada iyileşmediyse mutlaka "
+        "göster; ağrının izin verdiği ölçüde yumuşak hareket ve yürüyüşe başla, tamamen hareketsiz "
+        "kalma.",
+        "Çoğu burkulma bir iki haftada çok daha iyi olur, dört ile altı haftada tamamen düzelir; "
+        "kötü bir burkulma birkaç ay sürebilir. İlk iki gün buz ve dinlenme, sonra izin verdiği "
+        "kadar yumuşak yürüyüş ve hareket. Üstüne basamadığın ya da bir haftada iyileşmeyen bir "
+        "eklemi göstermeye değer."),
     "burn": (
-        "A small burn usually settles in a week to ten days, and a blistering one takes about two "
-        "to three weeks to heal from underneath. Keep it clean and covered and leave blisters "
-        "alone; anything bigger than your palm, on the face or hands, or slow to heal after two "
-        "weeks should be seen.",
-        "A small burn is mostly fine in seven to ten days, and a blistered one in about two to "
-        "three weeks. Leave the blisters alone and keep it covered; a burn that is not healing "
-        "after a fortnight, or is on the face or hands, needs a nurse."),
+        "Küçük bir yanık genelde bir hafta ile on günde iyileşir; su toplamış bir yanık alttan "
+        "yaklaşık iki üç haftada kapanır. Temiz tut ve üstünü ört, kabarcıklara dokunma; avucundan "
+        "büyük olan, yüzde ya da ellerde olan veya iki haftada iyileşmeyen her şey görülmeli.",
+        "Küçük bir yanık çoğunlukla yedi on günde iyi olur, su toplamış olanı yaklaşık iki üç "
+        "haftada. Kabarcıklara dokunma ve üstünü ört; iki haftada iyileşmeyen ya da yüzde veya "
+        "ellerde olan bir yanığı bir hemşire görmeli."),
     "blister": (
-        "A rubbed blister drains and dries up in about three to five days and the skin under it "
-        "is new in a week or two; leave the roof on, cover it with a padded plaster and keep it "
-        "dry. One that is hot, spreading or weeping pus is the doctor's rather than time.",
-        "Most blisters settle in three to five days and are properly new skin in a week or two. "
-        "Cover it, don't pop it, and keep it dry; hot, spreading or pus needs a doctor."),
+        "Sürtünmeden oluşan bir kabarcık yaklaşık üç ile beş günde boşalıp kurur, altındaki deri "
+        "bir iki haftada yenilenir; üstünü koparma, yastıklı bir yara bandıyla kapat ve kuru tut. "
+        "Sıcaklaşan, yayılan ya da irin sızdıran bir kabarcık zamana değil hekime aittir.",
+        "Çoğu kabarcık üç ile beş günde yatışır, bir iki haftada tamamen yeni deri olur. Üstünü "
+        "ört, patlatma ve kuru tut; sıcaklaşan, yayılan ya da irinleşen hekimliktir."),
     "cut": (
-        "A small cut closes over in a few days and is usually fully healed in a week or two, with "
-        "the edges kept together and the dressing changed. Redness spreading, pus, or a cut that "
-        "gapes needs to be seen the same day rather than waited on.",
-        "Small cuts close in a few days and are properly healed in a week or two. Keep it clean and "
-        "covered, and get it looked at if it goes red and hot, weeps pus, or will not close."),
+        "Küçük bir kesik birkaç günde kapanır ve genelde bir iki haftada tamamen iyileşir; "
+        "kenarları bir arada tutulur ve pansuman değiştirilir. Yayılan kızarıklık, irin ya da açık "
+        "kalan bir kesik beklenmeden aynı gün görülmeli.",
+        "Küçük kesikler birkaç günde kapanır ve bir iki haftada tamamen iyileşir. Temiz tut ve "
+        "üstünü ört; kızarıp ısınırsa, irin sızarsa ya da kapanmazsa göster."),
     "sunburn": (
-        "The redness of sunburn usually settles in three to five days and the peeling in about a "
-        "week. Cool showers, plenty of water and leaving the peeling skin alone are what help; "
-        "shivering, dizziness or bad blisters need a doctor.",
-        "Sunburn redness mostly fades in three to five days and the peeling takes about a week. "
-        "Cool showers and water help, and leave the skin alone; shivery, dizzy or badly blistered "
-        "is a doctor."),
+        "Güneş yanığının kızarıklığı genelde üç ile beş günde, deri soyulması yaklaşık bir haftada "
+        "geçer. Serin duşlar, bol su ve soyulan deriye dokunmamak işe yarar; titreme, baş dönmesi "
+        "ya da kötü kabarcıklar hekimliktir.",
+        "Güneş yanığı kızarıklığı çoğunlukla üç ile beş günde solar, soyulma yaklaşık bir hafta "
+        "sürer. Serin duş ve su iyi gelir, deriye dokunma; titreyen, başı dönen ya da kötü "
+        "kabarcıklı olan hekimliktir."),
 }
 
 HEAD_REPLIES = {
     "head_bang": (
-        "A bang on the head is usually fine, but the next 24 hours are the ones to watch: being sick, "
-        "being knocked out, or feeling confused or unusually sleepy means an ambulance or A&E rather "
-        "than wait, and 111 will advise you on anything milder. Are you up and talking normally now, "
-        "or has anything changed since it happened?",
-        "A bumped head hurts for a day or two and an ice pack on it for ten minutes is plenty, but "
-        "a knock-out, being sick, or feeling confused or sleepier than usual means an ambulance or A&E "
-        "rather than wait - 111 for anything milder. Are you up and talking normally now, or has "
-        "anything changed since it happened?",
+        "Kafaya alınan bir darbe genelde önemsizdir, ama izlenecek saatler sonraki 24 saattir: "
+        "kusmak, bayılmak ya da kafa karışıklığı veya olağandışı uyku hâli beklemek değil ambulans "
+        "ya da acil servis demektir; daha hafif her şey için 112 sana yol gösterir. Şu anda ayakta "
+        "ve normal konuşuyor musun, yoksa olaydan beri bir şey değişti mi?",
+        "Çarpmış bir kafa bir iki gün ağrır ve üstüne on dakika buz torbası koymak yeter; ama "
+        "bayılma, kusma ya da kafa karışıklığı veya normalden uykulu olma beklemek değil ambulans "
+        "ya da acil servis demektir - daha hafif olanlarda 112. Şu anda ayakta ve normal konuşuyor "
+        "musun, yoksa olaydan beri bir şey değişti mi?",
     ),
     "head_bang_other": (
-        "A bang on the head is usually fine, but the next 24 hours are the ones to watch: being sick, "
-        "being knocked out, or {s} seeming confused or unusually sleepy means an ambulance or A&E "
-        "rather than wait, and 111 will advise you on anything milder. Is {s} up and talking normally "
-        "now, or has anything changed since it happened?",
-        "A bumped head hurts for a day or two, but a knock-out, being sick, or {s} seeming confused or "
-        "sleepier than usual means an ambulance or A&E rather than wait - 111 for anything milder. Is "
-        "{s} up and talking normally now, or has anything changed since it happened?",
+        "Kafaya alınan bir darbe genelde önemsizdir, ama izlenecek saatler sonraki 24 saattir: "
+        "kusmak, bayılmak ya da kafa karışıklığı veya olağandışı uyku hâli beklemek değil "
+        "ambulans ya da acil servis demektir; daha hafif her şey için 112 sana yol gösterir. Şu "
+        "anda ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey değişti mi?",
+        "Çarpmış bir kafa bir iki gün ağrır; ama bayılma, kusma ya da kafa karışıklığı veya "
+        "normalden uykulu olması beklemek değil ambulans ya da acil servis demektir - daha hafif "
+        "olanlarda 112. Şu anda ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey "
+        "değişti mi?",
     ),
     "head_bang_red": (
-        "That is a 999 call rather than wait and see: being knocked out, confused, drowsy or sick after "
-        "a bang on the head is a head injury until a doctor says otherwise. Keep still and awake, stay "
-        "with someone, and don't drive yourself.",
-        "Ring 999 or 911 now rather than waiting to see: confusion, drowsiness or sickness after a bang "
-        "on the head is a head injury until a doctor says otherwise. Keep awake and still while you "
-        "wait, and don't take anything for the headache until someone has seen you.",
+        "Bu bekleyip görmelik değil acil çağrılık bir durum: kafaya bir darbeden sonra bayılmak, "
+        "kafa karışıklığı, uyuşukluk ya da kusma, bir hekim aksini söyleyene kadar kafa "
+        "travmasıdır. Hareketsiz ve uyanık kal, yanında biri olsun ve araba kullanma.",
+        "Bekleyip görmek yerine hemen 112'yi ara: kafaya bir darbeden sonra kafa karışıklığı, "
+        "uyuşukluk ya da kusma, bir hekim aksini söyleyene kadar kafa travmasıdır. Beklerken uyanık "
+        "ve hareketsiz kal; biri görene kadar baş ağrısı için hiçbir şey alma.",
     ),
     "head_bang_red_other": (
-        "That is a 999 call rather than wait and see: being knocked out, confused, drowsy or sick after "
-        "a bang on the head is a head injury until a doctor says otherwise. Stay with {o}, keep {o} "
-        "awake and still, and don't let {o} drive.",
-        "Ring 999 or 911 now rather than waiting to see: confusion, drowsiness or sickness after a bang "
-        "on the head is a head injury until a doctor says otherwise. Keep {o} awake and still, and stay "
-        "with {o} until help comes.",
+        "Bu bekleyip görmelik değil acil çağrılık bir durum: kafaya bir darbeden sonra bayılmak, "
+        "kafa karışıklığı, uyuşukluk ya da kusma, bir hekim aksini söyleyene kadar kafa "
+        "travmasıdır. Yanında kal, uyanık ve hareketsiz tut ve araba kullanmasına izin verme.",
+        "Bekleyip görmek yerine hemen 112'yi ara: kafaya bir darbeden sonra kafa karışıklığı, "
+        "uyuşukluk ya da kusma, bir hekim aksini söyleyene kadar kafa travmasıdır. Uyanık ve "
+        "hareketsiz tut ve yardım gelene kadar yanında kal.",
     ),
 }
 
@@ -1605,10 +1605,9 @@ SIGHT_EVER = (
 )
 
 SIGHT_LIFE_REPLIES = (
-    "Sight that has always been like that is not an emergency, but it is worth a proper eye test: "
-    "an optician can test it and your GP can refer you, and there is practical help too - a "
-    "certificate for sight loss and the support that comes with it. If it has changed even a "
-    "little this week, that is a same-day call instead.",
+    "Hep böyle olan bir görme acil değildir, ama düzgün bir göz muayenesine değer: bir optisyen "
+    "test edebilir, aile hekimin seni yönlendirebilir; pratik yardım da var - görme kaybı belgesi "
+    "ve onunla gelen destek. Bu hafta birazcık bile değiştiyse o zaman aynı gün arama gerektirir.",
 )
 
 BURNT_BODY_VERB = (
@@ -1734,86 +1733,82 @@ PART_OFF = (
 
 MINOR = (
     ("mouth_burn", (r"\b(?:burnt|burned|scalded)\s+(?:the\s+roof\s+of\s+my|inside\s+of\s+my|my\s+(?:tongue|mouth|throat))\b",),
-     ("Sip cold water or suck an ice cube, and skip hot, salty or citrus food for a couple of days; "
-      "the roof of your mouth usually settles within a week. Get it looked at if it's a big white "
-      "patch or still sore after a week.",
-      "Cold water or an ice cube is the fix, and give hot, salty and citrus food a miss for a few "
-      "days. It normally heals in about a week; anything large or still painful after that should be "
-      "checked.")),
+     ("Soğuk su yudumla ya da bir buz küpü em, birkaç gün sıcak, tuzlu ve narenciyeli yiyeceklerden "
+      "uzak dur; damağın genelde bir hafta içinde düzelir. Büyük beyaz bir alansa ya da bir "
+      "haftadan sonra hâlâ acıyorsa göster.",
+      "Çözüm soğuk su ya da bir buz küpü; birkaç gün sıcak, tuzlu ve narenciyeli yiyecekleri atla. "
+      "Genelde yaklaşık bir haftada iyileşir; büyük olan ya da sonrasında hâlâ acıyan kontrol "
+      "edilmeli.")),
     ("tooth_chipped", TOOTH_CHIPPED,
-     ("A chipped tooth is a dentist's, not an ambulance: if a piece came off, keep it in milk, and "
-      "ring 111 for an urgent dental appointment. Go today if it is bleeding, hurts a lot, or you "
-      "can see a pink or red centre in it.",
-      "Ring 111 and ask for an urgent dentist, usually within a day or two; keep any piece that "
-      "came off in milk and eat on the other side. Bleeding that will not stop, or a bad knock "
-      "with it, wants to be seen today.")),
+     ("Kırılmış bir diş ambulanslık değil diş hekimliğidir: bir parça koptuysa sütte sakla ve acil "
+      "diş randevusu için 112'yi ara. Kanıyorsa, çok acıyorsa ya da içinde pembe veya kırmızı bir "
+      "merkez görüyorsan bugün git.",
+      "112'yi ara ve acil diş hekimi iste, genelde bir iki gün içinde; kopan parçayı sütte sakla ve "
+      "diğer tarafla ye. Durmayan bir kanama ya da beraberinde kötü bir darbe bugün görülmeyi "
+      "ister.")),
     ("tooth_out", TOOTH_OUT,
-     ("Pick the tooth up by the crown and never the root, put it straight back in the socket if you "
-      "can, or keep it in milk or saline: a dentist within the hour gives it the best chance, so "
-      "ring 111 for the emergency dentist now. A bang on the head as well, or bleeding you cannot "
-      "stop, is 999 or A&E.",
-      "Hold it by the crown, put it back in the socket if you can and bite gently on a cloth, or "
-      "keep it in milk or saline, and ring 111 for an emergency dentist now - the first hour is what "
-      "matters. If there was a bang on the head or the bleeding will not stop, ring 999.")),
+     ("Dişi kökünden değil tacından tut, mümkünse hemen yuvasına geri koy, yoksa sütte ya da tuzlu "
+      "suda sakla: bir saat içinde bir diş hekimi en iyi şansı verir, o yüzden şimdi acil diş "
+      "hekimi için 112'yi ara. Beraberinde kafaya bir darbe ya da durduramadığın bir kanama varsa "
+      "acil servisliktir.",
+      "Tacından tut, mümkünse yuvasına geri koy ve bir bezin üstüne hafifçe ısır, ya da sütte veya "
+      "tuzlu suda sakla ve şimdi acil diş hekimi için 112'yi ara - önemli olan ilk saattir. Kafaya "
+      "bir darbe olduysa ya da kanama durmuyorsa 112'yi ara.")),
     # Anyone's bad cut, not only your own: "my dad cut his hand and it won't stop bleeding".
     # Before the small-injury replies: a person asking whether to ring is asking about a person,
     # and the answer is to ring, not to weigh it.
     ("should_i_call", SHOULD_I_CALL,
-     ("That is a 999 or 911 call, not a judgement call: if the question is in your head at all, "
-      "ring and say what you can see - they would far rather have the call than not, and being "
-      "wrong about it costs you nothing.",
-      "Ring 999 or 911 and say what you can see; the call taker decides what to send, and they "
-      "would rather hear from you than not. If it turns out to be nothing much, nobody will mind.")),
+     ("Bu bir yargı meselesi değil acil çağrı meselesi: soru aklına bir kez bile düştüyse ara ve "
+      "gördüğünü söyle - aramamanı değil aramanı tercih ederler ve yanılmak sana hiçbir şeye mal "
+      "olmaz.",
+      "112'yi ara ve gördüğünü söyle; ne gönderileceğine çağrıyı alan karar verir ve senden haber "
+      "almamaktansa almayı tercih ederler. Önemli bir şey çıkmazsa kimse aldırmaz.")),
     # A part that is off is the hospital now, not the cloth and ten minutes: the small-cut reply
     # ("press a clean cloth on the cut... most cuts stop by then") is the wrong register for a finger
     # that is not attached any more.
     ("part_off", PART_OFF,
-     ("A part that is off, or hanging on by a thread, is a hospital job now rather than a plaster: "
-      "press a clean cloth on the wound and keep pressing, and if a piece has come away, wrap it in "
-      "a clean cloth, seal it in a bag and keep the bag cool - never the piece straight on ice. Ring "
-      "999 or 911 if the bleeding will not slow or they go pale or dizzy; if it has slowed, go "
-      "straight to A&E.",
-      "Do not wait on that one: press a clean cloth on it and hold it without lifting it to look, "
-      "and if a piece has come away, wrap it in a clean cloth, seal it in a bag and keep the bag "
-      "cool. Ring 999 or 911 if the bleeding will not stop or they look pale or clammy - otherwise "
-      "A&E now, not tomorrow.")),
+     ("Tamamen kopmuş ya da bir iplikle asılı duran bir parça sargılık değil şimdi hastaneliktir: "
+      "yaraya temiz bir bez bastır ve bastırmaya devam et; bir parça koptuysa temiz bir beze sar, "
+      "bir poşete koyup poşeti serin tut - parçayı asla doğrudan buza koyma. Kanama yavaşlamıyorsa "
+      "ya da kişi solgunlaşıp başı dönüyorsa 112'yi ara; yavaşladıysa doğrudan acil servise git.",
+      "Bunu bekleme: üstüne temiz bir bez bastır ve bakmak için kaldırmadan tut; bir parça koptuysa "
+      "temiz bir beze sar, bir poşete koyup poşeti serin tut. Kanama durmuyorsa ya da kişi solgun "
+      "veya soğuk terli görünüyorsa 112'yi ara - yoksa yarın değil şimdi acil servise.")),
     ("bleeding", BLEEDING_SMALL,
-     ("Press a clean cloth on the cut and hold it there without lifting it to look for ten minutes; "
-      "most cuts stop by then. If it soaks through, the edges gape, or they go pale or dizzy, that's "
-      "999 or 911.",
-      "Press a clean cloth on it and keep pressing for ten minutes without lifting it to look; add "
-      "another cloth on top if it soaks through. If it's still going after twenty minutes or they go "
-      "pale or dizzy, that's 999 or 911.")),
+     ("Kesik üstüne temiz bir bez bastır ve bakmak için kaldırmadan on dakika orada tut; çoğu kesik "
+      "o zamana kadar durur. Bez sızar, kenarlar açık kalır ya da kişi solgunlaşıp başı dönerse "
+      "acil çağrılıktır.",
+      "Üstüne temiz bir bez bastır ve bakmak için kaldırmadan on dakika bastırmaya devam et; "
+      "sızarsa üstüne bir bez daha ekle. Yirmi dakikadan sonra hâlâ sürüyorsa ya da kişi "
+      "solgunlaşıp başı dönerse acil çağrılıktır.")),
     # A cut named on the wrist, neck or throat is neither the small-cut reply nor a shrug. Most
     # people mean an accident and want the cloth; some mean the other thing and this is the only
     # line they will write today, so the answer does both in one breath and gives the number.
     ("cut_wrist", CUT_ON_THROAT_BODY,
-     ("Press a clean cloth on it and hold for ten minutes, and get it looked at if it gapes or keeps "
-      "bleeding. If you did that to yourself, please tell someone today - Samaritans is 116 123, free "
-      "and open any hour, and one cut on a wrist is not a fuss.",
-      "Hold a clean cloth on it for ten minutes; if it needs a stitch or will not stop, that is A&E. "
-      "And if that was on purpose, tell someone today - 116 123 is Samaritans, free and open any "
-      "hour.")),
+     ("Üstüne temiz bir bez bastır ve on dakika tut; açık kalırsa ya da kanamaya devam ederse "
+      "göster. Bunu kendine sen yaptıysan lütfen bugün birine söyle - 112'yi arayabilir ya da "
+      "güvendiğin birini arayabilirsin; bir bilekteki tek bir kesik telaş değildir.",
+      "Üstüne temiz bir bezi on dakika tut; dikiş gerekiyorsa ya da durmuyorsa acil servisliktir. "
+      "Bunu bilerek yaptıysan bugün birine söyle - 112'yi ara ya da güvendiğin birini; yardım her "
+      "saat ücretsiz.")),
     ("pet_nail", PET_NAIL,
-     ("Press a pinch of flour, cornflour or a styptic pencil on the end of the nail and hold it there "
-      "for five minutes without lifting it to look - a cut quick bleeds much more than the nick "
-      "deserves, and it stops with pressure. Keep them off the pavement and the stairs for the rest "
-      "of the day, and ring the vet if it is still going after ten minutes, if the nail is torn or "
-      "hanging, or if a cat has caught a claw.",
-      "Flour or cornflour pressed on the tip for five minutes is the first thing, and most stop "
-      "there; a torn nail or one that keeps bleeding needs the vet today, and so does a cat's caught "
-      "claw, which snags again until it is trimmed back. Soft ground and no jumping for the rest of "
-      "the day.")),
+     ("Tırnağın ucuna bir tutam un, mısır unu ya da kan durdurucu kalem bastır ve bakmak için "
+      "kaldırmadan beş dakika orada tut - kesilmiş can çok kanar ve bastırmayla durur. Günün geri "
+      "kalanında kaldırımdan ve merdivenlerden uzak tut; on dakikadan sonra hâlâ sürüyorsa, tırnak "
+      "yırtılmış ya da sallanıyorsa veya bir kedi tırnağını takmışsa veterineri ara.",
+      "Uca beş dakika un ya da mısır unu basmak ilk iştir ve çoğu orada durur; yırtılmış ya da "
+      "kanamaya devam eden bir tırnak bugün veterinerliktir; kedi tırnağının takılması da öyle, "
+      "kesilip düzeltilene kadar yeniden takılır. Günün geri kalanında yumuşak zemin ve zıplama "
+      "yok.")),
     ("pet_wound", PET_WOUND,
-     ("Bathe it with cool water or salt water and pat it dry, then keep the animal off it - a buster "
-      "collar or a sock over a paw - because licking keeps a wound wet and slow to heal. Ring the "
-      "vet today if it gapes open, keeps bleeding, or is on a paw, an ear or near an eye, and put "
-      "nothing from the bathroom cabinet on it.",
-      "Cool water or salt water, pat it dry, and keep the animal from licking it - a cone or a sock "
-      "over a paw does that better than telling it off. Anything that gapes, keeps bleeding, or is "
-      "on a paw, an ear or an eye is a vet visit today rather than a wait-and-see, and nothing from "
-      "the bathroom cabinet goes on it: a pet licks a plaster off and the cream is not made for "
-      "animals.")),
+     ("Serin su ya da tuzlu suyla yıka ve kurula, sonra hayvanı oradan uzak tut - boyunluk ya da "
+      "patiye çorap - çünkü yalamak yarayı ıslak ve geç iyileşir hâlde tutar. Açık kalırsa, "
+      "kanamaya devam ederse ya da patide, kulakta veya göz yakınındaysa bugün veterineri ara; "
+      "banyo dolabından hiçbir şey sürme.",
+      "Serin su ya da tuzlu su, kurula ve hayvanın yalamasını engelle - boyunluk ya da patiye "
+      "çorap, azarlamaktan iyi iş görür. Açık kalan, kanamaya devam eden ya da patide, kulakta veya "
+      "gözde olan her şey beklemek değil bugün veteriner demektir; banyo dolabından hiçbir şey "
+      "sürülmez: evcil hayvan sargıyı yalayıp çıkarır ve kremler hayvanlar için yapılmamıştır.")),
     # A cut wrist, neck or throat is never the small-cut reply: that is the bleeding emergency,
     # so those body words stay out of this list.
     # The verb is said in the present as often as the past - "my husband cuts his finger", "my son
@@ -1885,12 +1880,12 @@ MINOR = (
               r"\b(?:nicked|sliced|grazed|scratched|scraped|caught)\s+my\s*self\b",
               r"\b(?:nicked|sliced|grazed|scratched|scraped|caught)\s+"
               r"(?:him|her|them)sel(?:f|ves)\b"),
-     ("Press a clean cloth on it and keep pressing for ten minutes without lifting it to look; most "
-      "small cuts stop by then. If the edges gape, it's deep, or it's still bleeding after twenty "
-      "minutes of steady pressure, get it looked at.",
-      "Wash it under the tap, press a clean cloth down and hold for ten minutes; that's what stops "
-      "most cuts. A cut that gapes open, is deep, or keeps bleeding through the cloth needs a nurse "
-      "or A&E.")),
+     ("Üstüne temiz bir bez bastır ve bakmak için kaldırmadan on dakika bastırmaya devam et; çoğu "
+      "küçük kesik o zamana kadar durur. Kenarlar açık kalırsa, derinse ya da yirmi dakika düzenli "
+      "bastırmadan sonra hâlâ kanıyorsa göster.",
+      "Musluğun altında yıka, temiz bir bez bastır ve on dakika tut; çoğu kesiği durduran budur. "
+      "Açık kalan, derin olan ya da bezden kanamaya devam eden bir kesik hemşire ya da acil "
+      "servisliktir.")),
     # The idiom "burn my bridges" says the same words as an injury, so the idiom's noun is read
     # off first and the burn case leaves the line alone.
     ("burn", (r"\b" + BURN_VERB + r"\s+(?:my|his|her|their|me|myself|yourself|himself|herself|themselves)\b"
@@ -2060,28 +2055,27 @@ MINOR = (
               r"\b(?:first\s+aid\s+for|treat|treating|soothe|helps?|do\s+for|good\s+for|"
               r"best\s+(?:thing\s+)?for)\b[^.?!]{0,20}"
               r"\b(?:a|the|this)\s+(?:bad\s+|red\s+|small\s+|nasty\s+|serious\s+)?(?:burn|scald)\b"),
-     ("Cool it under cool running water for twenty minutes, then cover it loosely with cling film "
-      "or a clean non-fluffy cloth. Don't use ice, butter or cream, and get it checked if it's bigger "
-      "than your palm, on the face or hands, or blistered.",
-      "Twenty minutes under cool running water is the thing that helps, starting straight away. "
-      "Cover it loosely and skip ice and butter; a burn that blisters or is on the face, hands or "
-      "joints should be seen.")),
+     ("Yirmi dakika serin akan suyun altında soğut, sonra gevşekçe streç film ya da temiz, tüysüz "
+      "bir bezle ört. Buz, tereyağı ya da krem kullanma; avucundan büyükse, yüzde ya da ellerdeyse "
+      "veya su topladıysa göster.",
+      "İşe yarayan şey hemen başlayarak yirmi dakika serin akan suyun altında tutmaktır. Gevşekçe "
+      "ört, buz ve tereyağını atla; su toplayan ya da yüzde, ellerde veya eklemlerde olan bir yanık "
+      "görülmeli.")),
     ("nosebleed", (r"\bnose\s*bleed\b", r"\bnose\s+(?:is\s+|keeps\s+|started\s+)?bleeding\b",
                    r"\bnose\b.{0,20}\bbleed\w*\b"),
-     ("Sit up, lean forward and pinch the soft part of your nose for ten minutes without checking. "
-      "Spit out any blood rather than swallowing it; if it's still going after twenty minutes, get "
-      "help.",
-      "Lean forward, pinch the soft part of the nose and hold for ten minutes; leaning back just "
-      "sends blood down your throat. If it keeps coming back or lasts over twenty minutes, see "
-      "someone.")),
+     ("Otur, öne eğil ve burnunun yumuşak kısmını kontrol etmeden on dakika sık. Kanı yutma, tükür; "
+      "yirmi dakikadan sonra hâlâ sürüyorsa yardım al.",
+      "Öne eğil, burnun yumuşak kısmını sık ve on dakika tut; geriye yaslanmak kanı boğazına "
+      "gönderir. Tekrar tekrar başlıyorsa ya da yirmi dakikadan uzun sürüyorsa birine görün.")),
     # A foot or a knee that has been giving way for weeks is the GP's rather than A&E's: the
     # X-ray that fixes a break is the one taken in the first day or two, so a long-standing case
     # wants an appointment and an exam. Without this the line falls through to the weight-loss
     # answers, because "weight" in it is not about standing up at all.
     ("weight_limb_long", WEIGHT_JOINT,
-     ("Weeks or months of it is a GP job rather than A&E: book an appointment, say how long it has "
-      "been going on and what sets it off, and keep off it as much as you can meanwhile. Anything "
-      "sudden, or clearly worse than usual, is the exception - that is A&E the same day.",)),
+     ("Haftalardır ya da aylardır süren hâli acil servis değil aile hekimi işidir: randevu al, ne "
+      "zamandır sürdüğünü ve neyin tetiklediğini söyle, bu arada elinden geldiğince üstüne "
+      "yüklenme. Ani olan ya da her zamankinden belirgin biçimde kötü olan istisnadır - o aynı gün "
+      "acil servisliktir.",)),
     # A joint that will not take weight is where the X-ray is: the sprain entry below says what
     # to do about the swelling, and this one says where to go about the standing.
     # A ring on a finger that is swelling is a deadline, not a sprain: "my finger is swollen
@@ -2089,22 +2083,20 @@ MINOR = (
     # or two", which does nothing about the band doing the harm. Ice does not help a finger that
     # is swelling round a ring; getting it off before the swelling closes over it does.
     ("ring_stuck", RING_STUCK,
-     ("Get the ring off now, before the finger swells any further: hold your hand above your head "
-      "for a few minutes, then work it round with soap and water or a little cooking oil, twisting "
-      "rather than pulling. If it will not move, wind dental floss or thin thread under the band "
-      "and unwrap it towards the fingertip; a jeweller can cut it off, and so can A&E. If the "
-      "finger has gone numb, cold or blue, go today rather than waiting - a ring left on a "
-      "swelling finger can cut the blood off within hours.",
-      "Get it off today if you can: hand up above your head for a few minutes, then soap and "
-      "water or a little oil, twisting rather than pulling, and do not keep at it. Floss wound "
-      "under the ring and unwrapped towards the tip will walk it off. If it will not move, or the "
-      "finger is numb, cold or blue, that is A&E or 111 today; a jeweller can cut it off too.")),
+     ("Yüzük şişmeden hemen çıkar: elini birkaç dakika başının üstünde tut, sonra sabunlu suyla ya "
+      "da biraz sıvı yağla, çekerek değil döndürerek kaydır. Yerinden kımıldamıyorsa yüzüğün "
+      "altından diş ipi ya da ince bir ip geçir ve parmak ucuna doğru sararak çıkar; bir kuyumcu da "
+      "acil servis de kesebilir. Parmak uyuştuysa, soğuduysa ya da morardıysa beklemek yerine bugün "
+      "git - şişmiş parmakta kalan bir yüzük saatler içinde kan akışını kesebilir.",
+      "Bugün çıkarabilirsen çıkar: elini birkaç dakika başının üstünde tut, sonra sabunlu su ya da "
+      "biraz yağ, çekerek değil döndürerek; ve zorlamaya devam etme. Yüzüğün altından geçirilip uca "
+      "doğru sarılan diş ipi onu kaydırıp çıkarır. Kımıldamıyorsa ya da parmak uyuşmuş, soğumuş "
+      "veya morarmışsa bugün acil servis ya da 112; bir kuyumcu da kesebilir.")),
     ("weight_limb", WEIGHT_JOINT,
-     ("A joint that won't take weight is an X-ray today rather than a wait-and-see: go to A&E or a "
-      "minor injuries unit, and keep it still on the way. Ice it and keep it raised until it has "
-      "been seen.",
-      "Don't wait to see whether it eases: a joint that won't take weight wants an X-ray today, at "
-      "A&E or a minor injuries unit. Keep it still and raised on the way there.")),
+     ("Ağırlık taşımayan bir eklem bekleyip görmek değil bugün röntgen demektir: acil servise git "
+      "ve yolda hareketsiz tut. Görülene kadar buz koy ve yukarıda tut.",
+      "İyileşip iyileşmeyeceğini görmek için bekleme: ağırlık taşımayan bir eklem bugün röntgen "
+      "ister, acil serviste. Yolda hareketsiz ve yukarıda tut.")),
     ("sprain", (r"\bsprain(?:ed)?\s+(?:my|his|her|their)\b",
                 # "a sprained ankle", "sprained ankles": the injury named, not owned
                 r"\bsprain(?:ed)?\s+(?:a|an|the|both|your)?\s*(?:ankle|ankles|knee|knees|wrist|"
@@ -2118,10 +2110,10 @@ MINOR = (
                r"\b(?:swollen|swelling|puffy|bruised|bruising)\b",
                r"\b(?:swollen|swelling|puffy|bruised|bruising)\b.{0,40}"
                r"\b(?:ankle|knee|wrist|elbow|foot|finger|thumb|shoulder)\b"),
-     ("Rest it, put an ice pack on for 15 minutes at a time, and wrap it snugly but not tight; keep "
-      "it up when you sit down. If you can't put weight on it or it swells badly, get it checked.",
-      "Ice for 15 minutes, raise it, and take it easy for a day or two. If you can't bear weight or "
-      "it's very swollen and bruising fast, have it looked at.")),
+     ("Dinlendir, seferde 15 dakika buz torbası koy ve sıkıca ama çok sıkmadan sar; oturduğunda "
+      "yukarıda tut. Üstüne basamıyorsan ya da kötü şiştiyse göster.",
+      "15 dakika buz, yukarıda tut ve bir iki gün kendini zorlama. Ağırlık taşıyamıyorsan ya da çok "
+      "şişip hızla morarıyorsa göster.")),
     # A limp is a leg, not a collapse: `urgent.py` found `limp` inside `limping` and a sprained
     # ankle got the ambulance script. The cure has to live above it, because a small injury is
     # this module's answer and the urgent module sits below. The food is the trap: limp celery,
@@ -2133,30 +2125,27 @@ MINOR = (
     ("sight_long", SIGHT_EVER,
      SIGHT_LIFE_REPLIES),
     ("limp_long", LIMP_PERSON,
-     ("A limp that has been going on for weeks is a GP job rather than A&E: book an appointment, "
-      "say how long it has been there and what makes it worse, and keep up what you can do without "
-      "pain meanwhile. Get it seen sooner if it is getting worse, if the joint gives way, or if "
-      "there is swelling or heat in it.",)),
+     ("Haftalardır süren bir topallık acil servis değil aile hekimi işidir: randevu al, ne zamandır "
+      "olduğunu ve neyin kötüleştirdiğini söyle, bu arada acısız yapabildiklerini yapmaya devam et. "
+      "Kötüleşiyorsa, eklem boşalıyorsa ya da şişlik veya ısı varsa daha erken göster.",)),
     ("limp", LIMP_PERSON,
-     ("Check it while they are sitting: look for swelling and bruising, run a hand down the shin "
-      "and press gently round the ankle and the knee, and see which way it hurts. Ice it for 15 "
-      "minutes, rest it and give children's paracetamol if the age allows; if they will not put "
-      "weight on it, the joint is swollen or hot, or a small child will not walk at all, that is "
-      "the same day at a minor injuries unit.",
-      "A limp that comes after a knock is rest, ice for 15 minutes and a day or two off it. Get it "
-      "looked at the same day if you cannot put weight on it, if it is swollen or hot, or if a "
-      "small child has stopped walking on it altogether.")),
+     ("Otururken kontrol et: şişlik ve morarma ara, incik boyunca elini gezdir, ayak bileği ve diz "
+      "çevresine hafifçe bastır, hangi yöne acıdığını gör. 15 dakika buz koy, dinlendir ve yaşı "
+      "uygunsa çocuk parasetamolu ver; üstüne basmıyorsa, eklem şişmiş ya da sıcaksa veya küçük bir "
+      "çocuk hiç yürümüyorsa aynı gün acil servisliktir.",
+      "Bir çarpmadan sonra gelen topallık dinlenme, 15 dakika buz ve bir iki gün üstüne "
+      "yüklenmemektir. Üstüne basamıyorsan, şişmiş ya da sıcaksa veya küçük bir çocuk tamamen "
+      "yürümeyi bıraktıysa aynı gün göster.")),
     ("sunburn", (r"\bsun\s?burnt\b", r"\bsun\s?burn(?:ed)?\b", r"\bsunburn\b"),
-     ("Get out of the sun, cool the skin with a shower or a damp cloth, and drink plenty of water; "
-      "calamine or after-sun takes the sting out. Blisters, shivering or feeling faint need a doctor, "
-      "and keep it covered for a few days.",
-      "Cool showers, plenty of water and a loose cotton shirt are what help; leave blisters alone. "
-      "If someone is shivery, dizzy or badly blistered, that needs a doctor.")),
+     ("Güneşten çık, cildi duşla ya da ıslak bezle serinlet ve bol su iç; kalamin ya da after-sun "
+      "acıyı alır. Kabarcık, titreme ya da baygınlık hissi hekimliktir; birkaç gün örtülü tut.",
+      "Serin duşlar, bol su ve bol bir pamuklu gömlek işe yarar; kabarcıklara dokunma. Biri "
+      "titriyor, başı dönüyor ya da kötü kabarcıklıysa hekimliktir.")),
     ("splinter", (r"\bsplinter\b",),
-     ("Soak it in warm water for ten minutes and pull it out with tweezers in the direction it went "
-      "in. If it's deep, under a nail, or the area gets red and hot, get it looked at.",
-      "Warm water first, then tweezers along the line it went in. Anything deep or going red and hot "
-      "should be checked.")),
+     ("On dakika ılık suda beklet ve cımbızla girdiği yöne doğru çıkar. Derinse, tırnağın "
+      "altındaysa ya da bölge kızarıp ısınırsa göster.",
+      "Önce ılık su, sonra cımbızla girdiği çizgi boyunca. Derin olan ya da kızarıp ısınan kontrol "
+      "edilmeli.")),
     ("broken", (r"\b(?:broken|broke|fractured)\s+(?:my|his|her|their|a)\b.{0,25}\b(?:arm|leg|wrist|"
                 r"ankle|hip|finger|thumb|toe|ribs?|collarbone|shoulder|foot|hand|nose|knee|elbow)\b",
                 # The bone first and the verb after it, which is how half of these are typed: "my
@@ -2216,11 +2205,11 @@ MINOR = (
                 r"\b(?:my|his|her|their|your)\s+(?:fingers?|thumb|toes?)\b[^.?!]{0,20}"
                 r"\b(?:is|are|looks?|went|gone|got)\s+(?:all\s+)?(?:bent|bent\s+back|twisted|"
                 r"out\s+of\s+shape|at\s+a\s+funny\s+angle)\b"),
-     ("Keep it still and supported, ice it for twenty minutes and take paracetamol; don't try to "
-      "straighten it yourself. Go to A&E or a minor injuries unit, and ring 999 if the bone is "
-      "through the skin, it looks bent, or the fingers or toes go numb or white.",
-      "Support it where it is, ice it and take painkillers; a bent limb, bone through the skin or "
-      "numb fingers is 999, otherwise get it checked at A&E or a minor injuries unit today.")),
+     ("Hareketsiz ve destekli tut, yirmi dakika buz koy ve parasetamol al; kendi başına düzeltmeye "
+      "çalışma. Acil servise git ve kemik deriden çıkmışsa, bacak eğri görünüyorsa ya da parmaklar "
+      "uyuşur veya beyazlarsa 112'yi ara.",
+      "Olduğu yerde destekle, buz koy ve ağrı kesici al; eğri bir uzuv, deriden çıkan kemik ya da "
+      "uyuşan parmaklar acil çağrılıktır, yoksa bugün acil serviste göster.")),
 )
 
 import re

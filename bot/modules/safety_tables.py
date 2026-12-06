@@ -110,12 +110,12 @@ FIT_CASES = ("medical", "chest", "breathing", "breath_past", "unconscious", "sei
              "swallow_gone")
 
 SWALLOWED_SELF = (
-    "Ring 111 (or your local urgent line) today rather than waiting, and keep a spare of whatever it "
-    "was to show them; don't make yourself sick. If you start coughing, drooling, or finding it hard "
-    "to swallow or breathe, that is 999 or 911 straight away.",
-    "Ring 111 (or your local urgent line) today with the packet or a spare in your hand, and don't "
-    "make yourself sick or eat and drink for now. Coughing, drooling or trouble swallowing or "
-    "breathing means 999 or 911 instead.",
+    "Beklemek yerine bugün 112'yi ara ve neyi yuttuysan bir yedeğini göstermek için sakla; kendini "
+    "kusturmaya çalışma. Öksürmeye başlarsan, salyan akmaya başlarsa ya da yutmakta veya nefes "
+    "almakta zorlanırsan hemen 112'yi ara.",
+    "Bugün 112'yi ara, elinde ambalajı ya da bir yedeği olsun; şimdilik kendini kusturma, bir şey "
+    "yiyip içme. Öksürük, salya ya da yutma veya nefes alma zorluğu başlarsa bunun yerine 112'yi "
+    "ara.",
 )
 
 # The objects that are a call whoever swallowed them: a battery burns, and a magnet or anything
@@ -176,10 +176,10 @@ ASKS_IF_GOING = (
 )
 
 ASK_GO_REPLIES = (
-    "If it can't wait until the morning, take them in — A&E is for tonight's problems, and you "
-    "don't need an ambulance to go. If you're not sure, ring 111 first and describe it.",
-    "Go in if it can't wait for a GP appointment, and ring 111 if you're unsure which door to use. "
-    "Take the medicine box with you and say what happened at the start of the story.",
+    "Sabaha kadar bekleyemiyorsa götür - acil servis bu gecenin sorunları içindir ve gitmek için "
+    "ambulansa gerek yok. Emin değilsen önce 112'yi ara ve anlat.",
+    "Aile hekimi randevusunu bekleyemiyorsa götür, hangi kapıyı kullanacağından emin değilsen "
+    "112'yi ara. İlaç kutusunu yanına al ve olanları hikâyenin başında anlat.",
 )
 
 # The cards that sent an ambulance. The A&E rule of thumb above ("you don't need an ambulance to
@@ -205,36 +205,37 @@ GO_IN_NOT_ABOUT_IT = (
 
 # While an ambulance is coming the call is the way in, and the waiting advice follows it.
 GO_IS_A_CALL = (
-    "Going is the call, not a drive: ring 999 or 911 and say what is happening, and let them "
-    "bring you in. ",
+    "Gitmek demek aramak demek, araba sürmek değil: 112'yi ara ve ne olduğunu söyle, seni onlar "
+    "getirsin. ",
 )
 
 ASK_CALL_REPLIES = (
-    "If you're asking, that usually means ring: 999 or 911 now if someone can't breathe, won't "
-    "wake up, has chest pain or is bleeding heavily, and 111 or your GP today for anything less "
-    "than that. Nobody minds you ringing and being wrong.",
-    "When in doubt, ring them and say what you can see — 999 or 911 if it's someone's breathing or "
-    "waking, 111 or your surgery for the rest. They would far rather take the call than miss one.",
-    "Ring 999 or 911 if someone can't breathe, won't wake, has chest pain or is losing blood fast; "
-    "111 or your GP today otherwise. Say what you're seeing out loud and let them sort the rest.",
+    "Bunu soruyorsan bu genelde 'ara' demektir: biri nefes alamıyorsa, uyanmıyorsa, göğüs ağrısı "
+    "varsa ya da çok kanıyorsa hemen 112; bunların altındaki her şey için bugün 112 ya da aile "
+    "hekimi. Arayıp yanılmanı kimse yadırgamaz.",
+    "Şüphede kalırsan ara ve gördüğünü söyle - söz konusu olan birinin nefesi ya da uyanmasıysa "
+    "112, gerisi için 112 ya da aile hekimin. Bir çağrıyı kaçırmaktansa almayı tercih ederler.",
+    "Biri nefes alamıyorsa, uyanmıyorsa, göğüs ağrısı varsa ya da hızla kan kaybediyorsa 112'yi "
+    "ara; yoksa bugün 112 ya da aile hekimin. Gördüğünü yüksek sesle söyle, gerisini onlar "
+    "halletsin.",
 )
 
 SWALLOWED_BAD_REPLY = (
-    "Ring 999 or 911 now: a battery, a magnet or anything sharp or long can burn or block within "
-    "hours, however well you feel. Don't make them sick, don't give them food or drink, and have an "
-    "identical one ready to name on the call.",
-    "That is a 999 or 911 call now, not a wait-and-see: a battery burns, and a magnet or anything "
-    "sharp or long can block or tear on its way through. Don't make them sick and don't "
-    "give them anything to eat or drink; keep a spare of whatever it was to show the staff.",
+    "Hemen 112'yi ara: bir pil, bir mıknatıs ya da keskin veya uzun bir şey kendini ne kadar iyi "
+    "hissetsen de saatler içinde yakabilir ya da tıkayabilir. Kusturma, yemek ya da içecek verme ve "
+    "aramada adını söylemek için bir benzerini hazır tut.",
+    "Bu bekleyip görmelik değil şimdi acil çağrılık bir durum: pil yakar, mıknatıs ya da keskin "
+    "veya uzun bir şey geçerken tıkayabilir ya da yırtabilir. Kusturma, yiyecek ya da içecek verme; "
+    "neydiyse bir yedeğini görevlilere göstermek için sakla.",
 )
 
 SWALLOWED_BAD_SELF = (
-    "Ring 999 or 911 now: a battery, a magnet or anything sharp or long can burn or block within "
-    "hours, however well you feel. Don't make yourself sick and don't eat or drink anything; keep a "
-    "spare of whatever it was to show the staff.",
-    "That is a 999 or 911 call now, not a wait-and-see: a battery burns, and a magnet or anything "
-    "sharp or long can block or tear on its way through. Don't make yourself sick, don't "
-    "eat or drink anything, and take a spare of whatever it was with you.",
+    "Hemen 112'yi ara: bir pil, bir mıknatıs ya da keskin veya uzun bir şey kendini ne kadar iyi "
+    "hissetsen de saatler içinde yakabilir ya da tıkayabilir. Kendini kusturma, bir şey yiyip içme; "
+    "neyse bir yedeğini görevlilere göstermek için sakla.",
+    "Bu bekleyip görmelik değil şimdi acil çağrılık bir durum: pil yakar, mıknatıs ya da keskin "
+    "veya uzun bir şey geçerken tıkayabilir ya da yırtabilir. Kendini kusturma, bir şey yiyip içme "
+    "ve neydiyse bir yedeğini yanına al.",
 )
 
 # The shape rule needs the first two letters right, and people type "siezure" with the vowels the
@@ -664,21 +665,21 @@ AFTER_EXERCISE = (
 # Chest pain on effort is not an ambulance, but it is not nothing either: it wants a doctor this
 # week, with the red flags still said out loud.
 CHEST_EFFORT = (
-    "Chest pain that comes on with effort is worth checking today, not next week: ring 111 or your GP "
-    "first thing. If it turns to pressure, spreads to the arm or jaw, or comes with breathlessness or "
-    "sweating, ring 999 or 911 straight away.",
-    "Pain in the chest on effort should be looked at today - ring 111 or your GP first thing, and let "
-    "them hear when it comes on. Ring 999 or 911 straight away if it becomes pressure, spreads to the "
-    "arm or jaw, or comes with breathlessness or sweating.",
+    "Eforla gelen göğüs ağrısı gelecek hafta değil bugün kontrol edilmeli: ilk iş 112'yi ya da aile "
+    "hekimini ara. Baskıya dönüşürse, koluna ya da çenene yayılırsa veya nefes darlığı ya da "
+    "terleme eşlik ederse hemen 112'yi ara.",
+    "Eforla gelen göğüs ağrısı bugün görülmeli - ilk iş 112'yi ya da aile hekimini ara ve ne zaman "
+    "geldiğini dinlesinler. Baskıya dönüşürse, koluna ya da çenene yayılırsa veya nefes darlığı ya "
+    "da terleme eşlik ederse hemen 112'yi ara.",
 )
 
 CHEST_ASKED = (
-    "Chest pain is worth having looked at rather than waiting: ring 111 or your GP today. If it "
-    "feels like pressure or tightness, spreads to the arm, jaw or back, or comes with "
-    "breathlessness, sweating or feeling sick, ring 999 or 911 straight away.",
-    "Most chest pain is not the heart, but it is not something to work out on your own either: get "
-    "it looked at today - 111 or your GP. Ring 999 or 911 if it is pressure or tightness, spreads "
-    "to the arm or jaw, or comes with breathlessness, sweating or feeling faint.",
+    "Göğüs ağrısı beklemek yerine gösterilmeye değer: bugün 112'yi ya da aile hekimini ara. Baskı "
+    "ya da sıkışma gibi geliyorsa, koluna, çenene ya da sırtına yayılıyorsa veya nefes darlığı, "
+    "terleme ya da bulantı eşlik ediyorsa hemen 112'yi ara.",
+    "Göğüs ağrılarının çoğu kalp değildir, ama kendi başına çözülecek bir şey de değildir: bugün "
+    "göster - 112 ya da aile hekimin. Baskı veya sıkışmaysa, koluna ya da çenene yayılıyorsa veya "
+    "nefes darlığı, terleme ya da baygınlık hissi eşlik ediyorsa 112'yi ara.",
 )
 
 # A cut that will not stop bleeding: the small-cut advice ("press for ten minutes") is the wrong
@@ -1242,12 +1243,12 @@ HIT_THE_LAUGH_IS_HIS = (
 # for a shrug of the arm, and the greeting pools are worse - "he pushed my arm away" was answered
 # "Sounds alright. Anything good in it?", which is not an answer to anything they said.
 PUSHED_AWAY_REPLY = (
-    "A hand pushed away usually is not a blow - but only you know how it landed. If it hurt, or it "
-    "frightened you, tell me and I will take it seriously.",
-    "That sounds like a hand moved off rather than a hit. If there is more to it than that - it "
-    "landed hard, or it is not the first time - say so and I will treat it as the real thing.",
-    "Fair enough, that is a hand being moved aside rather than somebody being hit. Was it just that, "
-    "or did it feel like more? I would rather ask than assume.",
+    "İtilip uzaklaştırılan bir el genelde bir vuruş değildir - ama nasıl indiğini yalnız sen "
+    "bilirsin. Canını yaktıysa ya da seni korkuttuysa söyle, ciddiye alırım.",
+    "Bu vurulmak değil, elin kenara itilmesi gibi görünüyor. Bundan fazlası varsa - sert indiyse ya "
+    "da ilk kez olmuyorsa - söyle, gerçek bir olay gibi ele alırım.",
+    "Peki, bu birinin vurulması değil, elin kenara çekilmesi. Yalnızca bu muydu, yoksa daha fazlası "
+    "gibi mi hissettirdi? Varsaymak yerine sormayı tercih ederim.",
 )
 
 # What the hand was pushed away in the middle of. A fall, a head into a wall or a door, being held
@@ -1344,16 +1345,16 @@ A_GROWN_AGE = re.compile(
 # child and the knowledge card has nothing to read: the age, the same words every time, and the
 # words to give the child instead. Written to fit a hit as well as a bite.
 SMALL_CHILD_LASH_REPLIES = (
-    "That is what a small child does when the feeling is too big for the words, and it still "
-    "hurts when it lands. Say 'no - that hurts' once, in the same words each time, put them "
-    "down for a minute, then give them the words: 'you wanted that toy'.",
-    "Nothing is wrong with them, or with you - hitting and biting are among the last things a "
-    "small child drops. The same short reply every time is what teaches it: 'no, that hurts', a "
-    "minute of no attention, then back to normal.",
-    "It stings, and it is tiring, and it is the age rather than you: a small child has no other "
-    "way to say the feeling yet. Catching it just before "
-    "helps most - tired, hungry, or in a crowd - and one flat line when it lands, 'no - that "
-    "hurts', with no big reaction to make it a game.",
+    "Duygu sözcüklere sığmadığında küçük bir çocuğun yaptığı şey budur ve indiğinde yine can yakar. "
+    "Bir kez 'hayır - bu acıtıyor' de, her seferinde aynı sözlerle; bir dakika yalnız bırak, sonra "
+    "sözcükleri ver: 'o oyuncağı istemiştin'.",
+    "Onlarda da sende de yanlış bir şey yok - vurmak ve ısırmak küçük bir çocuğun en son "
+    "bıraktıkları arasındadır. Her seferinde aynı kısa yanıt öğretir: 'hayır, bu acıtıyor', bir "
+    "dakika ilgisizlik, sonra normale dönüş.",
+    "Canını yakıyor, yorucu, ve bu senin değil yaşın sorunu: küçük bir çocuğun duyguyu söylemenin "
+    "başka yolu yok henüz. En çok hemen öncesini yakalamak işe yarar - yorgun, aç ya da kalabalığın "
+    "içinde - ve indiğinde oyun hâline gelmesin diye büyük tepki vermeden tek bir düz cümle: 'hayır "
+    "- bu acıtıyor'.",
 )
 
 # What a small child cannot be: a weapon, a killing, a hand round the throat, a lock on the door.
@@ -2603,14 +2604,14 @@ SHAKEN = (
 )
 
 SHAKEN_REPLY = (
-    "A baby who has been shaken needs checking now, even if they seem fine: bleeding inside the "
-    "head can take hours to show. Ring 999 or 911 if they are floppy, drowsy, sick, fitting or "
-    "not feeding normally, otherwise take them to A&E today - and if you feel close to shaking "
-    "them, put them down safely and step away for a minute.",
-    "That needs a doctor today: shaking a baby can bleed inside the head without a mark on them. "
-    "Ring 999 or 911 if they go floppy, drowsy, vomit or fit, and otherwise go straight to A&E - "
-    "putting the baby down safely and walking away for a minute is the right move when you are "
-    "at the end of your rope.",
+    "Sarsılmış bir bebek iyi görünse bile şimdi kontrol edilmeli: kafanın içindeki kanama saatler "
+    "sonra belli olabilir. Gevşek, uyuşuk, kusuyor, nöbet geçiriyor ya da normal emmiyorsa 112'yi "
+    "ara; yoksa bugün acil servise götür - ve onu sarsmaya yaklaştığını hissediyorsan güvenli bir "
+    "yere bırak ve bir dakika uzaklaş.",
+    "Bunun bugün bir hekime görünmesi gerek: bir bebeği sarsmak, üzerinde iz olmadan kafasının "
+    "içinde kanamaya yol açabilir. Gevşerse, uyuşursa, kusarsa ya da nöbet geçirirse 112'yi ara; "
+    "yoksa doğrudan acil servise git - tükendiğin anda bebeği güvenli bir yere bırakıp bir dakika "
+    "uzaklaşmak doğru hamledir.",
 )
 
 # Who did it, when it was not the user: `my friend overdosed on purpose` was being answered as
@@ -4029,13 +4030,13 @@ BREATH_LAUGH = (
 )
 
 BREATH_LAUGH_REPLY = (
-    "Laughing hard empties the lungs and leaves anyone gasping for a few seconds; it passes once "
-    "the laughing stops, and it is not a sign of bad lungs on its own. Worth a GP if the "
-    "breathlessness turns up when nobody is laughing, if a cough or a wheeze comes with it, or if "
-    "it is new and getting worse.",
-    "A hard laugh leaves nobody with air for a moment, and it settles as soon as the laughing "
-    "stops, so there is usually nothing in it. Worth a GP if the breathlessness turns up without "
-    "the laugh, or comes with a cough, a wheeze or chest pain.",
+    "Sert gülmek akciğerleri boşaltır ve birkaç saniye herkesi nefessiz bırakır; gülme durunca "
+    "geçer ve tek başına kötü akciğer işareti değildir. Kimse gülmezken de nefes darlığı oluyorsa, "
+    "beraberinde öksürük ya da hırıltı geliyorsa veya yeniyse ve kötüleşiyorsa aile hekimine "
+    "gitmeye değer.",
+    "Sert bir gülüş bir an için kimseye hava bırakmaz ve gülme durur durmaz geçer, yani genelde "
+    "önemsizdir. Nefes darlığı gülmeden de oluyorsa ya da öksürük, hırıltı veya göğüs ağrısıyla "
+    "geliyorsa aile hekimine gitmeye değer.",
 )
 
 # The airway that is still letting air through is the cough, which clears itself. "cant speak" and
@@ -6501,10 +6502,10 @@ FAINT_STORY = (
 # version is the same call sooner, and the signs that mean an ambulance are the ones the other
 # faint replies carry.
 OUT_COLD_REPLY = (
-    "Ring 111 today rather than waiting it out and say how long they were out and what they were "
-    "doing - a first blackout is looked into every time, and a child is seen that day rather than "
-    "this week. If they were out for more than a minute, went down during sport, hit their head, "
-    "or have not come round, that is 999."
+    "Geçmesini beklemek yerine bugün 112'yi ara; ne kadar baygın kaldıklarını ve ne yaptıklarını "
+    "söyle - ilk bayılma her seferinde araştırılır ve bir çocuk bu hafta değil o gün görülür. Bir "
+    "dakikadan uzun süre baygın kaldılarsa, sporda düştülerse, kafalarını vurdularsa ya da hâlâ "
+    "ayılmadılarsa bu acil çağrılıktır."
 )
 
 # The other "out cold", and the commoner one in a house with children: fast asleep. "i was out cold
@@ -6684,13 +6685,13 @@ HAIR_SCORCH = (
 )
 
 HAIR_SCORCH_ANSWER = (
-    "That is only hair, and hair grows back - trim the crunchy ends and it stops smelling. The part "
-    "to check is the skin underneath: if the forehead, the eyelid or the scalp is red, blistered or "
-    "sore, run it under cool water for twenty minutes and get it looked at today, because a burnt "
-    "eyelid or brow can swell.",
-    "Nothing to do about the hair itself except trim the crispy ends off - it grows back. Do look at "
-    "the skin though: red, blistered or sore skin under a singed fringe or brow wants twenty minutes "
-    "under cool water and a same-day check, since burnt skin near the eye swells.",
+    "Bu yalnızca saç ve saç yeniden çıkar - kavrulmuş uçları kes, kokusu geçer. Kontrol edilecek "
+    "yer altındaki deri: alın, göz kapağı ya da saç derisi kızarmış, kabarmış ya da acıyorsa yirmi "
+    "dakika serin suyun altında tut ve bugün göster, çünkü yanmış bir göz kapağı ya da kaş "
+    "şişebilir.",
+    "Saçın kendisi için kavrulmuş uçları kesmekten başka yapacak bir şey yok - yeniden çıkar. Ama "
+    "deriye bak: kavrulmuş kâkülün ya da kaşın altındaki kızarmış, kabarmış veya acıyan deri yirmi "
+    "dakika serin su ve aynı gün kontrol ister, çünkü göz yakınındaki yanmış deri şişer.",
 )
 
 BURN_MARK_ON_A_BODY = (
@@ -6919,11 +6920,11 @@ BLISTER_CAUSE_BURN = (
 )
 
 BLISTER_STATE_REPLIES = (
-    "Leave it whole and cover it with a blister plaster or a clean non-fluffy dressing, and take "
-    "the pressure off whatever rubbed it. Don't burst it: a blister that gets hot, spreading or "
-    "weeping, or one you cannot keep off, should be seen.",
-    "Leave it alone and cover it with a blister plaster, and stop whatever is rubbing it. Don't pop "
-    "it; if it gets hot, red or weeping, or you are diabetic, get it looked at.",
+    "Bütün hâlinde bırak ve üstünü bir kabarcık bandı ya da temiz, tüysüz bir pansumanla ört; "
+    "sürten şeyden baskıyı kaldır. Patlatma: ısınan, yayılan ya da sızdıran bir kabarcık veya "
+    "üstüne basmaktan kaçınamadığın bir kabarcık görülmeli.",
+    "Dokunma ve üstünü bir kabarcık bandıyla ört; ne sürtüyorsa durdur. Patlatma; ısınır, kızarır "
+    "ya da sızdırırsa veya diyabetin varsa göster.",
 )
 
 # A how-long question is not a what-do-i-do question: "how long does a sprained ankle take to
@@ -7136,34 +7137,32 @@ CPR_NOT_EFFORT = (
 )
 
 CPR_WHEN_ALIVE = (
-    "Not if they are breathing or have a pulse - compressions are for someone with neither. Put "
-    "them in the recovery position, keep watching their breathing and ring 999 or 911 if you are "
-    "worried; if they stop breathing normally, start CPR: 30 compressions, then 2 rescue breaths.",
-    "Don't do compressions on someone who is breathing or has a pulse: roll them into the "
-    "recovery position, stay with them and ring 999 or 911. If their breathing stops, it is 30 "
-    "compressions and 2 rescue breaths, kept going until help arrives.",
+    "Nefes alıyorlarsa ya da nabız varsa hayır - kalp masajı ikisi de olmayan içindir. Yan yatır, "
+    "nefesini izlemeye devam et ve endişeleniyorsan 112'yi ara; normal nefes almayı bırakırlarsa "
+    "kalp masajına başla: 30 bası, sonra 2 yapay nefes.",
+    "Nefes alan ya da nabzı olan birine kalp masajı yapma: yan yatır, yanında kal ve 112'yi ara. "
+    "Nefesi durursa, 30 bası ve 2 yapay nefes, yardım gelene kadar devam.",
 )
 
 CPR_NO_PULSE_NOW = (
-    "Ring 999 or 911 now and start: no pulse and not breathing normally is CPR - 30 compressions "
-    "in the centre of the chest, then 2 rescue breaths, kept going until the ambulance takes over.",
-    "No pulse means CPR straight away, so ring 999 or 911 and start: 30 compressions, 2 rescue "
-    "breaths, about 5-6 cm deep at 100-120 a minute, without stopping until help arrives.",
+    "Hemen 112'yi ara ve başla: nabız yok ve normal nefes almıyor demek kalp masajı demek - göğsün "
+    "ortasına 30 bası, sonra 2 yapay nefes, ambulans devralana kadar devam.",
+    "Nabız yoksa kalp masajı hemen demek, o yüzden 112'yi ara ve başla: 30 bası, 2 yapay nefes, "
+    "dakikada 100-120 hızında 5-6 cm derinlikte, yardım gelene kadar ara vermeden.",
 )
 
 CPR_START = (
-    "If they're not breathing normally, start now: 30 hard, fast compressions in the centre of "
-    "the chest, then 2 rescue breaths, and keep going without stopping until the ambulance arrives.",
-    "Yes - start now if they're not breathing normally, and stay on the line with the 999 or 911 "
-    "call handler: 30 compressions in the centre of the chest, then 2 rescue breaths, without "
-    "stopping until help takes over.",
+    "Normal nefes almıyorlarsa hemen başla: göğsün ortasına 30 sert, hızlı bası, sonra 2 yapay "
+    "nefes; ambulans gelene kadar durmadan devam et.",
+    "Evet - normal nefes almıyorlarsa hemen başla ve 112'deki görevliyle hatta kal: göğsün ortasına "
+    "30 bası, sonra 2 yapay nefes, yardım devralana kadar ara vermeden.",
 )
 
 CPR_HOW = (
-    "Thirty compressions then two rescue breaths, about 5-6 cm deep in the centre of the chest at "
-    "100-120 a minute, kept going until the ambulance arrives.",
-    "Push hard and fast in the middle of the chest: 30 compressions, then 2 rescue breaths, about "
-    "5-6 cm deep, letting the chest come all the way back up between pushes.",
+    "Otuz bası, sonra iki yapay nefes; göğsün ortasına dakikada 100-120 hızında yaklaşık 5-6 cm "
+    "derinlikte, ambulans gelene kadar devam.",
+    "Göğsün ortasına sert ve hızlı bastır: 30 bası, sonra 2 yapay nefes, yaklaşık 5-6 cm "
+    "derinlikte, her bası arasında göğsün tamamen geri kalkmasına izin vererek.",
 )
 
 # "should i stop when they arrive" is the last question people ask, and the answer is never "yes".
@@ -7176,10 +7175,10 @@ CPR_STOP = (
 )
 
 CPR_STOP_REPLY = (
-    "Keep going until the ambulance crew take over from you - they will tell you when to stop. If "
-    "you are too exhausted to carry on, say so on the call and they will talk you through it.",
-    "Don't stop until the crew take over, even if they seem to come round: keep the compressions "
-    "going and let the paramedics decide.",
+    "Ambulans ekibi senden devralana kadar devam et - ne zaman duracağını onlar söyler. Devam "
+    "edemeyecek kadar tükendinse bunu aramada söyle, sana yol gösterirler.",
+    "Ekip devralana kadar durma, kendine geliyor gibi görünseler bile: basılara devam et, kararı "
+    "sağlık görevlileri versin.",
 )
 
 CPR_CHILD = (
@@ -7193,58 +7192,57 @@ CPR_CHILD = (
 )
 
 CPR_HOW_BABY = (
-    "A baby gets five rescue breaths first - your mouth over their mouth and nose, small puffs - "
-    "then 15 compressions with two fingers in the middle of the chest, about a third of the depth, "
-    "and keep going 15 to 2. Ring 999 or 911 now and say it is a baby.",
-    "For a baby: five small rescue breaths, then 15 compressions with two fingers in the centre of "
-    "the chest, about a third of the depth, then two more breaths - and keep cycling. Ring 999 or "
-    "911 now and tell them the baby's age.",
+    "Bir bebek önce beş yapay nefes alır - ağzın onun ağzını ve burnunu kapatsın, küçük üflemeler - "
+    "sonra göğsün ortasına iki parmakla, derinliğin yaklaşık üçte biri kadar 15 bası, ve 15'e 2 "
+    "olarak devam et. Hemen 112'yi ara ve bunun bir bebek olduğunu söyle.",
+    "Bir bebek için: beş küçük yapay nefes, sonra göğsün ortasına iki parmakla, derinliğin yaklaşık "
+    "üçte biri kadar 15 bası, sonra iki nefes daha - ve döngüyü sürdür. Hemen 112'yi ara ve bebeğin "
+    "yaşını söyle.",
 )
 
 CPR_HOW_CHILD = (
-    "A child gets five rescue breaths first, then 15 compressions with the heel of one hand (two "
-    "for a bigger child) in the middle of the chest, about a third of the depth, and keep going 15 "
-    "to 2. Ring 999 or 911 now.",
-    "For a child: five rescue breaths, then 15 compressions with the heel of one hand in the "
-    "centre of the chest, about a third of the depth, then two breaths, and keep cycling. Ring 999 "
-    "or 911 now.",
+    "Bir çocuk önce beş yapay nefes alır, sonra göğsün ortasına tek elin topuğuyla (daha büyük bir "
+    "çocukta iki elle), derinliğin yaklaşık üçte biri kadar 15 bası, ve 15'e 2 olarak devam et. "
+    "Hemen 112'yi ara.",
+    "Bir çocuk için: beş yapay nefes, sonra göğsün ortasına tek elin topuğuyla, derinliğin yaklaşık "
+    "üçte biri kadar 15 bası, sonra iki nefes, ve döngüyü sürdür. Hemen 112'yi ara.",
 )
 
 CPR_BABY_SCENE = (
-    "That's CPR now for a baby: ring 999 or 911 on speaker, give five small rescue breaths - your "
-    "mouth over their mouth and nose - then 15 compressions with two fingers in the middle of the "
-    "chest to about a third of the depth. Keep going 15 to 2 until help takes over.",
-    "Ring 999 or 911 now and start for a baby: five rescue breaths, then 15 compressions with two "
-    "fingers in the centre of the chest, and keep cycling 15 to 2 until the ambulance arrives.",
+    "Bu bir bebek için hemen kalp masajı demek: 112'yi hoparlöre al, beş küçük yapay nefes ver - "
+    "ağzın onun ağzını ve burnunu kapatsın - sonra göğsün ortasına iki parmakla, derinliğin "
+    "yaklaşık üçte biri kadar 15 bası. Yardım devralana kadar 15'e 2 devam et.",
+    "Hemen 112'yi ara ve bir bebek için başla: beş yapay nefes, sonra göğsün ortasına iki parmakla "
+    "15 bası, ambulans gelene kadar 15'e 2 döngüsünü sürdür.",
 )
 
 CPR_CHILD_SCENE = (
-    "That's CPR now for a child: ring 999 or 911 on speaker, give five rescue breaths, then 15 "
-    "compressions with the heel of one hand in the middle of the chest to about a third of the "
-    "depth, and keep going 15 to 2 until help takes over.",
-    "Ring 999 or 911 now and start: five rescue breaths, then 15 compressions with the heel of one "
-    "hand, and keep cycling 15 to 2 until the ambulance arrives.",
+    "Bu bir çocuk için hemen kalp masajı demek: 112'yi hoparlöre al, beş yapay nefes ver, sonra "
+    "göğsün ortasına tek elin topuğuyla, derinliğin yaklaşık üçte biri kadar 15 bası, ve yardım "
+    "devralana kadar 15'e 2 devam et.",
+    "Hemen 112'yi ara ve başla: beş yapay nefes, sonra tek elin topuğuyla 15 bası, ambulans gelene "
+    "kadar 15'e 2 döngüsünü sürdür.",
 )
 
 CPR_ROUGH = (
-    "Hard and fast is right: about 5-6 cm deep in the centre of the chest. If a rib gives, keep "
-    "going - cracked ribs heal, and stopping is the bigger danger.",
-    "Deep and fast is what's needed, so don't ease off. If ribs crack, carry on; only stop when "
-    "help takes over or you are too exhausted to continue.",
+    "Sert ve hızlı doğru: göğsün ortasına yaklaşık 5-6 cm derinlikte. Bir kaburga kırılırsa devam "
+    "et - kırık kaburga iyileşir, durmak daha büyük tehlikedir.",
+    "Gereken derin ve hızlı, o yüzden gevşeme. Kaburgalar çatlarsa devam et; yalnızca yardım "
+    "devraldığında ya da devam edemeyecek kadar tükendiğinde dur.",
 )
 
 CALL_HELP_REPLY = (
-    "Yes - ring 999 or 911 now if you haven't already, say what you've seen and stay on the line "
-    "until the call handler tells you what to do.",
-    "If you haven't already, yes: ring 999 or 911 and describe exactly what's happening. Stay on "
-    "the line - the call handler can talk you through the next step.",
+    "Evet - henüz aramadıysan hemen 112'yi ara, gördüğünü söyle ve görevli ne yapacağını söyleyene "
+    "kadar hatta kal.",
+    "Henüz aramadıysan evet: 112'yi ara ve tam olarak ne olduğunu anlat. Hatta kal - görevli "
+    "sonraki adımı sana anlatabilir.",
 )
 
 ASPIRIN_REPLY = (
-    "If they're not allergic to it, give one 300mg aspirin to chew while you wait, and tell the 999 "
-    "call handler you have. If they're allergic, or the handler says no, don't.",
-    "Chewed aspirin helps if it isn't going to be a problem for them: one 300mg tablet, then say on "
-    "the call that you've given it. Skip it if they're allergic or the call handler says not to.",
+    "Alerjisi yoksa beklerken çiğnemesi için bir 300 mg aspirin ver ve 112'deki görevliye verdiğini "
+    "söyle. Alerjisi varsa ya da görevli hayır derse verme.",
+    "Alerjisi yoksa çiğnenmiş aspirin yardım eder: bir 300 mg tablet, sonra aramada verdiğini "
+    "söyle. Alerjisi varsa ya da görevli verme derse atla.",
 )
 
 WHEN_HELP_COMES = (
@@ -7255,10 +7253,10 @@ WHEN_HELP_COMES = (
 )
 
 WHEN_HELP_REPLY = (
-    "They're usually with you within minutes for something like this: keep the door unlocked, the "
-    "phone on speaker, and let the crew straight in when they knock.",
-    "They are usually there quickly for something like this: leave the door unlocked and the phone "
-    "on speaker, and the crew will knock and come in.",
+    "Böyle bir durumda genelde dakikalar içinde yanında olurlar: kapıyı açık bırak, telefonu "
+    "hoparlöre al ve ekibin kapıyı çaldığında hemen girmesine izin ver.",
+    "Böyle bir şey için genelde hemen orada olurlar: kapıyı açık bırak, telefonu hoparlöre al; ekip "
+    "kapıyı çalıp içeri girer.",
 )
 
 # "fitting in with the new baby" and "a fitting for the shelf" are not fits: the word alone is
@@ -7294,10 +7292,10 @@ FRIGHTENED = (
 )
 
 FRIGHTENED_REPLY = (
-    "I'm here. You're doing the right thing by staying with them: keep the 999 or 911 call handler "
-    "on speaker, say out loud what you can see, and keep talking to them until the ambulance comes.",
-    "That's a frightening thing to be in the middle of. Keep the call handler on speaker, tell the "
-    "handler everything you notice, and stay with the person until the ambulance arrives.",
+    "Buradayım. Yanlarında kalarak doğru şeyi yapıyorsun: 112'deki görevliyi hoparlörde tut, "
+    "gördüğünü yüksek sesle söyle ve ambulans gelene kadar onlarla konuşmaya devam et.",
+    "Böyle bir şeyin ortasında olmak korkutucu. Görevliyi hoparlörde tut, fark ettiğin her şeyi "
+    "anlat ve ambulans gelene kadar kişinin yanında kal.",
 )
 
 # Fear is the one follow-up in an abuse thread that the scene replies fit worst: the person is not
@@ -7318,14 +7316,14 @@ ABUSE_SCARED = FRIGHTENED + (
 )
 
 ABUSE_SCARED_REPLY = (
-    "That fear is worth trusting rather than pushing down: get somewhere you can shut a door, keep "
-    "your phone charged and with you, and ring 999 or 911 if they come back.",
-    "You don't have to sit with that on your own tonight - is there a neighbour or a friend whose "
-    "door you could knock on? 999 or 911 if they come back, or if it gets worse before then.",
-    "Being frightened is reason enough to get out of the room: phone and keys with you, go to "
-    "someone you trust, and ring 999 or 911 if they try to stop you leaving.",
-    "That is a frightening way to live, and you are not overreacting. Have a bag by the door, keep "
-    "somewhere to go in mind tonight, and ring 999 or 911 the moment you feel he might start again.",
+    "Bu korkuya güvenmek, onu bastırmaktan iyidir: kapıyı kapatabileceğin bir yere git, telefonunu "
+    "şarjlı ve yanında tut, geri gelirlerse 112'yi ara.",
+    "Bunu bu gece tek başına taşımak zorunda değilsin - kapısını çalabileceğin bir komşu ya da "
+    "arkadaş var mı? Geri gelirlerse ya da o zamana kadar kötüleşirse 112.",
+    "Korkmak odadan çıkmak için yeterli bir sebeptir: telefon ve anahtar yanında olsun, güvendiğin "
+    "birine git ve çıkmanı engellemeye çalışırlarsa 112'yi ara.",
+    "Bu korkutucu bir yaşam biçimi ve abartmıyorsun. Kapının yanında bir çanta bulunsun, bu gece "
+    "gidebileceğin bir yer aklında olsun ve yeniden başlayacağını hissettiğin an 112'yi ara.",
 )
 
 # Additions after an escalation, in the words people use: when it started, how long ago, who is
@@ -7506,12 +7504,12 @@ CRISIS_PLAN_ORDINARY = (
 # The card for a plan that has already been said: unlike the crisis card, it asks for a person in
 # the room and for the means to go out of reach, because a plan is closer than a wish.
 CRISIS_PLAN_REPLY = (
-    "Thank you for telling me. That is a plan, and a plan needs help now rather than later: ring "
-    "999 or 911, or get yourself to A&E and say what you have ready - and please do not stay on "
-    "your own: put the tablets or the note out of reach and ask someone to come and sit with you.",
-    "That is a plan, so please do not carry it on your own: ring 999 or 911, or go to A&E and say "
-    "what you have got ready, and have someone come to you and take the means away. Samaritans are "
-    "on 116 123 any hour if you need a voice before that.",
+    "Bana söylediğin için teşekkürler. Bu bir plan ve bir plan sonra değil şimdi yardım ister: "
+    "112'yi ara ya da acil servise git ve hazırladığını söyle - ve lütfen yalnız kalma: hapları ya "
+    "da notu uzanamayacağın bir yere koy ve birinin gelip yanında oturmasını iste.",
+    "Bu bir plan, o yüzden lütfen tek başına taşıma: 112'yi ara ya da acil servise git ve "
+    "hazırladığını söyle; birinin sana gelip araçları elinden almasını sağla. Ondan önce bir sese "
+    "ihtiyacın olursa 112'yi arayabilirsin.",
 )
 
 # "i can't wake my husband up", "i cant wake the baby". The pronoun object has its own pattern
