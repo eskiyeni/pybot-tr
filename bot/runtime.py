@@ -22,7 +22,7 @@ import pkgutil
 from . import modules
 
 ARBITER = "arbiter"
-FALLBACK = "Hello!"
+FALLBACK = "Merhaba!"
 
 
 def load_modules():

@@ -66,7 +66,7 @@ class ChatOpening(unittest.TestCase):
         self.assertEqual(lines[:len(logo)], logo)
         self.assertEqual(lines[len(logo)], "")
         self.assertEqual(lines[len(logo) + 1],
-                         "A chatbot written in plain Python. No weights, no training, just rules.")
+                         "Plain Python ile yazılmış bir sohbet robotu. Model yok, ağırlık yok, sadece kurallar.")
         self.assertIn("/reset", lines[len(logo) + 2])
 
     def test_the_art_is_plain_ascii_and_fits_a_narrow_terminal(self):
@@ -81,7 +81,7 @@ class ChatOpening(unittest.TestCase):
 class ChatTurnsAreLabelled(unittest.TestCase):
     def test_the_prompt_is_user_and_every_reply_starts_with_pybot(self):
         prompts, lines = chat(["hello", "how do i descale a kettle", "/exit"])
-        self.assertEqual(prompts, ["user: "] * 3)
+        self.assertEqual(prompts, ["kullanıcı: "] * 3)
         replies = [line for line in lines if line.startswith("pybot: ")]
         self.assertEqual(len(replies), 2)
         for reply in replies:
@@ -89,15 +89,15 @@ class ChatTurnsAreLabelled(unittest.TestCase):
 
     def test_a_first_message_given_with_p_is_shown_as_the_users_turn(self):
         prompts, lines = chat(["/exit"], prompt="hello", interactive=True)
-        self.assertIn("user: hello", lines)
+        self.assertIn("kullanıcı: hello", lines)
         self.assertEqual(sum(line.startswith("pybot: ") for line in lines), 1)
-        self.assertEqual(prompts, ["user: "])
+        self.assertEqual(prompts, ["kullanıcı: "])
 
     def test_commands_and_empty_lines_get_no_reply(self):
         prompts, lines = chat(["", "/help", "/reset", "/exit"])
         self.assertEqual(len(prompts), 4)
         self.assertFalse(any(line.startswith("pybot: ") for line in lines))
-        self.assertIn("New conversation.", lines)
+        self.assertIn("Yeni konuşma.", lines)
 
     def test_the_chat_ends_when_input_ends(self):
         prompts, lines = chat(["hello"])
@@ -118,7 +118,7 @@ class ResetClearsTheConversation(unittest.TestCase):
         self.assertIn("pybot: ", before)
         self.assertTrue(after.startswith(pybot.LOGO))
         self.assertNotIn("pybot: ", after)
-        self.assertNotIn("New conversation.", text)
+        self.assertNotIn("Yeni konuşma.", text)
 
     def test_reset_makes_pybot_forget_what_was_said(self):
         turns_remembered = []
@@ -134,7 +134,7 @@ class ResetClearsTheConversation(unittest.TestCase):
 
     def test_when_output_is_not_a_terminal_reset_prints_one_plain_line(self):
         _, text = chat_output(["hello", "/reset", "/exit"])
-        self.assertIn("New conversation.", text.splitlines())
+        self.assertIn("Yeni konuşma.", text.splitlines())
         self.assertNotIn("\033", text)
 
 

@@ -4,8 +4,8 @@
 > Çalışma ilerledikçe her tamamlanan aşamada burada güncellenir.
 
 - **Son güncelleme:** 2026-12-05
-- **Aktif aşama:** İP-01, İP-02, İP-03 tamamlandı — proje çalışıyor **ve Türkçe anlıyor**. Sıradaki: İP-04 (dokümantasyon) / İP-05 (CLI)
-- **Son commit:** `a4d70c1 docs: planda İP-01 ve İP-02 tamamlandı olarak işaretlendi`
+- **Aktif aşama:** İP-01, İP-02, İP-03, İP-04, İP-05, İP-11 tamamlandı — proje çalışıyor, Türkçe anlıyor, CLI Türkçe, testler yeşil. Sıradaki: İP-06 (`modules/`) / İP-07 (`compose/`)
+- **Son commit:** `d9d749a feat: Türkçe anlama köprüsü eklendi (İP-03)`
 - **Genel ilerleme (dosya bazlı):** ~%2 (531 dosyadan 8'i Türkçe ağırlıklı, 2'si karışık, 517'si İngilizce ağırlıklı)
 - **Çalışırlık:** 531/531 dosya `ast.parse` · 109/109 modül yükleniyor · `-p "hello"` ve `-p "merhaba"` gerçek yanıt veriyor
 
@@ -320,14 +320,14 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 | İP-01 | **Altyapı onarımı (kritik)** | Sözdizimi (5 dosya) + boşaltılmış `normalize.py`/`lexicon.py` geri yükleme; `ast.parse` 530/530 | İP-00 | ✅ Tamam (`2b3f84e`, `5035a07`) |
 | İP-02 | Çalışır taban doğrulaması | `python -m pybot -p ...` gerçek yanıt üretiyor mu; EN/TR smoke test; modül yükleme | İP-01 | ✅ Tamam (109/109 modül, gerçek yanıtlar) |
 | İP-03 | Türkçe normalizasyon + sözlük | `turkish.py` köprüsü: TR case folding, ek soyma, TR→EN sözcük/kalıp tabloları; `normalize.py` ve `safety.py` entegrasyonu | İP-02 | ✅ Tamam (2026-12-05) |
-| İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | Bekliyor |
-| İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | Kısmi (REPL etiketleri Türkçe) |
+| İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | ✅ Tamam (2026-12-06) |
+| İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | ✅ Tamam (`FALLBACK`=Merhaba!, "Yeni konuşma.") |
 | İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | Bekliyor |
 | İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | Bekliyor |
 | İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | Bekliyor |
 | İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | Bekliyor |
 | İP-10 | `knowledge/` — kalan | 156 dosya + boşaltılmış 4 dosyanın (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanması | İP-09 | Bekliyor |
-| İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | Bekliyor (3 FAIL bu yüzden) |
+| İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | ✅ Tamam (2026-12-06; 29 test OK, 1 SKIP) |
 | İP-12 | Bütünlük taraması | Kalan İngilizce metin, mojibake, yarım çeviri, interpolasyon kontrolü | İP-06..10 | Bekliyor |
 | İP-13 | Son test + rapor | Tam test, smoke, dökümantasyon | İP-12 | Bekliyor |
 
@@ -381,10 +381,10 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 - [x] S11 — `business.py` L391 sözdizimi (İP-01'de yeni bulundu) · **çözüldü (`2b3f84e`)**
 - [ ] S5 — `pybot.py` tagline mojibake (kaynak UTF-8 sağlam; görüntü terminal kodlaması)
 - [ ] S6 — `body.py` yarım çeviri (docstring İngilizce, sabitler Türkçe)
-- [ ] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL) → İP-11
+- [x] S7 — `tests/test_cli.py` İngilizce metne kilitli (3 FAIL) · **çözüldü** (İP-11)
 - [ ] S8 — trailing whitespace: 100+ satır (bake_faults, bikes, body, body_energy, build_jobs)
 - [x] S9 — `normalize.py` Türkçe morfoloji yok · **çözüldü: `bot/understanding/turkish.py` köprüsü** (İP-03)
-- [ ] S10 — `runtime.py` `FALLBACK = "Hello!"` (Türkçeleştirilmeli) → İP-05
+- [x] S10 — `runtime.py` `FALLBACK` = "Merhaba!" · **çözüldü** (İP-05)
 - [ ] S12 — `knowledge/` içinde 4 boşaltılmış dosya: `babyfood` (34→~5 kayıt), `bikes` (42→18),
       `animals` (10→?), `caring` (7→5) → İP-10'da upstream ile karşılaştırılıp tamamlanacak
 - [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ tamamen İngilizce (İP-06/07/08)
@@ -398,12 +398,17 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 
 ## 10. SONRAKİ ADIM
 
-**İP-04 (dokümantasyon) ve İP-05 (CLI).** İkisi de küçük, görünürlüğü yüksek:
+**İP-04 / İP-05 / İP-11 tamamlandı (2026-12-06).** `README.md` ve `AGENTS.md` Türkçeleştirildi
+ve `turkish.py` köprüsü belgelendi; `runtime.FALLBACK` "Merhaba!" oldu; `pybot.py` "Yeni
+konuşma." yazıyor; `tests/test_cli.py` Türkçe etiketlere güncellendi → **29 test OK (1 SKIP)**.
 
-1. `README.md`: Türkçeleştirme durumu, iki dilli çalışma (`turkish.py` köprüsü), kurulum.
-2. `AGENTS.md`: yeni dosya `bot/understanding/turkish.py`, iki dilli kural, test komutu.
-3. `pybot.py`: `runtime.FALLBACK = "Hello!"` (S10) ve CLI yardım metinleri.
-4. `tests/test_cli.py` (İP-11): `user:` → `kullanıcı:` beklentisi; 3 FAIL'i kapatır.
+**Sıradaki: büyük çeviri blokları.**
 
-Sonra büyük blok: İP-06 (`modules/`), İP-07 (`compose/`), İP-08 (`memory/`) çevirisi ve
-İP-09/İP-10 (`knowledge/`, işin ~%65'i).
+1. **İP-06 (`bot/modules/`)** — 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli.
+2. **İP-07 (`bot/compose/`)** — 126 dosya, kalıp grupları; `fallback.py` (16.9k satır) öncelikli.
+3. **İP-08 (`bot/memory/`)** — 117 dosya.
+4. **İP-09/İP-10 (`bot/knowledge/`)** — 6.383 kayıt, ~406 bin kelime; işin ~%65'i. İP-10'da
+   boşaltılmış 4 dosya (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanacak.
+
+Her blokta `turkish.py` sözcük dağarcığı da genişletilecek (S15). Türkçe **yanıt** metinleri
+(S14) bu bloklarla birlikte gelecek.

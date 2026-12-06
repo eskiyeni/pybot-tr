@@ -145,7 +145,7 @@ def chat(runtime, args):
                 clear_screen()
                 opening()
             else:
-                print("New conversation.\n")
+                print("Yeni konuşma.\n")
             continue
         if command == "/help":
             print(HELP + "\n")
