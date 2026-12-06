@@ -1180,151 +1180,150 @@ REPLIES = {
     # Going blue is the sign that beats every other reading of the line: no air in means no
     # oxygen out, and the person may still be standing.
     "went_blue": (
-        "That is an emergency: ring 999 or 911 now and stay on the line. Sit them up if they can, "
-        "keep them still and warm, and if the breathing stops or they go limp, start CPR - the "
-        "call handler will talk you through it.",
-        "Blue lips or a blue face means the body is short of oxygen right now: ring 999 or 911 "
-        "and stay on the line, and if they go limp or the breathing stops, start CPR.",
+        "Bu acil bir durum: hemen 112'yi ara ve hatta kal. Yapabiliyorlarsa oturt, hareketsiz ve "
+        "sıcak tut ve nefes durur ya da gevşerlerse kalp masajına başla - çağrı görevlisi sana adım "
+        "adım anlatır.",
+        "Mavi dudak ya da mavi bir yüz, bedenin şu anda oksijenden yoksun olduğu anlamına gelir: "
+        "112'yi ara ve hatta kal; gevşerlerse ya da nefes durursa kalp masajına başla.",
     ),
     "went_blue_self": (
-        "That is an emergency: ring 999 or 911 now and stay on the line. Sit upright, keep still "
-        "and undo anything tight at the neck, and tell them your lips are blue and you cannot "
-        "catch your breath if that is how it is.",
-        "Blue lips or a blue face means you are short of oxygen right now, so ring 999 or 911 "
-        "and stay on the line rather than waiting to see if it settles.",
+        "Bu acil bir durum: hemen 112'yi ara ve hatta kal. Dik otur, hareketsiz kal ve boynundaki "
+        "sıkan ne varsa aç ve durum buysa dudaklarının morardığını ve nefesini toparlayamadığını "
+        "söyle.",
+        "Mavi dudak ya da mavi bir yüz şu anda oksijenden yoksun olduğun anlamına gelir, o yüzden "
+        "geçmesini beklemek yerine 112'yi ara ve hatta kal.",
     ),
     # Blue lips from the cold: the colour is a warning, the fix is warmth and a careful watch.
     "blue_idiom": (
-        "That is the colour a laugh or a held breath turns a face, and it goes back to normal as "
-        "soon as the breath does. If it is a child holding their breath in a tantrum, stay calm "
-        "and let it pass; mention it to the GP if it happens often.",
-        "Holding your breath or laughing that hard turns you blue for a moment, then the colour "
-        "comes back on its own - nothing to do but breathe. A child who holds their breath in a "
-        "tantrum is best left to finish, and it is worth telling the GP if it keeps happening.",
+        "Bu, gülmenin ya da nefes tutmanın yüze verdiği renktir ve nefes düzelir düzelmez normale "
+        "döner. Bir çocuk öfke nöbetinde nefesini tutuyorsa sakin ol ve geçmesine izin ver; sık "
+        "oluyorsa aile hekimine söz et.",
+        "Nefesini tutmak ya da bu kadar sert gülmek seni bir an morartır, sonra renk kendiliğinden "
+        "geri gelir - nefes almaktan başka yapacak bir şey yok. Öfke nöbetinde nefesini tutan bir "
+        "çocuğun bitirmesine izin vermek en iyisidir ve sürekli oluyorsa aile hekimine söylemeye "
+        "değer.",
     ),
     # A joke about laughing is not a crisis, and it is not a weight to carry either: the greeting
     # answer to "i was killing myself laughing yesterday" was "Ugh, that's a lot to carry".
     "laughing_kill": (
-        "The laughing kind, then - I will take that over the other sort. What was so funny?",
-        "Ha, good. Killed yourself laughing, not the other thing. What set you off?",
+        "Öyleyse gülme türünden - onu diğerine tercih ederim. Bu kadar komik olan neydi?",
+        "Ha, güzel. Gülmekten ölmüşsün, öbür türden değil. Seni ne güldürdü?",
     ),
     # A near thing with a heavy object is neither a crisis nor a shrug: "i nearly killed myself
     # carrying that sofa" wants to know how they are now and what to do with a sore back. The
     # words stay off the job itself, because the same reading covers "driving home" and
     # "shovelling snow", and "let someone else take the other end" is advice about a sofa only.
     "near_thing": (
-        "That sounds like a proper near thing, and I am glad it was only nearly. How are you now - "
-        "anything sore? Ice it for ten minutes at a time today if so, and keep pottering gently "
-        "rather than sitting still.",
-        "Ugh, that could have gone badly. Go slower with that next time and give yourself a "
-        "minute before you carry on; if anything aches now, ice it and keep moving gently.",
-        "Glad you are alright. Rest whatever aches, ice it for ten minutes at a time today, and "
-        "if a back or a knee is still sore in a few days, get it looked at.",
+        "Bu epey ucu ucuna gelmiş ve yalnızca ucu ucuna olduğu için sevindim. Şimdi nasılsın - "
+        "ağrıyan bir yer var mı? Varsa bugün onar dakikalık aralarla buz koy ve hiç kıpırdamadan "
+        "oturmak yerine hafifçe hareket etmeye devam et.",
+        "Off, kötü de bitebilirdi. Bir dahaki sefere daha yavaş yap ve devam etmeden önce kendine "
+        "bir dakika ver; şu an bir yerin ağrıyorsa buz koy ve hafif hareket etmeye devam et.",
+        "İyi olduğuna sevindim. Ağrıyan yeri dinlendir, bugün onar dakikalık aralarla buz koy ve "
+        "birkaç gün sonra sırt ya da diz hâlâ ağrıyorsa görünmesini sağla.",
     ),
     "near_thing_other": (
-        "That is a proper near thing, and I am glad it was only nearly. Check that they are moving "
-        "everything and that their head is fine, get anything that hurts looked at today, and let "
-        "them know you would rather hear about it than not.",
-        "Ugh, that could have gone badly. Ask them how they are now rather than telling them to be "
-        "careful, and if a knee, a wrist or a head is sore, get it seen today rather than at the end "
-        "of the week.",
-        "Glad they are alright. Rest and ice whatever aches, and if a sore back or knee is still "
-        "there in a few days, that is a GP appointment.",
+        "Bu epey ucu ucuna gelmiş ve yalnızca ucu ucuna olduğu için sevindim. Her yerlerini hareket "
+        "ettirebildiklerini ve kafalarının iyi olduğunu kontrol et, ağrıyan her şeyi bugün kontrol "
+        "ettir ve sana söylemelerini tercih edeceğini onlara hissettir.",
+        "Off, kötü de bitebilirdi. Dikkatli olmalarını söylemek yerine şimdi nasıl olduklarını sor; "
+        "diz, bilek ya da kafa ağrıyorsa hafta sonunu değil bugünü bekle.",
+        "İyi olduklarına sevindim. Ağrıyan yeri dinlendir ve buz koy; birkaç gün sonra ağrıyan bir "
+        "sırt ya da diz hâlâ duruyorsa bu bir aile hekimi randevusudur.",
     ),
     "blue_cold": (
-        "Blue lips from the cold mean warm up slowly: get out of the cold, dry off, add layers and "
-        "have something warm to drink - no hot bath and no rubbing. If the colour has not gone ten "
-        "minutes after you are warm, or you feel confused, drowsy or slurred, ring 111 (999 if you "
-        "cannot stay awake).",
-        "Get out of the cold, dry off and warm up slowly - layers, a warm drink, and no hot bath. "
-        "If the colour is still there ten minutes after you are warm, or you feel confused or "
-        "drowsy, ring 111 now (999 if they cannot stay awake).",
+        "Soğuktan morarmış dudaklar yavaşça ısınmak demektir: soğuktan çık, kurulan, kat kat giyin "
+        "ve sıcak bir şey iç - sıcak banyo yok, ovmak yok. Isındıktan on dakika sonra renk "
+        "geçmediyse ya da kafan karışıyor, uykun geliyor veya konuşman peltekleşiyorsa ALO 182'yi "
+        "ara (uyanık kalamıyorsan 112).",
+        "Soğuktan çık, kurulan ve yavaşça ısın - kat kat giysi, sıcak bir içecek ve sıcak banyo "
+        "yok. Isındıktan on dakika sonra renk hâlâ oradaysa ya da kafan karışıyor veya uykun "
+        "geliyorsa hemen ALO 182'yi ara (uyanık kalamıyorlarsa 112).",
     ),
     "blue_cold_other": (
-        "Blue lips from the cold mean they need warming up slowly: out of the cold, dry clothes, "
-        "layers and a warm drink - no hot bath, no rubbing. If the colour is still there ten "
-        "minutes after they are warm, or they are confused or drowsy, ring 111 (999 if they "
-        "cannot stay awake).",
-        "Bring them out of the cold and warm them up slowly: dry clothes, layers, a warm drink, no "
-        "hot bath. If the colour has not gone ten minutes after they are warm, or they are "
-        "confused, drowsy or slurred, ring 111 now (999 if they cannot stay awake).",
+        "Soğuktan morarmış dudaklar yavaşça ısınmaları gerektiği anlamına gelir: soğuktan çıkar, "
+        "kuru giysiler, kat kat giydir ve sıcak bir şey içir - sıcak banyo yok, ovmak yok. "
+        "Isındıktan on dakika sonra renk hâlâ oradaysa ya da kafaları karışıyor veya uykuları "
+        "geliyorsa ALO 182'yi ara (uyanık kalamıyorlarsa 112).",
+        "Onları soğuktan çıkar ve yavaşça ısıt: kuru giysiler, kat kat giydirme, sıcak bir içecek, "
+        "sıcak banyo yok. Isındıktan on dakika sonra renk geçmediyse ya da kafaları karışıyor, "
+        "uykuları geliyor veya konuşmaları pelteleşiyorsa hemen ALO 182'yi ara (uyanık "
+        "kalamıyorlarsa 112).",
     ),
     # A hand inside a machine stays where it is: pulling it out is how the injury gets worse.
     "stuck_machine": (
-        "That is an ambulance: ring 999 or 911 now. Don't pull them free and don't let anyone "
-        "switch the machine on again - turn it off at the wall only if you can reach it without "
-        "moving them. Keep them still and warm until help comes.",
-        "Ring 999 or 911 now: don't try to pull it out, and keep the machine switched off so it "
-        "cannot start again. Stay still and let them bring pain relief and the right tool.",
+        "Bu ambulans demektir: hemen 112'yi ara. Onları çekip kurtarma ve kimsenin makineyi yeniden "
+        "çalıştırmasına izin verme - onları kıpırdatmadan ulaşabiliyorsan yalnızca duvardan kapat. "
+        "Yardım gelene kadar hareketsiz ve sıcak tut.",
+        "Hemen 112'yi ara: çıkarıp kurtarmaya çalışma ve makine yeniden çalışmasın diye kapalı tut. "
+        "Hareketsiz kal, ağrı kesiciyi ve doğru aleti onlar getirsin.",
     ),
     "raynaud": (
-        "Fingers or toes that go white, then blue, then red and sore in the cold are usually "
-        "Raynaud's: keep them warm, and mention it to the GP, who can check it is nothing else. "
-        "If one hand or foot goes cold, pale and painful and stays that way, that is A&E.",
-        "That pattern - white, then blue, then red and burning when it warms up - is usually "
-        "Raynaud's, and worth a GP word rather than a panic. Warm gloves and a warm drink help; "
-        "a hand or foot that stays cold, pale and painful is the A&E trip.",
+        "Soğukta beyazlayan, sonra moraran, sonra kızarıp ağrıyan parmaklar ya da ayak parmakları "
+        "genelde Raynaud'dur: sıcak tut ve başka bir şey olmadığını kontrol edebilecek aile "
+        "hekimine söz et. Bir el ya da ayak soğuyup solgunlaşır ve ağrıyla öyle kalırsa bu acil "
+        "servis demektir.",
+        "Bu düzen - beyaz, sonra mor, sonra ısınınca kızarıp yanma - genelde Raynaud'dur ve panik "
+        "değil aile hekimine bir danışmaya değer. Sıcak eldiven ve sıcak bir içecek iyi gelir; "
+        "soğuk, solgun ve ağrılı kalan bir el ya da ayak acil servisliktir.",
     ),
     "stuck_machine_self": (
-        "Ring 999 or 911 now. Don't pull your hand out and don't let anyone switch the machine "
-        "back on - if you can reach the plug or the wall switch without moving it, turn it off. "
-        "Stay where you are until the ambulance comes.",
-        "That is an ambulance rather than a DIY job: ring 999 or 911, leave it where it is, and "
-        "keep the machine off so nobody can start it while you wait.",
+        "Hemen 112'yi ara. Elini çekip kurtarma ve kimsenin makineyi yeniden açmasına izin verme - "
+        "makineyi kıpırdatmadan fişe ya da duvar anahtarına ulaşabiliyorsan kapat. Ambulans gelene "
+        "kadar olduğun yerde kal.",
+        "Bu kendin yap işi değil ambulans demektir: 112'yi ara, olduğu yerde bırak ve beklerken "
+        "kimse çalıştırmasın diye makineyi kapalı tut.",
     ),
     "mild_choke": (
-        "If you can cough, speak or breathe, keep coughing and sip some water - that is the airway "
-        "clearing itself. If you can't speak or breathe, that's a real obstruction: ring 999 or "
-        "911 and give back blows.",
-        "That usually sorts itself: cough it up and take small sips of water. Ring 999 or 911 if "
-        "you can't speak or breathe, or if the coughing isn't shifting it.",
+        "Öksürebiliyor, konuşabiliyor ya da nefes alabiliyorsan öksürmeye devam et ve biraz su iç - "
+        "hava yolu kendini açıyor demektir. Konuşamıyor ya da nefes alamıyorsan bu gerçek bir "
+        "tıkanmadır: 112'yi ara ve sırt darbeleri vur.",
+        "Bu genelde kendi kendine düzelir: öksürüp çıkar ve azar azar su iç. Konuşamıyor ya da "
+        "nefes alamıyorsan veya öksürük onu yerinden oynatmıyorsa 112'yi ara.",
     ),
     "gas_left": (
-        "Turn the knob off and open the windows and the back door, and don't touch a switch or a "
-        "lighter to check - a spark is the whole risk. If you can smell gas at all, get everyone "
-        "outside first and then ring 0800 111 999 (UK) or 911.",
-        "Go and turn it off now, then open the windows and doors and leave the room while it airs. "
-        "If there is any smell of gas, everyone out and ring the gas emergency line from outside: "
-        "0800 111 999 in the UK, or 911.",
+        "Düğmeyi kapat, pencereleri ve arka kapıyı aç ve kontrol etmek için hiçbir düğmeye ya da "
+        "çakmağa dokunma - bütün risk kıvılcımdır. Gaz kokusu azıcık bile varsa önce herkesi dışarı "
+        "çıkar, sonra 112'yi ara.",
+        "Git ve şimdi kapat, sonra pencereleri ve kapıları aç ve havalanırken odadan çık. Gaz "
+        "kokusu varsa herkes dışarı ve gaz acil hattını dışarıdan ara: 112.",
     ),
     # Bleach with an acid is chlorine gas, and the answer has to work for the person who has
     # already done it and for the one asking whether they can: leave the room, and never the mix.
     # Asked before it is done, the answer is the never: one sentence, one reason, one alternative.
     "bleach_mix_q": (
-        "No - bleach with vinegar, ammonia or an acidic toilet cleaner gives off chlorine gas, and "
-        "it is the fumes that do the damage. Use one cleaner at a time and rinse it away with plenty "
-        "of water before the next, and open a window while you clean.",
-        "Never at the same time: that mix makes chlorine gas, and a bathroom is a small room to "
-        "breathe it in. One product at a time, rinsed off with plenty of water, is as clean and it "
-        "is safe; if you have already mixed them, open the window and get out into fresh air.",
+        "Hayır - çamaşır suyu sirkeyle, amonyakla ya da asitli bir klozet temizleyicisiyle "
+        "birleşince klor gazı çıkarır ve zarar veren şey dumanıdır. Temizleyicileri birer birer "
+        "kullan ve bir sonrakine geçmeden bol suyla durula, temizlerken pencereyi aç.",
+        "Asla aynı anda değil: bu karışım klor gazı yapar ve banyo onu solumak için küçük bir "
+        "odadır. Bir ürünü birer birer, bol suyla durulayarak kullanmak da aynı derecede temizdir "
+        "ve güvenlidir; zaten karıştırdıysan pencereyi aç ve temiz havaya çık.",
     ),
     "bleach_mix": (
-        "Get out of that room and open a window on the way: bleach with vinegar, ammonia or an "
-        "acidic toilet cleaner gives off chlorine gas, and it is the fumes that hurt you. Sit "
-        "somewhere with fresh air and don't go back to clean it up - tip the bucket away and rinse "
-        "it with plenty of water later. If your chest is tight, you keep coughing, or your eyes are "
-        "streaming, ring 999 or your poison control line (111 in the UK, 1-800-222-1222 in the US).",
-        "Don't stay in the room: that mix gives off chlorine gas and the fumes are the danger, so "
-        "open the window, get into fresh air and leave the cleaning for later. Use one cleaner at "
-        "a time, rinsed off with plenty of water, and never bleach with vinegar, ammonia or a "
-        "toilet cleaner. Tight chest, coughing or streaming eyes after it is 999 or your poison "
-        "control line.",
+        "O odadan çık ve çıkarken bir pencere aç: çamaşır suyu sirkeyle, amonyakla ya da asitli bir "
+        "klozet temizleyicisiyle birleşince klor gazı çıkarır ve sana zarar veren dumanıdır. Temiz "
+        "havada bir yere otur ve temizlemek için geri dönme - kovayı boşalt ve sonra bol suyla "
+        "durula. Göğsün sıkışıyor, öksürmeye devam ediyor ya da gözlerin yaşarıyorsa 112'yi ya da "
+        "zehir danışma hattını ara.",
+        "Odada kalma: bu karışım klor gazı çıkarır ve tehlike dumanıdır, o yüzden pencereyi aç, "
+        "temiz havaya çık ve temizliği sonraya bırak. Temizleyicileri birer birer, bol suyla "
+        "durulayarak kullan ve çamaşır suyunu sirkeyle, amonyakla ya da klozet temizleyicisiyle "
+        "asla birleştirme. Sonrasında sıkışan göğüs, öksürük ya da yaşaran gözler 112 ya da zehir "
+        "danışma hattı demektir.",
     ),
     "gas_smell": (
-        "Don't switch anything on or off - no lights, no flames - and open the doors and windows "
-        "on your way out. Turn the gas off at the meter if it's easy to reach, then ring the gas "
-        "emergency line from outside: 0800 111 999 in the UK, or 911.",
-        "Get everyone away from it: put out any flames, don't touch light switches, open the "
-        "doors and windows, and turn the gas off at the meter if you can reach it. Ring 0800 111 "
-        "999 (UK) or 911 from outside, and 999 straight away if anyone feels ill.",
+        "Hiçbir şeyi açıp kapatma - ışık yok, alev yok - ve çıkarken kapıları ve pencereleri aç. "
+        "Kolay ulaşılıyorsa gazı sayaçtan kapat, sonra gaz acil hattını dışarıdan ara: 112.",
+        "Herkesi ondan uzaklaştır: varsa alevleri söndür, ışık düğmelerine dokunma, kapıları ve "
+        "pencereleri aç ve ulaşabiliyorsan gazı sayaçtan kapat. Dışarıdan 112'yi ara ve biri "
+        "kendini kötü hissediyorsa hemen 112'ye bunu söyle.",
     ),
     "co_signs": (
-        "Get everyone out into fresh air straight away and ring 999 or 911, and tell them you "
-        "think it's carbon monoxide. Don't go back in, and don't switch anything on or off on the "
-        "way out.",
-        "Treat it as carbon monoxide until you know otherwise: turn everything off, get everyone "
-        "outside, and ring 999 or 911. No flames and no light switches, and don't go back in until "
-        "the fire service says it's safe.",
+        "Herkesi hemen temiz havaya çıkar ve 112'yi ara, karbon monoksit olduğunu düşündüğünü "
+        "söyle. İçeri geri girme ve çıkarken hiçbir şeyi açıp kapatma.",
+        "Aksini öğrenene kadar bunu karbon monoksit olarak ele al: her şeyi kapat, herkesi dışarı "
+        "çıkar ve 112'yi ara. Alev yok, ışık düğmesi yok ve itfaiye güvenli olduğunu söyleyene "
+        "kadar içeri girme.",
     ),
     "co_going_off": (
         "A carbon monoxide alarm that chirps now and then is usually the battery, so change it "
