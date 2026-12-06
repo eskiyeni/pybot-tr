@@ -81,6 +81,25 @@ echo "yumurta ne kadar süre haşlanmalı" | python -m pybot
 | `tests/` | komut satırı testleri: `python -m unittest discover -s tests` |
 | `assets/` | banner resmi ve grafik |
 
+## Türkçeleştirme Durumu
+
+Bu çatal (fork), PyBot'u Türkçe kullanıcılar için yerelleştirir. **Şu an iki dilli çalışır:**
+Türkçe yazarsanız anlaşılır, İngilizce satırlar da eskisi gibi çalışmaya devam eder.
+
+Türkçe girdi, anlama motorunun İngilizce anahtarlarla çalışması nedeniyle
+`bot/understanding/turkish.py` köprüsünden geçirilir. Bu köprü Türkçe büyük/küçük harf
+katlamasını (I→ı, İ→i), ek soymayı ve Türkçe → İngilizce sözcük/kalıp tablolarını uygular.
+`normalise()` ve güvenlik modülü bu köprüyü kullanır.
+
+```sh
+python -m pybot -p "başım ağrıyor"      # Türkçe soru, anlaşılır
+python -m pybot -p "my head hurts"      # İngilizce de çalışır
+```
+
+> **Not:** Köprü **anlamayı** çözer; yanıt metinleri şu an hâlâ İngilizcedir. Yanıtların
+> Türkçeleştirilmesi `bot/compose/`, `bot/modules/` ve `bot/knowledge/` çevirisiyle birlikte
+> ilerleyen aşamalarda gelecek. Ayrıntılı plan için `TURKCELESTIRME_PLANI.md` dosyasına bakın.
+
 Her turda, `bot/modules/` içindeki her modül bir yanıt önerebilir ve bir hakem (`bot/modules/arbiter.py`) hangi yanıtın size ulaşacağını seçer. Modüller dört ortak yapı üzerine kuruludur:
 
 | Bölüm | Yer | Satır Sayısı |
