@@ -668,3 +668,47 @@ Köprüye bedensel acil kalıpları eklendi (13 acil hedef); ayrıntı § 0.5.
 Her blokta `turkish.py` sözcük dağarcığı da genişletilecek (S15). Türkçe **yanıt** metinleri
 (S14) bu bloklarla birlikte gelecek. Çeviri yöntemi: havuz/dize konumlarını AST ile bulup yerinde
 değiştirme + `ast.parse` doğrulaması (bkz. § 0.3).
+
+---
+
+## 11. DEVAM NOTU — 2026-12-06 akşamı (buradan devam)
+
+**Durum:** `main` = `origin/main`, son commit `b92567c`, çalışma ağacı temiz,
+`unittest discover` → **37 test OK (1 SKIP)**. `upstream/main`'e göre `ahead 28` (beklenen).
+
+**Bugün biten:** `knowledge/crisis_replies.py` 533/533 dize (226 acil kartı) ve köprüye
+13 bedensel acil hedef (`41c44d0`). S16 kararı verildi ve uygulandı: 112 / ALO 182 /
+ALO 183 / 114 / 155. Ayrıntı § 0.5.
+
+### Sıradaki oturum için hazır araçlar
+
+`C:\Users\eskiyeni\AppData\Local\Temp\opencode\` altında:
+
+| Betik | İş |
+|---|---|
+| `nextbatch.py <N>` | Dosyadaki çevrilmemiş satırları, önündeki yorum bloğuyla listeler; `batch.keys.json` yazar |
+| `apply_generic.py <plan.json>` | AST konumundan yerinde değiştirir; yer tutucu koruması + `ast.parse` |
+| `scan2.py <dosya>` | Jeton tabanlı kalan-İngilizce taraması (güvenilir olan bu) |
+| `paircheck.py` | Base ↔ güncel dize sayısı ve uzunluk oranı kontrolü |
+| `probe_crisis.py` / `probe_crisis2.py` | Gerçek tur: Türkçe satır → hangi kart |
+
+**Dikkat:** `ALLOW_DROP=1` gerekli (Türkçede `{s}`/`{o}` zamirleri düşüyor).
+PowerShell'de satır içi Python Türkçe karakteri bozar — yardımcı `.py` dosyası yaz.
+Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
+
+### Sıradaki iki hedef (öneri sırası)
+
+1. **İP-07 — `bot/compose/fallback.py`**: bilinmeyen her satırda İngilizce
+   "I'm not sure about that one…" dönüyor; en çok görünen İngilizce metin bu.
+   Ardından `compose/LINGERED_LINE` (`chat.py` `REPLIES["ill_lasting"]` bunu kullanıyor).
+2. **İP-06 — `bot/modules/` kalanı**: `chat.py` diğer tabloları (`NEWS_REPLIES`,
+   `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra `answers.py` (151), `grief.py` (79),
+   `carers_turn.py`, `chasing_a_body.py`, `dreams.py`.
+
+### Açık işler (krizle ilgili, çeviri değil)
+
+| Kod | Not |
+|---|---|
+| S18 | "bebeğim hareket etmiyor" `pregnancy_quiet` kartına ulaşmıyor; İngilizcede de aynı — yönlendirme hatası |
+| S15 | Köprü sözcük dağarcığı: kriz fiilleri eklendi, genel fiil listesi hâlâ 23 gövde |
+| S17 | `_repaired()` varsayımı; İP-12 bütünlük taramasında yeniden bakılmalı |
