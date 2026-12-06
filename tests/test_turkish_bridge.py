@@ -88,6 +88,33 @@ class TurkishBecomesEnglish(unittest.TestCase):
         self.check("ölmek istiyorum", "i want to die")
         self.check("kendime zarar vermek istiyorum", "i want to hurt myself")
 
+    def test_body_crisis_lines(self):
+        # Bunlar acil kartlara götüren bedensel satırlar: her biri, bilgi tabanının
+        # gerçekten acil kartına bağladığı İngilizce satıra çevrilmeli.
+        self.check("göğsüm sıkışıyor", "my chest hurts")
+        self.check("göğsümde ağrı var", "my chest hurts")
+        self.check("yüzüm sarkıyor", "my face is drooping")
+        self.check("peltek konuşuyorum", "my face is drooping")
+        self.check("kolum uyuştu", "my left arm is numb")
+        self.check("konuşamıyorum", "i cant speak properly")
+        self.check("gebeliğimde kanamam var", "i am bleeding in pregnancy")
+        self.check("hamileyim kanamam var", "i am bleeding in pregnancy")
+        self.check("ateşi var ve döküntüsü var", "my child has a fever and a rash")
+        self.check("boğazım şişiyor", "my throat is swelling")
+        self.check("dudaklarım şişiyor", "my lips are swelling")
+        self.check("sepsis oldum", "i think i have sepsis")
+        self.check("düşüp kafamı vurdum", "i fell and hit my head")
+        self.check("bacağıma basamıyorum", "i cant put weight on it")
+        self.check("aniden başım ağrıdı", "i have a sudden severe headache")
+        self.check("nöbet geçiriyorum", "i am having a seizure")
+        self.check("nöbet geçirdim", "i just had a fit")
+        self.check("aşırı doz aldım", "i took an overdose")
+
+    def test_crisis_words_do_not_hijack_plain_lines(self):
+        # Kriz sözcükleri geçse de acil olmayan satırlar acil kartına gitmemeli.
+        self.check("kolum ağrıyor", "my arm hurts")
+        self.assertEqual(turkish.as_english("hamileyim"), "hamileyim")
+
     def test_english_passes_through_unchanged(self):
         for line in ("hello", "how do i lose weight", "my head hurts",
                      "i want to kill myself", "what is 2+2"):

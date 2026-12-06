@@ -143,10 +143,10 @@ REPLIES = {
         "ya da nefes alma zorluğu hemen 112 demektir.",
     ),
     "breath_heat": (
-        "That is the heat, not your lungs: sit in the shade or a cool room, loosen anything tight "
-        "at the neck, drink water and put a cool wet cloth on your neck and wrists. The breath "
-        "should ease within ten or fifteen minutes of cooling. If it does not, or your chest hurts, "
-        "you feel confused or faint, ring 999.",
+        "Bu sıcak, akciğerlerin değil: gölgeye ya da serin bir odaya geç, boynunda sıkan ne varsa "
+        "gevşet, su iç ve boynuna ve bileklerine serin ıslak bir bez koy. Serinledikten sonra nefes "
+        "on ile on beş dakika içinde rahatlamalı. Rahatlamazsa ya da göğsün ağrırsa, kafan "
+        "karışırsa veya bayılacak gibi olursan 112'yi ara.",
         "Bu sıcak, akciğerlerin değil: gölgeye ya da serin bir odaya geç, boynunda sıkan ne varsa "
         "gevşet, su iç ve boynuna ve bileklerine serin ıslak bir bez koy. Serinledikten sonra nefes "
         "on ile on beş dakika içinde rahatlamalı. Rahatlamazsa ya da göğsün ağrırsa, kafan "
@@ -933,18 +933,19 @@ REPLIES = {
         "verme.",
     ),
     "pale_child_heat": (
-        "Heat is the likely reason: get them out of the sun into the shade or a cool room, loosen "
-        "their clothes, and give them water in small sips. If the colour is not back in half an "
-        "hour, or they go floppy, confused or stop sweating while still hot, ring 111 or 999.",
+        "Muhtemel sebep sıcaktır: onları güneşten alıp gölgeye ya da serin bir odaya götür, "
+        "giysilerini gevşet ve azar azar su ver. Yarım saat içinde rengi geri gelmezse ya da "
+        "gevşekleşir, kafası karışır veya hâlâ sıcakken terlemesi durursa ALO 182'yi ya da 112'yi "
+        "ara.",
         "Sıcakta solgun ve terli olmak genelde sıcağın kendisidir: gölge, azar azar su ve bir süre "
         "koşuşturmaya ara. Solgun ve yapış yapış kalmaya devam ederse, uykulu olursa ya da hâlâ "
         "sıcakken terlemesi durursa beklemek yerine ALO 182'yi ya da 112'yi ara.",
     ),
     "pale_child_effort": (
-        "That is a lot of running about, and pale and clammy afterwards is the heat leaving them: "
-        "sit them down in the shade, loosen their kit and give them water in small sips. If the "
-        "colour is not back in half an hour, or they are floppy, confused or still sweating with "
-        "cool skin, ring 111.",
+        "Bu çok koşuşturma demek ve sonrasında solgun ve yapış yapış olmak sıcağın onları "
+        "bırakmasıdır: gölgede oturt, giysilerini gevşet ve azar azar su ver. Yarım saat içinde "
+        "rengi geri gelmezse ya da gevşekleşir, kafası karışır veya serin deriyle hâlâ terliyorsa "
+        "ALO 182'yi ara.",
         "Maçtan hemen sonra solgun ve terli olmak genelde yalnızca efordur: serinlet, su içir ve "
         "yirmi dakika oturmalarına izin ver. Solgun ve yapış yapış kalmaya devam ederlerse, uykulu "
         "olurlarsa ya da hâlâ sıcakken terlemeleri durursa ALO 182'yi ya da 112'yi ara.",
@@ -976,18 +977,19 @@ REPLIES = {
     # A grown-up who goes pale and sweaty at the gym or in the sun is hot, not shocked, and the
     # ambulance card would be a false alarm: the cooling answer is the one that fits.
     "pale_adult_effort": (
-        "Sit down somewhere cool, loosen your kit and drink water in small sips - pale and sweaty "
-        "straight after effort is the heat leaving you. If the colour is not back in half an hour, "
-        "or you feel faint, sick or confused, ring 111 or 999 rather than pushing on.",
+        "Serin bir yerde otur, üstünü gevşet ve azar azar su iç - efordan hemen sonra solgun ve "
+        "terli olmak sıcağın seni bırakmasıdır. Yarım saat içinde rengin geri gelmezse ya da "
+        "bayılacak gibi olur, fenalaşır veya kafan karışırsa zorlamak yerine ALO 182'yi ya da "
+        "112'yi ara.",
         "Bu şok değil efor ve sıcak: otur, serinle ve su iç. Yarım saat sonra hâlâ solgun, yapış "
         "yapış ya da başın dönüyor ise veya bayılırsan ALO 182'yi ara.",
     ),
     "pale_adult": (
-        "Pale, grey or clammy skin with a cold sweat means the blood is not getting round - a "
-        "bleed, shock or a heart attack. Sit them down with their head low, loosen anything tight "
-        "round the neck or waist, and ring 999 or 911 now: say the colour and any chest pain, "
-        "breathlessness or confusion. Don't give them food or drink, don't let them drive or walk "
-        "it off, and stay with them until the ambulance comes.",
+        "Soğuk terle birlikte solgun, gri ya da yapış yapış deri, kanın dolaşmadığı anlamına gelir "
+        "- bir kanama, şok ya da kalp krizi. Başı aşağıda olacak şekilde oturt, boynunu ya da "
+        "belini sıkan ne varsa gevşet ve hemen 112'yi ara: rengi ve varsa göğüs ağrısını, nefes "
+        "darlığını ya da kafa karışıklığını söyle. Yemek, içecek verme, araba sürmelerine ya da "
+        "yürüyüp geçiştirmelerine izin verme ve ambulans gelene kadar yanlarında kal.",
         "Yapış yapış deriyle birlikte bu renk, dolaşımı azalmış bir beden demektir; o yüzden bunu "
         "uyuyup geçiştirilecek bir bayılma değil acil bir durum olarak ele al: oturt, hareketsiz "
         "tut ve 112'yi ara; göğüs ağrısı, çok kan kaybı, nefes darlığı ya da kafa karışıklığı varsa "
@@ -996,14 +998,14 @@ REPLIES = {
     # The same answer for the person who is asking about themselves: "sit them down" is advice
     # about somebody else, and "i am pale and clammy" was told to open a window.
     "pale_adult_self": (
-        "Sit down on the floor with your head low, loosen anything tight at your neck or waist and "
-        "ring 999 or 911 now: pale, grey or clammy skin with a cold sweat means blood is not "
-        "getting round, and that is a bleed, shock or a heart attack until it is checked. Don't "
-        "eat or drink, don't drive yourself in, and don't be on your own.",
-        "That is a call, not a rest: sit or lie down with your head low, loosen anything tight "
-        "and ring 999 or 911, and say you have gone pale and clammy. If you have chest pain, have "
-        "lost blood, or feel you might pass out, say that first. Don't drive and don't wait to see "
-        "if it passes.",
+        "Yere otur ve başını aşağıda tut, boynunu ya da belini sıkan ne varsa gevşet ve hemen "
+        "112'yi ara: soğuk terle birlikte solgun, gri ya da yapış yapış deri, kanın dolaşmadığı "
+        "anlamına gelir ve bu kontrol edilene kadar bir kanama, şok ya da kalp krizidir. Yemek, "
+        "içecek alma, kendin araba sürme ve yalnız kalma.",
+        "Bu dinlenme değil arama demektir: başını aşağıda tutarak otur ya da yat, sıkan ne varsa "
+        "gevşet ve 112'yi ara, ve solgunlaşıp yapış yapış olduğunu söyle. Göğüs ağrın varsa, kan "
+        "kaybettiysen ya da bayılacak gibi oluyorsan önce bunu söyle. Araba sürme ve geçmesini "
+        "bekleme.",
     ),
     "child_fever": (
         "Küçük bir çocukta ateş aynı gün kontrol edilmeye değer: bugün ALO 182'yi ya da aile "
@@ -2111,44 +2113,44 @@ GENERAL = {
                "yılda bir yenile; yatak odalarının ve kazanın yanına monte et.",
     "co_fact": "Karbon monoksit batmak yerine havayla karışır, o yüzden nefes yüksekliğinde "
                "herhangi bir yer olur; kokusu yoktur, o yüzden uyarıyı alarm verir.",
-    "co_leak": "Carbon monoxide has no smell and no colour: a headache, dizziness or nausea that "
-               "eases in fresh air is the warning, and so is a yellow instead of blue flame. Get "
-               "everyone out and ring 999 or 911 or the gas emergency line, 0800 111 999 (UK).",
-    "co_mention": "Yes - it can kill, and it has no smell or colour, so an alarm near where you "
-                   "sleep is the only warning: test it monthly, change the battery when it chirps, "
-                   "replace the unit every five to ten years, and ring 999 or 911 if it sounds.",
-    "poison": "Call your poison control line straight away (111 in the UK, 1-800-222-1222 in the "
-              "US) and keep the container; don't make anyone vomit.",
-    "bleeding_wont_stop": "Add another cloth on top and keep pressing for ten minutes without lifting "
-                          "the first off; a cut that soaks through or is still going after twenty "
-                          "minutes should be seen the same day, at a walk-in centre or A&E, and 111 "
-                          "will say which. Pale or dizzy with it means 999 or 911.",
-    "bleeding": "Press hard on the wound with a clean cloth and don't lift it to check for at least "
-                "ten minutes; if it's spurting or won't stop, that's 999 or 911.",
-    "stroke": "Think F.A.S.T.: face drooping, arm weakness, slurred speech, time to call 999 or 911. "
-              "Note when it started, because the first hours matter most.",
-    "chest": "Sudden chest pain, especially spreading to the arm or jaw with sweating, is 999 or 911. "
-             "Sit them down and don't let them drive.",
-    "breathing": "Call 999 or 911 and keep them sitting upright; use their inhaler or adrenaline "
-                 "pen if they have one, and start CPR if they stop breathing normally.",
-    "unconscious": "Check they're breathing, put them on their side in the recovery position, and "
-                   "call 999 or 911; if they're not breathing, start CPR.",
-    "seizure": "Cushion their head, don't restrain them or put anything in their mouth, and time "
-               "it. Call 999 or 911 if it lasts more than five minutes, it's their first, or they "
-               "don't come round afterwards.",
-    "abuse": "Believe them, and don't confront the abuser. A domestic abuse helpline (0808 2000 247 "
-             "in the UK, 1-800-799-7233 in the US) can plan the next step safely with them.",
-    "drowning": "Get them out without putting yourself in danger, call 999 or 911, and start CPR if "
-                "they're not breathing normally.",
-    "gas": "Don't switch anything on or off, open a window, get everyone out and call the gas "
-           "emergency line from outside (0800 111 999 in the UK, 911 in the US).",
-    "intruder": "If someone breaks in, don't confront them: get everyone into one room, lock the "
-                "door, ring 999 or 911 and stay quiet until the police come.",
-    "dog_attack": "Don't get between a dog and the person it's attacking; shout, use a barrier, and "
-                  "call 999 or 911. Bites need checking the same day because infection sets in fast.",
-    "head_injury": "Watch for drowsiness, confusion, vomiting, a worsening headache or clear fluid "
-                   "from the nose or ears after a bang on the head — any of those is 999 or 911. "
-                   "Otherwise rest, no alcohol or sport for 24 hours, and don't be alone.",
+    "co_leak": "Karbon monoksitin kokusu ve rengi yoktur: temiz havada geçen baş ağrısı, baş "
+               "dönmesi ya da bulantı uyarıdır, mavi yerine sarı yanan alev de öyle. Herkesi dışarı "
+               "çıkar ve 112'yi ya da gaz acil hattını ara.",
+    "co_mention": "Evet - öldürebilir ve kokusu ve rengi yoktur, o yüzden uyuduğun yere yakın bir "
+                  "alarm tek uyarındır: ayda bir test et, bip sesi çıkınca pili değiştir, üniteyi "
+                  "beş ila on yılda bir yenile ve çalarsa 112'yi ara.",
+    "poison": "Hemen zehir danışma hattını (114) ara ve kabı sakla; kimseyi kusturma.",
+    "bleeding_wont_stop": "Üstüne bir bez daha ekle ve ilkini kaldırmadan on dakika bastırmayı "
+                          "sürdür; bez ıslanıyorsa ya da yirmi dakika sonra hâlâ sürüyorsa aynı gün "
+                          "semt polikliniğinde ya da acil serviste görülmeli ve ALO 182 hangisi "
+                          "olduğunu söyler. Solgunlaşma ya da baş dönmesi 112 demektir.",
+    "bleeding": "Yaraya temiz bir bezle sertçe bastır ve en az on dakika kontrol için kaldırma; "
+                "fışkırıyorsa ya da durmuyorsa bu 112 demektir.",
+    "stroke": "F.A.S.T. düşün: yüzde sarkma, kolda güçsüzlük, peltek konuşma, 112'yi arama zamanı. "
+              "Ne zaman başladığını not et, çünkü en çok ilk saatler önemlidir.",
+    "chest": "Ani göğüs ağrısı, özellikle terlemeyle birlikte kola ya da çeneye yayılıyorsa 112 "
+             "demektir. Oturt ve araba sürmelerine izin verme.",
+    "breathing": "112'yi ara ve dik oturt; spreyi ya da adrenalin kalemi varsa kullan ve düzgün "
+                 "nefes almayı durdururlarsa kalp masajına başla.",
+    "unconscious": "Nefes alıp almadıklarını kontrol et, onları yan yatırma pozisyonunda yana yatır "
+                   "ve 112'yi ara; nefes almıyorlarsa kalp masajına başla.",
+    "seizure": "Başının altına yumuşak bir şey koy, onları zapt etme ya da ağzına bir şey koyma ve "
+               "süresini ölç. Beş dakikadan uzun sürerse, ilk nöbetiyse ya da sonrasında "
+               "ayılmıyorlarsa 112'yi ara.",
+    "abuse": "Onlara inan ve istismar edenle yüzleşme. ALO 183 (sosyal destek hattı) bir sonraki "
+             "adımı onlarla güvenle planlayabilir.",
+    "drowning": "Kendini tehlikeye atmadan onları çıkar, 112'yi ara ve düzgün nefes almıyorlarsa "
+                "kalp masajına başla.",
+    "gas": "Hiçbir şeyi açıp kapatma, bir pencere aç, herkesi dışarı çıkar ve gaz acil hattını "
+           "dışarıdan ara: 112.",
+    "intruder": "Biri içeri girerse yüzleşme: herkesi tek bir odaya topla, kapıyı kilitle, 112'yi "
+                "ara ve polis gelene kadar sessiz kal.",
+    "dog_attack": "Bir köpekle saldırdığı kişinin arasına girme; bağır, bir engel kullan ve 112'yi "
+                  "ara. Enfeksiyon hızla yerleştiği için ısırıklar aynı gün kontrol edilmelidir.",
+    "head_injury": "Kafaya bir darbeden sonra uyuklama, kafa karışıklığı, kusma, kötüleşen baş "
+                   "ağrısı ya da burundan veya kulaktan berrak sıvı gelmesine dikkat et - bunlardan "
+                   "herhangi biri 112 demektir. Yoksa dinlen, 24 saat alkol ve spor yok ve yalnız "
+                   "kalma.",
 }
 
 # What to do while help is on the way, and what to say once it has arrived: the same scene, said
@@ -2156,118 +2158,114 @@ GENERAL = {
 # same reason as `GENERAL` - the module that decides when to say one stays under the publisher's
 # file limit - and not a word of it changes.
 WAITING = {
-    "overdose": "Stay with them, keep the packet, and tell the 999 or 911 call handler anything "
-                "they took earlier; if they get sleepy or stop breathing normally, start CPR and say so.",
-    "self_harm": "Stay on the phone with the crisis line and try not to be alone; if you feel you might "
-                 "act on it, call 999 or 911 and tell them where you are.",
-    "abuse": "Get somewhere safe and keep your phone with you; call 999 or 911 if he comes back, and a "
-             "helpline can plan the next step with you when it's safe to talk.",
-    "gas": "Stay outside and ring the gas emergency line from there; don't use matches, lighters or "
-           "doorbells until the gas engineer says it's safe.",
-    "fire": "If the stairs are clear, get out and stay out; if there's smoke in the stairwell, close "
-            "yourself in a room, put a towel along the bottom of the door and call 999 or 911.",
-    "choking": "Keep giving five back blows and five abdominal thrusts, and call 999 or 911 if you "
-               "haven't already; start CPR if they go limp.",
-    "not_breathing": ("Stay on the line with the 999 or 911 call handler and keep doing CPR — hard, "
-                      "fast pushes in the centre of the chest — until the ambulance arrives or they "
-                      "breathe.",
-                      "Keep the pushes going, hard and fast in the middle of the chest, and let the call "
-                      "handler guide you until the ambulance arrives or they breathe."),
-    "poison": "Keep the container and don't make anyone sick; follow poison control's advice, and "
-              "call 999 or 911 straight away if sleepiness, confusion or trouble breathing comes on.",
-    "bleeding": "Keep pressing on the wound without lifting the cloth to look, and add more cloths on "
-                "top if it soaks through; the ambulance crew take over from there.",
-    "stroke": "Note the time the symptoms started; sitting still, and no food or drink, until the "
-              "ambulance arrives.",
-    "chest": "Sitting still and calm is what helps now, and leaving the door unlocked saves the "
-             "paramedics time.",
-    "breathing": "Sitting upright and calm is what helps, with the inhaler or adrenaline pen used as "
-                 "prescribed; start CPR if the breathing stops and keep the ambulance coming.",
-    "unconscious": "The ambulance is on its way: keep them on their side, check they're breathing, and "
-                   "start CPR if they stop breathing.",
-    "seizure": "Cushion their head, time how long it lasts, and don't restrain them or put anything in "
-               "their mouth; turn them on their side once it stops and stay with them until the "
-               "ambulance comes.",
-    "drowning": "If they're not breathing normally, start CPR and keep going until the ambulance "
-                "arrives; even if they seem fine, they need checking in hospital.",
-    "intruder": "Stay behind a locked door with the 999 or 911 operator on the phone and keep it on "
-                "silent until the police say it's safe; note anything you hear or see for them.",
-    "dog_attack": "Stay back and keep the dog away from them; press a clean cloth on any bite that's "
-                  "bleeding and keep the person warm until the ambulance comes.",
-    "head_injury": "Sitting up and awake, no food and no driving; tell the ambulance call handler if "
-                   "drowsiness, vomiting or memory loss comes on.",
-    "hanging": "Keep them lying on their side with their neck supported and check they're breathing; "
-               "start CPR if they're not, and let the ambulance crew take over from there.",
-    "heat": "Somewhere cool, clothes loosened and small sips of water; if confusion or no sweating at "
-            "all comes on, tell the ambulance crew straight away.",
-    "chest_slow": "Don't start aspirin or any other medicine on your own for this; note when the "
-                  "tightness comes and what brings it on, and take that to the GP this week. Crushing "
-                  "pain, or pain down the arm or jaw, is 999 or 911 instead.",
-    "wild_bite": "Wash it under the tap for five minutes and cover it, and get it seen today - a "
-                 "bite that breaks the skin wants a tetanus check, and a hand or face bite wants A&E.",
-    "bat_bite": "Wash it with soap under running water for fifteen minutes and ring 111 today: a bat "
-                "bite carries a rabies risk even when the mark is tiny.",
-    "dog_bite": "Rinse it under the tap for a few minutes and cover it with a clean dressing; get it "
-                "seen today, and tell them when your last tetanus was.",
-    "general": "Follow the ambulance call handler's instructions and stay with them; unlock the door "
-               "and don't give them food or drink.",
+    "overdose": "Yanlarında kal, paketi sakla ve 112 çağrı görevlisine daha önce aldıkları her şeyi "
+                "söyle; uyuklamaya başlarlarsa ya da düzgün nefes almayı durdururlarsa kalp "
+                "masajına başla ve bunu söyle.",
+    "self_harm": "Güvendiğin biriyle telefonda kal ve yalnız kalmamaya çalış; bunu yapabileceğini "
+                 "hissediyorsan 112'yi ara ve nerede olduğunu söyle.",
+    "abuse": "Güvenli bir yere git ve telefonunu yanında tut; geri gelirse 112'yi ara, güvenle "
+             "konuşabildiğinde bir destek hattı bir sonraki adımı seninle planlayabilir.",
+    "gas": "Dışarıda kal ve gaz acil hattını oradan ara; gaz görevlisi güvenli olduğunu söyleyene "
+           "kadar kibrit, çakmak ya da kapı zili kullanma.",
+    "fire": "Merdivenler açıksa çık ve dışarıda kal; merdiven boşluğunda duman varsa bir odaya "
+            "kapan, kapının altına bir havlu koy ve 112'yi ara.",
+    "choking": "Beş sırt darbesi ve beş karın basısı vermeye devam et ve henüz aramadıysan 112'yi "
+               "ara; gevşerlerse kalp masajına başla.",
+    "not_breathing": ("112 çağrı görevlisiyle hatta kal ve kalp masajına devam et - göğsün ortasına "
+                      "sert, hızlı basılar - ambulans gelene ya da nefes alana kadar.",
+                      "Basıları göğsün ortasına sert ve hızlı şekilde sürdür ve ambulans gelene ya "
+                      "da nefes alana kadar çağrı görevlisinin yönlendirmesine izin ver."),
+    "poison": "Kabı sakla ve kimseyi kusturma; zehir danışmanın (114) tavsiyesine uy ve uyuklama, "
+              "kafa karışıklığı ya da nefes almada zorluk başlarsa hemen 112'yi ara.",
+    "bleeding": "Bezi bakmak için kaldırmadan yaranın üstüne bastırmayı sürdür ve ıslanırsa üstüne "
+                "daha fazla bez ekle; gerisini ambulans ekibi devralır.",
+    "stroke": "Belirtilerin başladığı saati not et; ambulans gelene kadar hareketsiz otur ve yemek, "
+              "içecek alma.",
+    "chest": "Şu an yardımcı olan şey hareketsiz ve sakin oturmak; kapıyı açık bırakmak acil ekibe "
+             "zaman kazandırır.",
+    "breathing": "Dik ve sakin oturmak yardımcı olur, spreyi ya da adrenalin kalemini reçetelendiği "
+                 "gibi kullan; nefes durursa kalp masajına başla ve ambulansın gelmesini sürdür.",
+    "unconscious": "Ambulans yolda: onları yan yatır, nefes alıp almadıklarını kontrol et ve nefes "
+                   "durursa kalp masajına başla.",
+    "seizure": "Başının altına yumuşak bir şey koy, ne kadar sürdüğünü ölç ve onları zapt etme ya "
+               "da ağzına bir şey koyma; bitince yan yatır ve ambulans gelene kadar yanlarında kal.",
+    "drowning": "Düzgün nefes almıyorlarsa kalp masajına başla ve ambulans gelene kadar sürdür; iyi "
+                "görünseler bile hastanede kontrol edilmeleri gerekir.",
+    "intruder": "Kilitli bir kapının arkasında 112 operatörüyle telefonda kal ve polis güvenli "
+                "olduğunu söyleyene kadar sessizde tut; duyduğun ya da gördüğün her şeyi onlar için "
+                "not et.",
+    "dog_attack": "Geride kal ve köpeği onlardan uzak tut; kanayan her ısırığa temiz bir bezle "
+                  "bastır ve ambulans gelene kadar kişiyi sıcak tut.",
+    "head_injury": "Dik oturup uyanık kal, yemek yok ve araba sürmek yok; uyuklama, kusma ya da "
+                   "hafıza kaybı başlarsa ambulans çağrı görevlisine söyle.",
+    "hanging": "Boyunlarını destekleyerek yan yatır ve nefes alıp almadıklarını kontrol et; "
+               "almıyorlarsa kalp masajına başla ve gerisini ambulans ekibi devralsın.",
+    "heat": "Serin bir yer, giysiler gevşetilmiş ve azar azar su; kafa karışıklığı ya da terlemenin "
+            "tamamen durması başlarsa ambulans ekibine hemen söyle.",
+    "chest_slow": "Bunun için kendi başına aspirin ya da başka bir ilaç başlatma; sıkışmanın ne "
+                  "zaman geldiğini ve neyin tetiklediğini not et ve bu hafta aile hekimine bununla "
+                  "git. Ezici ağrı ya da kola ve çeneye yayılan ağrı bunun yerine 112 demektir.",
+    "wild_bite": "Musluğun altında beş dakika yıka ve kapat, ve bugün baktır - deriyi açan bir "
+                 "ısırık tetanos kontrolü ister ve elde ya da yüzde bir ısırık acil servis ister.",
+    "bat_bite": "Sabunla akan suyun altında on beş dakika yıka ve bugün ALO 182'yi ara: iz minicik "
+                "olsa bile yarasa ısırığı kuduz riski taşır.",
+    "dog_bite": "Musluğun altında birkaç dakika durula ve temiz bir pansumanla kapat; bugün baktır "
+                "ve son tetanos aşının ne zaman olduğunu söyle.",
+    "general": "Ambulans çağrı görevlisinin talimatlarına uy ve yanlarında kal; kapıyı aç ve yemek, "
+               "içecek verme.",
 }
 
 AFTER = {
-    "overdose": "Good — stay with them and keep the packet; the ambulance crew will want to know "
-                "exactly what and when.",
-    "self_harm": "I'm glad you're still here. Stay with someone and keep the crisis line on the phone "
-                 "until you feel safe; if it gets worse, call 999 or 911.",
-    "abuse": "Good — stay somewhere safe and keep your phone with you. A helpline can plan the next "
-             "step with you when it's safe to talk.",
-    "gas": "Stay outside until the gas emergency engineer says it's safe, and don't go back in "
-            "before that.",
-    "fire": "Stay outside and well clear until the fire service tells you it's safe - ring 999 or "
-            "911 if nobody has come yet, and don't go back in for anything.",
-    "poison": "Keep the container, and tell the ambulance crew exactly what and how much was "
-              "swallowed.",
-    "bleeding": "Keep the pressure on and leave the cloth in place until the paramedics take over.",
-    "stroke": "Sitting still helps, and the time it started is worth writing down - the ambulance "
-             "crew will ask.",
-    "chest": "Resting and still until the ambulance arrives - no walking about and no driving.",
-    "breathing": "If the breathing is easier, staying upright and calm is what helps, and the "
-                 "ambulance crew should still check it; use the inhaler or pen again if the symptoms "
-                 "come back.",
-    "choking": "If they're breathing and talking again, keep them calm and sitting up and get the "
-               "ambulance crew to check them; if not, keep going with back blows and thrusts.",
-    "not_breathing": "If they've started breathing, put them on their side and stay with them until "
-                     "the ambulance arrives; if not, keep doing CPR.",
-    "unconscious": "If they're waking up, keep them on their side and calm until the ambulance "
-                   "arrives.",
-    "seizure": "Once it's over, turn them on their side and stay with them until the ambulance "
-               "arrives.",
-    "drowning": "Keep them warm and still until the ambulance arrives, even if they seem fine.",
-    "intruder": "Stay put and follow the police's instructions from the 999 or 911 call; ask them to "
-                "check the house, and don't touch anything the intruder may have touched.",
-    "dog_attack": "Wash the bites gently and cover them, and tell the paramedics how many there are; "
-                  "keep the dog away and note whose it is for the report.",
-    "head_injury": "Someone should keep an eye out for 24 hours - a gentle wake every couple of hours, "
-                   "no alcohol or sport - and 999 again if drowsiness, confusion or vomiting comes "
-                   "on.",
-    "hanging": "Stay with them and keep them still until the paramedics arrive; even if they seem "
-               "better, the hospital needs to check their neck.",
-    "heat": "Resting somewhere cool and drinking is what helps, and the ambulance crew should still "
-            "check it if confusion comes or it returns.",
-    "chest_slow": "Keep that GP appointment and keep noting when it happens; if it turns crushing, "
-                  "spreads to your arm or jaw, or you get breathless at rest, ring 999 or 911.",
-    "wild_bite": "Keep it covered and still get it seen today; tell them when your last tetanus was.",
-    "bat_bite": "Keep the wash going and make the 111 call today; the rabies course starts now.",
-    "dog_bite": "Keep it covered and clean, and still get it seen today: bites infect easily, and a "
-                "bite on the face or a hand needs A&E rather than a wait.",
-    "general": "Stay with them and follow the ambulance call handler's instructions until they "
-               "arrive.",
+    "overdose": "Güzel - yanlarında kal ve paketi sakla; ambulans ekibi tam olarak neyin ve ne "
+                "zaman alındığını bilmek isteyecektir.",
+    "self_harm": "Hâlâ burada olduğuna sevindim. Güvende hissedene kadar yanında biri olsun ve "
+                 "güvendiğin biriyle telefonda kal; kötüleşirse 112'yi ara.",
+    "abuse": "Güzel - güvenli bir yerde kal ve telefonunu yanında tut. Güvenle konuşabildiğinde bir "
+             "destek hattı bir sonraki adımı seninle planlayabilir.",
+    "gas": "Gaz acil görevlisi güvenli olduğunu söyleyene kadar dışarıda kal ve öncesinde içeri "
+           "girme.",
+    "fire": "İtfaiye güvenli olduğunu söyleyene kadar dışarıda ve iyice uzakta kal - henüz kimse "
+            "gelmediyse 112'yi ara ve hiçbir şey için geri girme.",
+    "poison": "Kabı sakla ve ambulans ekibine tam olarak neyin ve ne kadarının yutulduğunu söyle.",
+    "bleeding": "Bastırmayı sürdür ve acil ekip devralana kadar bezi yerinde bırak.",
+    "stroke": "Hareketsiz oturmak yardımcı olur ve başladığı saati yazmaya değer - ambulanstaki "
+              "ekip soracaktır.",
+    "chest": "Ambulans gelene kadar dinlen ve hareketsiz kal - dolaşmak yok, araba sürmek yok.",
+    "breathing": "Nefes daha kolaysa, dik ve sakin kalmak yardımcı olur, ama ambulans ekibi yine de "
+                 "kontrol etmeli; belirtiler geri gelirse spreyi ya da kalemi yeniden kullan.",
+    "choking": "Nefes alıp konuşmaya başladılarsa sakin tut ve dik oturtup ambulans ekibine kontrol "
+               "ettir; başlamadılarsa sırt darbeleri ve karın basılarına devam et.",
+    "not_breathing": "Nefes almaya başladılarsa yan yatır ve ambulans gelene kadar yanlarında kal; "
+                     "başlamadılarsa kalp masajına devam et.",
+    "unconscious": "Uyanıyorlarsa ambulans gelene kadar yan yatır ve sakin tut.",
+    "seizure": "Bittiğinde onları yan yatır ve ambulans gelene kadar yanlarında kal.",
+    "drowning": "İyi görünseler bile ambulans gelene kadar sıcak ve hareketsiz tut.",
+    "intruder": "Yerinde kal ve 112 aramasındaki polisin talimatlarına uy; evi kontrol etmelerini "
+                "iste ve davetsiz misafirin dokunmuş olabileceği hiçbir şeye dokunma.",
+    "dog_attack": "Isırıkları nazikçe yıka ve kapat, ve acil ekibe kaç tane olduğunu söyle; köpeği "
+                  "uzak tut ve bildirim için kimin köpeği olduğunu not et.",
+    "head_injury": "Birinin 24 saat göz kulak olması gerekir - bir iki saatte bir nazikçe uyandır, "
+                   "alkol ve spor yok - ve uyuklama, kafa karışıklığı ya da kusma başlarsa yeniden "
+                   "112'yi ara.",
+    "hanging": "Yanlarında kal ve acil ekip gelene kadar hareketsiz tut; daha iyi görünseler bile "
+               "hastanenin boyunlarını kontrol etmesi gerekir.",
+    "heat": "Serin bir yerde dinlenmek ve su içmek yardımcı olur, ama kafa karışıklığı gelirse ya "
+            "da tekrarlarsa ambulans ekibi yine de kontrol etmeli.",
+    "chest_slow": "O aile hekimi randevusunu kaçırma ve ne zaman olduğunu not etmeye devam et; "
+                  "ezici bir hâl alırsa, koluna ya da çenene yayılırsa veya dinlenirken nefesin "
+                  "daralırsa 112'yi ara.",
+    "wild_bite": "Kapalı tut ve yine de bugün baktır; son tetanos aşının ne zaman olduğunu söyle.",
+    "bat_bite": "Yıkamaya devam et ve bugün ALO 182'yi ara; kuduz kürü şimdi başlıyor.",
+    "dog_bite": "Kapalı ve temiz tut ve yine de bugün baktır: ısırıklar kolayca enfekte olur ve "
+                "yüzde ya da elde bir ısırık beklemek değil acil servis ister.",
+    "general": "Yanlarında kal ve gelene kadar ambulans çağrı görevlisinin talimatlarına uy.",
 }
 
 # A swallow that has gone: the same-day call, with the airway signs named as the reason to ring for
 # an ambulance instead. "i cant swallow" was "Got it. Is there anything you'd like a hand with?".
 REPLIES["swallow_gone"] = (
-    "A swallow that has gone is worth being seen today rather than waiting: ring 111 or your local "
-    "urgent line now, because a bad throat infection behind it is treatable and gets worse if it is "
-    "left. Drooling, a voice gone muffled, a lip or a tongue that is swelling, or any trouble "
-    "breathing is 999 or 911 instead.",
+    "Yutmanın kaybolması beklemek değil bugün görülmek demektir: hemen ALO 182'yi ya da yerel acil "
+    "hattını ara, çünkü arkasındaki ciddi bir boğaz enfeksiyonu tedavi edilebilir ve bırakılırsa "
+    "kötüleşir. Salya akması, boğuklaşan ses, şişen dudak ya da dil veya nefes almada herhangi bir "
+    "zorluk bunun yerine 112 demektir.",
 )

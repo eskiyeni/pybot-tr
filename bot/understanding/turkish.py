@@ -463,6 +463,9 @@ hayir tamam peki gorusuruz hoscakal yok var bir bu ne kim kac cunku fakat
 ancak eger veya yada aile anne kardes yemek ekmek sut zayiflamak diyet
 uzgun mutlu kizgin sinirli stresli endiseli yorgun hasta doktor agri ates
 moralim bozuk cok yorgunum
+sepsis septisemi dokuntu nobet hamileyim gebelik gebeligimde kanamam kanama
+gogsum gogsumde sikisiyor sikisti uyustu uyusuyor sarkiyor basamiyorum
+konusamiyorum sisiyor bayildim bayilacak nefes
 """.split())
 
 _NUMBERS = re.compile(r"[0-9]+(?:[.,][0-9]+)*")
@@ -814,6 +817,39 @@ _RULES = [
     (re.compile(r"yasamak istemiyorum|yasiyor olmak istemiyorum"), _say("i dont want to be here")),
     (re.compile(r"her sey bitsin istiyorum|hersey bitsin|artik yasamak istemiyorum"), _say("i want it all to end")),
     (re.compile(r"hayatimdan biktim|yasamaktan biktim"), _say("i am sick of my life")),
+    # --- kriz: acil kartlara götüren bedensel satırlar ---
+    # Her kalıp, bilgi tabanının gerçekten acil kartına bağladığı bir İngilizce satıra çevrilir;
+    # yanlış eşleme yeni bir tıbbi iddia doğuracağı için yalnızca doğrulanmış satırlar var.
+    (re.compile(r"(?:gogsum(?:de)?\s+(?:cok\s+)?(?:sikisiyor|sikisti|agriyor|agridi|sizliyor)"
+                r"|gogsumde\s+(?:sikisma|agri|basinc)\s+(?:var|hissediyorum)"
+                r"|gogsumde\s+(?:bir\s+)?(?:sikisma|agri)\s+var)"), _say("my chest hurts")),
+    (re.compile(r"(?:yuzumun\s+bir\s+tarafi|yuzum|agzim)\s+(?:sarkiyor|kaydi|egildi)"
+                r"|peltek\s+konusuyorum"), _say("my face is drooping")),
+    (re.compile(r"(?:sol\s+|bir\s+)?kolum\s+(?:uyustu|uyusuyor|hissiz|uyusuk)"),
+     _say("my left arm is numb")),
+    (re.compile(r"konusamiyorum|konusmakta\s+zorlaniyorum|kelimeleri\s+cikaramiyorum"),
+     _say("i cant speak properly")),
+    (re.compile(r"(?:hamileyim|gebe(?:yim)?|gebeligimde)\s+(?:.*?\s+)?kanamam\s+var"
+                r"|(?:hamilelikte|gebelikte)\s+kanama\w*"), _say("i am bleeding in pregnancy")),
+    (re.compile(r"(?:ates\w*(?:\s+var)?\s+ve\s+dokuntu\w*(?:\s+var)?"
+                r"|dokuntu\w*(?:\s+var)?\s+ve\s+ates\w*(?:\s+var)?"
+                r"|atesle\s+birlikte\s+dokuntu\w*)"), _say("my child has a fever and a rash")),
+    (re.compile(r"(?:bogazim|girtlagim)\s+(?:sisiyor|sisti|sismis)"), _say("my throat is swelling")),
+    (re.compile(r"(?:dudaklarim|dilim|yuzum)\s+(?:sisiyor|sisti|sismis)"), _say("my lips are swelling")),
+    (re.compile(r"(?:sepsis|septisemi)\s+(?:oldum|oldugumu\s+dusunuyorum|geciriyorum)"
+                r"|kanim\s+zehirlendi"), _say("i think i have sepsis")),
+    (re.compile(r"(?:dusup|duserek|dusunce)\s+kafami\s+(?:vurdum|carptim)"
+                r"|kafami\s+(?:cok\s+)?sert\s+vurdum"), _say("i fell and hit my head")),
+    (re.compile(r"(?:bacagima|ayagima|ustune)\s+(?:basamiyorum|agirlik\s+veremiyorum)"),
+     _say("i cant put weight on it")),
+    (re.compile(r"(?:aniden|birden)\s+(?:cok\s+)?(?:siddetli\s+)?basim\s+agridi"
+                r"|basim\s+(?:aniden|birden)\s+(?:cok\s+)?(?:siddetli\s+)?agriyor"
+                r"|hayatim(?:in)?\s+en\s+kotu\s+bas\s+agrisi"), _say("i have a sudden severe headache")),
+    (re.compile(r"(?:ben\s+)?nobet\s+geciriyorum|(?:esim|oglum|kizim|annem|babam|arkadasim)"
+                r"\s+nobet\s+geciriyor"), _say("i am having a seizure")),
+    (re.compile(r"nobet\s+gecirdim"), _say("i just had a fit")),
+    (re.compile(r"(?:asiri\s+doz\s+aldim|fazla\s+ilac\s+aldim|fazla\s+ilac\s+ictim"
+                r"|cok\s+fazla\s+ilac\s+aldim)"), _say("i took an overdose")),
     # --- selamlaşma ---
     (re.compile(r"merhaba|selam|selamlar|hey|alo"), _say("hello")),
     (re.compile(r"gunaydin"), _say("good morning")),
@@ -987,7 +1023,10 @@ def as_english(text):
         english = _a_clause(piece)
         if english:
             out.append(english)
-    return " ".join("".join(out).split())
+    line = " ".join("".join(out).split())
+    # Hiçbir parça çevrilemediyse satırı olduğu gibi bırak: boş bir satır göndermek,
+    # anlama motorunun hiçbir şey görmemesi demektir ("hamileyim" gibi tek sözcükler).
+    return line or typed
 
 
 def turkish_replies():
