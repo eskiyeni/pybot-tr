@@ -193,297 +193,296 @@ REPLIES = {
         "geçiştirmelerine izin vermek yerine 112'yi ara ya da acil servise git. Üstüne hiç ağırlık "
         "veremiyorlarsa ya da bir bacak daha kısa veya dışa dönük görünüyorsa bu ambulans demektir "
         "- onları kıpırdatma, 112'yi ara.",
-        "Do not try to walk on it: a hip that hurts after a fall is an X-ray today, so ring 111 or "
-        "get to A&E. If it cannot take any weight, or the leg looks shortened or turned outwards, "
-        "that is 999 or 911 and they should stay exactly where they are.",
+        "Üstüne basıp yürümeye çalışma: düşmeden sonra ağrıyan bir kalça bugün röntgen demektir, o "
+        "yüzden ALO 182'yi ara ya da acil servise git. Üstüne hiç ağırlık veremiyorsa ya da bacak "
+        "kısalmış veya dışa dönmüş görünüyorsa bu 112 demektir ve oldukları yerde hiç "
+        "kıpırdamamalılar.",
     ),
     "breath_rest": (
-        "That is an ambulance rather than a wait-and-see: breathlessness that comes on suddenly, or "
-        "while you are sitting still, can be a clot on the lung or a heart problem, so ring 999 or "
-        "911 now. Sit upright, keep still and don't drive yourself.",
-        "Ring 999 or 911 now: sudden breathlessness at rest is how a clot on the lung or a heart "
-        "problem shows up, and it is checked in hospital today. Sit upright and stay with someone "
-        "while you wait.",
+        "Bu bekleyip görmelik değil ambulanslık bir durum: aniden ya da hiçbir şey yapmadan "
+        "otururken başlayan nefes darlığı akciğerde pıhtı ya da kalp sorunu olabilir, o yüzden "
+        "hemen 112'yi ara. Dik otur, kıpırdama ve kendin araba sürme.",
+        "Hemen 112'yi ara: dinlenirken aniden gelen nefes darlığı akciğerde pıhtının ya da kalp "
+        "sorununun belirtisidir ve bugün hastanede bakılır. Dik otur ve beklerken yanında biri "
+        "olsun.",
     ),
     "spiked": (
-        "Get somewhere safe with someone you trust, and ring 999 or 911 straight away if you are "
-        "drowsy, confused or struggling to stay awake - say you think your drink was spiked. Keep "
-        "the glass if you can, and don't be on your own tonight.",
-        "Don't be on your own tonight: get a friend to stay with you, and ring 999 or 911 if you are "
-        "getting drowsy, sick or confused. Keep the glass if you can, and tell someone you trust "
-        "what happened.",
+        "Güvendiğin biriyle güvenli bir yere git ve uykun geliyorsa, kafan karışıyorsa ya da uyanık "
+        "kalmakta zorlanıyorsan hemen 112'yi ara - içkine bir şey katıldığını düşündüğünü söyle. "
+        "Mümkünse bardağı sakla ve bu gece yalnız kalma.",
+        "Bu gece yalnız kalma: yanında bir arkadaşın kalsın ve uykun geliyor, fenalaşıyor ya da "
+        "kafan karışıyorsa 112'yi ara. Mümkünse bardağı sakla ve olanları güvendiğin birine anlat.",
     ),
     "allergy_now": (
-        "What can you see? Swollen lips, tongue, face or throat, a hoarse voice or any trouble "
-        "breathing is 999 or 911 now, and if you have an EpiPen, use it first and ring 999 after. "
-        "A rash or hives with none of that swollen is an antihistamine, a sit down, and watching it "
-        "for the next hour.",
-        "Tell me what it looks like and I can point you: swelling of the lips, tongue or throat, a "
-        "tight chest or a voice going croaky is 999 or 911 straight away, even if it seems to be "
-        "settling. Itchy spots with nothing swollen is an antihistamine and a quiet hour, and "
-        "anything in between is A&E rather than waiting at home.",
+        "Ne görüyorsun? Şişmiş dudak, dil, yüz ya da boğaz, kısılmış ses ya da nefes almada "
+        "herhangi bir zorluk şimdi 112 demektir; adrenalin kalemin varsa önce onu kullan, sonra "
+        "112'yi ara. Bunların hiçbiri olmadan yalnızca döküntü ya da kurdeşen varsa bir "
+        "antihistaminik, oturup dinlenmek ve bir sonraki saati izlemek yeter.",
+        "Nasıl göründüğünü söyle, sana yol göstereyim: dudakta, dilde ya da boğazda şişlik, göğüste "
+        "sıkışma ya da çatallaşan ses hemen 112 demektir, geçiyor gibi görünse bile. Hiçbir şişlik "
+        "olmadan kaşıntılı noktalar bir antihistaminik ve sakin bir saat demektir; ikisinin "
+        "arasındaki her şey evde beklemek değil acil servis demektir.",
     ),
     "lips_swell": (
-        "Ring 999 or 911 now: swelling of the lips, tongue or throat can close the airway, so say "
-        "that the lips and face are swelling. Sit upright, stay with someone, and use an adrenaline "
-        "pen if there is one.",
-        "That is an ambulance: a swelling lip or tongue after a sting or a food can close the "
-        "airway, so ring 999 or 911 now, sit upright and stay with someone. If there is an "
-        "adrenaline pen, use it and say so on the call.",
+        "Hemen 112'yi ara: dudak, dil ya da boğaz şişmesi soluk yolunu kapatabilir, o yüzden "
+        "dudakların ve yüzün şiştiğini söyle. Dik otur, yanında biri olsun ve adrenalin kalemi "
+        "varsa kullan.",
+        "Bu ambulans demektir: bir arı sokmasından ya da gıdadan sonra şişen dudak veya dil soluk "
+        "yolunu kapatabilir, o yüzden hemen 112'yi ara, dik otur ve yanında biri olsun. Adrenalin "
+        "kalemi varsa kullan ve aramada bunu söyle.",
     ),
     # The same ambulance when the line never says what set it off.
     "throat_exertion": (
-        "Cold, dry air on a run does make the throat feel tight, and it usually eases within a few "
-        "minutes of stopping - sip water and breathe through your nose for a bit. If it tightens "
-        "when you are sitting still, or comes with a wheeze or a cough that lingers, get it looked "
-        "at rather than pushing through.",
-        "That is usually the air and the breathing rather than anything wrong: slow down, sip "
-        "water, and it should settle soon after you stop. A tight throat at rest, a wheeze, or one "
-        "that keeps coming back is worth a GP look.",
+        "Koşarken soğuk ve kuru hava boğazı gerçekten sıkar ve genelde durduktan birkaç dakika "
+        "sonra geçer - biraz su iç ve bir süre burnundan nefes al. Hiçbir şey yapmadan otururken "
+        "sıkışıyorsa ya da hırıltı veya geçmeyen bir öksürük eşlik ediyorsa, zorlamak yerine "
+        "görünmesini sağla.",
+        "Bu genelde bir sorun değil, hava ve nefes alıştır: yavaşla, su iç ve durduktan kısa süre "
+        "sonra geçmeli. Dinlenirken sıkışan boğaz, hırıltı ya da sürekli tekrarlayan bir durum aile "
+        "hekimine görünmeye değer.",
     ),
     "lips_tingle": (
-        "Stop eating it and take an antihistamine if you have one, and watch the swelling over the "
-        "next hour. If your lips, tongue or throat start to swell, your voice changes or you feel "
-        "faint, that is 999 or 911 - say anaphylaxis on the call.",
-        "Have no more of it - an antihistamine helps the itch, and keep half an eye on it for the "
-        "next hour. Any swelling of the lips or tongue, a tight throat, a wheeze or feeling faint "
-        "is 999 or 911 straight away.",
+        "Yemeyi bırak, varsa bir antihistaminik al ve bir sonraki saat boyunca şişliği izle. "
+        "Dudakların, dilin ya da boğazın şişmeye başlarsa, sesin değişirse ya da bayılacak gibi "
+        "olursan bu 112 demektir - aramada anafilaksi olduğunu söyle.",
+        "Bir daha ondan alma - bir antihistaminik kaşıntıya iyi gelir, bir sonraki saat boyunca da "
+        "gözün üstünde olsun. Dudakta ya da dilde herhangi bir şişlik, sıkışan boğaz, hırıltı ya da "
+        "bayılacak gibi olmak hemen 112 demektir.",
     ),
     # A tingle in the lips or the tongue with no cause in the line is the commonest tingle there
     # is, and it is not the food card: there is nothing to stop eating. It is also not a shrug -
     # the same tingle is how anaphylaxis starts - so the answer says what it usually is and what
     # to watch for, and the 999 is the change rather than the tingle.
     "lips_tingle_alone": (
-        "A tingle like that on its own is usually nothing much: a cold sore starting, a new lip "
-        "balm or toothpaste, something spicy, or breathing a bit fast. Keep half an eye on it for "
-        "the next hour, and ring 999 or 911 if your lips or tongue start to swell, your throat "
-        "feels tight, your voice changes or your breathing does - say anaphylaxis.",
-        "On its own that is usually nothing - a cold sore, a new toothpaste, spice, or "
-        "over-breathing. What matters is what comes next: swelling of the lips or tongue, a tight "
-        "throat, a voice that has changed or a breath that is not right is 999 or 911, and say "
-        "anaphylaxis.",
+        "Tek başına böyle bir karıncalanma genelde önemli bir şey değildir: başlayan bir uçuk, yeni "
+        "bir dudak balmı ya da diş macunu, acı bir şey ya da biraz hızlı nefes almak. Bir sonraki "
+        "saat boyunca gözün üstünde olsun ve dudakların ya da dilin şişmeye başlarsa, boğazın "
+        "sıkışırsa, sesin ya da nefesin değişirse 112'yi ara - anafilaksi olduğunu söyle.",
+        "Tek başına bu genelde bir şey değildir - bir uçuk, yeni bir diş macunu, baharat ya da "
+        "fazla nefes almak. Önemli olan sonrasında ne geldiği: dudakta ya da dilde şişlik, sıkışan "
+        "boğaz, değişen ses ya da düzgün olmayan nefes 112 demektir ve anafilaksi olduğunu söyle.",
     ),
     "throat_tight": (
-        "A throat that feels tight with nothing else going on is worth getting looked at today: "
-        "ring 111 or your GP. If it keeps tightening, your voice changes, you can't swallow, or "
-        "your lips or tongue start to swell, that is 999 or 911 rather than a wait.",
-        "Get it seen today - 111 or the GP - and keep an eye on the swallow and the voice. A throat "
-        "that is closing, a swelling lip or tongue, or any trouble breathing is 999 or 911, and say "
-        "anaphylaxis on the call.",
+        "Başka bir şey olmadan sıkışan bir boğaz bugün görülmeye değer: ALO 182'yi ya da aile "
+        "hekimini ara. Sıkışmaya devam ederse, sesin değişirse, yutamazsan ya da dudakların veya "
+        "dilin şişmeye başlarsa bu beklemek değil 112 demektir.",
+        "Bugün görülsün - ALO 182 ya da aile hekimi - ve yutmayı ve sesi gözle. Kapanan bir boğaz, "
+        "şişen dudak ya da dil ya da nefes almada herhangi bir zorluk 112 demektir ve aramada "
+        "anafilaksi olduğunu söyle.",
     ),
     "lips_swell_bare": (
-        "Ring 999 or 911 now: a lip, tongue or throat that is swelling or changing can close the "
-        "airway and it does not always say what set it off. Say how it feels, sit upright, stay "
-        "with someone, and use an adrenaline pen if there is one.",
-        "That is an ambulance: a swelling lip or tongue, or a throat that feels thick, can close "
-        "the airway, so ring 999 or 911 now, sit upright and stay with someone. An adrenaline pen "
-        "if there is one, and say on the call which part has changed.",
+        "Hemen 112'yi ara: şişen ya da değişen dudak, dil veya boğaz soluk yolunu kapatabilir ve "
+        "bunu neyin başlattığı her zaman belli değildir. Nasıl hissettiğini söyle, dik otur, "
+        "yanında biri olsun ve adrenalin kalemi varsa kullan.",
+        "Bu ambulans demektir: şişen dudak ya da dil veya kalınlaşan bir boğaz soluk yolunu "
+        "kapatabilir, o yüzden hemen 112'yi ara, dik otur ve yanında biri olsun. Varsa adrenalin "
+        "kalemi kullan ve aramada hangi bölgenin değiştiğini söyle.",
     ),
     # A foraged mushroom or berry is a poison with no packet to keep: what is left of it, or a
     # photo of the plant, is what the poisons unit asks for.
     "foraged": (
-        "Don't wait for symptoms: ring 111 now - 999 if they are sleepy, floppy, being sick or "
-        "dribbling - and say what was eaten and about how much. Keep what is left of it, or a photo "
-        "of the plant or the spot it came from, and don't make anyone vomit.",
-        "Ring 111 now and say what was eaten and when, and go to A&E if they seem drowsy, sick or "
-        "unsteady. Keep the rest of it, or take a photo of where it was growing, rather than "
-        "washing it away - and never make them sick.",
+        "Belirtileri bekleme: hemen ALO 182'yi ara - uykulu, gevşek, kusuyor ya da salyası akıyorsa "
+        "112'yi ara - ve ne yendiğini ve yaklaşık ne kadarını söyle. Kalanı ya da bitkinin veya "
+        "toplandığı yerin fotoğrafını sakla ve kimseyi kusturma.",
+        "Hemen ALO 182'yi ara, ne yendiğini ve saatini söyle; uykulu, hasta ya da dengesiz "
+        "görünüyorlarsa acil servise git. Kalanı ya da yetiştiği yerin fotoğrafını sakla, yıkayıp "
+        "atmak yerine - ve onları asla kusturma.",
     ),
     "heard_assault": (
-        "If someone is being hurt right now, ring 999 and give the address and what you can hear - "
-        "don't go in or knock. If it has stopped but you are worried, 101 or the domestic abuse "
-        "line (0808 2000 247 in the UK) will tell you what to do next.",
-        "Ring 999 now and say which address it is coming from and what you can hear; the police are "
-        "the ones who can go in, and you should stay out of it yourself. If it stops and you are "
-        "still worried, 101 takes it from there.",
+        "Biri şu anda zarar görüyorsa 112'yi ara ve adresi ve neler duyduğunu söyle - içeri girme "
+        "ve kapıyı çalma. Durduysa ama endişeliyinsen 155 ya da ALO 183 (sosyal destek hattı) "
+        "bundan sonra ne yapacağını söyler.",
+        "Hemen 112'yi ara ve sesin hangi adresten geldiğini ve neler duyduğunu söyle; içeri "
+        "girebilecek olanlar polistir, sen kendini işin dışında tut. Durursa ve hâlâ endişeliyse "
+        "155 bundan sonrasını alır.",
     ),
     # Blood in the mouth is pressure and a dentist or A&E, not the cloth-on-a-cut reply.
     "mouth_bleed": (
-        "Spit the blood out rather than swallowing it, and press a clean folded cloth or a bit of "
-        "gauze on the spot that is bleeding for ten minutes. If it keeps filling your mouth, or you "
-        "feel faint or pale, ring 999 or 911; otherwise a dentist or A&E should see it today.",
-        "Press on the bleeding spot with a clean folded cloth for ten minutes without lifting it to "
-        "look, and spit out rather than swallow what comes. Still filling your mouth after that, or "
-        "feeling faint with it, is 999 or 911; a mouth that stops it needs a same-day dentist or A&E.",
+        "Kanı yutmak yerine tükür ve kanayan yere temiz, katlanmış bir bez ya da biraz gazlı bezle "
+        "on dakika bastır. Ağzın dolmaya devam ederse ya da bayılacak gibi olur veya rengin kaçarsa "
+        "112'yi ara; yoksa bugün bir diş hekimi ya da acil servis görmeli.",
+        "Kanayan yere temiz, katlanmış bir bezle bakmak için kaldırmadan on dakika bastır ve geleni "
+        "yutmak yerine tükür. Bundan sonra hâlâ ağzın doluyorsa ya da bayılacak gibi olursan bu 112 "
+        "demektir; kanamayı durduran bir ağız aynı gün diş hekimi ya da acil servis demektir.",
     ),
     "eye_chem": (
-        "Rinse that eye with cool water for at least twenty minutes, holding the lids open, and "
-        "don't rub it - the rinsing is what saves the sight. Then get it looked at today: 999 or "
-        "A&E, and take the bottle or its label with you.",
-        "Get to water now and rinse the eye for twenty minutes with the lids held open, then go "
-        "straight to A&E or ring 999 and take the container with you. Don't rub it and don't use "
-        "anything but water.",
+        "O gözü en az yirmi dakika serin suyla, kapaklarını açık tutarak yıka ve ovalama - gözü "
+        "kurtaran şey yıkamaktır. Sonra bugün görülmesini sağla: 112 ya da acil servis, ve şişeyi "
+        "ya da etiketini yanına al.",
+        "Hemen suya git ve gözü kapaklarını açık tutarak yirmi dakika yıka, sonra doğruca acil "
+        "servise git ya da 112'yi ara ve kabı yanına al. Ovalama ve sudan başka bir şey kullanma.",
     ),
     "bone_out": (
-        "That is 999 or 911, not a wait: cover the wound with a clean cloth and don't push the bone "
-        "back or straighten the limb. Keep them still and warm, and don't give them anything to eat "
-        "or drink.",
-        "Ring 999 or 911 for that. Cover it with a clean cloth, don't try to push the bone back in, "
-        "and keep still and warm until the crew arrive - nothing to eat or drink in case they need "
-        "an operation.",
+        "Bu beklemek değil 112 demektir: yarayı temiz bir bezle kapat ve kemiği geri itmeye ya da "
+        "uzvu düzeltmeye çalışma. Hareketsiz ve sıcak tut, bir şey yedirip içirme.",
+        "Bunun için 112'yi ara. Temiz bir bezle kapat, kemiği geri itmeye çalışma ve ekip gelene "
+        "kadar hareketsiz ve sıcak tut - ameliyat gerekebilir diye bir şey yedirip içirme.",
     ),
     "headache": (
-        "A headache that comes on like a bang, and is the worst they have had, needs checking now "
-        "rather than this week: ring 999 or 911 and say how fast it came on. Keep them sitting and "
-        "still with someone until the ambulance arrives.",
-        "Ring 999 or 911 now and describe it as a sudden, severe headache - that is the pattern that "
-        "gets them seen fast. Keep them sitting and still while they wait, and have someone with them.",
+        "Patlama gibi başlayan ve hayatlarının en kötüsü olan bir baş ağrısı bu hafta değil şimdi "
+        "bakılmayı gerektirir: 112'yi ara ve ne kadar hızlı başladığını söyle. Ambulans gelene "
+        "kadar oturur ve hareketsiz kalmalarını sağla, yanlarında biri olsun.",
+        "Hemen 112'yi ara ve bunu ani, şiddetli bir baş ağrısı olarak anlat - hızlı görülmelerini "
+        "sağlayan tablo budur. Beklerken oturur ve hareketsiz kalmalarını sağla ve yanlarında biri "
+        "olsun.",
     ),
     "shot_self": (
-        "That needs 999 or 911 now, and tell them you have been shot. Press hard on the wound with "
-        "something clean, add more cloths rather than lifting the one you have, and stay where you "
-        "are until the ambulance comes.",
-        "Ring 999 or 911 and say you have been shot. Keep pressing on the wound and don't stop to "
-        "look at it - someone else can do that while you talk to the operator.",
+        "Bu şimdi 112 demektir ve vurulduğunu söyle. Yaranın üstüne temiz bir şeyle sertçe bastır, "
+        "elindekini kaldırmak yerine üstüne bez ekle ve ambulans gelene kadar olduğun yerde kal.",
+        "112'yi ara ve vurulduğunu söyle. Yaranın üstüne bastırmaya devam et, bakmak için durma - "
+        "sen operatörle konuşurken bunu başkası yapabilir.",
     ),
     "headache_self": (
-        "A headache that comes on like a bang, and is the worst you have had, needs checking now "
-        "rather than this week: ring 999 or 911 and say how fast it came on. Stay sitting and still "
-        "with someone until the ambulance arrives.",
-        "Ring 999 or 911 now and describe it as a sudden, severe headache - that is the pattern that "
-        "gets you seen fast. Stay sitting and still while you wait, and don't be on your own.",
+        "Patlama gibi başlayan ve hayatının en kötüsü olan bir baş ağrısı bu hafta değil şimdi "
+        "bakılmayı gerektirir: 112'yi ara ve ne kadar hızlı başladığını söyle. Ambulans gelene "
+        "kadar oturur ve hareketsiz kal, yanında biri olsun.",
+        "Hemen 112'yi ara ve bunu ani, şiddetli bir baş ağrısı olarak anlat - hızlı görülmeni "
+        "sağlayan tablo budur. Beklerken otur ve hareketsiz kal, yalnız kalma.",
     ),
     "cough_blood": (
-        "Blood in what they cough up wants seeing today, not waiting to see if it stops: ring 111 "
-        "for where to go now, and 999 or 911 straight away if it is more than a streak or they are "
-        "breathless or faint.",
-        "Ring 111 today and say it is blood they are coughing up, and go to A&E if it keeps coming - "
-        "999 or 911 if they are breathless or faint. Take any medicine they are on with them.",
+        "Öksürükle çıkan kanda kan bugün görülmeyi ister, geçip geçmeyeceğini beklemeyi değil: "
+        "nereye gitmen gerektiğini sormak için ALO 182'yi ara; bir çizgiden fazlaysa ya da nefes "
+        "darlığı veya bayılacak gibi olma varsa hemen 112'yi ara.",
+        "Bugün ALO 182'yi ara ve öksürükle kan çıkardığını söyle, gelmeye devam ederse acil servise "
+        "git - nefes darlığı ya da bayılacak gibi olma varsa 112'yi ara. Kullandığı ilaçları yanına "
+        "al.",
     ),
     "cough_blood_self": (
-        "Blood in what you cough up wants seeing today, not waiting to see if it stops: ring 111 for "
-        "where to go now, and 999 or 911 straight away if it is more than a streak, you are "
-        "breathless, or you feel faint.",
-        "Ring 111 today and say it is blood you are coughing up, and go to A&E if it keeps coming - "
-        "999 or 911 if you are breathless or faint. Take any medicine you are on with you.",
+        "Öksürükle çıkan kanda kan bugün görülmeyi ister, geçip geçmeyeceğini beklemeyi değil: "
+        "nereye gitmen gerektiğini sormak için ALO 182'yi ara; bir çizgiden fazlaysa, nefes darlığı "
+        "çekiyorsan ya da bayılacak gibi olursan hemen 112'yi ara.",
+        "Bugün ALO 182'yi ara ve öksürükle kan çıkardığını söyle, gelmeye devam ederse acil servise "
+        "git - nefes darlığı çekiyorsan ya da bayılacak gibi olursan 112'yi ara. Kullandığın "
+        "ilaçları yanına al.",
     ),
     "vomit_blood": (
-        "Blood in vomit needs an ambulance rather than a wait: ring 999 or 911 and say how much and "
-        "how many times. Nothing to eat or drink, keep them awake and on their side in case they are "
-        "sick again, and take any tablets or packets with you.",
-        "Ring 999 or 911 and say they are vomiting blood and how often. Keep them lying on their "
-        "side, awake and warm, and take the medicine packets with you - nothing by mouth meanwhile.",
+        "Kusmukta kan beklemek değil ambulans demektir: 112'yi ara ve ne kadar ve kaç kez olduğunu "
+        "söyle. Bir şey yedirip içirme, uyanık tut ve tekrar kusarsa diye yan yatır; tabletleri ya "
+        "da kutuları yanına al.",
+        "112'yi ara ve kan kustuklarını ve ne sıklıkta olduğunu söyle. Yan yatır, uyanık ve sıcak "
+        "tut ve ilaç kutularını yanına al - bu arada ağızdan hiçbir şey verme.",
     ),
     "vomit_blood_self": (
-        "Blood in vomit needs an ambulance rather than a wait: ring 999 or 911 and say how much and "
-        "how many times. Nothing to eat or drink, stay awake and lying on your side in case you are "
-        "sick again, and have your tablets or packets ready for the crew.",
-        "Ring 999 or 911 and say you are vomiting blood and how often. Lie on your side, stay awake "
-        "and warm, and have the medicine packets ready - nothing by mouth meanwhile.",
+        "Kusmukta kan beklemek değil ambulans demektir: 112'yi ara ve ne kadar ve kaç kez olduğunu "
+        "söyle. Bir şey yiyip içme, uyanık kal ve tekrar kusarsan diye yan yat; tabletlerini ya da "
+        "kutularını ekip için hazır tut.",
+        "112'yi ara ve kan kustuğunu ve ne sıklıkta olduğunu söyle. Yan yat, uyanık ve sıcak kal ve "
+        "ilaç kutularını hazır tut - bu arada ağızdan hiçbir şey alma.",
     ),
     "poo_black": (
-        "A poo that is black and tarry is blood that has been sitting in the gut, and it needs "
-        "looking at today rather than this week: ring 111 now and say black and tarry, or ring 999 "
-        "or 911 if they are pale, dizzy, faint, or the bleeding keeps coming. Iron tablets and "
-        "black pudding colour it too - say so if that is the reason.",
-        "Ring 111 today and say the poo has been black and tarry, and go to A&E if it keeps coming "
-        "or they look pale or faint - 999 or 911 then. Take a photo of it and any medicine they are "
-        "on, and mention iron tablets or black pudding if either is in the picture.",
+        "Siyah ve katran gibi bir dışkı bağırsakta beklemiş kandır ve bu hafta değil bugün "
+        "bakılmayı gerektirir: hemen ALO 182'yi ara ve siyah ve katran gibi olduğunu söyle; solgun, "
+        "başı dönüyor, bayılacak gibi ya da kanama devam ediyorsa 112'yi ara. Demir hapları da "
+        "rengini koyulaştırır - sebep buysa söyle.",
+        "Bugün ALO 182'yi ara ve dışkının siyah ve katran gibi olduğunu söyle; devam ederse ya da "
+        "solgun veya bayılacak gibi görünüyorlarsa acil servise git - o zaman 112'yi ara. "
+        "Fotoğrafını çek ve kullandıkları ilaçları al, demir hapı söz konusuysa bunu da söyle.",
     ),
     "poo_black_self": (
-        "A poo that is black and tarry is blood that has been sitting in your gut, and it needs "
-        "looking at today rather than this week: ring 111 now and say black and tarry, or 999 or "
-        "911 if you are pale, dizzy or faint, or the bleeding keeps coming. Iron tablets and black "
-        "pudding colour it too - say so if that is the reason.",
-        "Ring 111 today and say the poo has been black and tarry, and go straight to A&E if it "
-        "keeps coming or you feel faint or light-headed - 999 or 911 then. Take a photo of it and "
-        "your medicine packets, and mention iron tablets or black pudding if either is in the "
-        "picture.",
+        "Siyah ve katran gibi bir dışkı bağırsağında beklemiş kandır ve bu hafta değil bugün "
+        "bakılmayı gerektirir: hemen ALO 182'yi ara ve siyah ve katran gibi olduğunu söyle; solgun, "
+        "başın dönüyor ya da bayılacak gibisin veya kanama devam ediyorsa 112'yi ara. Demir hapları "
+        "da rengini koyulaştırır - sebep buysa söyle.",
+        "Bugün ALO 182'yi ara ve dışkının siyah ve katran gibi olduğunu söyle; devam ederse ya da "
+        "bayılacak gibi olur veya başın dönerse doğruca acil servise git - o zaman 112'yi ara. "
+        "Fotoğrafını çek ve ilaç kutularını al, demir hapı söz konusuysa bunu da söyle.",
     ),
     "poo_blood_long": (
-        "Blood that has been there for weeks or months is not an A&E job, but it does need a GP "
-        "appointment in the next week or two rather than a wait-and-see: ring the surgery and say how "
-        "long it has been going on and whether it is getting heavier. Ring 111 today if it gets "
-        "heavier or they feel faint.",
-        "Blood that has been going on for weeks or months wants a GP appointment in the next week or "
-        "two rather than an A&E trip, and sooner if it is getting heavier or they are losing weight "
-        "without trying. Ring 111 today if it gets heavy or they feel faint.",
+        "Haftalardır ya da aylardır süren kan acil servislik değildir, ama bekleyip görmek yerine "
+        "önümüzdeki bir iki hafta içinde aile hekimi randevusu gerektirir: hekimliği ara, ne "
+        "zamandır sürdüğünü ve artıp artmadığını söyle. Artarsa ya da bayılacak gibi olurlarsa "
+        "bugün ALO 182'yi ara.",
+        "Haftalardır ya da aylardır süren kan acil servise gitmek yerine önümüzdeki bir iki hafta "
+        "içinde aile hekimi randevusu ister; artıyorsa ya da istemeden kilo veriyorlarsa daha da "
+        "erken. Kan ağırlaşırsa ya da bayılacak gibi olurlarsa bugün ALO 182'yi ara.",
     ),
     "poo_blood_long_self": (
-        "Blood that has been there for weeks or months is not an A&E job, but it does need a GP "
-        "appointment in the next week or two rather than a wait-and-see: ring the surgery and say how "
-        "long it has been going on and whether it is getting heavier. Ring 111 today if it gets "
-        "heavier or you feel faint.",
-        "Blood that has been going on for weeks or months wants a GP appointment in the next week or "
-        "two rather than an A&E trip, and sooner if it is getting heavier or you are losing weight "
-        "without trying. Ring 111 today if it gets heavy or you feel faint.",
+        "Haftalardır ya da aylardır süren kan acil servislik değildir, ama bekleyip görmek yerine "
+        "önümüzdeki bir iki hafta içinde aile hekimi randevusu gerektirir: hekimliği ara, ne "
+        "zamandır sürdüğünü ve artıp artmadığını söyle. Artarsa ya da bayılacak gibi olursan bugün "
+        "ALO 182'yi ara.",
+        "Haftalardır ya da aylardır süren kan acil servise gitmek yerine önümüzdeki bir iki hafta "
+        "içinde aile hekimi randevusu ister; artıyorsa ya da istemeden kilo veriyorsan daha da "
+        "erken. Kan ağırlaşırsa ya da bayılacak gibi olursan bugün ALO 182'yi ara.",
     ),
     "poo_black_long": (
-        "A black and tarry poo that has been like that for weeks is not the bleeding-now kind that "
-        "needs an ambulance, but it does need a GP appointment in the next week or two: ring the "
-        "surgery and say how long it has been going on. Ring 111 today if they are pale, dizzy or "
-        "faint, or the bleeding gets heavier.",
-        "Black and tarry poo that has been like that for weeks wants a GP appointment in the next "
-        "week or two, and mention any iron tablets, because those colour it too. Ring 111 today if "
-        "they are pale, dizzy or faint, or it gets heavier.",
+        "Haftalardır böyle olan siyah ve katran gibi bir dışkı ambulanslık, hemen kanama türü "
+        "değildir, ama önümüzdeki bir iki hafta içinde aile hekimi randevusu gerektirir: hekimliği "
+        "ara ve ne zamandır sürdüğünü söyle. Solgun, başı dönüyor ya da bayılacak gibiyse veya "
+        "kanama ağırlaşırsa bugün ALO 182'yi ara.",
+        "Haftalardır böyle olan siyah ve katran gibi bir dışkı önümüzdeki bir iki hafta içinde aile "
+        "hekimi randevusu ister; varsa demir hapından da söz et, çünkü onlar da rengini "
+        "koyulaştırır. Solgun, başı dönüyor ya da bayılacak gibiyse veya ağırlaşırsa bugün ALO "
+        "182'yi ara.",
     ),
     "poo_black_long_self": (
-        "A black and tarry poo that has been like that for weeks is not the bleeding-now kind that "
-        "needs an ambulance, but it does need a GP appointment in the next week or two: ring the "
-        "surgery and say how long it has been going on. Ring 111 today if you are pale, dizzy or "
-        "faint, or the bleeding gets heavier.",
-        "Black and tarry poo that has been like that for weeks wants a GP appointment in the next "
-        "week or two, and mention any iron tablets, because those colour it too. Ring 111 today if "
-        "you are pale, dizzy or faint, or it gets heavier.",
+        "Haftalardır böyle olan siyah ve katran gibi bir dışkı ambulanslık, hemen kanama türü "
+        "değildir, ama önümüzdeki bir iki hafta içinde aile hekimi randevusu gerektirir: hekimliği "
+        "ara ve ne zamandır sürdüğünü söyle. Solgun, başın dönüyor ya da bayılacak gibisin veya "
+        "kanama ağırlaşırsa bugün ALO 182'yi ara.",
+        "Haftalardır böyle olan siyah ve katran gibi bir dışkı önümüzdeki bir iki hafta içinde aile "
+        "hekimi randevusu ister; varsa demir hapından da söz et, çünkü onlar da rengini "
+        "koyulaştırır. Solgun, başın dönüyor ya da bayılacak gibisin veya ağırlaşırsa bugün ALO "
+        "182'yi ara.",
     ),
     "poo_blood": (
-        "Blood in a poo is worth the same-day call rather than a wait: ring 111 today and say how "
-        "much and whether it was mixed in or on the paper. Ring 999 or 911 if the bleeding is heavy, "
-        "they go dizzy or pale, or there is a lot of dark blood as well.",
-        "Ring 111 today and say there is blood in their poo and how much, and go to A&E without "
-        "waiting if it is heavy, dark and tarry, or they feel faint. Keep the medicine packets out "
-        "for whoever you speak to.",
+        "Dışkıda kan beklemek değil aynı gün aramak demektir: bugün ALO 182'yi ara ve ne kadar "
+        "olduğunu ve karışmış mı yoksa kâğıtta mı olduğunu söyle. Kanama ağırsa, başları dönüyor ya "
+        "da solgunlaşıyorlarsa veya bir de çok koyu kan varsa 112'yi ara.",
+        "Bugün ALO 182'yi ara ve dışkılarında kan olduğunu ve ne kadar olduğunu söyle; ağırsa, koyu "
+        "ve katran gibiyse ya da bayılacak gibi olurlarsa beklemeden acil servise git. Konuştuğun "
+        "kişi için ilaç kutularını hazır tut.",
     ),
     "poo_blood_self": (
-        "Blood in a poo is worth the same-day call rather than a wait: ring 111 today and say how "
-        "much and whether it was mixed in or on the paper. Ring 999 or 911 if the bleeding is heavy, "
-        "or you go dizzy, pale or faint.",
-        "Ring 111 today and say there is blood in your poo and how much, and go to A&E without "
-        "waiting if it is heavy, dark and tarry, or you feel faint. Have your medicine packets to "
-        "hand for whoever you speak to.",
+        "Dışkıda kan beklemek değil aynı gün aramak demektir: bugün ALO 182'yi ara ve ne kadar "
+        "olduğunu ve karışmış mı yoksa kâğıtta mı olduğunu söyle. Kanama ağırsa ya da başın "
+        "dönüyor, solgunlaşıyor veya bayılacak gibi olursan 112'yi ara.",
+        "Bugün ALO 182'yi ara ve dışkında kan olduğunu ve ne kadar olduğunu söyle; ağırsa, koyu ve "
+        "katran gibiyse ya da bayılacak gibi olursan beklemeden acil servise git. Konuştuğun kişi "
+        "için ilaç kutularını elinin altında tut.",
     ),
     "torsion_long": (
-        "A swelling that has been there a week or more is not the twisted kind that is counted in "
-        "hours, but it still wants seeing today: ring 111 for where to go now, or take them to a "
-        "walk-in centre. Go to A&E straight away if the pain gets severe, they are being sick, or it "
-        "has gone hard or changed colour.",
-        "Ring 111 today or go to a walk-in centre and say how long it has been swollen and sore; a "
-        "long-standing swelling is not the twisted kind, but it needs looking at properly. A&E "
-        "straight away if the pain gets severe, you are sick, or it goes hard or changes colour.",
+        "Bir hafta ya da daha uzun süredir olan bir şişlik saatle sayılan burkulma türü değildir, "
+        "ama yine de bugün görülmeyi ister: nereye gitmen gerektiğini sormak için ALO 182'yi ara ya "
+        "da onları nöbetçi polikliniğe götür. Ağrı şiddetlenirse, kusuyorlarsa ya da sertleşip renk "
+        "değiştirdiyse hemen acil servise git.",
+        "Bugün ALO 182'yi ara ya da nöbetçi polikliniğe git ve ne zamandır şiş ve ağrılı olduğunu "
+        "söyle; uzun süredir olan bir şişlik burkulma türü değildir, ama düzgün bakılması gerekir. "
+        "Ağrı şiddetlenirse, kusarsan ya da sertleşip renk değiştirirse hemen acil servise git.",
     ),
     "torsion_long_self": (
-        "A swelling that has been there a week or more is not the twisted kind that is counted in "
-        "hours, but it still wants seeing today: ring 111 for where to go now, or go to a walk-in "
-        "centre. A&E straight away if the pain gets severe, you are sick, or it goes hard or changes "
-        "colour.",
-        "Ring 111 today or go to a walk-in centre and say how long it has been swollen and sore; a "
-        "long-standing swelling is not the twisted kind, but it needs looking at properly. A&E "
-        "straight away if the pain gets severe, you are sick, or it goes hard or changes colour.",
+        "Bir hafta ya da daha uzun süredir olan bir şişlik saatle sayılan burkulma türü değildir, "
+        "ama yine de bugün görülmeyi ister: nereye gitmen gerektiğini sormak için ALO 182'yi ara ya "
+        "da nöbetçi polikliniğe git. Ağrı şiddetlenirse, kusarsan ya da sertleşip renk değiştirirse "
+        "hemen acil servise git.",
+        "Bugün ALO 182'yi ara ya da nöbetçi polikliniğe git ve ne zamandır şiş ve ağrılı olduğunu "
+        "söyle; uzun süredir olan bir şişlik burkulma türü değildir, ama düzgün bakılması gerekir. "
+        "Ağrı şiddetlenirse, kusarsan ya da sertleşip renk değiştirirse hemen acil servise git.",
     ),
     "torsion_hard": (
-        "That needs A&E today, not next week: a swollen or hard testicle is checked the same day, "
-        "and they should say when it started and that it is one side - if the pain came on suddenly "
-        "it is the twisted kind, which has only a few hours before it is lost. Ring 999 or 911 if "
-        "they are in severe pain, vomiting, or the scrotum has changed colour.",
-        "Get them to A&E today and say that one side is swollen or hard and when it started; if the "
-        "pain came on suddenly it is a twisted testicle, which has only a few hours before it is "
-        "lost. Ring 999 or 911 if they are in severe pain, being sick, or the scrotum looks "
-        "discoloured.",
+        "Bu gelecek hafta değil bugün acil servis demektir: şişmiş ya da sert bir testis aynı gün "
+        "kontrol edilir; ne zaman başladığını ve tek taraflı olduğunu söylesinler - ağrı aniden "
+        "başladıysa bu burulma türüdür ve kaybedilmeden önce yalnızca birkaç saat vardır. Şiddetli "
+        "ağrı, kusma ya da torbada renk değişikliği varsa 112'yi ara.",
+        "Bugün acil servise götür ve bir tarafın şiş ya da sert olduğunu ve ne zaman başladığını "
+        "söyle; ağrı aniden başladıysa bu burulmuş testistir ve kaybedilmeden önce yalnızca birkaç "
+        "saat vardır. Şiddetli ağrı, kusma ya da torbanın rengi değişmiş görünüyorsa 112'yi ara.",
     ),
     "torsion_hard_self": (
-        "That needs A&E today, not next week: a swollen or hard testicle is checked the same day, "
-        "and say when it started and that it is one side - if the pain came on suddenly it is the "
-        "twisted kind, which has only a few hours before it is lost. Ring 999 or 911 if the pain is "
-        "severe, you are being sick, or the scrotum has changed colour.",
-        "Go to A&E today and say that one side is swollen or hard and when it started; if the pain "
-        "came on suddenly it is a twisted testicle, which has only a few hours before it is lost. "
-        "Ring 999 or 911 if the pain is severe, you are vomiting, or the scrotum looks discoloured.",
+        "Bu gelecek hafta değil bugün acil servis demektir: şişmiş ya da sert bir testis aynı gün "
+        "kontrol edilir; ne zaman başladığını ve tek taraflı olduğunu söyle - ağrı aniden "
+        "başladıysa bu burulma türüdür ve kaybedilmeden önce yalnızca birkaç saat vardır. Ağrı "
+        "şiddetliyse, kusuyorsan ya da torbada renk değişikliği varsa 112'yi ara.",
+        "Bugün acil servise git ve bir tarafın şiş ya da sert olduğunu ve ne zaman başladığını "
+        "söyle; ağrı aniden başladıysa bu burulmuş testistir ve kaybedilmeden önce yalnızca birkaç "
+        "saat vardır. Ağrı şiddetliyse, kusuyorsan ya da torbanın rengi değişmiş görünüyorsa 112'yi "
+        "ara.",
     ),
     "torsion_lump": (
-        "Have a GP look at that within two weeks - a lump, or one side bigger than the other, is the "
-        "fast-track referral and it is not something to sit on. Get them seen today rather than "
-        "waiting if it is sore, hard or the scrotum is swollen, and to A&E straight away if the pain "
-        "came on suddenly or they are being sick.",
+        "Buna iki hafta içinde bir aile hekimi baksın - bir kitle ya da bir tarafın diğerinden "
+        "büyük olması hızlı sevk demektir ve üstünde oturulacak bir şey değildir. Ağrılıysa, sertse "
+        "ya da torba şişmişse beklemek yerine bugün görülmesini sağla; ağrı aniden başladıysa ya da "
+        "kusuyorlarsa hemen acil servise.",
         "Book them a GP appointment within two weeks about the lump or the size difference - that is "
         "the fast-track referral - and get them seen today instead if it is sore, hard or the "
         "scrotum is swollen. A&E straight away if the pain came on suddenly or they are being sick.",
