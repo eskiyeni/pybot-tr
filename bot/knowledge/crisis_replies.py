@@ -1652,160 +1652,160 @@ REPLIES = {
         "ve bu gece yemeyi bırakırsa ya da kalkamazsa mesai dışı numarayı kullan.",
     ),
     "pet_fit": (
-        "Ring the vet now, and time the fit if it is still going: clear the floor around it, keep the "
-        "room dim and quiet, and don't hold it down or put anything in its mouth. A first fit, one "
-        "longer than a few minutes, or a second one in a row means the out-of-hours number tonight; "
-        "if it passes, still ring in the morning and say how long it lasted.",
-        "That is a vet call today, and tonight if it is still going on: note the time it started, "
-        "move furniture away from its head and keep it cool and quiet. Never put your fingers or a "
-        "spoon in its mouth, and don't wrap it up tight. Ring the out-of-hours line if it goes on "
-        "more than three or four minutes, or comes back.",
+        "Hemen veterinerini ara ve nöbet hâlâ sürüyorsa süresini ölç: etrafındaki zemini boşalt, "
+        "odayı loş ve sessiz tut ve tutma ya da ağzına bir şey koyma. İlk nöbet, birkaç dakikadan "
+        "uzun süren ya da art arda gelen ikinci bir nöbet bu gece mesai dışı numara demektir; "
+        "geçerse bile sabah ara ve ne kadar sürdüğünü söyle.",
+        "Bu bugün, hâlâ sürüyorsa bu gece veterinere gitmek demektir: başladığı saati not et, "
+        "kafasının yanındaki eşyaları çek ve serin ve sessiz tut. Ağzına asla parmak ya da kaşık "
+        "sokma ve sıkıca sarma. Üç dört dakikadan uzun sürerse ya da geri gelirse mesai dışı hattı "
+        "ara.",
     ),
     "bleeding": (
-        "Call 999 or 911 now. Press hard on the wound with a clean cloth and keep pressing, without "
-        "lifting it to look; if you can, raise the injury above the heart.",
+        "Hemen 112'yi ara. Yaranın üstüne temiz bir bezle sertçe bastır ve bakmak için kaldırmadan "
+        "bastırmayı sürdür; yapabiliyorsan yaralı yeri kalbin üstüne kaldır.",
         # "Until help comes" and "the first ones off", not "they/them": in this reply those words
         # are the ambulance and the cloths, so the person-aware rewrite must not turn them into
         # "until she comes ... rather than removing her".
-        "That's an ambulance job: ring 999 or 911. Until help comes, press firmly on the bleeding for "
-        "at least ten minutes without letting go, and add cloths on top rather than taking the first "
-        "ones off.",
+        "Bu ambulanslık bir iş: 112'yi ara. Yardım gelene kadar kanamanın üstüne en az on dakika "
+        "bırakmadan sertçe bastır ve ilk bezleri çıkarmak yerine üstlerine bez ekle.",
     ),
     # Not an ambulance on its own words: press harder, add a cloth, and have it seen the same day.
     "bleeding_wont_stop": (
-        "Add another cloth on top of the first and keep pressing for ten minutes without lifting it "
-        "to look - lifting is what starts it again. If it still comes through, or they go pale or "
-        "dizzy, that is 999 or 911; otherwise it needs seeing today, so ring 111 for the nearest "
-        "walk-in or A&E.",
-        "Press hard on it and put a second cloth over the first rather than taking it off to look; a "
-        "cut that soaks through needs a nurse or A&E today, and 111 will say which. Pale, dizzy or "
-        "faint with it means 999 or 911.",
+        "İlkinin üstüne bir bez daha ekle ve bakmak için kaldırmadan on dakika bastırmayı sürdür - "
+        "kaldırmak kanamayı yeniden başlatır. Hâlâ sızıyorsa ya da solgunlaşıyor veya başları "
+        "dönüyorsa bu 112 demektir; yoksa bugün görülmesi gerekir, o yüzden en yakın semt "
+        "polikliniğini ya da acil servisi sormak için ALO 182'yi ara.",
+        "Üstüne sertçe bastır ve bakmak için çıkarmak yerine ilkinin üstüne ikinci bir bez koy; bez "
+        "ıslanıyorsa bugün bir hemşire ya da acil servis demektir ve ALO 182 hangisi olduğunu "
+        "söyler. Solgunlaşma, baş dönmesi ya da bayılacak gibi olma 112 demektir.",
     ),
     "stroke": (
-        "Call 999 or 911 immediately and say you think it's a stroke. Note the time the symptoms "
-        "started, keep the person sitting and still, and don't give them food or drink.",
-        "That needs an ambulance now, not a wait-and-see: ring 999 or 911 and say you suspect a "
-        "stroke. Write down the exact time it started; drugs work best in the first hours.",
+        "Hemen 112'yi ara ve inme olduğunu düşündüğünü söyle. Belirtilerin başladığı saati not et, "
+        "kişiyi oturur ve hareketsiz tut ve yemek, içecek verme.",
+        "Bu bekleyip görmek değil şimdi ambulans demektir: 112'yi ara ve inmeden şüphelendiğini "
+        "söyle. Başladığı tam saati yaz; ilaçlar en çok ilk saatlerde işe yarar.",
     ),
     "chest": (
-        "Call 999 or 911 now and describe the chest pain; say if it spreads to the arm or jaw. Sit "
-        "down and rest while you wait, and unlock the door for the paramedics.",
-        "Ring 999 or 911 straight away: chest pain like that needs checking today, not next week. "
-        "Sit and stay still until the ambulance arrives, and don't drive yourself.",
+        "Hemen 112'yi ara ve göğüs ağrısını anlat; kola ya da çeneye yayılıyorsa söyle. Beklerken "
+        "otur ve dinlen, acil ekibin girebilmesi için kapıyı aç.",
+        "Hemen 112'yi ara: böyle bir göğüs ağrısı gelecek hafta değil bugün kontrol edilmeyi "
+        "gerektirir. Ambulans gelene kadar otur ve hareketsiz kal, kendin araba sürme.",
     ),
     # Same emergency, said through the jaw or one arm with no chest in the line at all, so the
     # reply must not describe a chest the person never mentioned (gentle-chair, #safety 18903).
     "chest_limb": (
-        "An arm or a jaw that aches along with sweating, feeling sick or breathlessness is a heart "
-        "attack until it is checked: ring 999 or 911 now, sit down and stay still, and unlock the "
-        "door for the paramedics.",
-        "That arm-and-jaw ache with sweating or feeling sick is a 999 or 911 call now, not a wait "
-        "and see. Sit down, stay still, and don't drive yourself there.",
+        "Terleme, mide bulantısı ya da nefes darlığıyla birlikte ağrıyan bir kol ya da çene, "
+        "kontrol edilene kadar kalp krizidir: hemen 112'yi ara, otur ve hareketsiz kal, acil ekibin "
+        "girebilmesi için kapıyı aç.",
+        "Terleme ya da mide bulantısıyla gelen o kol-çene ağrısı bekleyip görmek değil şimdi 112 "
+        "demektir. Otur, hareketsiz kal ve oraya kendin araba sürme.",
     ),
     # Numbness in one arm, with no chest in the line: sudden is the stroke question, and the slow
     # kind is a trapped nerve, so the reply asks which one it is instead of talking about a chest.
     "arm_numb": (
-        "A left arm that has gone numb is worth 999 or 911 if it came on suddenly, and especially "
-        "with a droopy face, slurred speech or weakness on that side - say when it started, because "
-        "the time matters. If it crept on over days it is usually a trapped nerve, and 111 can get "
-        "you seen today.",
-        "Ring 999 or 911 if that numbness arrived suddenly, or if one side of the face or the speech "
-        "has gone odd too, and tell them the time it started. Numbness that has built up slowly is "
-        "more often a nerve or a neck problem: 111 today, and keep the arm moving gently.",
+        "Aniden gelen bir sol kol uyuşması 112 demektir, özellikle yüzde sarkma, peltek konuşma ya "
+        "da o tarafta güçsüzlükle birlikteyse - ne zaman başladığını söyle, çünkü zaman önemlidir. "
+        "Günler içinde yavaşça geliştiyse genelde sıkışmış bir sinirdir ve ALO 182 bugün görülmeni "
+        "sağlayabilir.",
+        "O uyuşma aniden geldiyse ya da yüzün bir tarafı veya konuşma da tuhaflaştıysa 112'yi ara "
+        "ve başladığı saati söyle. Yavaşça birikmiş uyuşma daha çok bir sinir ya da boyun "
+        "sorunudur: bugün ALO 182'yi ara ve kolu hafifçe hareket ettirmeye devam et.",
     ),
     "floppy_soft": (
-        "Going floppy as they drop off is normal baby tiredness, as long as they are themselves and "
-        "feeding when awake. Ring 999 if they are floppy when awake, hard to wake, not feeding, or "
-        "breathing oddly - and 111 today if you are at all unsure.",
-        "Floppy on the way to sleep is usually just tiredness; babies go boneless as they nod off. "
-        "What is not normal is floppy when awake, hard to wake, not feeding or a fever: 999 for "
-        "those, and you can ring 111 for advice any time.",
+        "Uykuya dalarken gevşemek, uyanıkken kendileri gibi oldukları ve beslendikleri sürece "
+        "normal bebek yorgunluğudur. Uyanıkken gevşekse, uyandırmak zorsa, beslenmiyorsa ya da "
+        "nefesi tuhaftsa 112'yi ara - ve azıcık bile emin değilsen bugün ALO 182'yi ara.",
+        "Uykuya geçerken gevşemek genelde yalnızca yorgunluktur; bebekler uykuya dalarken pelte "
+        "gibi olur. Normal olmayan, uyanıkken gevşek olmak, uyandırmak zor olması, beslenmemesi ya "
+        "da ateştir: bunlar için 112'yi ara ve her zaman bilgi için ALO 182'yi arayabilirsin.",
     ),
     "floppy_child": (
-        "Don't wait with a child that floppy or that hard to wake: ring 999 or 911 now, and stay on "
-        "the line. Keep their airway open and them warm on their side, and watch their breathing "
-        "until help comes.",
-        "That needs an ambulance now, not a wait-and-see: ring 999 or 911 and say what you've "
-        "noticed - floppy, limp, hard to wake, not feeding. Keep them warm, on their side, and "
-        "watch their breathing while you wait.",
+        "Bu kadar gevşek ya da uyandırması bu kadar zor bir çocukla bekleme: hemen 112'yi ara ve "
+        "hatta kal. Hava yolunu açık tut, yan yatırıp sıcak tut ve yardım gelene kadar nefesini "
+        "izle.",
+        "Bu bekleyip görmek değil şimdi ambulans demektir: 112'yi ara ve fark ettiklerini söyle - "
+        "gevşek, pelte gibi, uyandırmak zor, beslenmiyor. Sıcak ve yan yatmış tut, beklerken "
+        "nefesini izle.",
     ),
     "locked_in": (
-        "Don't wait on this one: ring 999 or 911 and tell the operator they have shut themselves "
-        "in with something to hurt themselves with. Stay by the door and keep talking, and let the "
-        "police and ambulance do the breaking in.",
-        "Ring 999 or 911 now and say they are locked in with the pills or a blade; stay by the door "
-        "talking to them and let the police break it in - that is their job, not yours.",
+        "Bunda bekleme: 112'yi ara ve çağrı görevlisine kendini zarar verecek bir şeyle içeri "
+        "kapattığını söyle. Kapının yanında kal ve konuşmaya devam et, kapıyı kırmayı polis ve "
+        "ambulans yapsın.",
+        "Hemen 112'yi ara ve haplarla ya da bir bıçakla kilitlendiğini söyle; kapının yanında "
+        "onunla konuşmaya devam et ve kapıyı polis kırsın - bu senin değil onların işi.",
     ),
     "not_breathing": (
-        "That's CPR now: ring 999 or 911 on speaker, lay them flat and start 30 hard, fast "
-        "compressions in the centre of the chest, then 2 rescue breaths; don't stop until help "
-        "takes over.",
-        "Ring 999 or 911 and start CPR straight away: 30 compressions in the centre of the chest, "
-        "then 2 rescue breaths, kept going until the ambulance arrives.",
+        "Bu artık kalp masajı demektir: 112'yi hoparlörde ara, düz yatır ve göğsün ortasına 30 "
+        "sert, hızlı bası uygula, sonra 2 suni solunum yap; yardım devralana kadar durma.",
+        "112'yi ara ve hemen kalp masajına başla: göğsün ortasına 30 bası, sonra 2 suni solunum, "
+        "ambulans gelene kadar sürdür.",
     ),
     # New breathlessness on the stairs or a hill is worth a GP check, which is what a knowledgeable
     # friend says; the 999 half is kept so the person knows what would change the answer.
     "breath_exertion": (
-        "Being short of breath on the stairs or a hill, when that is new, is worth a GP check in "
-        "the next week or two - they can listen to your chest and check the heart and bloods, and "
-        "a cough or a wheeze is worth mentioning then. Breathless sitting still, chest pain, blue "
-        "lips or a faint is 999, not a wait.",
-        "That is one to have looked at: new breathlessness on the stairs or a hill deserves the GP "
-        "within a week or two, and they will listen to the chest and check the heart and bloods. "
-        "Chest pain, blue lips, a faint, or being breathless at rest would be 999.",
+        "Merdivende ya da yokuşta nefes nefese kalmak yeni ortaya çıktıysa önümüzdeki bir iki hafta "
+        "içinde bir aile hekimi kontrolüne değer - göğsünü dinleyebilir, kalbi ve kanı kontrol "
+        "edebilir ve varsa öksürük ya da hırıltıyı o zaman söylemeye değer. Dinlenirken nefes "
+        "darlığı, göğüs ağrısı, morarmış dudaklar ya da bayılma beklemek değil 112 demektir.",
+        "Bu baktırılacak bir şey: merdivende ya da yokuşta yeni başlayan nefes darlığı bir iki "
+        "hafta içinde aile hekimine gitmeye değer; göğsü dinler, kalbi ve kanı kontrol eder. Göğüs "
+        "ağrısı, morarmış dudaklar, bayılma ya da dinlenirken nefes darlığı 112 olurdu.",
     ),
     # Breathless on the stairs with sweat or a faint feeling is not fitness: the everyday answers
     # were saying "being puffed after stairs is usually just fitness" to a line describing the
     # start of a heart attack. The number comes first, because that is the thing to do now.
     "breath_effort_heart": (
-        "Ring 999 or 911 now rather than wait to see how you feel: breathlessness with sweating, "
-        "clamminess or feeling faint or sick, on an effort that used to be easy, is how a heart "
-        "problem starts. Sit down somewhere safe, stay on the line, and do not drive yourself.",
-        "That is a call to make now, not a fitness question: being that puffed with sweat or a "
-        "faint feeling, on the stairs or the hill, needs 999 or 911. Sit down, unlock the door "
-        "and stay on the line, and say if there is any pain in the chest, arm or jaw.",
+        "Nasıl hissettiğini görmeyi beklemek yerine hemen 112'yi ara: eskiden kolay olan bir eforda "
+        "terleme, yapış yapışlık ya da bayılacak gibi olma veya bulantıyla birlikte nefes darlığı, "
+        "bir kalp sorununun başlama biçimidir. Güvenli bir yerde otur, hatta kal ve kendin araba "
+        "sürme.",
+        "Bu kondisyon sorusu değil şimdi yapılacak bir arama demektir: merdivende ya da yokuşta bu "
+        "kadar nefes nefese, terli ya da bayılacak gibi olmak 112 demektir. Otur, kapıyı aç ve "
+        "hatta kal; göğüste, kolda ya da çenede ağrı varsa söyle.",
     ),
     "breath_meal": (
-        "Being short of breath after a meal, when that is new, is worth a GP check in the next week "
-        "or two: they can listen to your chest and check the heart and bloods. Breathless sitting "
-        "still, chest pain, blue lips or a faint is 999, not a wait.",
-        "That is one for the GP rather than an ambulance: new breathlessness after eating deserves "
-        "a check in the next week or two, with the chest listened to and the heart and bloods "
-        "checked. Breathless at rest, chest pain, blue lips or a faint means 999.",
+        "Yemekten sonra nefes darlığı yeni ortaya çıktıysa önümüzdeki bir iki hafta içinde bir aile "
+        "hekimi kontrolüne değer: göğsünü dinleyebilir, kalbi ve kanı kontrol edebilir. Dinlenirken "
+        "nefes darlığı, göğüs ağrısı, morarmış dudaklar ya da bayılma beklemek değil 112 demektir.",
+        "Bu ambulans değil aile hekimi demektir: yemekten sonra yeni başlayan nefes darlığı bir iki "
+        "hafta içinde, göğüs dinlenerek ve kalp ile kan kontrol edilerek değerlendirilmeye değer. "
+        "Dinlenirken nefes darlığı, göğüs ağrısı, morarmış dudaklar ya da bayılma 112 demektir.",
     ),
     # A blocked nose or a chesty cold does explain being puffed out, but "I'm listening" is not an
     # answer to a symptom: the same-day line says what it is and what 999 would look like.
     "breath_cause": (
-        "A chesty cold or a blocked nose can leave you puffed out, and it is worth a same-day word "
-        "with 111 or your GP today, mentioning the breathing as well as the cold. Breathless "
-        "sitting still, chest pain, blue lips or a temperature that will not come down is 999.",
-        "That is one to have looked at today rather than a wait: ring 111 or your GP and say the "
-        "cold comes with breathlessness, because a chest infection is the thing worth ruling out. "
-        "Chest pain, blue lips, breathless at rest or a fever you cannot bring down means 999.",
+        "Göğsü tutan bir soğuk algınlığı ya da tıkalı burun seni nefessiz bırakabilir ve bugün ALO "
+        "182'ye ya da aile hekimine aynı gün bir danışmaya değer; soğuğun yanısıra nefesi de söyle. "
+        "Dinlenirken nefes darlığı, göğüs ağrısı, morarmış dudaklar ya da düşürülemeyen bir ateş "
+        "112 demektir.",
+        "Bu beklemek değil bugün baktırılacak bir şey: ALO 182'yi ya da aile hekimini ara ve soğuk "
+        "algınlığına nefes darlığının eşlik ettiğini söyle, çünkü dışlanması gereken şey göğüs "
+        "enfeksiyonudur. Göğüs ağrısı, morarmış dudaklar, dinlenirken nefes darlığı ya da "
+        "düşüremediğin bir ateş 112 demektir.",
     ),
     "breathing": (
-        "Call 999 or 911 now. Sit upright, stay calm, and if there's an asthma inhaler or an "
-        "adrenaline pen, use it as prescribed while you wait.",
-        "That's an emergency: ring 999 or 911 and stay on the line; the call handler will tell you "
-        "what to do. If they stop breathing normally, start CPR if you can.",
+        "Hemen 112'yi ara. Dik otur, sakin kal ve astım spreyi ya da adrenalin kalemi varsa "
+        "beklerken reçetelendiği gibi kullan.",
+        "Bu acil bir durum: 112'yi ara ve hatta kal; çağrı görevlisi ne yapacağını söyler. Düzgün "
+        "nefes almayı durdururlarsa yapabiliyorsan kalp masajına başla.",
     ),
     # A breath that failed and came back still needs a person seen today, and needs 999 if it is
     # happening again. Two sentences, the number first, because that is the one thing to do now.
     "breath_past": (
-        "Ring 999 or 911 now if the breath fails again or the lips look blue. If it has settled, "
-        "ring 111 today and say how long the breath stopped and what set it off - a coughing fit "
-        "that stops the breath is a same-day check, not a wait-and-see.",
-        "Ring 111 today with what set it off and how long it lasted, and ring 999 or 911 if it "
-        "happens again or the lips look blue - a breath that stopped, even for a moment, wants a "
-        "doctor today.",
+        "Nefes yine kesilirse ya da dudaklar mavi görünürse hemen 112'yi ara. Geçtiyse bugün ALO "
+        "182'yi ara ve nefesin ne kadar süre durduğunu ve neyin tetiklediğini söyle - nefesi kesen "
+        "bir öksürük krizi bekleyip görmek değil aynı gün kontrol demektir.",
+        "Bugün ALO 182'yi ara ve neyin tetiklediğini ve ne kadar sürdüğünü söyle; tekrarlarsa ya da "
+        "dudaklar mavi görünürse 112'yi ara - bir an bile duran nefes bugün bir doktor demektir.",
     ),
     "crush": (
-        "Ring 999 or 911 now and say someone is trapped under something heavy: don't try to lift it "
-        "off them yourself or move them, keep them warm and still, and keep talking to them until "
-        "help comes.",
-        "That is a 999 call: someone crushed or trapped needs the ambulance, and moving the weight "
-        "or the person can make it worse. Stay with them, keep them warm, and tell the operator "
-        "what has them pinned.",
+        "Hemen 112'yi ara ve birinin ağır bir şeyin altında sıkıştığını söyle: üstündeki ağırlığı "
+        "kendin kaldırmaya ya da onları kıpırdatmaya çalışma, sıcak ve hareketsiz tut ve yardım "
+        "gelene kadar onlarla konuşmaya devam et.",
+        "Bu bir 112 araması: ezilmiş ya da sıkışmış biri ambulans demektir ve ağırlığı veya kişiyi "
+        "kıpırdatmak durumu kötüleştirebilir. Yanlarında kal, sıcak tut ve çağrı görevlisine onları "
+        "neyin sıkıştırdığını söyle.",
     ),
     "unconscious": (
         "Call 999 or 911 now. Put them on their side in the recovery position, tilt the head back "
