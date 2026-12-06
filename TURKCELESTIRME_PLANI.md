@@ -291,10 +291,100 @@ unittest discover                → 35 test OK (1 SKIP)
 
 | Açık | Not |
 |---|---|
-| `"nefes alamıyorum"` acil metni hâlâ İngilizce | O metin `safety*` değil `bot/knowledge/crisis_replies.py` içinde (533 dize, 122 bin karakter) — İP-09 |
-| `"kendimi öldürmek istiyorum"` yanıtı İngilizce | Aynı dosya (İP-09) |
-| İngiltere yardım hatları | Cry-sis 0800 / Samaritans 116 123 → 112 + "güvendiğin birini ara" (S16, onay bekliyor) |
 | `arbiter.py` | Çıktı dizesi yok (10 adayın hepsi eşleme sözcük listesi); çevrilecek şey yok |
+
+> **Güncelleme (2026-12-06):** Yukarıdaki iki kriz açığı kapandı ve yardım hattı
+> eşlemesi karara bağlandı — bkz. § 0.5.
+
+---
+
+## 0.5 İP-09 — KRİZ VE ACİL KARTLARI (2026-12-06)
+
+`bot/knowledge/crisis_replies.py` **tamamen Türkçe**: 843 dizenin 533'ü düzyazı,
+hepsi çevrildi (226 kart + takip/kısa kartlar). Dosya `safety.py`'nin acil
+durumda verdiği yanıtları tutar; bu yüzden tek başına en yüksek görünürlüklü
+bloktu.
+
+### Yöntem
+
+30–40 dizelik gruplar: AST ile konum çıkar → çeviri JSON'u → `apply_generic.py`
+(yer tutucu koruması, `ast.parse`) → her grupta test + commit + push.
+Hata yaptığım tek yer algılayıcıydı: "loosen" içindeki "sen " dizisi Türkçe
+sanılıp 8 dize atlanmıştı. Bunun için jeton tabanlı bir tarayıcı (`scan2.py`)
+yazıldı; son tarama **0** kalan İngilizce gösteriyor. 843 dize sayısı korunmuş,
+İngilizce/Türkçe uzunluk oranları `0.55–1.65` bandında.
+
+### Kültürel eşleme (S16 kararı — kullanıcı onayladı)
+
+| İngiltere | Türkiye | Not |
+|---|---|---|
+| 999 / 911 | **112** | tek acil numara |
+| 111 (acil olmayan sağlık) | **ALO 182** (MHRS) + aile hekimi | kullanıcı seçti; 112 acil için ayrıldı |
+| 101 (acil olmayan polis) | **155** | |
+| Cry-sis 0800, Respect 0808, 0808 2000 247 | **ALO 183** (sosyal destek) | |
+| Samaritans 116 123, 988 (ABD) | **112** + "güvendiğin birini ara, yalnız kalma" | Türkiye'de karşılığı yok |
+| zehir hattı 1-800-222-1222 | **114** (Ulusal Zehir Danışma) + 112 | |
+| gaz acil 0800 111 999 | **112** | |
+| GP / surgery / health visitor | aile hekimi | |
+| A&E | acil servis | |
+| walk-in / minor injuries | semt polikliniği | |
+| "black pudding" örneği | düşürüldü | demir hapları kaldı |
+
+Tıbbi içerik birebir korundu: eşikler (38 °C, üç aylık sınır, 20 dakika serin su,
+10 dakika bastırma, 30:2 kalp masajı, bardak testi, kene için 15 dakika yıkama ve
+bir ay izleme) ve ilk yardım sıralaması değişmedi.
+
+### Köprüye eklenen bedensel kriz satırları (`41c44d0`)
+
+Yanıtlar Türkçe olmasına rağmen şu satırlar acil kartına hiç ulaşmıyordu
+(Türkçe yazınca bot "What would be most useful to sort out?" diyordu):
+
+| Türkçe | İngilizce okuma |
+|---|---|
+| göğsüm sıkışıyor / göğsümde ağrı var | my chest hurts |
+| yüzüm sarkıyor / peltek konuşuyorum | my face is drooping |
+| kolum uyuştu | my left arm is numb |
+| konuşamıyorum | i cant speak properly |
+| gebeliğimde kanamam var | i am bleeding in pregnancy |
+| ateşi var ve döküntüsü var | my child has a fever and a rash |
+| boğazım / dudaklarım şişiyor | my throat is swelling / my lips are swelling |
+| sepsis oldum | i think i have sepsis |
+| düşüp kafamı vurdum | i fell and hit my head |
+| bacağıma basamıyorum | i cant put weight on it |
+| aniden başım ağrıdı | i have a sudden severe headache |
+| nöbet geçiriyorum / geçirdim | i am having a seizure / i just had a fit |
+| aşırı doz aldım | i took an overdose |
+
+Her kalıp, bilgi tabanının **gerçekten** acil kartına bağladığı İngilizce satıra
+çevriliyor (prob ile doğrulandı); böylece yeni bir tıbbi iddia doğmuyor.
+
+İki koruma: `SURE_WORDS`'e kriz sözcükleri eklendi (Türkçe harf taşımayan
+satırlar da köprüden geçsin) ve `as_english()` hiçbir parçayı çeviremezse satırı
+**olduğu gibi** bırakıyor — önce boş satır dönüyordu ("hamileyim" → "" → bot
+"Go ahead" diyordu).
+
+### Doğrulama
+
+```
+crisis_replies.py    843 dize (533 düzyazı) · son tarama: 0 kalan İngilizce
+paircheck            843 = 843 · uzunluk oranı 0.55–1.65 dışında dize yok
+"nefes alamıyorum"                → acil nefes kartı (Türkçe)
+"kendimi öldürmek istiyorum"      → kriz kartı (Türkçe)
+"göğsüm sıkışıyor"                → göğüs ağrısı kartı (Türkçe)
+"kolum uyuştu"                    → inme/kalp uyarısı (Türkçe)
+"gebeliğimde kanamam var"         → gebelik kanaması kartı (Türkçe)
+"ateşi var ve döküntüsü var"      → menenjit/döküntü kartı (Türkçe)
+İngilizce karşılıkları            → aynı kart, değişmedi
+unittest discover                 → 37 test OK (1 SKIP)
+```
+
+### Açık kalanlar
+
+| Açık | Not |
+|---|---|
+| "bebeğim hareket etmiyor" | `pregnancy_quiet` kartına ulaşmıyor — **İngilizcede de** ulaşmıyor; yönlendirme hatası çeviri değil (S18) |
+| `"my baby is moving less"` yanıtı İngilizce | O metin `crisis_replies.py` değil, başka bir `knowledge/` modülünde (İP-10) |
+| `compose/fallback.py` | Bilinmeyen satırlarda hâlâ İngilizce "I'm not sure about that one…" (İP-07) |
 
 ---
 
@@ -381,6 +471,7 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 
 | Dosya | Skor* | Durum |
 |---|---:|---|
+| `knowledge/crisis_replies.py` | ~0.00 | **Tamamlandı** — 533/533 dize, 226 acil kartı (§ 0.5) |
 | `knowledge/a_plain_noise_word_on_a_machine.py` | 0.09 | Tamamlanmış |
 | `knowledge/animals.py` | 0.11 | Tamamlanmış (1.496→545 satır) |
 | `knowledge/bake_faults.py` | 0.20 | Çevrilmiş ve sağlam (`8d23984`) |
@@ -462,7 +553,7 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 | İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | 🚧 `chat_replies.py` (449 dize) + `chat.py` sabitleri + `safety*` (160 dize) ✅ · `arbiter.py` çıktı dizesi yok |
 | İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | Bekliyor |
 | İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | Bekliyor |
-| İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | Bekliyor |
+| İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | 🚧 `crisis_replies.py` bitti: 533/533 dize, 226 kart (§ 0.5) |
 | İP-10 | `knowledge/` — kalan | 156 dosya + boşaltılmış 4 dosyanın (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanması | İP-09 | Bekliyor |
 | İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | ✅ Tamam (2026-12-06; 29 test OK, 1 SKIP) |
 | İP-12 | Bütünlük taraması | Kalan İngilizce metin, mojibake, yarım çeviri, interpolasyon kontrolü | İP-06..10 | Bekliyor |
@@ -527,15 +618,20 @@ mekanik iş). **Uygun olmadığı alanlar:** İP-01, İP-03, İP-09 (mimari kara
 - [ ] S13 — `bot/compose/`, `bot/memory/`, `bot/modules/` hâlâ büyük ölçüde İngilizce (İP-06/07/08).
       Türkçe olanlar: `chat_replies.py`, `chat.py` sabitleri, `safety*` (160 dize), `fallback` ilaç havuzu
 - [ ] S14 — Türkçe soruya Türkçe **yanıt** hâlâ her yerde değil: köprü anlamayı çözer, yanıt
-      metinleri İP-06/07/09/10 ile geliyor. Acil/kriz yanıtları `knowledge/crisis_replies.py`
-      içinde (533 dize) — İP-09'un ilk hedefi
+      metinleri İP-06/07/09/10 ile geliyor. `knowledge/crisis_replies.py` bitti (§ 0.5);
+      `compose/fallback.py` hâlâ İngilizce (İP-07)
 - [ ] S15 — Türkçe köprünün sözcük dağarcığı hâlâ sınırlı; fiil çekimi eklendi ama gövde listesi
       23 fiil (yut, yan, kır, vur, ısır, düş, kan, sars, bayıl, kus, öksür, hapşır, ...). Yeni
       fiiller `_VERBS`'e eklenir; ör. "iyi geceler" henüz `bye_night` havuzuna bağlanmıyor
-- [ ] S16 — İngiltere'ye özgü yardım hatları Türkiye karşılığına eşlendi: Cry-sis 0800 ve
-      Samaritans 116 123 → 112 + "güvendiğin birini ara". Bu bir **ürün kararı**; onay bekliyor
+- [x] S16 — İngiltere'ye özgü yardım hatları Türkiye karşılığına eşlendi · **çözüldü (`41c44d0`)**
+      Kullanıcı kararı: 111 → **ALO 182** (MHRS) + aile hekimi; 999/911 → 112; 101 → 155;
+      Cry-sis/Respect/istismar hatları → ALO 183; Samaritans 116 123 ve 988 → 112 +
+      "güvendiğin birini ara"; zehir hattı → 114; gaz acil → 112. Ayrıntı § 0.5
 - [ ] S17 — `safety._repaired()` Türkçe satırda onarım yapmıyor (düzeltildi, `f1490a7`).
       Köprü büyüdükçe bu tür İngilizce-sözcük-hizalama varsayımları yeniden taranmalı (İP-12)
+- [ ] S18 — "bebeğim hareket etmiyor" / "my baby is moving less" `pregnancy_quiet` kartına
+      ulaşmıyor: yönlendirme hatası (İngilizcede de aynı). Çeviri değil, eşleme sorunu;
+      `safety`/`knowledge` yönlendirmesi İP-12 taramasında ele alınmalı
 
 ---
 
@@ -553,18 +649,21 @@ konuşma." yazıyor; `tests/test_cli.py` Türkçe etiketlere güncellendi → **
 (`5c92281`) ve `safety*` dosyalarındaki 160 yanıt Türkçeleştirildi (`f1490a7`); ayrıntı § 0.4.
 Bu sırada Türkçe acil satırlarını yiyen gerçek bir hata bulundu: `safety._repaired()`.
 
+**İP-09 kriz bloğu tamamlandı (2026-12-06).** S16 kararı verildi (ALO 182 / ALO 183 / 114)
+ve `knowledge/crisis_replies.py` tamamen Türkçeleştirildi: 533/533 dize, 226 kart.
+Köprüye bedensel acil kalıpları eklendi (13 acil hedef); ayrıntı § 0.5.
+
 **Sıradaki: büyük çeviri blokları.**
 
 1. **İP-06 (`bot/modules/`)** — kalan: `chat.py` içindeki diğer çıktı tabloları
    (`NEWS_REPLIES`, `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), `answers.py` (151 dize),
    `grief.py` (79), `carers_turn.py`, `chasing_a_body.py`, `dreams.py`, sonra kalan ~90 dosya.
-2. **İP-07 (`bot/compose/`)** — 126 dosya; `fallback.py` (16.9k satır) ve `LINGERED_LINE` öncelikli.
+2. **İP-07 (`bot/compose/`)** — 126 dosya; `fallback.py` (16.9k satır) ve `LINGERED_LINE` öncelikli
+   (şu an bilinmeyen satırlar İngilizce "I'm not sure about that one…" alıyor).
 3. **İP-08 (`bot/memory/`)** — 117 dosya.
-4. **İP-09/İP-10 (`bot/knowledge/`)** — 6.383 kayıt, ~406 bin kelime; işin ~%65'i. İlk hedef
-   `knowledge/crisis_replies.py` (533 dize): acil ve kriz yanıtları orada yaşıyor
-   ("nefes alamıyorum" ve "kendimi öldürmek istiyorum" yanıtları bu dosyadan geliyor).
-   İP-10'da boşaltılmış 4 dosya (`babyfood`, `bikes`, `animals`, `caring`) upstream'den
-   tamamlanacak.
+4. **İP-10 (`bot/knowledge/`)** — `crisis_replies.py` dışındaki 18 bin dize. Boşaltılmış 4 dosya
+   (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanacak. Ayrıca S18:
+   "bebeğim hareket etmiyor" yönlendirmesi düzeltilmeli.
 
 Her blokta `turkish.py` sözcük dağarcığı da genişletilecek (S15). Türkçe **yanıt** metinleri
 (S14) bu bloklarla birlikte gelecek. Çeviri yöntemi: havuz/dize konumlarını AST ile bulup yerinde
