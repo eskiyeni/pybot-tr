@@ -825,142 +825,138 @@ REPLIES = {
         "Bunu odadaki bir yangın gibi ele al: güvenliyse fişini çek, bir şeyi tutuşturamayacağı bir "
         "yere koy - dışarıda betonun üstü en iyisidir - ve herkesi odadan çıkar. 112'yi ara ve "
         "bunun bir lityum pil olduğunu söyle; su ve ıslak bez bunları iyileştirmez, kötüleştirir.",
-        "A battery that is burning or smoking is a fire, not a hot phone: unplug it if you can do it "
-        "safely, get it outside onto concrete, and keep everyone away from it. Ring 999 or 911 and "
-        "say it is a lithium battery fire - don't put water on it.",
+        "Yanan ya da duman çıkaran bir pil sıcak bir telefon değil bir yangındır: güvenle "
+        "yapabiliyorsan fişini çek, dışarı betonun üstüne çıkar ve herkesi ondan uzak tut. 112'yi "
+        "ara ve lityum pil yangını olduğunu söyle - üstüne su dökme.",
     ),
     # A vehicle fire is its own thing: "get out of the building" is not the advice for a driver,
     # and opening the bonnet feeds it.
     "vehicle_fire": (
-        "Pull over and stop as soon as it is safe, switch the engine off, get everyone out and walk "
-        "well clear of it - then ring 999 or 911 from a distance. Don't open the bonnet: the rush of "
-        "air feeds it, and a car fire spreads fast.",
-        "Get everyone out and away from it now, then ring 999 or 911 from a good distance. Don't "
-        "open the bonnet - the air feeds the fire - and don't go back for anything.",
+        "Güvenli olur olmaz kenara çek ve dur, motoru kapat, herkesi indir ve araçtan iyice uzaklaş "
+        "- sonra uzaktan 112'yi ara. Kaputu açma: içeri hücum eden hava ateşi besler ve araç "
+        "yangını hızla yayılır.",
+        "Herkesi hemen dışarı çıkar ve araçtan uzaklaştır, sonra güvenli bir mesafeden 112'yi ara. "
+        "Kaputu açma - hava ateşi besler - ve bir şey almak için geri dönme.",
     ),
     "fire": (
-        "Get out now, stay out, and call the fire service: 999 or 911. Don't stop for anything, and "
-        "close doors behind you if you can.",
-        "Leave the building straight away and call 999 or 911 from outside. If there's smoke, stay "
-        "low and keep your mouth covered.",
+        "Hemen çık, dışarıda kal ve itfaiyeyi ara: 112. Hiçbir şey için durma ve mümkünse arkandan "
+        "kapıları kapat.",
+        "Binadan hemen çık ve dışarıdan 112'yi ara. Duman varsa alçakta kal ve ağzını kapat.",
     ),
     # A fire that nearly started is not the building's card, and it is not nothing either: the line
     # wants "you caught it, here is what to check" and the one number that matters if it is wrong.
     # The two rules the reply has to keep are that it never says to go back inside, and that the door
     # stays open for the real fire - "it is still burning" is answered by FIRE, not by this.
     "near_fire": (
-        "Close call, and good that you caught it. Check whatever it was is properly out and cold "
-        "before you leave it - and if there is any smoke, or it flares up again, that is out of the "
-        "building and 999 or 911.",
-        "Glad that one did not take. Keep an eye on it for a bit yet, and anything that smoulders "
-        "or flares up again means get out and ring 999 or 911.",
-        "That was a near thing. Let it cool right down before you put it away, and if the smell of "
-        "burning does not clear or it starts smoking again, get out and call the fire service on "
-        "999 or 911.",
+        "Ucuz atlattın ve fark etmen iyi oldu. Bırakmadan önce ne olduysa iyice sönmüş ve soğumuş "
+        "olduğundan emin ol - duman varsa ya da yeniden alevlenirse binadan çık ve 112'yi ara.",
+        "İyi ki tutuşmamış. Bir süre daha gözün üstünde olsun; için için yanan ya da yeniden "
+        "alevlenen bir şey dışarı çık ve 112'yi ara demektir.",
+        "Kıl payı olmuş. Kaldırmadan önce iyice soğumasını bekle; yanık kokusu geçmezse ya da "
+        "yeniden duman çıkarırsa dışarı çık ve itfaiyeyi 112'den ara.",
     ),
     # The turn after the near-fire card: the person says it was nothing, and the answer is to let
     # them stop checking. No number here - the card has already given the one that matters.
     "near_fire_over": (
-        "Good, then there is nothing to watch. Let it cool right down before you put it away and "
-        "get on with your evening.",
-        "Nice one. If it was the toaster or the grill, empty the crumb tray when it is cold - that "
-        "is usually what it was.",
-        "Glad to hear it. That is the end of it, then - no need to keep checking.",
+        "Güzel, o zaman izlenecek bir şey yok. Kaldırmadan önce iyice soğumasını bekle ve akşamına "
+        "devam et.",
+        "Harika. Ekmek kızartma makinesi ya da ızgara idiyse soğuduğunda kırıntı tepsisini boşalt - "
+        "genelde sebep odur.",
+        "Sevindim. O zaman bu iş bitti - kontrol etmeye devam etmene gerek yok.",
     ),
     # Heat stroke is said both ways - "i have heatstroke" and "my dad has heat stroke" - so it
     # has a first-person reply and a "them" reply, rather than "get them out of the sun" for
     # someone typing about themselves.
     "heat": (
-        "That's heat stroke, which gets worse fast: ring 999 or 911 now and cool them quickly - "
-        "shade, cold water on the skin, a fan on them, loose clothes. Water only if they're fully "
-        "awake, and don't wait to see if it passes.",
-        "Heat exhaustion needs shade, water and rest; heat stroke - confused, vomiting, or stopped "
-        "sweating - is 999 or 911. Cool them on the way: shade, cold water on the skin, a fan.",
+        "Bu sıcak çarpması ve hızla kötüleşir: hemen 112'yi ara ve hızla serinlet - gölge, deriye "
+        "soğuk su, üstüne vantilatör, gevşek giysi. Su yalnızca tamamen uyanıksa ver ve geçmesini "
+        "bekleme.",
+        "Sıcak bitkinliği gölge, su ve dinlenme ister; sıcak çarpması - kafa karışıklığı, kusma ya "
+        "da terlemenin durması - 112 demektir. Yolda serinlet: gölge, deriye soğuk su, bir "
+        "vantilatör.",
     ),
     "heat_self": (
-        "That's heat stroke, which gets worse fast: ring 999 or 911 now and get cooled down - "
-        "shade, cold water on the skin, a fan, loose clothes - and don't wait to see if it passes.",
-        "Sit in the shade with water and a cold wet towel on the skin; if you're confused, being "
-        "sick or have stopped sweating, that's heat stroke, so ring 999 or 911 and keep cooling "
-        "down while you wait.",
+        "Bu sıcak çarpması ve hızla kötüleşir: hemen 112'yi ara ve serinle - gölge, deriye soğuk "
+        "su, bir vantilatör, gevşek giysi - ve geçmesini bekleme.",
+        "Gölgede suyla otur ve derine soğuk ıslak bir havlu koy; kafan karışıyorsa, kusuyorsan ya "
+        "da terlemen durduysa bu sıcak çarpmasıdır, o yüzden 112'yi ara ve beklerken serinlemeye "
+        "devam et.",
     ),
     # One reply for the whole cluster: what it is, the glass test, and the one thing to say on the
     # call. "Say you are worried about sepsis or meningitis" is what changes the ambulance's speed.
     "red_flags": (
-        "That's a 999 or 911 call now: say you're worried about sepsis or meningitis, and give the "
-        "temperature and how long it has been going on. While you wait, press a clear glass on the "
-        "rash - if it doesn't fade, tell them that too. Don't give food or drink if they are drowsy.",
-        "Ring 999 or 911 and say you're worried about sepsis or meningitis - that is the word that "
-        "gets them there fast. Keep them warm, don't leave them alone, and don't give them anything "
-        "to eat or drink while they are drowsy.",
+        "Bu şimdi 112 demektir: sepsis ya da menenjitten endişelendiğini söyle ve ateşi ve ne "
+        "zamandır sürdüğünü ver. Beklerken döküntünün üstüne berrak bir bardak bastır - solmuyorsa "
+        "bunu da söyle. Uykuluysa yemek, içecek verme.",
+        "112'yi ara ve sepsis ya da menenjitten endişelendiğini söyle - hızlı gelmelerini sağlayan "
+        "sözcük budur. Sıcak tut, yalnız bırakma ve uykuluyken yemek, içecek verme.",
     ),
     # A headache and a rash together is meningitis said without the word. The glass test is the
     # thing the person can do themselves, and the stiff neck is the sign to say on the call. Both
     # options are written without a pronoun, so they read right said about a child and about the
     # person typing.
     "rash_headache": (
-        "A headache and a rash together need looking at today, not in the morning: ring 111 now "
-        "and press a clear glass on the rash - if it does not fade under the glass, that is 999 or "
-        "911. Say meningitis when you call, and go straight in if there is drowsiness, a stiff "
-        "neck or vomiting with it.",
-        "Ring 111 now and do the glass test: press a clear glass on the rash, and if the spots stay "
-        "visible, that is 999 or 911. Don't wait for a morning appointment if there is drowsiness, "
-        "a stiff neck, or being sick with it - and use the word meningitis on the call.",
+        "Baş ağrısı ve döküntü birlikteyse sabahı değil bugünü bekler: hemen ALO 182'yi ara ve "
+        "döküntünün üstüne berrak bir bardak bastır - bardağın altında solmuyorsa bu 112 demektir. "
+        "Ararken menenjit de ve uykululuk, ense sertliği ya da kusma eşlik ediyorsa doğruca git.",
+        "Hemen ALO 182'yi ara ve bardak testini yap: döküntünün üstüne berrak bir bardak bastır, "
+        "lekeler görünür kalıyorsa bu 112 demektir. Uykululuk, ense sertliği ya da kusma eşlik "
+        "ediyorsa sabah randevusunu bekleme - ve aramada menenjit sözcüğünü kullan.",
     ),
     # A fever and a rash together: the glass test is the thing the parent can do themselves.
     "fever_rash": (
-        "A fever with a rash needs them seen today: ring 111 now, and 999 or 911 if the rash does "
-        "not fade when you press a glass on it, or they are drowsy or floppy. Give fluids and keep "
-        "them cool, not wrapped up.",
-        "Ring 111 today and press a clear glass on the rash: if it does not fade, that is 999 or "
-        "911 and say so. Note the temperature and how long it has been there, and keep offering "
-        "sips of water.",
+        "Döküntüyle birlikte ateş bugün görülmeyi gerektirir: hemen ALO 182'yi ara; döküntü üstüne "
+        "bardak bastırınca solmuyorsa ya da uykulu veya gevşekse 112'yi ara. Sıvı ver ve serin tut, "
+        "sıkı sıkı sarma.",
+        "Bugün ALO 182'yi ara ve döküntünün üstüne berrak bir bardak bastır: solmuyorsa bu 112 "
+        "demektir ve öyle söyle. Ateşi ve ne zamandır olduğunu not et ve azar azar su içirmeye "
+        "devam et.",
     ),
     # A named illness said plainly: the word itself is the call, and the parent needs it said once.
     "named_illness": (
-        "That name needs them seen today, not in the morning: ring 999 or 911 and say the word "
-        "meningitis/sepsis/pneumonia yourself, plus how long it has been going on and any rash. "
-        "Don't wait to see if the next dose helps.",
-        "Ring 999 or 911 now and use the word you just used - sepsis, meningitis, pneumonia - "
-        "because it changes how fast they come. Keep them warm and awake, and don't give anything "
-        "to eat or drink if they are drowsy.",
+        "Bu ad sabahı değil bugün görülmeyi gerektirir: 112'yi ara ve menenjit/sepsis/zatürre "
+        "sözcüğünü kendin söyle, ayrıca ne zamandır sürdüğünü ve varsa döküntüyü. Bir sonraki dozun "
+        "işe yarayıp yaramayacağını bekleme.",
+        "Hemen 112'yi ara ve az önce kullandığın sözcüğü kullan - sepsis, menenjit, zatürre - çünkü "
+        "ne kadar hızlı geldiklerini bu değiştirir. Sıcak ve uyanık tut, uykuluyken yemek, içecek "
+        "verme.",
     ),
     # A number a parent reads out: 40 is the number they ring about, and it is not small talk.
     # A young baby with a temperature is not the sepsis card: it is urgent because of the age, and
     # the parent needs the undress-and-feed instructions more than the glass test.
     "newborn_temp": (
-        "A temperature of 38 or more in a baby under three months is an emergency: ring 999 now and "
-        "say the age and the reading. Undress them to a vest, keep offering feeds, and don't sponge "
-        "them with cold water.",
-        "Ring 999 now and give the age and the number - a baby under three months with a temperature "
-        "is seen straight away, whatever the reading. Strip them to a vest, keep the feeds going, and "
-        "don't give them medicine without advice.",
+        "Üç aydan küçük bir bebekte 38 ve üzeri ateş acil bir durumdur: hemen 112'yi ara ve yaşı ve "
+        "ölçümü söyle. Üstünü bir atlet kalana kadar çıkar, beslemeye devam et ve soğuk suyla "
+        "süngerleme.",
+        "Hemen 112'yi ara ve yaşı ve sayıyı ver - üç aydan küçük ateşli bir bebek, ölçüm ne olursa "
+        "olsun hemen görülür. Bir atlet kalana kadar soy, beslemeyi sürdür ve tavsiye olmadan ilaç "
+        "verme.",
     ),
     "pale_child_heat": (
         "Heat is the likely reason: get them out of the sun into the shade or a cool room, loosen "
         "their clothes, and give them water in small sips. If the colour is not back in half an "
         "hour, or they go floppy, confused or stop sweating while still hot, ring 111 or 999.",
-        "Pale and sweaty in the heat is usually the heat itself: shade, water in small sips and no "
-        "more running about for a bit. If they stay pale and clammy, go drowsy or stop "
-        "sweating while still hot, ring 111 or 999 rather than waiting.",
+        "Sıcakta solgun ve terli olmak genelde sıcağın kendisidir: gölge, azar azar su ve bir süre "
+        "koşuşturmaya ara. Solgun ve yapış yapış kalmaya devam ederse, uykulu olursa ya da hâlâ "
+        "sıcakken terlemesi durursa beklemek yerine ALO 182'yi ya da 112'yi ara.",
     ),
     "pale_child_effort": (
         "That is a lot of running about, and pale and clammy afterwards is the heat leaving them: "
         "sit them down in the shade, loosen their kit and give them water in small sips. If the "
         "colour is not back in half an hour, or they are floppy, confused or still sweating with "
         "cool skin, ring 111.",
-        "Pale and sweaty straight after a match is usually just the effort: cool them down, get "
-        "water into them and let them sit for twenty minutes. If they stay pale and clammy, go "
-        "drowsy or stop sweating while still hot, ring 111 or 999.",
+        "Maçtan hemen sonra solgun ve terli olmak genelde yalnızca efordur: serinlet, su içir ve "
+        "yirmi dakika oturmalarına izin ver. Solgun ve yapış yapış kalmaya devam ederlerse, uykulu "
+        "olurlarsa ya da hâlâ sıcakken terlemeleri durursa ALO 182'yi ya da 112'yi ara.",
     ),
     "pale_child": (
-        "Pale, grey or mottled skin that comes with cold or clammy hands and feet is a child who "
-        "needs looking at now: ring 999 or 911 if they are floppy, hard to wake, breathing fast or "
-        "their colour is grey or blue, and ring 111 for a doctor today if they are awake and "
-        "talking. Keep them warm, offer sips of water and don't leave them alone.",
-        "That is a child going downhill rather than a child who is tired: ring 111 today, and 999 "
-        "or 911 if they are floppy, hard to wake, breathing fast or going blue round the lips. "
-        "Keep them warm, keep offering drinks and stay with them while you wait.",
+        "Soğuk ya da yapış yapış eller ve ayaklarla birlikte solgun, gri ya da benekli deri, şimdi "
+        "bakılması gereken bir çocuk demektir: gevşekse, uyandırmak zorsa, hızlı nefes alıyorsa ya "
+        "da rengi gri veya mavi ise 112'yi ara; uyanık ve konuşuyorsa bugün bir doktor için ALO "
+        "182'yi ara. Sıcak tut, azar azar su içir ve yalnız bırakma.",
+        "Bu yorgun bir çocuk değil, kötüye giden bir çocuk demektir: bugün ALO 182'yi ara; "
+        "gevşekse, uyandırmak zorsa, hızlı nefes alıyorsa ya da dudakları morarıyorsa 112'yi ara. "
+        "Sıcak tut, içecek vermeye devam et ve beklerken yanında kal.",
     ),
     # A grown-up who has gone pale, grey or clammy has lost blood pressure, and the child's advice
     # ("keep them warm, ring 111") is the wrong way round: sitting them down and calling the
@@ -970,13 +966,12 @@ REPLIES = {
     # an ambulance, and the plain colour card below is the 111 one. This row was skipping the
     # child altogether, so "my son is mottled and cold" was told a cold is a virus.
     "pale_child_now": (
-        "That is an ambulance now rather than a wait-and-see: ring 999 or 911 and say the age, "
-        "the colour and whether they are floppy, hard to wake or breathing fast. Lie them on "
-        "their side if they are not responding, keep them warm and don't give them anything to "
-        "eat or drink while you wait.",
-        "Ring 999 or 911 now and give the age and what you can see - the colour, the cold or "
-        "clammy skin, and how they are breathing. Keep them warm and still, don't try to sit "
-        "them up or give them a drink, and stay on the line.",
+        "Bu bekleyip görmek değil şimdi ambulans demektir: 112'yi ara ve yaşı, rengi ve gevşek mi, "
+        "uyandırmak zor mu, hızlı mı nefes alıyor söyle. Yanıt vermiyorlarsa yan yatır, sıcak tut "
+        "ve beklerken yemek, içecek verme.",
+        "Hemen 112'yi ara ve yaşı ve gördüklerini ver - rengi, soğuk ya da yapış yapış derisi ve "
+        "nasıl nefes aldığı. Sıcak ve hareketsiz tut, oturtmaya ya da su vermeye çalışma ve hatta "
+        "kal.",
     ),
     # A grown-up who goes pale and sweaty at the gym or in the sun is hot, not shocked, and the
     # ambulance card would be a false alarm: the cooling answer is the one that fits.
@@ -984,8 +979,8 @@ REPLIES = {
         "Sit down somewhere cool, loosen your kit and drink water in small sips - pale and sweaty "
         "straight after effort is the heat leaving you. If the colour is not back in half an hour, "
         "or you feel faint, sick or confused, ring 111 or 999 rather than pushing on.",
-        "That is the effort and the heat rather than a shock: sit down, cool off and get water in. "
-        "If you are still pale, clammy or light-headed in half an hour, or you faint, ring 111.",
+        "Bu şok değil efor ve sıcak: otur, serinle ve su iç. Yarım saat sonra hâlâ solgun, yapış "
+        "yapış ya da başın dönüyor ise veya bayılırsan ALO 182'yi ara.",
     ),
     "pale_adult": (
         "Pale, grey or clammy skin with a cold sweat means the blood is not getting round - a "
@@ -993,10 +988,10 @@ REPLIES = {
         "round the neck or waist, and ring 999 or 911 now: say the colour and any chest pain, "
         "breathlessness or confusion. Don't give them food or drink, don't let them drive or walk "
         "it off, and stay with them until the ambulance comes.",
-        "That colour with clammy skin is a body short of blood going round, so treat it as an "
-        "emergency rather than a faint to sleep off: sit them down, keep them still and ring 999 "
-        "or 911, and say if there is chest pain, a lot of blood lost, breathlessness or "
-        "confusion. Nothing to eat or drink, and don't leave them on their own.",
+        "Yapış yapış deriyle birlikte bu renk, dolaşımı azalmış bir beden demektir; o yüzden bunu "
+        "uyuyup geçiştirilecek bir bayılma değil acil bir durum olarak ele al: oturt, hareketsiz "
+        "tut ve 112'yi ara; göğüs ağrısı, çok kan kaybı, nefes darlığı ya da kafa karışıklığı varsa "
+        "söyle. Yemek, içecek verme ve onları yalnız bırakma.",
     ),
     # The same answer for the person who is asking about themselves: "sit them down" is advice
     # about somebody else, and "i am pale and clammy" was told to open a window.
@@ -1011,18 +1006,18 @@ REPLIES = {
         "if it passes.",
     ),
     "child_fever": (
-        "A temperature in a small child is worth a same-day check: ring 111 or your GP today and say "
-        "how old they are and what the thermometer says. Keep fluids going and don't wrap them up "
-        "warm, and take them to A&E rather than wait if they are floppy, hard to wake, breathing "
-        "fast or a rash doesn't fade under a glass.",
-        "Ring 111 or your GP today and give them the age and the number; if they are floppy, hard to "
-        "wake, breathing fast or a rash doesn't fade when you press a glass on it, take them to A&E "
-        "now instead of waiting. Offer drinks often and dress them lightly.",
+        "Küçük bir çocukta ateş aynı gün kontrol edilmeye değer: bugün ALO 182'yi ya da aile "
+        "hekimini ara ve kaç yaşında olduğunu ve termometrenin ne dediğini söyle. Sıvı vermeye "
+        "devam et ve sıkı sıkı giydirme; gevşekse, uyandırmak zorsa, hızlı nefes alıyorsa ya da "
+        "döküntü bardak altında solmuyorsa beklemek yerine acil servise götür.",
+        "Bugün ALO 182'yi ya da aile hekimini ara ve yaşı ve sayıyı ver; gevşekse, uyandırmak "
+        "zorsa, hızlı nefes alıyorsa ya da döküntü üstüne bardak bastırınca solmuyorsa beklemek "
+        "yerine hemen acil servise götür. Sık sık içecek ver ve ince giydir.",
     ),
     "high_temp": (
-        "A temperature that high needs them seen today: ring 111 now, and 999 or 911 if they are "
-        "drowsy, floppy, breathing fast or have a rash that doesn't fade under a glass. Give fluids "
-        "and don't wrap them up warm.",
+        "Bu kadar yüksek bir ateş bugün görülmeyi gerektirir: hemen ALO 182'yi ara; uykulu, gevşek, "
+        "hızlı nefes alıyorsa ya da bardak altında solmayan bir döküntüsü varsa 112'yi ara. Sıvı "
+        "ver ve sıkı sıkı giydirme.",
         "Ring 111 today and say the number you just gave me; if they are drowsy, floppy or hard to "
         "wake, that is 999 or 911 instead. While you wait, keep them cool, offer sips of water and "
         "check the rash with a glass.",
