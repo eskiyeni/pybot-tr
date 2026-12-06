@@ -1977,99 +1977,97 @@ REPLIES = {
         "saldıran bir köpek onların işidir - ve bildirim için veterinerin notunu sakla.",
     ),
     "pet_bitten": (
-        "That is a vet visit today, not a wait-and-see: a bite that tears the skin infects quickly, "
-        "and an animal that has been attacked often goes quiet rather than making a fuss. Bathe it "
-        "with cooled boiled water and salt, keep them warm on the way and ring ahead so they are "
-        "ready. Report the attacking dog to the council's dog warden with the date, time and place, "
-        "and keep the vet's note for it.",
-        "Ring the vet today and describe what happened, and say if the animal is limp, off its food, "
-        "or the wound is swelling, because those move it up the list. Cooled boiled water and salt "
-        "on the wound, nothing else on it, and no letting them lick it. Report the dog to the "
-        "council's dog warden as well - a dog that has attacked another animal is their job.",
+        "Bu bekleyip görmek değil bugün veteriner ziyareti demektir: deriyi yırtan bir ısırık hızla "
+        "enfekte olur ve saldırıya uğramış bir hayvan çoğu zaman yaygara koparmak yerine "
+        "sessizleşir. Kaynatılıp soğutulmuş su ve tuzla yıka, yolda sıcak tut ve hazır olsunlar "
+        "diye önceden ara. Saldıran köpeği tarih, saat ve yerle belediyenin ilgili birimine bildir "
+        "ve bunun için veterinerin notunu sakla.",
+        "Bugün veterinerini ara ve ne olduğunu anlat; hayvan gevşekse, yemiyorsa ya da yara "
+        "şişiyorsa söyle, çünkü bunlar onu listenin üstüne taşır. Yaraya kaynatılıp soğutulmuş su "
+        "ve tuz, başka bir şey yok ve yalamalarına izin verme. Köpeği ayrıca belediyenin ilgili "
+        "birimine bildir - başka bir hayvana saldıran bir köpek onların işidir.",
     ),
     "dog_attack": (
-        "Ring 999 or 911 and don't get between them: shout loudly and, if you have to, use something "
-        "solid rather than your hands. Every bite needs looking at the same day, even a small one.",
-        "Call 999 or 911 now, and don't put yourself in the way — shout and use a barrier, not your "
-        "arms. Bites get infected easily, so get the person seen the same day even if it looks minor.",
+        "112'yi ara ve aralarına girme: yüksek sesle bağır ve gerekirse ellerin yerine sağlam bir "
+        "şey kullan. Küçük bile olsa her ısırık aynı gün bakılmayı gerektirir.",
+        "Hemen 112'yi ara ve kendini ortaya koyma - bağır ve kolların yerine bir engel kullan. "
+        "Isırıklar kolayca enfekte olur, o yüzden önemsiz görünse bile kişi aynı gün görülmeli.",
     ),
     # The clothes somebody is wearing are part of them, so a garment on fire is a person on fire,
     # and the laundry module's smoke-smell answer is the worst reply in the bot for it
     # (tidy-panther, #safety).
     "clothes_fire": (
-        "Stop where you are, drop to the floor and roll, and smother it with anything to hand - a "
-        "heavy coat, a towel, a rug - without running, which only feeds it. Then hold the burn "
-        "under cool running water for twenty minutes, and ring 999 or 911 if it is bigger than "
-        "their hand, if the skin is white or charred, or if they breathed any of it in.",
-        "Stop, drop and roll, and smother it with a coat, a towel or a rug instead of running. "
-        "Cool the burn under cool running water for twenty minutes; ring 999 or 911 if it is "
-        "bigger than their hand, the skin is white or charred, or any of it was breathed in.",
+        "Olduğun yerde dur, yere yat ve yuvarlan, ve elinde ne varsa onunla - kalın bir mont, "
+        "havlu, kilim - boğ, çünkü koşmak onu yalnızca besler. Sonra yanığı yirmi dakika serin akan "
+        "suyun altında tut ve avuçlarından büyükse, deri beyaz ya da kömürleşmişse veya dumanını "
+        "solumuşlarsa 112'yi ara.",
+        "Dur, yat ve yuvarlan, ve koşmak yerine bir mont, havlu ya da kilimle boğ. Yanığı yirmi "
+        "dakika serin akan suyun altında soğut; avuçlarından büyükse, deri beyaz ya da "
+        "kömürleşmişse veya dumanından solunmuşsa 112'yi ara.",
     ),
     # A pan of oil alight has its own answer: water spreads it and carries it means the flames go
     # with you. The building card's "leave straight away" is safe but it is not the ten seconds
     # that decide whether the kitchen goes up.
     "pan_fire": (
-        "Turn the heat off if you can reach the dial safely, cover the pan with a lid or a damp "
-        "cloth and leave it where it is: never water, and never carry it outside. If it does not go "
-        "out, or the flames reach the hood or the wall, get everyone out and ring 999 or 911.",
-        "Heat off if you can reach it, then cover the pan with a lid or a damp cloth and leave it "
-        "on the hob - water makes it worse and carrying it spreads it. If it does not go out, or "
-        "the flames reach the hood, get out and ring 999 or 911.",
+        "Düğmeye güvenle ulaşabiliyorsan ısıyı kapat, tencereyi bir kapakla ya da ıslak bir bezle "
+        "ört ve olduğu yerde bırak: asla su yok ve asla dışarı taşıma. Sönmezse ya da alevler "
+        "davlumbaza veya duvara ulaşırsa herkesi dışarı çıkar ve 112'yi ara.",
+        "Ulaşabiliyorsan ısıyı kapat, sonra tencereyi bir kapakla ya da ıslak bir bezle ört ve "
+        "ocakta bırak - su kötüleştirir, taşımak ise yayar. Sönmezse ya da alevler davlumbaza "
+        "ulaşırsa dışarı çık ve 112'yi ara.",
     ),
     "hit_in_fun": (
-        "That sounds like a game that went a bit far rather than a fight. If it stung, name it "
-        "when it happens - \"that actually hurt, I'm not joking\" - and most people get it. If it "
-        "was aimed at you on purpose, or it keeps happening, then it isn't a joke and you don't "
-        "have to take it as one.",
-        "Play between two people is fine, and a slap that lands harder than it meant to is worth "
-        "saying out loud there and then. If it was meant to hurt, or it happens again and again, "
-        "that is not a joke, and it is fair to say so plainly.",
+        "Bu kavgadan çok biraz ileri gitmiş bir oyun gibi geliyor. Canını yaktıysa, o anda söyle - "
+        "\"bu gerçekten acıttı, şaka yapmıyorum\" - ve çoğu kişi anlar. Kasten sana yönelikse ya da "
+        "sürekli oluyorsa o zaman şaka değildir ve şaka gibi kabullenmek zorunda değilsin.",
+        "İki kişi arasındaki oyun sorun değildir ve istemeden sert inen bir tokatı o anda söylemeye "
+        "değer. Kasten acıtmak içinse ya da tekrar tekrar oluyorsa bu şaka değildir ve açıkça "
+        "söylemek hakkındır.",
     ),
     # A burst appendix is an ambulance nobody can spot at home; a nail that went through a
     # shoe is a puncture; a baby off a bed is checked the same day and a baby who is sick,
     # sleepy or floppy after it is the ambulance.
     "appendix": (
-        "Ring 999 or 911 now and say you think the appendix has burst: that is an ambulance, not a "
-        "wait-and-see. Nothing to eat or drink, sit or lie however is least painful, and don't take "
-        "a laxative or painkillers that hide it.",
-        "Call 999 or 911 straight away and say the appendix may have burst; that is a hospital "
-        "today and an ambulance now. Keep still, nothing by mouth, and don't take anything for the "
-        "pain that would mask it.",
+        "Hemen 112'yi ara ve apandisin patladığını düşündüğünü söyle: bu bekleyip görmek değil "
+        "ambulans demektir. Yemek, içecek yok, en az acıtan şekilde otur ya da yat ve müshil veya "
+        "ağrıyı gizleyen ağrı kesici alma.",
+        "Hemen 112'yi ara ve apandisin patlamış olabileceğini söyle; bu bugün hastane, şimdi "
+        "ambulans demektir. Hareketsiz kal, ağızdan hiçbir şey alma ve ağrıyı maskeleyecek bir şey "
+        "içme.",
     ),
     "puncture": (
-        "Get it looked at today at a minor injuries unit or A&E: a nail or a piece of glass that "
-        "went into a foot needs cleaning out and a tetanus check even when the bleeding stops, and "
-        "the hole closing over is what hides the dirt. Let it bleed a little, press on it with "
-        "something clean, keep the foot up, and ring 999 if it is spurting or will not stop.",
-        "That needs a minor injuries unit or A&E today rather than a plaster: a puncture traps "
-        "dirt and needs cleaning and a tetanus check, and deep ones need looking at properly. Let "
-        "it bleed for a moment, press on it with something clean and keep it up, and ring 999 if "
-        "the blood is spurting.",
+        "Bugün semt polikliniğinde ya da acil serviste baktır: ayağa giren bir çivi ya da cam "
+        "parçası, kanama dursa bile temizlenmeli ve tetanos için kontrol edilmeli; deliğin "
+        "kapanması kiri saklayan şeydir. Biraz kanamasına izin ver, temiz bir şeyle bastır, ayağı "
+        "yukarıda tut ve fışkırıyorsa ya da durmuyorsa 112'yi ara.",
+        "Bu yara bandı değil bugün semt polikliniği ya da acil servis demektir: bir delinme yarası "
+        "kiri hapseder, temizlenmesi ve tetanos için kontrol edilmesi gerekir; derin olanlara "
+        "düzgünce bakılmalıdır. Bir an kanamasına izin ver, temiz bir şeyle bastır ve yukarıda tut; "
+        "kan fışkırıyorsa 112'yi ara.",
     ),
     "baby_fell": (
-        "Ring 111 or take them to be seen today: a child who has fallen off a bed or a sofa is "
-        "checked the same day however well they seem, and 999 now if they are being sick, sleepy, "
-        "hard to wake, not feeding, or not themself. Keep them with you and watch them closely "
-        "for the next 24 hours.",
-        "Ring 111 today, or the GP, or take them to A&E if you would rather: a fall from a bed "
-        "or a sofa is the one knock nobody can judge at home. Ring 999 instead if there is any "
-        "sickness, drowsiness, floppiness or refusal to feed, and keep them with you tonight.",
+        "ALO 182'yi ara ya da bugün görülmelerini sağla: yataktan ya da kanepeden düşen bir çocuk, "
+        "ne kadar iyi görünürse görünsün aynı gün kontrol edilir; kusuyorsa, uyukluyorsa, "
+        "uyandırmak zorsa, beslenmiyorsa ya da kendisi gibi değilse şimdi 112'yi ara. Yanında tut "
+        "ve önümüzdeki 24 saat boyunca yakından izle.",
+        "Bugün ALO 182'yi ya da aile hekimini ara, istersen acil servise götür: yataktan ya da "
+        "kanepeden düşme, evde kimsenin karar veremeyeceği bir darbedir. Kusma, uyuklama, gevşeklik "
+        "ya da beslenmeyi reddetme varsa bunun yerine 112'yi ara ve bu gece yanında tut.",
     ),
     "baby_fell_red": (
-        "That is a 999 call: being sick, sleepy, floppy or not themself after a fall is a head "
-        "injury until a doctor says otherwise. Keep them with you, awake and warm, nothing to eat "
-        "or drink, and say what happened when you ring.",
-        "Ring 999 or 911 now rather than watching them for a while: after a fall, sickness, "
-        "drowsiness or floppiness needs an ambulance rather than a wait. Keep them awake and with "
-        "you, and don't give them anything by mouth.",
+        "Bu bir 112 araması: düşmeden sonra kusma, uyuklama, gevşeklik ya da kendisi gibi olmama, "
+        "doktor aksini söyleyene kadar kafa travmasıdır. Yanında, uyanık ve sıcak tut, yemek, "
+        "içecek verme ve ararken ne olduğunu söyle.",
+        "Bir süre izlemek yerine hemen 112'yi ara: düşmeden sonra kusma, uyuklama ya da gevşeklik "
+        "beklemek değil ambulans demektir. Uyanık ve yanında tut ve ağızdan bir şey verme.",
     ),
     # Sight that went days or weeks ago is urgent, but it is a clinic today rather than an
     # ambulance: the stroke card said 999 for "i cant see out of my left eye for 2 days", which is
     # a false alarm on a line that needs an eye examination this morning.
     "sight_days": (
-        "Ring 111 now and ask for the eye clinic today: sight that went a few days ago needs a "
-        "proper eye examination, though it is not an ambulance. Go to A&E straight away instead "
-        "if the eye is red and painful, or if the sight went in the last few hours.",
+        "Hemen ALO 182'yi ara ve bugün göz kliniği iste: birkaç gün önce kaybolan görme düzgün bir "
+        "göz muayenesi ister, ama bu ambulans değildir. Göz kızarık ve ağrılıysa ya da görme son "
+        "birkaç saat içinde kaybolduysa bunun yerine hemen acil servise git.",
     ),
 }
 
@@ -2078,44 +2076,41 @@ REPLIES = {
 # so that module stays under the publisher's 1 MiB file limit. Nothing here is logic, and the
 # wording is the safety lane's: moving an answer does not change a word of it.
 GENERAL = {
-    "pregnancy_bleed": "Any bleeding in pregnancy is checked the same day - ring the midwife or "
-                       "maternity unit, and 999 or 911 if it is heavy or you feel faint.",
-    "pregnancy_bp": "A bad headache, blurry vision or swelling of the face and hands in pregnancy "
-                    "is the maternity unit the same day; 999 or 911 if you feel very unwell.",
-    "pregnancy_quiet": "A baby moving less than usual is checked the same day, day or night - ring "
-                       "the maternity unit rather than waiting to see.",
-    "pregnancy_waters": "Ring the maternity unit when the waters break, with how many weeks you "
-                        "are; 999 or 911 if there is bleeding or the baby is moving less.",
-    "pregnancy_sick_q": "Feeling sick early in pregnancy is common and usually eases by about 14 "
-                        "weeks; ring the midwife the same day if you can't keep food or drink down.",
-    "pregnancy_sick": "Sickness that stops you keeping food or drink down, or that lasts all day, "
-                      "is worth a call to the midwife or GP the same day; 111 sorts out an "
-                      "out-of-hours appointment.",
-    "self_harm": "If someone is thinking about suicide, ask them directly and stay with them; a "
-                 "crisis line (116 123 in the UK, 988 in the US) can talk it through with either of "
-                 "you, and 999 or 911 is right if they've taken something.",
-    "swallowed_thing": "A swallowed button battery or magnet is the emergency, whatever the "
-                       "object: ring 999 or 911, and never make someone sick to bring it back up.",
-    "electric_burn": "A battery that has been smoking, sparking or swelling is not safe to keep or "
-                     "recharge: take it outside, keep it away from anything that can burn, and take "
-                     "it to a recycling centre that accepts batteries rather than the bin.",
-    "blue": "Blue or grey lips, face or fingertips mean the blood is short of oxygen: that is 999 "
-            "or 911 now, not a wait-and-see, whatever the cause turns out to be.",
-    "fire": "Get everyone out, stay out, and call 999 or 911; smoke kills faster than flames, so "
-            "stay low and check doors with the back of your hand before opening them.",
-    "gas_smell": "A smell of gas: nothing that can spark, doors and windows open, the gas off at "
-                 "the meter if you can, and the emergency line (0800 111 999 in the UK, or 911) "
-                 "from outside.",
-    "co_signs": "Carbon monoxide has no smell: a headache, dizziness or nausea that eases when you "
-                "leave the room is the warning, so get out into fresh air and ring 999 or 911.",
-    "co_going_off": "A single chirp is the battery, so change it; the full alarm means get everyone "
-                    "out and ring the gas emergency line (0800 111 999 in the UK) or 911.",
-    "co_place": "Near where you sleep and by the boiler, at head height; the gas spreads evenly, "
-                "so don't worry about the ceiling.",
-    "co_test": "Press the test button monthly, change the battery when it chirps, and replace the "
-                "unit every five to ten years; fit it near the bedrooms and the boiler.",
-    "co_fact": "Carbon monoxide mixes with the air rather than sinking, so anywhere at breathing "
-               "height works; it has no smell, so the alarm is the warning.",
+    "pregnancy_bleed": "Gebelikte her kanama aynı gün kontrol edilir - ebe/hekimi ya da doğum "
+                       "ünitesini ara; ağırsa ya da bayılacak gibi olursan 112'yi ara.",
+    "pregnancy_bp": "Gebelikte şiddetli baş ağrısı, bulanık görme ya da yüzde ve ellerde şişlik "
+                    "aynı gün doğum ünitesi demektir; çok kötü hissediyorsan 112'yi ara.",
+    "pregnancy_quiet": "Her zamankinden az hareket eden bir bebek gece gündüz aynı gün kontrol "
+                       "edilir - bekleyip görmek yerine doğum ünitesini ara.",
+    "pregnancy_waters": "Su geldiğinde kaç haftalık olduğunu söyleyerek doğum ünitesini ara; kanama "
+                        "varsa ya da bebek daha az hareket ediyorsa 112'yi ara.",
+    "pregnancy_sick_q": "Gebeliğin başında bulantı yaygındır ve genelde 14. hafta civarında geçer; "
+                        "yemek ya da su tutamıyorsan aynı gün ebe/hekimini ara.",
+    "pregnancy_sick": "Yemek ya da su tutmanı engelleyen ya da bütün gün süren bulantı aynı gün "
+                      "ebe/hekime bir arama demektir; ALO 182 mesai dışı randevu ayarlar.",
+    "self_harm": "Biri intiharı düşünüyorsa doğrudan sor ve yanında kal; güvendiğin birini "
+                 "hoparlöre al, bu gece yalnız kalmasınlar ve bir şey aldılarsa 112'yi ara.",
+    "swallowed_thing": "Nesne ne olursa olsun yutulan düğme pil ya da mıknatıs acil bir durumdur: "
+                       "112'yi ara ve geri çıkarmak için kimseyi asla kusturma.",
+    "electric_burn": "Duman çıkarmış, kıvılcım atmış ya da şişmiş bir pil saklanmaya veya yeniden "
+                     "şarj edilmeye güvenli değildir: dışarı çıkar, yanabilecek her şeyden uzak tut "
+                     "ve çöp yerine pil kabul eden bir toplama merkezine götür.",
+    "blue": "Mavi ya da gri dudaklar, yüz ya da parmak uçları kanın oksijenden yoksun olduğu "
+            "anlamına gelir: sebebi ne olursa olsun bu beklemek değil şimdi 112 demektir.",
+    "fire": "Herkesi dışarı çıkar, dışarıda kal ve 112'yi ara; duman alevden hızlı öldürür, o "
+            "yüzden alçakta kal ve kapıları açmadan önce elinin tersiyle kontrol et.",
+    "gas_smell": "Gaz kokusu: kıvılcım çıkarabilecek hiçbir şey, kapılar ve pencereler açık, "
+                 "ulaşabiliyorsan gaz sayaçtan kapalı ve acil hat dışarıdan aranır: 112.",
+    "co_signs": "Karbon monoksidin kokusu yoktur: odadan çıkınca geçen bir baş ağrısı, baş dönmesi "
+                "ya da bulantı uyarıdır, o yüzden temiz havaya çık ve 112'yi ara.",
+    "co_going_off": "Tek bir bip sesi pildir, değiştir; tam alarm herkesi dışarı çıkar ve gaz acil "
+                    "hattını (112) ara demektir.",
+    "co_place": "Uyuduğun yere yakın ve kazanın yanına, baş yüksekliğinde; gaz eşit yayılır, o "
+                "yüzden tavanı düşünmene gerek yok.",
+    "co_test": "Test düğmesine ayda bir bas, bip sesi çıkınca pili değiştir ve üniteyi beş ila on "
+               "yılda bir yenile; yatak odalarının ve kazanın yanına monte et.",
+    "co_fact": "Karbon monoksit batmak yerine havayla karışır, o yüzden nefes yüksekliğinde "
+               "herhangi bir yer olur; kokusu yoktur, o yüzden uyarıyı alarm verir.",
     "co_leak": "Carbon monoxide has no smell and no colour: a headache, dizziness or nausea that "
                "eases in fresh air is the warning, and so is a yellow instead of blue flame. Get "
                "everyone out and ring 999 or 911 or the gas emergency line, 0800 111 999 (UK).",
