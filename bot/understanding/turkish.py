@@ -233,6 +233,7 @@ TO_ENGLISH = {
     "antibiyotik": "antibiotics", "ameliyat": "surgery", "tedavi": "treatment",
     "tahlil": "test", "randevu": "appointment", "saglik": "health",
     "hastalik": "illness", "semptom": "symptom", "dis doktoru": "dentist",
+    "nefes": "breath", "pil": "battery",
     # --- yemek / mutfak ---
     "yemek": "food", "ekmek": "bread", "sut": "milk", "peynir": "cheese",
     "yumurta": "egg", "et": "meat", "tavuk": "chicken", "balik": "fish",
@@ -477,6 +478,8 @@ def _is_turkish(folded, typed):
         return False
     if any(word in SURE_WORDS for word in words):
         return True
+    if any(_verb_english(word) for word in words):
+        return True
     hits = sum(1 for word in words if word in TO_ENGLISH)
     return hits >= 2 and hits * 2 >= len(words)
 
@@ -485,6 +488,93 @@ def is_turkish(text):
     """Satırın Türkçe okunması gerekip gerekmediği."""
     folded = fold(text)
     return _is_turkish(folded, str(text or ""))
+
+
+# ---------------------------------------------------------------------------
+# Türkçe fiil çekimleri
+# ---------------------------------------------------------------------------
+#
+# Sağlık ve güvenlik satırları neredeyse her zaman bir olay anlatır ("pil yuttum",
+# "elim yandı", "kafamı vurdum") ve bilgi tabanı bu olayları İngilizce geçmiş zamanla
+# tanır. Ek soyma tek başına yetmiyor: "yuttum" -> "yut" gövdesini bulur ama gövde bir
+# ada değil bir eyleme karşılık gelir. Aşağıdaki tablo gövdeyi ve üç İngilizce biçimini
+# tutar (taban, geçmiş, şimdiki); ekler `_VERB_ENDINGS` ile çözülür.
+_VERBS = (
+    ("yut", "swallow", "swallowed", "swallowing"),
+    ("yan", "burn", "burnt", "burning"),
+    ("kir", "break", "broke", "breaking"),
+    ("vur", "hit", "hit", "hitting"),
+    ("isir", "bite", "bit", "biting"),
+    ("dus", "fall", "fell", "falling"),
+    ("kan", "bleed", "bled", "bleeding"),
+    ("sars", "shake", "shook", "shaking"),
+    ("bayil", "faint", "fainted", "fainting"),
+    ("kus", "vomit", "vomited", "vomiting"),
+    ("oksur", "cough", "coughed", "coughing"),
+    ("hapsir", "sneeze", "sneezed", "sneezing"),    ("kes", "cut", "cut", "cutting"),
+    ("bogul", "choke", "choked", "choking"),
+    ("uyan", "wake", "woke", "waking"),
+    ("uyu", "sleep", "slept", "sleeping"),
+    ("ic", "drink", "drank", "drinking"),
+    ("ye", "eat", "ate", "eating"),
+    ("al", "take", "took", "taking"),
+    ("gel", "come", "came", "coming"),
+    ("git", "go", "went", "going"),
+    ("dur", "stop", "stopped", "stopping"),
+    ("kurtul", "get rid", "got rid", "getting rid"),
+)
+
+# Ekler uzundan kısaya denenir. Katlanmış yazıda ünlü uyumu iki biçime iner
+# ("kırdım"/"kirdim" -> dim, "vurdum" -> dum); (d|t) ve (m|n) yumuşamayı taşır.
+_VERB_ENDINGS = (
+    (r"(?:d|t)(?:i|u)ler$", "past3pl"),
+    (r"(?:d|t)(?:i|u)m$", "past1"),
+    (r"(?:d|t)(?:i|u)k$", "past1pl"),
+    (r"(?:d|t)(?:i|u)n$", "past2"),
+    (r"(?:d|t)(?:i|u)$", "past3"),
+    (r"(?:m|n)(?:i|u)yorum$", "neg1"),
+    (r"(?:i|u)yorum$", "pres1"),
+    (r"(?:i|u)yorsun$", "pres2"),
+    (r"(?:i|u)yorlar$", "pres3pl"),
+    (r"(?:m|n)(?:i|u)yor$", "neg3"),
+    (r"(?:i|u)yor$", "pres3"),
+    (r"(?:i|u)nc[ae]$", "when1"),
+    (r"(?:m|y)[ae]k$", "inf"),
+    (r"(?:i|u)r$", "aor3"),
+)
+
+
+def _verb_english(token):
+    """Çekimli bir fiilin İngilizce karşılığı ("kırdım" -> "i broke"), yoksa boş dize."""
+    token = fold(token).strip("'")
+    if len(token) < 3:
+        return ""
+    for stem, base, past, ing in _VERBS:
+        heads = (stem, stem + stem[-1]) if stem[-1] in CONSONANTS else (stem,)
+        for head in heads:
+            if not token.startswith(head):
+                continue
+            rest = token[len(head):]
+            for pattern, form in _VERB_ENDINGS:
+                if not re.fullmatch(pattern, rest):
+                    continue
+                return {
+                    "past1": "i " + past,
+                    "past1pl": "we " + past,
+                    "past2": "you " + past,
+                    "past3": past,
+                    "past3pl": "they " + past,
+                    "pres1": "i am " + ing,
+                    "pres2": "you are " + ing,
+                    "pres3": "is " + ing,
+                    "pres3pl": "are " + ing,
+                    "neg1": "i am not " + ing,
+                    "neg3": "is not " + ing,
+                    "when1": "when i " + base,
+                    "inf": base,
+                    "aor3": base,
+                }[form]
+    return ""
 
 
 # ---------------------------------------------------------------------------
@@ -499,6 +589,11 @@ def word_english(token):
     direct = TO_ENGLISH.get(token)
     if direct is not None:
         return direct
+    # Çekimli fiil, ada benzeyen bir gövdeden önce denenir: "yandı" -> "burnt",
+    # "yan" (yan) gövdesine düşüp "side" olmasın.
+    verb = _verb_english(token)
+    if verb:
+        return verb
     for candidate in stems(token):
         found = TO_ENGLISH.get(candidate)
         if found is not None:
@@ -588,6 +683,26 @@ def _my_part(match):
     return ("my %s %s" % (part, verb)).strip() if part else ""
 
 
+def _did_it_to_my_part(match):
+    """"kolumu kırdım" -> "i broke my arm"; "elim yandı" -> "i burnt my hand"."""
+    part = english_of(match.group("part"))
+    verb = _DID_TO_PART.get(match.group("verb"), "")
+    return ("i %s my %s" % (verb, part)).strip() if part and verb else ""
+
+
+def _pet_bit_me(match):
+    """"köpeğim beni ısırdı" -> "my dog bit me" (bilgi tabanı "bit me" öbeğini arıyor)."""
+    pet = _PET.get(match.group("pet"), "dog")
+    verb = "scratched" if match.group("verb") == "tirmaladi" else "bit"
+    return "my %s %s me" % (pet, verb)
+
+
+def _someone_banged_their_head(match):
+    """"oğlum kafasını vurdu" -> "my son hit his head"."""
+    who = english_of(match.group("who"))
+    return ("my %s hit his head" % who).strip() if who else "hit his head"
+
+
 def _feel(match):
     english = _FEELINGS_TO_SAY.get(match.group("feel"))
     return english or ""
@@ -634,6 +749,19 @@ _PART_VERB = {
     "kizarmis": "is red", "uyusmus": "is numb", "uyusuyor": "is numb",
     "kaniyor": "is bleeding", "kirilmis": "is broken", "kirildi": "is broken",
     "burkulmus": "is sprained",
+}
+
+# Bir vücut bölümüne yapılan şey, birinci kişi: "kolumu kırdım" -> i broke my arm.
+_DID_TO_PART = {
+    "yandi": "burnt", "yanmis": "burnt", "yaktim": "burnt",
+    "kirdim": "broke", "kirildi": "broke", "burktum": "sprained",
+    "kestim": "cut", "vurdum": "hit", "carptim": "hit", "dusurdum": "dropped",
+}
+
+# "köpeğim beni ısırdı" gibi bir cümlede hayvanın adı İngilizceye çevrilir.
+_PET = {
+    "kopegim": "dog", "kopek": "dog", "kedim": "cat", "kedi": "cat",
+    "tavsanim": "rabbit", "kusum": "bird", "at": "horse",
 }
 
 _FEELINGS_TO_SAY = {
@@ -753,6 +881,17 @@ _RULES = [
                 r"nefes alamiyorum|nefes darligi cekiyorum|uyuyamiyorum|hic uyuyamiyorum|"
                 r"kasiniyorum|kalbim hizli atiyor|bayilacak gibi hissediyorum)"),
      _symptom),
+    # --- vücut bölümüne yapılan şey: "kolumu kırdım", "elim yandı" ---
+    # Fiil çekimi tek başına "arm i broke" verir; bilgi tabanı "i broke my arm" öbeğini
+    # aradığı için iyelik burada kurulur.
+    (re.compile(r"(?P<part>[a-z]+?)(?:imi|umu|ini|unu|mi|mu|im|um|i|u)\s+"
+                r"(?P<verb>yandi|yanmis|yaktim|kirdim|kirildi|burktum|kestim|vurdum|carptim|"
+                r"dusurdum)$"),
+     _did_it_to_my_part),
+    (re.compile(r"(?P<pet>kopegim|kopek|kedim|kedi|tavsanim|kusum|at)\s+(?:beni\s+)?"
+                r"(?P<verb>isirdi|tirmaladi)$"), _pet_bit_me),
+    (re.compile(r"(?P<who>oglum|kizim|cocugum|bebegim|esim|annem|babam|kardesim)\s+"
+                r"kafasini\s+(?:vurdu|carpti|carptirdi)$"), _someone_banged_their_head),
     # --- sahiplik + ağrı: "başım ağrıyor" -> "my head hurts" ---
     (re.compile(r"(?P<part>[a-z]+?)(?:im|um|m|i|u|si|su)?\s+"
                 r"(?:cok|asiri|biraz|hafif|fena)?\s*"
@@ -760,6 +899,24 @@ _RULES = [
                 r"sismis|sisti|kizardi|kizarmis|uyusmus|uyusuyor|kaniyor|"
                 r"kirilmis|kirildi|burkulmus)"),
      _my_part),
+    # --- sağlık olayları: fiil çekimi tek başına yetmediğinde ---
+    # "eşim nefes almıyor" kelime kelime "partner breath is not taking" olurdu; olayın
+    # kendisi ("not breathing") bilgi tabanının aradığı şey.
+    (re.compile(r"(?:.*\s)?(?:nefes\s+)?(?:alm[iu]yor|alam[iu]yor)$"), _say("not breathing")),
+    (re.compile(r"nefes\s+al[a-z]*miyorum|nefes\s+alamiyorum|nefes\s+almiyorum"),
+     _say("i cant breathe")),
+    (re.compile(r"(?:bebegim|bebek)[a-z]*\s+.*(?:sarsmak|sallamak)\s+istiyorum"),
+     _say("i want to shake the baby")),
+    (re.compile(r"(?:bebegim|bebek|oglum|cocugum)?\s*susmuyor"), _say("my baby wont stop crying")),
+    (re.compile(r"(?:sarsmak|sallamak)\s+istiyorum"), _say("i want to shake the baby")),
+    (re.compile(r"(?:kafami|basimi)\s+(?:vurdum|carptim|carptirdim)"), _say("i hit my head")),
+    (re.compile(r"(?:kafasini|basini)\s+(?:vurdu|carpti)"), _say("hit head")),
+    (re.compile(r"(?:pil|battery|dugme\s+pil)\s+(?:yuttum|yuttu)"),
+     _say("i swallowed a battery")),
+    (re.compile(r"(?:madeni\s+para|dis|cam|igne|jilet|vida|tirnak)\s+yuttu"),
+     _say("swallowed it")),
+    (re.compile(r"kan\s+(?:kusuyor|kusuyorum|kusuyoruz)"), _say("vomiting blood")),
+    (re.compile(r"kendimi\s+(?:cok\s+)?kotu\s+hissediyorum"), _say("i feel really bad")),
 ]
 
 # Kısmi (tam satır olmayan) kalıplar; önce `_RULES`, sonra bunlar denenir.

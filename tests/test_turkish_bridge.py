@@ -95,6 +95,41 @@ class TurkishBecomesEnglish(unittest.TestCase):
                 self.assertEqual(turkish.as_english(line), line)
 
 
+class TurkishVerbForms(unittest.TestCase):
+    """Çekimli fiiller: sağlık satırları bir olay anlatır, bilgi tabanı onu geçmiş zamanda arar."""
+
+    def check(self, typed, expected):
+        with self.subTest(typed=typed):
+            self.assertEqual(turkish.as_english(typed), expected)
+
+    def test_first_person_past(self):
+        self.check("pil yuttum", "i swallowed a battery")
+        self.check("kafamı vurdum", "i hit my head")
+        self.check("kolumu kırdım", "i broke my arm")
+
+    def test_third_person_past(self):
+        self.check("elim yandı", "i burnt my hand")
+        self.check("köpeğim beni ısırdı", "my dog bit me")
+        self.check("oğlum kafasını vurdu", "my son hit his head")
+
+    def test_present_and_negative(self):
+        self.check("burnum kanıyor", "my nose is bleeding")
+        self.check("nefes almıyorum", "i cant breathe")
+        self.check("eşim nefes almıyor", "not breathing")
+
+    def test_converb(self):
+        # "-ınca/-ince" -> "when i ...": öksürükle göğüs ağrısını ayıran şey bu.
+        self.check("öksürünce göğsüm ağrıyor", "when i cough chest hurts")
+        self.check("hapşırınca göğsüm ağrıyor", "when i sneeze chest hurts")
+
+    def test_infinitive(self):
+        self.check("bebeğim susmuyor ve onu sarsmak istiyorum", "i want to shake the baby")
+
+    def test_a_two_word_line_is_still_turkish(self):
+        # "pil yuttum" Türkçe harf taşımaz; fiil çekimi onu Türkçe olarak tanıtır.
+        self.assertTrue(turkish.is_turkish("pil yuttum"))
+
+
 class TurkishReading(unittest.TestCase):
     """`normalise()` Türkçe satırı İngilizce okumaya çevirir; ham satır `text`te kalır."""
 
