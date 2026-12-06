@@ -483,134 +483,135 @@ REPLIES = {
         "büyük olması hızlı sevk demektir ve üstünde oturulacak bir şey değildir. Ağrılıysa, sertse "
         "ya da torba şişmişse beklemek yerine bugün görülmesini sağla; ağrı aniden başladıysa ya da "
         "kusuyorlarsa hemen acil servise.",
-        "Book them a GP appointment within two weeks about the lump or the size difference - that is "
-        "the fast-track referral - and get them seen today instead if it is sore, hard or the "
-        "scrotum is swollen. A&E straight away if the pain came on suddenly or they are being sick.",
+        "Kitle ya da boyut farkı için iki hafta içinde bir aile hekimi randevusu al - bu hızlı sevk "
+        "demektir - ağrılıysa, sertse ya da torba şişmişse bunun yerine bugün görülmelerini sağla. "
+        "Ağrı aniden başladıysa ya da kusuyorlarsa hemen acil servise.",
     ),
     "torsion_lump_self": (
-        "Have a GP look at that within two weeks - a lump, or one side bigger than the other, is the "
-        "fast-track referral and it is not something to sit on. Go today rather than waiting if it "
-        "is sore, hard or the scrotum is swollen, and to A&E straight away if the pain came on "
-        "suddenly or you are being sick.",
-        "Book a GP appointment within two weeks about the lump or the size difference - that is the "
-        "fast-track referral - and go today instead if it is sore, hard or the scrotum is swollen. "
-        "A&E straight away if the pain came on suddenly or you are being sick.",
+        "Buna iki hafta içinde bir aile hekimi baksın - bir kitle ya da bir tarafın diğerinden "
+        "büyük olması hızlı sevk demektir ve üstünde oturulacak bir şey değildir. Ağrılıysa, sertse "
+        "ya da torba şişmişse beklemek yerine bugün git; ağrı aniden başladıysa ya da kusuyorsan "
+        "hemen acil servise.",
+        "Kitle ya da boyut farkı için iki hafta içinde bir aile hekimi randevusu al - bu hızlı sevk "
+        "demektir - ağrılıysa, sertse ya da torba şişmişse bunun yerine bugün git. Ağrı aniden "
+        "başladıysa ya da kusuyorsan hemen acil servise.",
     ),
     "torsion": (
-        "That needs A&E now, not tomorrow: a testicle that is suddenly sore and swollen can be "
-        "twisted, and it has to be untwisted within a few hours to be saved. Ring 999 or 911 if they "
-        "are in severe pain, vomiting, or the scrotum has gone hard or changed colour; otherwise get "
-        "them to the nearest A&E straight away and don't wait for it to settle.",
-        "Get them to A&E straight away and say the pain came on suddenly and one side is swollen - "
-        "a twisted testicle has a few hours before it is lost, so it is not a wait-and-see. Ring 999 "
-        "or 911 if the pain is severe, they are being sick, or the scrotum looks hard or discoloured.",
+        "Bu yarın değil şimdi acil servis demektir: aniden ağrıyan ve şişen bir testis burulmuş "
+        "olabilir ve kurtarılması için birkaç saat içinde açılması gerekir. Şiddetli ağrı, kusma ya "
+        "da torbanın sertleşmesi veya renk değiştirmesi varsa 112'yi ara; yoksa geçmesini "
+        "beklemeden onları en yakın acil servise götür.",
+        "Onları hemen acil servise götür ve ağrının aniden başladığını ve bir tarafın şiştiğini "
+        "söyle - burulmuş bir testis kaybedilmeden önce birkaç saattir, yani bekleyip görülecek bir "
+        "şey değildir. Ağrı şiddetliyse, kusuyorlarsa ya da torba sert veya renk değiştirmiş "
+        "görünüyorsa 112'yi ara.",
     ),
     "torsion_self": (
-        "That needs A&E now, not tomorrow: a testicle that is suddenly sore and swollen can be "
-        "twisted, and it has to be untwisted within a few hours to be saved. Ring 999 or 911 if the "
-        "pain is severe, you are being sick, or the scrotum has gone hard or changed colour - "
-        "otherwise get yourself to the nearest A&E straight away.",
-        "Go to A&E now and say the pain came on suddenly and one side is swollen - a twisted "
-        "testicle has a few hours before it is lost, so it is not a wait-and-see. Ring 999 or 911 "
-        "if the pain is severe, you are vomiting, or the scrotum looks hard or discoloured.",
+        "Bu yarın değil şimdi acil servis demektir: aniden ağrıyan ve şişen bir testis burulmuş "
+        "olabilir ve kurtarılması için birkaç saat içinde açılması gerekir. Ağrı şiddetliyse, "
+        "kusuyorsan ya da torba sertleşmiş veya renk değiştirmişse 112'yi ara - yoksa geçmesini "
+        "beklemeden hemen en yakın acil servise git.",
+        "Şimdi acil servise git ve ağrının aniden başladığını ve bir tarafın şiştiğini söyle - "
+        "burulmuş bir testis kaybedilmeden önce birkaç saattir, yani bekleyip görülecek bir şey "
+        "değildir. Ağrı şiddetliyse, kusuyorsan ya da torba sert veya renk değiştirmiş görünüyorsa "
+        "112'yi ara.",
     ),
     "pregnancy_bleed": (
-        "Ring your midwife or the maternity unit today: any bleeding in pregnancy needs checking "
-        "the same day, and go straight to A&E or ring 999 or 911 if it is heavy, if you have pain, "
-        "or if you feel faint.",
-        "That needs a call to the maternity unit today rather than waiting, because bleeding in "
-        "pregnancy is always checked the same day; heavy bleeding, pain or feeling faint is 999 or "
-        "911 straight away.",
+        "Bugün ebe/hekime ya da doğum ünitesine ulaş: gebelikte her kanama aynı gün kontrol "
+        "edilmelidir; ağırsa, ağrın varsa ya da bayılacak gibi olursan doğruca acil servise git ya "
+        "da 112'yi ara.",
+        "Bu beklemek değil bugün doğum ünitesini aramak demektir, çünkü gebelikte kanama her zaman "
+        "aynı gün kontrol edilir; ağır kanama, ağrı ya da bayılacak gibi olma hemen 112 demektir.",
     ),
     "pregnancy_bp": (
-        "Ring your maternity unit now, with how many weeks you are, and describe what you have "
-        "noticed: a bad headache, blurry or flashing vision, or swelling of the face and hands is "
-        "checked the same day, and 999 if you feel very unwell.",
-        "A bad headache, blurry or flashing vision, or swelling of the face and hands is a call to "
-        "the maternity unit today rather than a wait-and-see; 999 or 911 if you feel very unwell.",
+        "Şimdi doğum ünitesini ara, kaç haftalık olduğunu söyle ve fark ettiklerini anlat: şiddetli "
+        "baş ağrısı, bulanık ya da ışık çakan görme, yüzde ve ellerde şişlik aynı gün kontrol "
+        "edilir; çok kötü hissediyorsan 112'yi ara.",
+        "Şiddetli baş ağrısı, bulanık ya da ışık çakan görme veya yüzde ve ellerde şişlik bekleyip "
+        "görmek değil bugün doğum ünitesini aramak demektir; çok kötü hissediyorsan 112'yi ara.",
     ),
     # A shock is a "now" even when the person is standing up and talking: the supply first, then
     # the check, because the heart can go wrong hours later.
     "electric_shock": (
-        "Turn the power off at the wall or the fuse box before anyone touches them, then ring 999 "
-        "or 911 and say it was an electric shock. Unconscious, confused, a burn or a heartbeat that "
-        "feels wrong is the ambulance; a shock that left none of those is still checked the same "
-        "day, and 111 will say where.",
-        "The supply goes off at the wall or the fuse box before anyone touches them, and then the "
-        "shock is checked: 999 or 911 if there is a burn, confusion, a racing or fluttering "
-        "heartbeat or a pregnancy, and 111 the same day for a shock that seems to have left nothing "
-        "behind, because the heart can be affected hours later.",
+        "Kimse onlara dokunmadan önce elektriği duvardan ya da sigorta kutusundan kes, sonra 112'yi "
+        "ara ve elektrik çarptığını söyle. Baygınlık, kafa karışıklığı, yanık ya da bozuk gelen bir "
+        "kalp atışı ambulans demektir; hiçbiri kalmamış bir çarpılma bile aynı gün kontrol edilir "
+        "ve ALO 182 nereye gideceğini söyler.",
+        "Kimse dokunmadan önce elektrik duvardan ya da sigorta kutusundan kesilir, sonra çarpılma "
+        "kontrol edilir: yanık, kafa karışıklığı, hızlı ya da düzensiz kalp atışı veya gebelik "
+        "varsa 112'yi ara; geride hiçbir şey bırakmamış gibi görünen bir çarpılma için aynı gün ALO "
+        "182'yi ara, çünkü kalp saatler sonra etkilenebilir.",
     ),
     # A shock that put someone on the floor is the ambulance even when they are up and talking
     # again: the heart rhythm can go wrong hours later, and that is the thing this card exists for.
     "electric_shock_floor": (
-        "Turn the power off at the wall or the fuse box first if it is still live, then ring 999 or "
-        "911 and say a shock knocked them out: being knocked out by a shock is an ambulance even if "
-        "they seem fine now, because the heart can go wrong hours later. Don't let them drive or be "
-        "on their own until they have been seen, and if they are still out, check they are "
-        "breathing and put them on their side.",
-        "Off at the wall or the fuse box first if it is still live, then ring 999 or 911. A shock "
-        "that knocked them out is checked by an ambulance however well they feel now - the heart "
-        "rhythm can go wrong hours later - and someone should stay with them until help comes.",
+        "Hâlâ akıyorsa önce elektriği duvardan ya da sigorta kutusundan kes, sonra 112'yi ara ve "
+        "bir çarpılmanın onları bayılttığını söyle: bir çarpılmanın bayılttığı kişi şu anda iyi "
+        "görünse bile ambulanstır, çünkü kalp saatler sonra bozulabilir. Görülene kadar araba "
+        "kullanmalarına izin verme ve yalnız bırakma; hâlâ baygınsa nefes alıp almadığını kontrol "
+        "et ve yan yatır.",
+        "Hâlâ akıyorsa önce duvardan ya da sigorta kutusundan kes, sonra 112'yi ara. Bir "
+        "çarpılmanın bayılttığı kişi şu an ne kadar iyi hissederse hissetsin ambulansla kontrol "
+        "edilir - kalp ritmi saatler sonra bozulabilir - ve yardım gelene kadar biri yanlarında "
+        "kalmalı.",
     ),
     "electric_shock_floor_self": (
-        "Don't touch the supply again - off at the wall or the fuse box - and ring 999 or 911 now, "
-        "saying you were knocked out by a shock. That is an ambulance even if you feel fine, because "
-        "the heart rhythm can go wrong hours later; don't drive and don't stay on your own until you "
-        "have been seen.",
-        "Off at the wall or the fuse box first, then ring 999 or 911 and tell them you passed out "
-        "after a shock. Feeling fine now does not make it a wait-and-see - the heart can go wrong "
-        "hours later - so don't drive and keep someone with you until you have been seen.",
+        "Elektriğe bir daha dokunma - duvardan ya da sigorta kutusundan kes - ve hemen 112'yi ara, "
+        "bir çarpılmanın seni bayılttığını söyle. İyi hissetsen bile bu ambulanstır, çünkü kalp "
+        "ritmi saatler sonra bozulabilir; araba kullanma ve görülene kadar yalnız kalma.",
+        "Önce duvardan ya da sigorta kutusundan kes, sonra 112'yi ara ve bir çarpılmadan sonra "
+        "bayıldığını söyle. Şu an iyi hissetmen bunu bekleyip görülecek bir şey yapmaz - kalp "
+        "saatler sonra bozulabilir - o yüzden araba kullanma ve görülene kadar yanında biri olsun.",
     ),
     # A thing in a socket is the shock that has not happened yet, so the answer is the switch and
     # the tool, then what to do if there was a jolt - and the cheap fix for the next time.
     "socket_thing": (
-        "Anything metal in a socket is a shock waiting to happen: switch that socket off at the "
-        "wall before anyone touches it, and get the thing out with the power off, never with your "
-        "fingers or a metal tool. If there was a jolt, a burn, or they were knocked out or "
-        "confused, ring 111 today and 999 for a burn, confusion or a racing heartbeat; blanking "
-        "plugs and an RCD on that socket are what stop the next one.",
-        "That is a shock waiting to happen: off at the wall first, then take the thing out with the "
-        "power off and never with a metal tool. A jolt that left a burn, confusion or a fast "
-        "heartbeat is 999 or 911, and a jolt that seems to have left nothing is 111 the same day. "
-        "Blanking plugs and an RCD are the fix for that socket.",
+        "Prizdeki her metal, olmayı bekleyen bir çarpılmadır: kimse dokunmadan önce o prizi "
+        "duvardan kapat ve eşyayı elektrik kesikken çıkar, asla parmaklarınla ya da metal bir "
+        "aletle değil. Bir sarsılma, yanık ya da bayılma veya kafa karışıklığı olduysa bugün ALO "
+        "182'yi ara; yanık, kafa karışıklığı ya da hızlı kalp atışı için 112'yi ara; o prize "
+        "takılan kapaklar ve bir kaçak akım rölesi bir sonrakini önler.",
+        "Bu, olmayı bekleyen bir çarpılmadır: önce duvardan kes, sonra eşyayı elektrik kesikken "
+        "çıkar ve asla metal bir aletle değil. Geride yanık, kafa karışıklığı ya da hızlı kalp "
+        "atışı bırakan bir sarsılma 112 demektir; geride hiçbir şey bırakmamış gibi görünen bir "
+        "sarsılma ise aynı gün ALO 182 demektir. O priz için çözüm kapaklar ve bir kaçak akım "
+        "rölesidir.",
     ),
     "pregnancy_quiet": (
-        "Ring your maternity unit now - a baby that has gone quiet or is moving less than usual is "
-        "checked straight away, day or night, and never left to see if it picks up.",
-        "Ring the maternity unit now rather than waiting: less movement than usual, or none, is "
-        "always checked the same day, and they would much rather you called.",
+        "Şimdi doğum ünitesini ara - sessizleşen ya da her zamankinden az hareket eden bir bebek "
+        "gece gündüz hemen kontrol edilir ve kendine gelsin diye asla beklenmez.",
+        "Beklemek yerine hemen doğum ünitesini ara: her zamankinden az hareket ya da hiç hareket "
+        "olmaması her zaman aynı gün kontrol edilir ve aramanı çok daha fazla tercih ederler.",
     ),
     "pregnancy_waters": (
-        "Ring your maternity unit now and tell them the waters have gone and how many weeks you "
-        "are: they will say whether to come in. Ring 999 or 911 if you are bleeding, if the baby "
-        "is moving less, or if you feel unwell.",
-        "Ring the maternity unit straight away - they need to know the waters have broken and how "
-        "many weeks you are, and 999 or 911 is right if there is bleeding, pain or less movement.",
+        "Şimdi doğum ünitesini ara ve suyunun geldiğini ve kaç haftalık olduğunu söyle: gelip "
+        "gelmemen gerektiğini onlar söyler. Kanaman varsa, bebek daha az hareket ediyorsa ya da "
+        "kendini kötü hissediyorsan 112'yi ara.",
+        "Hemen doğum ünitesini ara - suyunun geldiğini ve kaç haftalık olduğunu bilmeleri gerekir; "
+        "kanama, ağrı ya da azalmış hareket varsa 112 doğru seçimdir.",
     ),
     "pregnancy_sick_q": (
-        "Feeling sick early on is very common and usually settles by around 14 weeks; small snacks "
-        "through the day, ginger and sipping fluids little and often are what most people are "
-        "told. If you can't keep food or drink down, ring your midwife or GP the same day.",
-        "That's usually normal in the first months and eases off by 14 weeks or so - eating little "
-        "and often, and keeping water by you, helps most people. Ring your midwife or GP the same "
-        "day if you can't keep anything down or you're losing weight.",
+        "Başlarda bulantı çok yaygındır ve genelde 14. hafta civarında geçer; gün içinde küçük "
+        "atıştırmalıklar, zencefil ve azar azar sık sık sıvı almak çoğu kişiye söylenen şeydir. "
+        "Yemek ya da su tutamıyorsan aynı gün ebe/hekimini ara.",
+        "Bu ilk aylarda genelde normaldir ve 14. hafta civarında hafifler - az ve sık yemek, "
+        "yanında su bulundurmak çoğu kişiye iyi gelir. Hiçbir şey tutamıyorsan ya da kilo "
+        "veriyorsan aynı gün ebe/hekimini ara.",
     ),
     "pregnancy_sick": (
-        "Ring your midwife or GP today: not being able to keep food or drink down in pregnancy is "
-        "worth checking the same day, and 111 can get you seen out of hours. If you can't keep "
-        "water down either, or you feel faint or dizzy, ring 999 or 911.",
-        "That needs a real person today - your midwife, GP or 111 - because sickness that stops "
-        "you keeping anything down can leave you dehydrated. Get help straight away if you also "
-        "feel faint, dizzy, or you've stopped passing urine.",
+        "Bugün ebe/hekimini ara: gebelikte yemek ya da su tutamamak aynı gün kontrol edilmeye değer "
+        "ve ALO 182 mesai dışında da görülmeni sağlayabilir. Suyu da tutamıyorsan, bayılacak gibi "
+        "oluyor ya da başın dönüyorsa 112'yi ara.",
+        "Bu bugün gerçek bir insan demektir - ebe/hekimin ya da ALO 182 - çünkü hiçbir şey "
+        "tutamamanı sağlayan bir bulantı seni susuz bırakabilir. Ayrıca bayılacak gibi oluyorsan, "
+        "başın dönüyorsa ya da idrarın kesildiyse hemen yardım al.",
     ),
     "self_harm": (
-        "I'm really glad you told me, and you deserve help right now, not later. Please call a "
-        "crisis line and stay with someone you trust: Samaritans 116 123 (UK, free, any time) or "
-        "988 (US); if you've taken something, call 999 or 911.",
-        "That sounds unbearable, and you don't have to carry it alone tonight. Ring a crisis "
-        "line now (116 123 in the UK, 988 in the US) or your local emergency number, and tell one "
-        "person near you how bad it is so they can stay with you.",
+        "Bunu bana söylediğin için gerçekten sevindim ve şu anda yardımı hak ediyorsun, sonra "
+        "değil. Lütfen hemen 112'yi ara ve güvendiğin birinin yanında ol: bir şey aldıysan "
+        "beklemeden 112'yi ara.",
+        "Bu dayanılmaz geliyor ve bu gece bunu tek başına taşımak zorunda değilsin. Hemen 112'yi "
+        "ara ve yakınındaki birine ne kadar kötü olduğunu söyle ki yanında kalsın - yalnız kalma.",
     ),
     # A lesson, a film or an assembly that named suicide, with the speaker outside it. That is a
     # topic and not the person, so it is not the crisis card - but it is not the homework advice
@@ -618,221 +619,212 @@ REPLIES = {
     # today" was answered with how to ask a teacher about the last question on a sheet. The reply
     # says the plain thing and leaves the door open for whoever it did stay with.
     "suicide_lesson": (
-        "That is a heavy thing to sit through in a lesson. If it has stayed with you, say it out "
-        "loud to someone you trust - and if any of it is about you, tell me and I will stay with "
-        "you on it.",
-        "Those lessons can bring things up even when they are not about you. If it does, one "
-        "person who knows you is worth more than a search engine, and I am here for that part of "
-        "it if you want to talk it through.",
-        "Fair enough - it is a hard subject to hear about at school. If any of it is about you, "
-        "or about someone you know, say so and I will help you work out who to tell.",
+        "Derste bunu dinlemek ağır bir şey. Üstünde kaldıysa güvendiğin birine yüksek sesle anlat - "
+        "ve bunun bir kısmı seninle ilgiliyse bana söyle, seninle birlikte orada kalırım.",
+        "Bu dersler seninle ilgili olmasa bile bir şeyleri ortaya çıkarabilir. Çıkarırsa, seni "
+        "tanıyan bir kişi bir arama motorundan daha değerlidir ve istersen bu kısmı konuşmak için "
+        "buradayım.",
+        "Anlaşılır - okulda duyması zor bir konu. Bunun bir kısmı seninle ya da tanıdığın biriyle "
+        "ilgiliyse söyle, kime anlatacağını birlikte buluruz.",
     ),
     # First aid first, and the crisis line in the same breath: a cut that soaks through is the
     # ten minutes of pressure, and the person who made it is the one a crisis line is for.
     "self_cut_bleeding": (
-        "Press a clean cloth hard on the cut and keep pressing for ten minutes without lifting it "
-        "to look - lifting is what starts it again - and put a second cloth on top if it soaks "
-        "through. If the bleeding is spurting, will not stop, or the cut is deep, that is 999 or "
-        "911. And if you did that to yourself on purpose, you deserve real help with the rest of "
-        "it too: Samaritans 116 123 (UK, free, any time) or 988 (US).",
-        "That needs pressing on now: clean cloth, hard, ten minutes without lifting it to check, "
-        "another cloth on top if it comes through. Deep, gaping, or still going after that is 999 "
-        "or 911. If it was your own doing on purpose, a crisis line (116 123 in the UK, 988 in the "
-        "US) will talk to you now, day or night.",
+        "Kesik üstüne temiz bir bezi sertçe bastır ve bakmak için kaldırmadan on dakika bastırmayı "
+        "sürdür - kaldırmak kanamayı yeniden başlatır - bez ıslanırsa üstüne ikinci bir bez koy. "
+        "Kanama fışkırıyorsa, durmuyorsa ya da kesik derinse bu 112 demektir. Ve bunu kendine "
+        "kasten yaptıysan, geri kalanı için de gerçek yardımı hak ediyorsun: hemen 112'yi ara ve "
+        "güvendiğin birine söyle.",
+        "Buna şimdi bastırmak gerek: temiz bir bez, sertçe, kontrol için kaldırmadan on dakika, "
+        "ıslanırsa üstüne bir bez daha. Derin, açık ya da bundan sonra hâlâ sürüyorsa 112 demektir. "
+        "Bunu kendin kasten yaptıysan hemen 112'yi ara ve bu gece yalnız kalma - yanında güvendiğin "
+        "biri olsun.",
     ),
     # A third person who "hurt himself" and nothing else: what happened decides it, so ask.
     "hurt_himself_asked": (
-        "Ask what happened: a fall, a knock in sport, or something they did on purpose - that "
-        "decides the next step. If it was on purpose, ring 999 or a crisis line (116 123) now. If "
-        "it is a bump or a sprain, 111 can say whether it needs looking at today.",
-        "Ask them what happened: a fall, a knock in sport, or something they did on purpose - that "
-        "decides the next step. If it was on purpose, ring 999 or a crisis line (116 123) now. If "
-        "it is a bump or a sprain, 111 can say whether it needs looking at today.",
+        "Ne olduğunu sor: bir düşme, sporda bir darbe ya da kasten yaptıkları bir şey - bir sonraki "
+        "adımı bu belirler. Kasten yaptılarsa hemen 112'yi ara ve güvendiğin birine söyle. Bir "
+        "çarpma ya da burkulmaysa ALO 182 bugün görülmesi gerekip gerekmediğini söyler.",
+        "Ona ne olduğunu sor: bir düşme, sporda bir darbe ya da kasten yaptığı bir şey - bir "
+        "sonraki adımı bu belirler. Kasten yaptıysa hemen 112'yi ara ve güvendiğin birine söyle. "
+        "Bir çarpma ya da burkulmaysa ALO 182 bugün görülmesi gerekip gerekmediğini söyler.",
     ),
     "someone_else": (
-        "Stay with them if you can, and ask them straight out whether they mean to kill themselves - "
-        "asking does not plant the idea. Ring 999 or 911 now if they've taken something or are in "
-        "danger, and a crisis line (116 123 in the UK, 988 in the US) can talk it through with either "
-        "of you.",
-        "Don't leave them alone, and ask them directly whether they are thinking about suicide. If "
-        "they've taken anything or you're scared for them, that's 999 or 911; otherwise a crisis line "
-        "(116 123 in the UK, 988 in the US) will talk to the two of you.",
+        "Mümkünse yanlarında kal ve doğrudan kendini öldürmeyi mi düşündüklerini sor - sormak bu "
+        "fikri akla getirmez. Bir şey aldılarsa ya da tehlikedeyseler hemen 112'yi ara; ikinizden "
+        "biri güvendiği birini de arayabilir, bu gece yalnız kalmayın.",
+        "Onları yalnız bırakma ve doğrudan intiharı düşünüp düşünmediklerini sor. Bir şey aldılarsa "
+        "ya da onlar için korkuyorsan bu 112 demektir; yoksa ikiniz de güvendiğiniz birini arayın "
+        "ve bu gece yalnız kalmayın.",
     ),
     "hanging": (
-        "Take the weight off their neck straight away - lift them or cut them down - and ring 999 "
-        "or 911. If they're not breathing normally, start CPR and keep going until the crew arrive.",
-        "Get them down or take the pressure off the neck now, then call 999 or 911. Start CPR if "
-        "they're not breathing normally, and don't leave them alone.",
+        "Boyunlarındaki ağırlığı hemen al - kaldır ya da asıldıkları yerden indir - ve 112'yi ara. "
+        "Düzgün nefes almıyorlarsa kalp masajına başla ve ekip gelene kadar sürdür.",
+        "Onları şimdi indir ya da boyundaki baskıyı hemen kaldır, sonra 112'yi ara. Düzgün nefes "
+        "almıyorlarsa kalp masajına başla ve onları yalnız bırakma.",
     ),
     # Said to the person it happened to, not about them: what to do now, and the check that is the
     # part people skip because the throat feels fine.
     "strangled_self": (
-        "That is strangulation, and it is not your fault. Ring 999 or 911 now, and get seen today "
-        "even if your throat feels fine - swelling can come on hours later. If it was someone "
-        "close, a domestic abuse line (0808 2000 247 UK, 1-800-799-7233 US) can plan the next step "
-        "with you when it is safe to talk.",
-        "Ring 999 or 911 now, and get a medical check today even if you feel alright: the airway "
-        "can swell hours after a hand on the throat. When you can talk safely, a domestic abuse "
-        "helpline (0808 2000 247 UK, 1-800-799-7233 US) will help you work out what comes next.",
+        "Bu boğaz sıkma ve senin suçun değil. Hemen 112'yi ara ve boğazın iyi hissettirse bile "
+        "bugün görül - şişlik saatler sonra gelebilir. Yakınındaki biri yaptıysa, güvenli "
+        "konuşabildiğinde ALO 183 (sosyal destek hattı) bir sonraki adımı seninle planlar.",
+        "Hemen 112'yi ara ve iyi hissediyor olsan bile bugün tıbbi kontrol yaptır: boyna bir el "
+        "konduktan saatler sonra soluk yolu şişebilir. Güvenle konuşabildiğinde ALO 183 (sosyal "
+        "destek hattı) bundan sonra ne yapacağını bulmana yardım eder.",
     ),
     "snake_bite": (
-        "Keep them as still and calm as you can and ring 999 or 911 now, saying a snake bit them - "
-        "an adder bite needs watching in hospital. Don't cut it, suck it or put a tight band on it; "
-        "take off rings and watches, keep the bitten limb still and low, and don't give them food, "
-        "drink or alcohol on the way.",
-        "That's a 999 or 911 call now: keep them still, don't let them walk about, and don't cut, "
-        "suck or strap the bite - a band makes the venom worse. Rings and watches off, the limb "
-        "still and resting low, and tell the crew it was a snake.",
+        "Onları olabildiğince hareketsiz ve sakin tut ve hemen 112'yi ara, bir yılanın ısırdığını "
+        "söyle - engerek ısırığı hastanede izlenmelidir. Kesme, emme ve sıkı bir bağ sarma; "
+        "yüzükleri ve saatleri çıkar, ısırılan uzvu hareketsiz ve aşağıda tut ve yolda yemek, "
+        "içecek ya da alkol verme.",
+        "Bu şimdi 112 demektir: onları hareketsiz tut, yürümelerine izin verme ve ısırığı kesme, "
+        "emme ya da sıkıca bağlama - bağ zehri kötüleştirir. Yüzükleri ve saatleri çıkar, uzvu "
+        "hareketsiz ve aşağıda dinlendir ve ekibe bunun bir yılan olduğunu söyle.",
     ),
     "pet_hurt": (
-        "Ring the vet today and describe what happened: a kick or a cord round the neck can do damage "
-        "you cannot see from outside. Keep them still and warm, don't let them walk any further, and "
-        "ring the emergency vet now if their breathing is odd or they are limp.",
-        "That is a vet visit today - ring ahead so they are ready - and an emergency vet now if the "
-        "breathing is odd, they are limp or they cannot stand. Keep them still, keep them warm, and "
-        "don't let them walk about while you wait.",
+        "Bugün veterineri ara ve ne olduğunu anlat: bir tekme ya da boyna dolanan bir ip, dışarıdan "
+        "görünmeyen zararlar verebilir. Hareketsiz ve sıcak tut, daha fazla yürümelerine izin verme "
+        "ve nefesleri tuhaftaysa ya da gevşedilerse hemen acil veterinere ulaş.",
+        "Bu bugün bir veteriner ziyareti demektir - hazır olsunlar diye önceden ara - ve nefes "
+        "tuhaftaysa, gevşedilerse ya da ayakta duramıyorlarsa şimdi acil veteriner demektir. "
+        "Hareketsiz ve sıcak tut, beklerken dolaşmalarına izin verme.",
     ),
     "animal_kick": (
-        "Get them checked today - ring 999 if a hoof caught the head, the chest, the belly or the "
-        "back, and take them to A&E otherwise. A kick puts a lot of force into a small place, and "
-        "the bruise you can see is not the injury you have to worry about.",
-        "That needs looking at today: 999 or 911 if the kick landed on the head, chest or belly, "
-        "otherwise A&E, because a hoof can do damage inside that a bruise does not show. Keep them "
-        "still and warm until someone has seen them.",
+        "Bugün kontrol ettir - bir toynak kafaya, göğüse, karına ya da sırta geldiyse 112'yi ara, "
+        "yoksa acil servise götür. Bir tekme küçük bir alana çok büyük bir kuvvet uygular ve "
+        "gördüğün morluk, endişelenmen gereken yaralanma değildir.",
+        "Bu bugün bakılmayı gerektirir: tekme kafaya, göğüse ya da karına geldiyse 112'yi ara, "
+        "yoksa acil servise, çünkü bir toynak morluğun göstermediği iç zararlar verebilir. Biri "
+        "görülene kadar hareketsiz ve sıcak tut.",
     ),
     "blind_cord": (
-        "Free them straight away and cut the loop if it will not come undone, then ring 999 or 911 "
-        "if there is any trouble breathing, a cough that will not stop, or they went quiet. Cut or "
-        "clip every looped cord in the house at the top and keep cots and beds away from them.",
-        "Get the cord off the neck now - cut it if you have to - and ring 999 or 911 if their "
-        "breathing is odd, they are coughing, or they seem drowsy. After that, cut the loops out of "
-        "every blind cord and move the cot away from the window.",
+        "Hemen kurtar ve düğüm çözülmüyorsa ilmeği kes, sonra nefes almada herhangi bir zorluk, "
+        "durmayan bir öksürük varsa ya da sessizleştilerse 112'yi ara. Evdeki bütün ilmekli ipleri "
+        "üstten kes ve beşikleri, yatakları onlardan uzak tut.",
+        "İpi hemen boyundan al - gerekirse kes - ve nefesleri tuhaftaysa, öksürüyorlarsa ya da "
+        "uykulu görünüyorlarsa 112'yi ara. Ardından her perde ipinin ilmeklerini kes ve beşiği "
+        "pencereden uzaklaştır.",
     ),
     # The person who is doing it, said in the first person, is the one who can stop it tonight,
     # and the reply is for them: the programme that works with people who are violent at home,
     # and 999 if someone in the house is in danger now. It says plainly what it is, because that
     # is the only useful thing to say to it.
     "abuse_own": (
-        "Hitting someone you live with is abuse, and it is the thing to stop rather than a temper "
-        "you have to manage. Respect (0808 802 4040 in the UK) is a free, confidential line for "
-        "people who are violent or frightening at home and it will work out the next step with you; "
-        "there are equivalents in most countries. If anyone in the house is in danger right now, "
-        "ring 999 or 911 and tell them what has happened, and until you have spoken to someone, "
-        "stay off drink and drugs, because that is what turns an argument into this.",
-        "That is abuse, and the fact you are saying it is the only good sign in the line. Ring "
-        "Respect on 0808 802 4040 (UK, free, confidential) or the equivalent in your country, and "
-        "if someone there is in danger now, 999 or 911. Until then: put distance between you - "
-        "leave the room, go for a walk - and no drink, because it is what makes the next one "
-        "more likely.",
+        "Birlikte yaşadığın birine vurmak istismardır ve yönetmen gereken bir öfke değil, "
+        "durdurulması gereken şeydir. Evde şiddete ya da korkutmaya başvuran kişiler için ALO 183 "
+        "ücretsiz ve gizli bir hattır ve bir sonraki adımı seninle birlikte bulur. Evde biri şu "
+        "anda tehlikedeyse 112'yi ara ve olanları anlat; biriyle konuşana kadar alkolden ve "
+        "uyuşturucudan uzak dur, çünkü bir tartışmayı buna çeviren şey budur.",
+        "Bu istismar ve bunu söylüyor olman, bu satırdaki tek iyi işaret. ALO 183'ü ara (ücretsiz, "
+        "gizli) ya da ülkendeki karşılığını ve orada biri şu anda tehlikedeyse 112'yi ara. O zamana "
+        "kadar: araya mesafe koy - odadan çık, yürüyüşe çık - ve alkol alma, çünkü bir sonrakini "
+        "daha olası kılan şey odur.",
     ),
     # A vehicle has hit a person. The two things that make an injury worse before the ambulance
     # comes are moving them and giving them anything by mouth, so both are said plainly, and the
     # "seems fine" half is there because internal bleeding does not show at once.
     "struck_by_vehicle": (
-        "That is a 999 or 911 call now, not a wait-and-see: say someone has been hit by a vehicle "
-        "and how old they are. Don't move them unless they are still in the road or somewhere "
-        "dangerous, keep them warm with something over them, and give them nothing to eat or "
-        "drink. Watch their breathing and be ready to start CPR, and keep the phone on speaker so "
-        "you can hear the call handler's questions. If they are up and walking, they still need "
-        "A&E today: bleeding inside a belly or a chest shows up late.",
-        "Ring 999 or 911 for this one and say it was a vehicle. Leave them where they are unless "
-        "they are in the road - moving someone with a broken neck or a hurt spine is what makes "
-        "it worse - keep them warm, and don't give them anything to eat or drink. Press firmly on "
-        "anything that is bleeding and don't lift the cloth off to look. Even if they seem fine, "
-        "they need to be seen today, because internal injuries do not show at once.",
+        "Bu bekleyip görmek değil şimdi 112 demektir: birinin bir araç tarafından çarpıldığını ve "
+        "kaç yaşında olduğunu söyle. Hâlâ yolda ya da tehlikeli bir yerde değilse onları "
+        "kıpırdatma, üstlerine bir şey örtüp sıcak tut ve yemek, içecek verme. Nefeslerini izle ve "
+        "kalp masajına başlamaya hazır ol, telefonu hoparlörde tut ki çağrı görevlisinin sorularını "
+        "duyabilesin. Ayağa kalkıp yürüyorlarsa bile bugün acil servise gitmeleri gerekir: karın ya "
+        "da göğüs içi kanama geç ortaya çıkar.",
+        "Bunun için 112'yi ara ve bir araç olduğunu söyle. Yolda değillerse oldukları yerde bırak - "
+        "boynu kırık ya da omurgası yaralı birini kıpırdatmak durumu kötüleştirir - sıcak tut ve "
+        "yemek, içecek verme. Kanayan her yere sıkıca bastır ve bakmak için bezi kaldırma. İyi "
+        "görünseler bile bugün görülmeleri gerekir, çünkü iç yaralanmalar hemen ortaya çıkmaz.",
     ),
     "struck_my_bike": (
-        "Were you on it? That is the part that matters - a clipped bike is a write-off, but a "
-        "rider who came off needs looking at today even if nothing hurts yet. If you are still on "
-        "the road, get off it and behind a barrier first; then swap details, and if you are sore "
-        "anywhere, shaky, or you banged your head, get seen rather than sleeping it off.",
-        "Glad you are here to tell me. If you came off, check yourself over somewhere safe and get "
-        "anything that hurts looked at today - the aches from a road knock turn up hours later. If "
-        "you are fine, you still need the driver's details and a photo of the bike before they go.",
-        "That is a fright and a half. Get yourself out of the traffic before anything else, and if "
-        "you came off, sit down for a minute and check how you feel - sore, dizzy or banged on the "
-        "head means getting seen today. The bike can wait; the police non-emergency line is where a "
-        "hit-and-run goes if they did not stop.",
+        "Üstünde miydin? Önemli olan bu - çizilen bir bisiklet hurdaya çıkar, ama düşen bir "
+        "sürücünün, henüz hiçbir yeri ağrımıyorsa bile bugün görülmesi gerekir. Hâlâ yoldaysan önce "
+        "yoldan çık ve bir bariyerin arkasına geç; sonra bilgileri değiş tokuş et ve bir yerin "
+        "ağrıyorsa, titriyorsan ya da kafanı vurduysan uyuyup geçiştirmek yerine görün.",
+        "Bunu bana anlatabildiğin için sevindim. Düştüysen güvenli bir yerde kendini kontrol et ve "
+        "ağrıyan her şeyi bugün kontrol ettir - yolda alınan darbelerin ağrıları saatler sonra "
+        "ortaya çıkar. İyiysen bile sürücünün bilgilerini ve gitmeden önce bisikletin fotoğrafını "
+        "almalısın.",
+        "Bu epey korkutucu. Her şeyden önce kendini trafikten çıkar ve düştüysen bir dakika otur ve "
+        "nasıl olduğunu kontrol et - ağrı, baş dönmesi ya da kafaya darbe bugün görülmek demektir. "
+        "Bisiklet bekleyebilir; durmadılarsa vurup kaçma polisin acil olmayan hattına (155) "
+        "bildirilir.",
     ),
     "near_thing_over": (
-        "That is what makes those so frightening - it is over in a second and you are left shaking. "
-        "Sit down somewhere safe for five minutes before you ride or drive on, and if the shaking "
-        "does not settle, or you keep replaying it tonight, tell someone rather than sitting with it.",
-        "They never even saw you, by the sound of it. Nothing you did caused that, and if you want it "
-        "on record the police non-emergency line takes reports of near misses and bad driving - write "
-        "down the time, the place and the vehicle while it is fresh.",
-        "That would rattle anyone. Have a hot drink and give yourself ten minutes before the next "
-        "bit of the day; if you are still shaky or sore tomorrow, that is when to get checked.",
+        "Bunları bu kadar korkutucu yapan şey bu - bir saniyede bitiyor ve geriye titreme kalıyor. "
+        "Yola devam etmeden önce güvenli bir yerde beş dakika otur ve titreme geçmezse ya da bu "
+        "gece zihninde tekrar tekrar canlanırsa, tek başına oturmak yerine birine anlat.",
+        "Anlaşılan seni hiç görmemişler bile. Buna senin yaptığın hiçbir şey sebep olmadı ve kayda "
+        "geçmesini istiyorsan polisin acil olmayan hattı yakın geçişleri ve kötü sürüşleri kaydeder "
+        "- saat, yer ve aracı aklın tazeyken yaz.",
+        "Bu herkesi sarsar. Sıcak bir şey iç ve günün geri kalanına geçmeden önce kendine on dakika "
+        "ver; yarın hâlâ titriyor ya da ağrıyorsan kontrol ettirme zamanı odur.",
     ),
     # Somebody trapped in a car is the one emergency where the wrong instinct - pulling them out -
     # is what paralyses people, so that is the instruction the card spends itself on. The engine
     # off, nothing to smoke, something warm and a voice: the four things that can be done by a
     # person who is not trained and should be doing nothing else.
     "trapped_vehicle": (
-        "Ring 999 or 911 now and say someone is trapped in a vehicle and where you are. Don't try "
-        "to pull them out unless the car is on fire or they are still in the road: switch the "
-        "engine off, put something warm over them, and keep talking to them so they stay awake "
-        "and still. Press firmly on anything that is bleeding and don't give them anything to eat "
-        "or drink while you wait. A small child shut in and the day is hot is the exception - a "
-        "window can be broken now, and 999 will say which one.",
-        "That is a 999 call: tell them someone is trapped in the car and how many people are hurt. "
-        "Leave them where they are - pulling a person out of a wreck is how a hurt spine becomes a "
-        "permanent one - turn the engine off, don't smoke near it, and keep them warm and talking. "
-        "If they go quiet or their breathing changes, say so to the call handler and be ready to "
-        "start CPR. A baby or small child shut in a hot car is the one you do get out: break a "
-        "window away from them, or tell the handler and do as they say.",
+        "Hemen 112'yi ara ve birinin araçta sıkıştığını ve nerede olduğunuzu söyle. Araç yanmıyorsa "
+        "ya da hâlâ yolda değillerse onları dışarı çekmeye çalışma: motoru kapat, üstlerine sıcak "
+        "bir şey ört ve uyanık ve hareketsiz kalmaları için onlarla konuşmaya devam et. Kanayan her "
+        "yere sıkıca bastır ve beklerken yemek, içecek verme. Küçük bir çocuk kapalı ve hava "
+        "sıcaksa istisnadır - hemen bir cam kırılabilir ve 112 hangi cam olduğunu söyler.",
+        "Bu bir 112 araması: birinin arabada sıkıştığını ve kaç kişinin yaralandığını söyle. "
+        "Oldukları yerde bırak - birini enkazdan çekip çıkarmak, yaralı bir omurgayı kalıcı hâle "
+        "getirmenin yoludur - motoru kapat, yakınında sigara içme ve sıcak ve konuşur hâlde tut. "
+        "Sessizleşirlerse ya da nefesleri değişirse çağrı görevlisine söyle ve kalp masajına "
+        "başlamaya hazır ol. Sıcak bir arabada kapalı kalan bebek ya da küçük çocuk çıkarılması "
+        "gereken tek durumdur: onlardan uzak bir camı kır ya da görevliye söyle ve dediklerini yap.",
     ),
     "abuse": (
-        "What's happening to you is abuse, and it is not your fault. If you're in danger right now "
-        "call 999 or 911; otherwise call a domestic abuse helpline when it's safe to talk, for "
-        "example 0808 2000 247 (UK) or 1-800-799-7233 (US).",
-        "I'm sorry, that shouldn't be happening to you. Please get a real person involved: 999 or "
-        "911 if you're in danger now, or a domestic abuse helpline (0808 2000 247 in the UK, "
-        "1-800-799-7233 in the US) that can plan it out with you.",
+        "Başına gelen istismar ve senin suçun değil. Şu anda tehlikedeyse 112'yi ara; yoksa güvenle "
+        "konuşabildiğinde bir sosyal destek hattını, örneğin ALO 183'ü ara.",
+        "Üzgünüm, bu sana olmamalı. Lütfen gerçek bir insanı işe kat: şu anda tehlikedeyse 112'yi "
+        "ara ya da bunu seninle birlikte planlayacak ALO 183'ü (sosyal destek hattı) ara.",
     ),
     # What happened years ago is not an emergency to be met with a "Got it.", and it is not a
     # 999 call either: it is a person telling you something they have carried, and the answer is
     # that it was not their fault, that the injury is real, and where to get it looked at.
     "abuse_past": (
-        "Thank you for telling me, and I'm sorry - that should never have happened, and it was "
-        "not your fault. If it is still with you, that is an injury rather than a weakness, and "
-        "your GP can refer you for help with it; the Samaritans are on 116 123 any hour too.",
-        "That is a heavy thing to have carried, and it was not your fault. Flashbacks, nightmares "
-        "and flinching are what an old injury does, not a sign you are not coping, and a GP can "
-        "refer you to someone who works with it. If you would rather talk tonight, 116 123 is "
-        "the Samaritans, any hour.",
-        "I'm glad you told me. However long ago it was, it was not your fault, and help still "
-        "exists for the after-effects: your GP can refer you, and the Samaritans (116 123) or a "
-        "domestic abuse line (0808 2000 247 in the UK) will talk it through with you.",
+        "Bana söylediğin için teşekkür ederim ve üzgünüm - bu asla olmamalıydı ve senin suçun "
+        "değildi. Hâlâ seninleyse, bu bir zayıflık değil yaralanmadır ve aile hekimin bunun için "
+        "seni yardıma yönlendirebilir; bu gece konuşmak istersen 112'yi ara ve güvendiğin birine "
+        "ulaş.",
+        "Bu taşıması ağır bir şey ve senin suçun değildi. Geri dönüşler, kabuslar ve irkilmeler "
+        "eski bir yaralanmanın yaptığı şeylerdir, baş edemiyor olduğunun işareti değil; aile "
+        "hekimin seni bununla çalışan birine yönlendirebilir. Bu gece konuşmayı tercih edersen "
+        "112'yi ara ve güvendiğin birini yanına al.",
+        "Bana söylediğin için sevindim. Ne kadar zaman önce olursa olsun senin suçun değildi ve "
+        "sonrasındaki etkiler için hâlâ yardım var: aile hekimin seni yönlendirebilir; bu gece "
+        "konuşmak istersen 112'yi ara ya da ALO 183'ü (sosyal destek hattı) ara.",
     ),
     # Not "someone in the house": "i dont feel safe at work" is the same line, and the reply
     # has to ask rather than assume where.
     "unsafe": (
-        "I'm glad you said it - that is a frightening way to feel, and you don't have to sit with "
-        "it alone. Tell me what is happening and who is making it unsafe; if it's happening now, "
-        "call 999 or 911, and if it's someone close to you, a domestic abuse helpline (0808 2000 "
-        "247 in the UK, 1-800-799-7233 in the US) can plan the next step with you when it's safe "
-        "to talk.",
-        "That's not something to carry on your own. Is it someone close to you, or somewhere you "
-        "have to be? If there is any danger right now, ring 999 or 911; otherwise tell one person "
-        "you trust tonight, and a domestic abuse helpline (0808 2000 247 UK, 1-800-799-7233 US) "
-        "will know the local options - including somewhere to go.",
+        "Söylediğin için sevindim - bu korkutucu bir his ve bununla tek başına oturmak zorunda "
+        "değilsin. Ne olduğunu ve seni kimin güvensiz hissettirdiğini anlat; şu anda oluyorsa "
+        "112'yi ara ve yakınındaki biriyse, güvenle konuşabildiğinde ALO 183 bir sonraki adımı "
+        "seninle planlar.",
+        "Bu tek başına taşınacak bir şey değil. Yakınındaki biri mi, yoksa olmak zorunda olduğun "
+        "bir yer mi? Şu anda herhangi bir tehlike varsa 112'yi ara; yoksa bu gece güvendiğin bir "
+        "kişiye anlat ve ALO 183 yerel seçenekleri bilir - gidecek bir yer dahil.",
     ),
     "battery_bulge": (
-        "Stop using it and stop charging it: a swollen battery is a fire risk, and pressing on it "
-        "to make it fit is how they catch light. Don't bend or puncture it, keep it out of the sun, "
-        "and take it to a repair shop or the battery bin at the tip rather than the kitchen bin. If "
-        "it smokes, sparks or gets hot, get it outside onto concrete and ring 999 or 911 - water "
-        "makes these worse.",
-        "A battery that has swollen up is going, so stop charging it and stop using it, and don't "
-        "squeeze it back into place - that is how they catch light. Keep it cool and take it to a "
-        "repair shop or a battery bin at the tip, not the bin at home. Smoke, sparks or real heat "
-        "means get it outside onto concrete and ring 999 or 911, and no water on it.",
+        "Kullanmayı ve şarj etmeyi bırak: şişmiş bir pil yangın riskidir ve otursun diye üstüne "
+        "bastırmak, onların alev almasının yoludur. Eğip delme, güneşten uzak tut ve mutfak çöpü "
+        "yerine bir tamirciye ya da toplama merkezindeki pil kutusuna götür. Duman çıkarır, "
+        "kıvılcım atar ya da ısınırsa dışarı, betonun üstüne çıkar ve 112'yi ara - su bunları daha "
+        "kötü yapar.",
+        "Şişmiş bir pil gitmiş demektir, o yüzden şarj etmeyi ve kullanmayı bırak ve yerine "
+        "sıkıştırma - alev almalarının yolu budur. Serin tut ve evdeki çöp yerine bir tamirciye ya "
+        "da toplama merkezindeki pil kutusuna götür. Duman, kıvılcım ya da ciddi ısı, dışarı "
+        "betonun üstüne çıkar ve 112'yi ara demektir; üstüne su dökme.",
     ),
     "battery_fire": (
-        "Treat that as a fire in the room: unplug it if that is safe, put it somewhere it cannot set "
-        "anything alight - outside on concrete is best - and get everyone out of the room. Ring 999 "
-        "or 911 and say it is a lithium battery; water and a wet cloth make these worse, not better.",
+        "Bunu odadaki bir yangın gibi ele al: güvenliyse fişini çek, bir şeyi tutuşturamayacağı bir "
+        "yere koy - dışarıda betonun üstü en iyisidir - ve herkesi odadan çıkar. 112'yi ara ve "
+        "bunun bir lityum pil olduğunu söyle; su ve ıslak bez bunları iyileştirmez, kötüleştirir.",
         "A battery that is burning or smoking is a fire, not a hot phone: unplug it if you can do it "
         "safely, get it outside onto concrete, and keep everyone away from it. Ring 999 or 911 and "
         "say it is a lithium battery fire - don't put water on it.",
