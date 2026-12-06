@@ -1808,97 +1808,97 @@ REPLIES = {
         "neyin sıkıştırdığını söyle.",
     ),
     "unconscious": (
-        "Call 999 or 911 now. Put them on their side in the recovery position, tilt the head back "
-        "so the airway stays open, and don't leave them alone.",
-        "Ring 999 or 911 straight away. Keep them on their side, check they're breathing, and stay "
-        "with them until help comes.",
+        "Hemen 112'yi ara. Onları yan yatırma pozisyonunda yana yatır, hava yolu açık kalsın diye "
+        "başını geriye çek ve yalnız bırakma.",
+        "Hemen 112'yi ara. Yanlarında tut, nefes alıp almadıklarını kontrol et ve yardım gelene "
+        "kadar yanlarında kal.",
     ),
     # A blackout, said to the person it happened to and to the one who watched it. The composer's
     # faint line says to be seen this week, which is right for a hot room and wrong for the three
     # ways a blackout is the heart, so this card says today and says why.
     "blackout_self": (
-        "A blackout is only 'just a faint' once someone has checked why, and going down at exercise, "
-        "with chest pain or a racing heart, or waking up on the floor is the heart until it is "
-        "ruled out: ring 999 or 911 now, and don't drive yourself anywhere.",
-        "Ring 999 or 911 now and say you passed out and how long for. Passing out during exercise, "
-        "with a racing heart, or coming round on the floor is not a wait-and-see, and you should "
-        "not be on your own or driving until it has been checked.",
+        "Bir bayılma ancak biri nedenini araştırdıktan sonra 'sadece bir bayılma' olur; egzersiz "
+        "sırasında, göğüs ağrısı ya da çarpıntıyla yere düşmek veya yerde uyanmak, doktor aksini "
+        "söyleyene kadar kalp demektir: hemen 112'yi ara ve hiçbir yere kendin araba sürme.",
+        "Hemen 112'yi ara ve bayıldığını ve ne kadar süreyle olduğunu söyle. Egzersiz sırasında, "
+        "çarpıntıyla ya da yerde ayılma bekleyip görülecek bir şey değildir ve kontrol edilene "
+        "kadar yalnız kalmamalı ve araba sürmemelisin.",
     ),
     # A blackout that keeps happening with nothing else wrong is the same-day question, not the
     # ambulance: two in a month is a GP-and-111 problem, and saying 999 to it would make an ordinary
     # line into an emergency the person has to talk themselves out of.
     "blackout_today": (
-        "Blackouts that keep happening need looking into properly, and today rather than this week: "
-        "ring 111 or your surgery now and say how many, what you were doing and whether you were "
-        "hurt. Don't drive until it has been sorted, and if one lasts more than a minute or you are "
-        "not right afterwards, that's 999.",
-        "Ring 111 today and describe each one - how many, what you were doing, and whether you were "
-        "hurt - because the pattern is what they need. Nothing behind the wheel until it has been "
-        "checked, and 999 if one goes on or you are confused after it.",
+        "Tekrarlayan bayılmalara düzgünce bakılması gerekir ve bu hafta değil bugün: hemen ALO "
+        "182'yi ya da hekimliğini ara ve kaç kez olduğunu, ne yaparken olduğunu ve yaralanıp "
+        "yaralanmadığını söyle. Durum netleşene kadar araba kullanma; bir dakikadan uzun sürerse ya "
+        "da sonrasında kendinde değilsen bu 112 demektir.",
+        "Bugün ALO 182'yi ara ve her birini anlat - kaç kez, ne yaparken ve yaralanıp "
+        "yaralanmadığın - çünkü onlara gereken şey örüntüdür. Kontrol edilene kadar direksiyon "
+        "başına geçme; bir nöbet uzarsa ya da sonrasında kafan karışırsa 112.",
     ),
     "blackout_other": (
-        "Ring 999 or 911 now if they are still out of it, and keep them lying down on their side "
-        "with the head back. If they are awake and talking, they still need to be seen today: "
-        "passing out at exercise, with chest pain, or waking on the floor is the heart until a "
-        "doctor has said otherwise.",
-        "Keep them lying down and check they're breathing normally, and ring 999 or 911 saying they "
-        "passed out and how long for. If it happened at exercise or they came round on the floor, "
-        "they need to be seen today rather than this week.",
+        "Hâlâ kendinde değillerse hemen 112'yi ara ve başları geriye dönük şekilde yan yatırıp "
+        "yatılı tut. Uyanık ve konuşuyorlarsa bile bugün görülmeleri gerekir: egzersiz sırasında, "
+        "göğüs ağrısıyla ya da yerde uyanmak, doktor aksini söyleyene kadar kalp demektir.",
+        "Onları yatılı tut ve düzgün nefes alıp almadıklarını kontrol et, ve 112'yi arayarak "
+        "bayıldıklarını ve ne kadar süreyle olduğunu söyle. Egzersiz sırasında olduysa ya da yerde "
+        "ayıldılarsa bu hafta değil bugün görülmeleri gerekir.",
     ),
     "seizure": (
-        "Call 999 or 911 now. Don't hold them down or put anything in their mouth: cushion their "
-        "head, time how long it lasts, and turn them on their side once it stops.",
-        "Ring 999 or 911 straight away. Move anything hard out of the way, cushion their head and "
-        "time it; don't restrain them or put anything in their mouth.",
+        "Hemen 112'yi ara. Onları tutma ya da ağzına bir şey koyma: başının altına yumuşak bir şey "
+        "koy, ne kadar sürdüğünü ölç ve bitince yan yatır.",
+        "Hemen 112'yi ara. Sert cisimleri yoldan çek, başının altına bir şey koy ve süresini ölç; "
+        "onları zapt etme ya da ağzına bir şey koyma.",
     ),
     "drowning": (
-        "Call 999 or 911 now. If they're not breathing normally, start CPR and keep going until "
-        "help arrives; even if they seem fine, they need checking in hospital.",
-        "Ring 999 or 911 immediately and say they were in the water. Start CPR if they're not "
-        "breathing, and get them checked even if they seem okay now.",
+        "Hemen 112'yi ara. Düzgün nefes almıyorlarsa kalp masajına başla ve yardım gelene kadar "
+        "sürdür; iyi görünseler bile hastanede kontrol edilmeleri gerekir.",
+        "Hemen 112'yi ara ve suyun altında olduklarını söyle. Nefes almıyorlarsa kalp masajına "
+        "başla ve şu an iyi görünseler bile kontrol ettir.",
     ),
     # The reader is the one who was under the water: "get them out" is the wrong thing to say to
     # the person it happened to, so this is said to them.
     "drowning_self": (
-        "Ring 999 or 911 now and say you were under the water and could not breathe: that needs "
-        "checking even if you feel alright now, so don't drive yourself there.",
+        "Hemen 112'yi ara ve suyun altında kalıp nefes alamadığını söyle: şu an iyi hissetsen bile "
+        "kontrol edilmesi gerekir, o yüzden oraya kendin araba sürme.",
     ),
     "self_harm_other": (
-        "Stay with them and don't leave them alone; take away anything they could use and ring 999 "
-        "or 911 if they've taken something or are in immediate danger. A crisis line (116 123 in the "
-        "UK, 988 in the US) can talk it through with you as well as them.",
-        "Ask them straight out if they're thinking of killing themselves, and stay while they "
-        "answer. Ring 999 or 911 if they're in danger now, and put a crisis line on speaker — "
-        "116 123 in the UK, 988 in the US.",
+        "Yanlarında kal ve yalnız bırakma; kullanabilecekleri her şeyi uzaklaştır ve bir şey "
+        "aldılarsa ya da şu anda tehlikedelerse 112'yi ara. Bu gece yalnız kalmasınlar ve "
+        "güvendiğin birini arayın.",
+        "Doğrudan kendini öldürmeyi düşünüp düşünmediklerini sor ve cevap verirken yanlarında kal. "
+        "Şu anda tehlikedelerse 112'yi ara ve güvendiğin birini hoparlöre al - bu gece yalnız "
+        "kalmasınlar.",
     ),
     "overdose_other": (
-        "Ring 999 or 911 now and say what they took and when; keep the packet or bottle for the "
-        "medics and don't leave them alone. If they took it on purpose, tell the operator and put a "
-        "crisis line on speaker — 116 123 in the UK, 988 in the US.",
-        "Treat this as a medical emergency: call 999 or 911 and tell them what and how much was "
-        "taken. Stay with them, keep the container, and if it was deliberate ask them straight out "
-        "and get a crisis line on speaker (116 123 UK, 988 US).",
+        "Hemen 112'yi ara ve ne aldıklarını ve ne zaman aldıklarını söyle; sağlık görevlileri için "
+        "paketi ya da şişeyi sakla ve yalnız bırakma. Kasten aldılarsa çağrı görevlisine söyle ve "
+        "güvendiğin birini hoparlöre al.",
+        "Bunu tıbbi bir acil durum olarak ele al: 112'yi ara ve neyin ve ne kadarının alındığını "
+        "söyle. Yanlarında kal, kabı sakla ve kasten olduysa doğrudan sor ve güvendiğin birini "
+        "hoparlöre al.",
     ),
     "gas": (
-        "Treat that as an emergency: don't switch anything on or off, get everyone outside and "
-        "call the gas emergency line from there — 0800 111 999 in the UK, or 911 in the US.",
-        "Get out without touching light switches, and call the gas emergency line from outside: "
-        "0800 111 999 in the UK, or 911 in the US. Don't go back in until you're told it's safe.",
+        "Bunu acil bir durum olarak ele al: hiçbir şeyi açıp kapatma, herkesi dışarı çıkar ve gaz "
+        "acil hattını oradan ara - 112.",
+        "Işık düğmelerine dokunmadan çık ve gaz acil hattını dışarıdan ara: 112. Güvenli olduğu "
+        "söylenene kadar içeri girme.",
     ),
     "chest_work": (
-        "Get that checked this week rather than tonight: chest pain on exercise needs a GP "
-        "appointment. If it ever comes with crushing pain, breathlessness, sweating or pain down "
-        "your arm or jaw, that's 999 or 911.",
-        "Worth a GP appointment this week - chest pain when you exercise is something to have "
-        "looked at. Anything crushing, spreading to the arm or jaw, or leaving you breathless means "
-        "ring 999 or 911 instead.",
+        "Bunu bu gece değil bu hafta kontrol ettir: egzersizde göğüs ağrısı aile hekimi randevusu "
+        "ister. Bir gün ezici bir ağrı, nefes darlığı, terleme ya da kola veya çeneye yayılan "
+        "ağrıyla gelirse bu 112 demektir.",
+        "Bu hafta bir aile hekimi randevusuna değer - egzersizde göğüs ağrısı baktırılacak bir "
+        "şeydir. Ezici olan, kola ya da çeneye yayılan ya da seni nefessiz bırakan her şey bunun "
+        "yerine 112'yi ara demektir.",
     ),
     "chest_slow": (
-        "A tight chest that has been going on for weeks needs a GP appointment this week, not an "
-        "ambulance. If it turns into crushing pain, spreads to your arm or jaw, or you get short of "
-        "breath, that changes: ring 999 or 911.",
-        "Book a GP appointment this week: weeks of tightness is worth looking at properly. Anything "
-        "crushing, spreading to the arm or jaw, or leaving you breathless is 999 or 911 straight away.",
+        "Haftalardır süren bir göğüs sıkışması ambulans değil bu hafta bir aile hekimi randevusu "
+        "ister. Ezici bir ağrıya dönüşürse, koluna ya da çenene yayılırsa veya nefesin daralırsa bu "
+        "değişir: 112'yi ara.",
+        "Bu hafta bir aile hekimi randevusu al: haftalarca süren sıkışma düzgünce bakılmaya değer. "
+        "Ezici olan, kola ya da çeneye yayılan veya seni nefessiz bırakan her şey hemen 112 "
+        "demektir.",
     ),
     # A wild animal's bite is the same small wound as a dog's: wash it, cover it, get it seen the
     # same day, and check the tetanus. "a fox bit me" reached "Got it" on main (sleek-sparrow,
@@ -1906,52 +1906,53 @@ REPLIES = {
     # An insect bite is an itch: an antihistamine, a cold flannel and hands off it, and the only
     # thing to watch for is an infection days later.
     "insect_bite": (
-        "An antihistamine and a cold flannel on it settles the itch, and the one thing that matters "
-        "is not scratching it open, because that is how a bite turns into a sore. Ring 111 if a red "
-        "area spreads, it goes hot and tender, or you get a fever over the next few days.",
-        "Wash it, put a cold flannel on it and take an antihistamine if it is driving you mad - try "
-        "not to scratch, since broken skin is what gets infected. A bite that spreads red, swells up "
-        "hard or comes with a temperature a few days later wants a pharmacist or 111.",
+        "Bir antihistaminik ve üstüne soğuk bir bez kaşıntıyı yatıştırır ve önemli olan tek şey onu "
+        "kaşıyıp açmamaktır, çünkü bir ısırık böyle yaraya dönüşür. Kırmızı bir alan yayılırsa, "
+        "sıcak ve hassas hâle gelirse ya da önümüzdeki birkaç gün içinde ateşin çıkarsa ALO 182'yi "
+        "ara.",
+        "Yıka, üstüne soğuk bir bez koy ve seni çıldırtıyorsa bir antihistaminik al - kaşımamaya "
+        "çalış, çünkü enfekte olan şey açılmış deridir. Kızarıp yayılan, sertçe şişen ya da birkaç "
+        "gün sonra ateşle gelen bir ısırık için eczacıya ya da ALO 182'ye danış.",
     ),
     # A tick wants out properly and then a month of watching, which is nothing main answered.
     "tick_bite": (
-        "Get it out with fine tweezers or a tick tool, gripping as close to the skin as you can and "
-        "pulling straight up without twisting or squeezing, then wash the spot. Over the next month, "
-        "watch for a round rash spreading out from it or a fever and aching like flu - if either "
-        "turns up, tell a GP you had a tick, because that is treated with antibiotics.",
-        "Fine tweezers, gripped close to the skin, straight up and no twisting - a squeezed tick puts "
-        "more into you. Then note the date: a spreading round rash, or a fever and aches in the next "
-        "few weeks, means a GP visit and the words \"tick bite\", which is a course of antibiotics.",
+        "İnce cımbız ya da kene aletiyle, deriye olabildiğince yakın tutup bükmeden ve sıkmadan düz "
+        "yukarı çekerek çıkar, sonra bölgeyi yıka. Önümüzdeki bir ay boyunca, oradan yayılan "
+        "yuvarlak bir kızarıklık ya da grip gibi ateş ve ağrı olup olmadığını izle - biri çıkarsa "
+        "aile hekimine bir kene ısırığı olduğunu söyle, çünkü antibiyotikle tedavi edilir.",
+        "İnce cımbız, deriye yakın tut, düz yukarı ve bükmeden - sıkılan bir kene sana daha "
+        "fazlasını bulaştırır. Sonra tarihi not et: yayılan yuvarlak bir kızarıklık ya da "
+        "önümüzdeki birkaç hafta içinde ateş ve ağrılar bir aile hekimi ziyareti ve 'kene ısırığı' "
+        "sözcükleri demektir, ki bu bir antibiyotik kürüdür.",
     ),
     "wild_bite": (
-        "Wash it under running water for five minutes, cover it with a clean dressing, and get it "
-        "seen today: a bite that breaks the skin needs a tetanus check, and one on the hand, the "
-        "face or over a joint goes to A&E rather than a wait. Ring 999 or 911 if the bleeding is "
-        "heavy or the wound gapes.",
-        "Rinse it under the tap for a good five minutes - animal bites infect easily - then cover it "
-        "and get it looked at today rather than waiting to see how it goes. Tell them when your last "
-        "tetanus was, and go to A&E if the bite is on a hand, the face or over a joint.",
+        "Akan suyun altında beş dakika yıka, temiz bir pansumanla kapat ve bugün görülmesini sağla: "
+        "deriyi açan bir ısırık tetanos kontrolü gerektirir ve elde, yüzde ya da eklem üstünde olan "
+        "beklemek değil acil servis demektir. Kanama ağırsa ya da yara açık aralıklıysa 112'yi ara.",
+        "Musluğun altında iyice beş dakika durula - hayvan ısırıkları kolayca enfekte olur - sonra "
+        "kapat ve nasıl gittiğini beklemek yerine bugün baktır. Son tetanos aşının ne zaman "
+        "olduğunu söyle ve ısırık elde, yüzde ya da eklem üstündeyse acil servise git.",
     ),
     # A bat is the one bite where a mark that barely shows still needs a same-day call: bat rabies
     # is in the UK and the vaccine course starts straight away, so this is a phone call today, not
     # a plaster.
     "bat_bite": (
-        "A bat bite or scratch needs a same-day call even if the skin barely breaks: wash it with "
-        "soap under running water for fifteen minutes, then ring 111 (or your doctor) today to ask "
-        "about rabies treatment. Treatment works best started straight away, so don't wait to see "
-        "how it looks.",
-        "Wash it under running water with soap for fifteen minutes and ring 111 today rather than "
-        "tomorrow: a bat bite or scratch carries a rabies risk even when the mark is tiny, and the "
-        "vaccine is a course that starts now. If you are not sure it broke the skin, ring and ask - "
-        "that is what the line is for.",
+        "Bir yarasa ısırığı ya da tırmalaması, deri neredeyse hiç açılmasa bile aynı gün arama "
+        "gerektirir: sabunla akan suyun altında on beş dakika yıka, sonra bugün kuduz tedavisini "
+        "sormak için ALO 182'yi (ya da doktorunu) ara. Tedavi hemen başlanınca en iyi çalışır, o "
+        "yüzden nasıl göründüğünü bekleyip durma.",
+        "Sabunla akan suyun altında on beş dakika yıka ve yarını değil bugün ALO 182'yi ara: bir "
+        "yarasa ısırığı ya da tırmalaması, iz minicik olsa bile kuduz riski taşır ve aşı şimdi "
+        "başlayan bir kürdür. Deriyi açıp açmadığından emin değilsen ara ve sor - hat tam bunun "
+        "için var.",
     ),
     "dog_bite": (
-        "Wash the bite under running water for a few minutes, then cover it with a clean dressing "
-        "and have it looked at today - a bite on the face or hand goes to A&E. Ring 999 or 911 if "
-        "the bleeding is heavy, the wound gapes, or the dog is still going for someone.",
-        "Clean it under running water and cover it, and get it seen today: bites on the face, "
-        "hands or over a joint need A&E rather than a wait, and any bite that breaks the skin needs "
-        "checking for tetanus. Ring 999 or 911 if the bleeding is heavy or the wound is gaping.",
+        "Isırığı akan suyun altında birkaç dakika yıka, sonra temiz bir pansumanla kapat ve bugün "
+        "baktır - yüzde ya da elde bir ısırık acil servis demektir. Kanama ağırsa, yara açıksa ya "
+        "da köpek hâlâ birine saldırıyorsa 112'yi ara.",
+        "Akan suyun altında temizle ve kapat, ve bugün görülmesini sağla: yüzde, ellerde ya da "
+        "eklem üstündeki ısırıklar beklemek değil acil servis ister ve deriyi açan her ısırık "
+        "tetanos için kontrol edilmelidir. Kanama ağırsa ya da yara açıksa 112'yi ara.",
     ),
     # A bite on an animal is the vet's, and a cat's bite is the one that abscesses fastest, so the
     # cat gets the teeth said out loud and everything else gets the wound.
@@ -1959,21 +1960,21 @@ REPLIES = {
     # person and the wrong thing for a dog, cat or rabbit, and the tooth has a few hours rather
     # than the half hour a person's does.
     "pet_tooth": (
-        "That one is the vet's, not a dentist's: keep the tooth in milk and get them seen today - a "
-        "tooth that goes back within a few hours has the best chance. Don't push it back in "
-        "yourself, keep them calm and away from chews, and ring the emergency vet if the bleeding "
-        "will not stop or their breathing changes.",
+        "Bu diş hekiminin değil veterinerin işi: dişi sütte sakla ve bugün görülmelerini sağla - "
+        "birkaç saat içinde yerine konan dişin şansı en yüksektir. Kendin yerine itmeye çalışma, "
+        "sakin tut ve çiğneyecek bir şeyden uzak tut; kanama durmazsa ya da nefesleri değişirse "
+        "acil veterineri ara.",
     ),
     "pet_bitten_cat": (
-        "Ring the vet today rather than wait and see: a cat's teeth push bacteria deep, so a bite "
-        "abscesses within a day or two, and one over a joint or on the face is the case they want "
-        "to see fastest. Bathe it with cooled boiled water and salt, keep antiseptic off it and stop "
-        "the cat licking it. Then report the dog to the council's dog warden with the date, time and "
-        "place, and say if a person was bitten too.",
-        "That is a vet visit today, not a wait-and-see: bites from a dog tear and infect, and a cat "
-        "goes downhill quietly. Keep them warm and quiet on the way and ring ahead so they are ready. "
-        "Report the dog to the council's dog warden as well - a dog that has attacked another animal "
-        "is their job - and keep the vet's note for the report.",
+        "Bekleyip görmek yerine bugün veterinerini ara: bir kedinin dişleri bakteriyi derine iter, "
+        "o yüzden bir ısırık bir iki gün içinde apse yapar ve eklem üstünde ya da yüzde olan en "
+        "hızlı görülmek istenen durumdur. Kaynatılıp soğutulmuş su ve tuzla yıka, antiseptik sürme "
+        "ve kedinin yalamasını engelle. Sonra köpeği tarih, saat ve yerle belediyenin hayvan "
+        "barınağına/zoonomi ekiplerine bildir ve bir insan da ısırıldıysa söyle.",
+        "Bu bekleyip görmek değil bugün veteriner ziyareti demektir: bir köpeğin ısırıkları yırtar "
+        "ve enfekte eder, kedi ise sessizce kötüleşir. Yolda sıcak ve sessiz tut ve hazır olsunlar "
+        "diye önceden ara. Köpeği ayrıca belediyenin ilgili birimine bildir - başka bir hayvana "
+        "saldıran bir köpek onların işidir - ve bildirim için veterinerin notunu sakla.",
     ),
     "pet_bitten": (
         "That is a vet visit today, not a wait-and-see: a bite that tears the skin infects quickly, "
