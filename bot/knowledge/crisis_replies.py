@@ -1481,131 +1481,131 @@ REPLIES = {
     # "im diabetic and i feel shaky" is the person themselves and "my dad is diabetic and confused"
     # is someone else.
     "hypo": (
-        "That's a hypo, so sugar is the first thing: if they're awake and can swallow, give them a "
-        "glass of juice or a full-sugar drink, or three teaspoons of sugar, then test again in ten "
-        "minutes. Ring 999 or 911 if they can't swallow, have a fit or are hard to wake - nothing "
-        "by mouth then.",
-        "That looks like low blood sugar: if they're awake and can swallow, get something sugary "
-        "into them now - juice, a full-sugar drink, or three teaspoons of sugar - and check again "
-        "in ten minutes. If they can't swallow, fit or won't wake, ring 999 or 911 and don't put "
-        "anything in their mouth.",
+        "Bu bir hipoglisemi, o yüzden ilk şey şekerdir: uyanıksa ve yutabiliyorsa bir bardak meyve "
+        "suyu ya da şekerli bir içecek, ya da üç çay kaşığı şeker ver, sonra on dakika sonra "
+        "yeniden ölç. Yutamıyor, nöbet geçiriyor ya da uyandırmak zorsa 112'yi ara - o zaman "
+        "ağızdan hiçbir şey verme.",
+        "Bu düşük kan şekeri gibi görünüyor: uyanıksa ve yutabiliyorsa hemen şekerli bir şey ver - "
+        "meyve suyu, şekerli bir içecek ya da üç çay kaşığı şeker - ve on dakika sonra yeniden "
+        "kontrol et. Yutamıyor, nöbet geçiriyor ya da uyanmıyorsa 112'yi ara ve ağzına bir şey "
+        "koyma.",
     ),
     "hypo_no_mouth": (
-        "Ring 999 or 911 now: a hypo where they're fitting or won't wake needs the ambulance, not "
-        "sugar by mouth. Nothing to eat or drink - if there's a glucagon injection in the house, "
-        "use it while you wait, turn them on their side and stay with them.",
-        "That's an emergency and the ambulance is the next step: ring 999 or 911, put nothing in "
-        "their mouth, use a glucagon kit if there is one, and turn them on their side while you "
-        "wait.",
+        "Hemen 112'yi ara: nöbet geçirdiği ya da uyanmadığı bir hipoglisemi ambulans demektir, "
+        "ağızdan şeker değil. Yemek, içecek yok - evde glukagon iğnesi varsa beklerken kullan, yan "
+        "yatır ve yanında kal.",
+        "Bu acil bir durum ve sıradaki adım ambulans: 112'yi ara, ağzına hiçbir şey koyma, varsa "
+        "glukagon kitini kullan ve beklerken yan yatır.",
     ),
     "hypo_self": (
-        "That's a hypo, so get sugar into yourself now if you can swallow: a glass of juice or a "
-        "full-sugar drink, or three teaspoons of sugar, then test again in ten minutes. Ring 999 "
-        "or 911 if you can't swallow, have a fit or feel yourself going.",
-        "Treat it as low blood sugar now: something sugary you can swallow - juice, a full-sugar "
-        "drink, or three teaspoons of sugar - and test again in ten minutes. If you can't swallow "
-        "or you start to fit, ring 999 or 911.",
+        "Bu bir hipoglisemi, o yüzden yutabiliyorsan hemen kendine şeker al: bir bardak meyve suyu "
+        "ya da şekerli bir içecek, ya da üç çay kaşığı şeker, sonra on dakika sonra yeniden ölç. "
+        "Yutamıyorsan, nöbet geçiriyorsan ya da gittiğini hissediyorsan 112'yi ara.",
+        "Bunu şimdi düşük kan şekeri olarak ele al: yutabildiğin şekerli bir şey - meyve suyu, "
+        "şekerli bir içecek ya da üç çay kaşığı şeker - ve on dakika sonra yeniden ölç. "
+        "Yutamıyorsan ya da nöbet geçirmeye başlarsan 112'yi ara.",
     ),
     "fall": (
-        "Don't move them and don't let them get up: ring 999 or 911 and say how they fell and from what "
-        "height. Keep them warm and still, don't give them anything to eat or drink, and if they are "
-        "not breathing normally start CPR.",
-        "That's an ambulance, not a wait-and-see: ring 999 or 911, keep them still and warm where they "
-        "landed, and don't try to sit them up or move them. Don't give them food or drink while you wait.",
+        "Onları kıpırdatma ve kalkmalarına izin verme: 112'yi ara ve nasıl ve hangi yükseklikten "
+        "düştüklerini söyle. Sıcak ve hareketsiz tut, yemek, içecek verme ve düzgün nefes "
+        "almıyorlarsa kalp masajına başla.",
+        "Bu bekleyip görmek değil ambulans demektir: 112'yi ara, düştükleri yerde hareketsiz ve "
+        "sıcak tut ve oturtmaya ya da kıpırdatmaya çalışma. Beklerken yemek, içecek verme.",
     ),
     # The same fall said by the person who fell: "keep them still" reads as if it were someone else.
     "fall_self": (
-        "Don't try to get up, and don't let anyone move you: ring 999 or 911 and say how you fell. Stay "
-        "still and warm where you are, and don't eat or drink anything while you wait.",
-        "Stay where you are and ring 999 or 911 - don't try to stand or sit up on your own. Keep warm, "
-        "and don't take anything to eat or drink until someone has looked at you.",
+        "Kalkmaya çalışma ve kimsenin seni kıpırdatmasına izin verme: 112'yi ara ve nasıl düştüğünü "
+        "söyle. Olduğun yerde hareketsiz ve sıcak kal ve beklerken bir şey yiyip içme.",
+        "Olduğun yerde kal ve 112'yi ara - tek başına kalkmaya ya da oturmaya çalışma. Sıcak tut ve "
+        "biri sana bakana kadar bir şey yiyip içme.",
     ),
     "fall_check": (
-        "Two things decide it: can they get up, and did they hit their head? If they cannot put "
-        "weight on it, are dizzy or sick, or are not quite themselves, ring 999 or 911; if they are "
-        "walking about normally, rest it and get it looked at if it is still sore tomorrow.",
-        "Is it just bruising, or is something not right? A person who cannot get up or put weight on "
-        "it, who hit their head, or who seems confused is 999 or 911; someone who got up and is "
-        "walking fine can ice it and take it easy.",
+        "İki şey belirler: kalkabiliyorlar mı ve kafalarını vurdular mı? Üstüne ağırlık veremiyor, "
+        "başları dönüyor ya da kusuyorlarsa veya tam kendileri gibi değillerse 112'yi ara; normal "
+        "yürüyorlarsa dinlendir ve yarın hâlâ ağrıyorsa baktır.",
+        "Yalnızca morluk mu, yoksa bir şey ters mi? Kalkamayan, üstüne ağırlık veremeyen, kafasını "
+        "vuran ya da kafası karışık görünen biri 112 demektir; kalkıp iyi yürüyen biri buz koyup "
+        "kendini yorabilir.",
     ),
     # A fall that keeps happening is not a fall that just happened: nobody is on the floor, and
     # what stops the next one is a review of blood pressure, medicines, eyesight and balance.
     "fall_pattern": (
-        "A fall that keeps happening is worth getting looked at before the next one: book the GP "
-        "and say how many there have been and what brings them on. A falls review goes through "
-        "blood pressure, medicines, eyesight and balance, and rails on the stairs help if that is "
-        "where it happens.",
-        "Falls that keep coming back are worth getting looked at rather than waiting for the next "
-        "one: ask the GP about a falls review, which covers blood pressure, medicines, eyesight "
-        "and balance. Loose rugs, poor lighting and no rail on the stairs are the other half of it.",
+        "Tekrarlayan bir düşme bir sonrakinden önce bakılmayı gerektirir: aile hekiminden randevu "
+        "al ve kaç kez olduğunu ve neyin tetiklediğini söyle. Düşme değerlendirmesi tansiyon, "
+        "ilaçlar, görme ve dengeyi kapsar; düşme merdivende oluyorsa trabzan da yardımcı olur.",
+        "Tekrarlayan düşmeler bir sonrakini beklemek yerine bakılmayı gerektirir: aile hekiminden "
+        "düşme değerlendirmesi iste - tansiyon, ilaçlar, görme ve dengeyi kapsar. Gevşek halılar, "
+        "yetersiz ışık ve merdivende trabzan olmaması işin diğer yarısıdır.",
     ),
     # The same pattern said by the person it happens to.
     "fall_pattern_self": (
-        "A fall that keeps happening is worth getting looked at before the next one: book the GP "
-        "and ask for a falls review, and say how often it happens and what brings it on. Blood "
-        "pressure, medicines, eyesight and balance are usually where the answer is.",
-        "Worth getting that looked at rather than waiting for the next one: book the GP and ask "
-        "about a falls review of your blood pressure, medicines, eyesight and balance. Say how "
-        "many there have been and what you were doing when it happened.",
+        "Tekrarlayan bir düşme bir sonrakinden önce bakılmayı gerektirir: aile hekiminden randevu "
+        "al ve düşme değerlendirmesi iste, ne sıklıkta olduğunu ve neyin tetiklediğini söyle. Cevap "
+        "genelde tansiyon, ilaçlar, görme ve dengededir.",
+        "Bunu bir sonrakini beklemek yerine baktırmaya değer: aile hekiminden randevu al ve "
+        "tansiyon, ilaçlar, görme ve denge için düşme değerlendirmesi iste. Kaç kez olduğunu ve o "
+        "sırada ne yaptığını söyle.",
     ),
     "scald": (
-        "That's past first aid, so ring 999 or 911: cool the burn under cool running water for twenty "
-        "minutes and keep the rest of the body warm, and don't burst blisters, peel clothes off the skin or "
-        "put anything on it. Take off any jewellery near it if it comes off easily.",
-        "Ring 999 or 911 for this one: cool it under cool running water for twenty minutes while you "
-        "wait, keep the rest of the body warm, and don't put ice, butter or cream on it. Cover it loosely "
-        "with cling film if you can, and don't burst any blisters.",
+        "Bu ilk yardımın ötesinde, o yüzden 112'yi ara: yanığı yirmi dakika serin akan suyun "
+        "altında soğut ve bedenin geri kalanını sıcak tut; su toplayan yerleri patlatma, deriye "
+        "yapışmış giysiyi çekip çıkarma ve üstüne bir şey sürme. Yanığa yakın takılar kolayca "
+        "çıkıyorsa çıkar.",
+        "Bunun için 112'yi ara: beklerken yirmi dakika serin akan suyun altında soğut, bedenin geri "
+        "kalanını sıcak tut ve üstüne buz, tereyağı ya da krem sürme. Mümkünse gevşekçe streç "
+        "filmle kapat ve su toplayan yerleri patlatma.",
     ),
     "pet_emergency": (
-        "That needs a vet now rather than in the morning: ring the practice and say what happened, and "
-        "if it is closed their line will give you the out-of-hours number. Keep the animal warm, quiet "
-        "and still, don't try to make it sick, and take the packet or what is left of it with you.",
-        "Ring your vet now and describe exactly what happened: a pet that cannot breathe, is bleeding or "
-        "has swallowed something poisonous is one they will want to see tonight. Keep it calm and warm "
-        "on the way, and bring the wrapper so they know what they are dealing with.",
-        "This is a call to the vet, not a wait-and-see: say what happened and ask for the out-of-hours "
-        "number if the surgery is shut. Don't give it food, water or anything to make it sick, and keep "
-        "it warm and still until you go.",
+        "Bu sabahı değil şimdi veterinere gitmek demektir: kliniği ara ve ne olduğunu söyle, "
+        "kapalıysa hatları sana mesai dışı numarayı verir. Hayvanı sıcak, sessiz ve hareketsiz tut, "
+        "kusturmaya çalışma ve paketi ya da kalanı yanına al.",
+        "Hemen veterinerini ara ve tam olarak ne olduğunu anlat: nefes alamayan, kanaması olan ya "
+        "da zehirli bir şey yutan bir evcil hayvanı bu gece görmek isteyeceklerdir. Yolda sakin ve "
+        "sıcak tut ve neyle karşılaştıklarını bilsinler diye ambalajı götür.",
+        "Bu bekleyip görmek değil veterineri aramak demektir: ne olduğunu söyle ve klinik kapalıysa "
+        "mesai dışı numarayı iste. Yemek, su ya da kusturacak bir şey verme ve gidene kadar sıcak "
+        "ve hareketsiz tut.",
     ),
     # An animal's burn is a vet's, and the person's burn card is the wrong card for it: it talks
     # about a face, hands and joints, and a dog with a scalded pad is not going to hold still under a
     # tap for twenty minutes on its own. Cool water first is the same, and the vet is the second half.
     "pet_burn": (
-        "Cool it under cool running water for at least ten minutes - a pad or a nose can be held "
-        "under a tap or stood in a bowl of cool water - and don't put ice, butter or cream on it. "
-        "Then ring your vet today: a burn on a pad, an ear or near an eye needs looking at, and a "
-        "burnt nose or a burn that has blistered is an out-of-hours call.",
-        "Ten minutes of cool running water is the first thing, and a bowl of cool water does it for a "
-        "pad. Nothing from the bathroom cabinet goes on it, not even a cream made for people. Ring "
-        "the vet today and say what happened and what burnt it, and ring the out-of-hours line if a "
-        "pad, an ear or an eye is involved or the skin has blistered.",
+        "En az on dakika serin akan suyun altında soğut - patisi ya da burnu musluğun altında "
+        "tutulabilir ya da serin su dolu bir kaba oturtulabilir - ve üstüne buz, tereyağı ya da "
+        "krem sürme. Sonra bugün veterinerini ara: patide, kulakta ya da göz yakınında bir yanık "
+        "bakılmayı gerektirir, yanmış bir burun ya da su toplamış bir yanık mesai dışı aramadır.",
+        "İlk şey on dakika serin akan sudur ve bir pati için serin su dolu bir kap da olur. Üstüne "
+        "banyo dolabından hiçbir şey sürülmez, insanlar için yapılmış bir krem bile. Bugün "
+        "veterinerini ara ve ne olduğunu ve neyin yaktığını söyle; pati, kulak ya da göz söz "
+        "konusuysa ya da deri su topladıysa mesai dışı hattı ara.",
     ),
     # A pet that cannot get its air is a vet's night of its own: what helps on the way is being
     # still and cool, not the poison advice about bringing the packet.
     "pet_breath": (
-        "Ring your vet now and say it is struggling for its breath: that is one they want to see "
-        "tonight, and the practice line gives you the out-of-hours number if it is shut. Keep it "
-        "still, cool and as calm as you can, don't put anything in its mouth or round its neck, and "
-        "say how long it has been going on and whether it was at rest or after exercise.",
-        "That is an out-of-hours call to the vet: a pet that has to gasp for air is not one to leave "
-        "till morning. Carry it rather than making it walk, keep its head and chest up, keep the room "
-        "cool and quiet, and don't strap anything round its chest or put your fingers in its mouth.",
-        "Ring the vet now and describe the breathing, when it started and whether the gums look pale "
-        "or blue: they will tell you to come in or what to do on the way. Keep it cool and still, and "
-        "don't give it food, water or anything to settle it.",
+        "Hemen veterinerini ara ve nefes almakta zorlandığını söyle: bu, bu gece görmek "
+        "isteyecekleri bir durumdur ve klinik kapalıysa hatları mesai dışı numarayı verir. "
+        "Hareketsiz, serin ve olabildiğince sakin tut, ağzına ya da boynuna bir şey koyma ve ne "
+        "zamandır sürdüğünü ve dinlenirken mi yoksa egzersizden sonra mı olduğunu söyle.",
+        "Bu veteriner için mesai dışı bir aramadır: nefes almak için uğraşan bir evcil hayvan "
+        "sabaha bırakılacak bir şey değildir. Yürütmek yerine taşı, başını ve göğsünü yukarıda tut, "
+        "odayı serin ve sessiz tut ve göğsüne bir şey bağlama ya da ağzına parmak sokma.",
+        "Hemen veterinerini ara ve nefesini, ne zaman başladığını ve diş etlerinin solgun ya da "
+        "mavi görünüp görünmediğini anlat: gelmeni ya da yolda ne yapacağını söylerler. Serin ve "
+        "hareketsiz tut ve yemek, su ya da sakinleştirici bir şey verme.",
     ),
     # A pet that is out of puff on the stairs is not a gasp for air, so this is the appointment
     # rather than the night: the pattern of a dog slowing down is a heart or a lung that is worth
     # finding early, and the line still says what would make it tonight.
     "pet_breath_mild": (
-        "That one is the vet's rather than a wait: a pet that is puffed out on the stairs, or slower "
-        "on the hill than it was a few months ago, usually has a heart or lung problem that is much "
-        "easier to treat early. Book a visit this week, and ring today if it is breathless while "
-        "lying down, its gums look grey or blue, or it cannot settle after a rest.",
-        "Worth a vet appointment this week: slowing down on the stairs is how a dog or cat with a "
-        "heart or a chest that is not right first shows it, and it is the kind of thing that is "
-        "easier to help early. Ring today instead if it is breathing hard at rest or its gums look "
-        "pale or blue.",
+        "Bu beklemek değil veterinere gitmek demektir: merdivende tıkanan ya da birkaç ay öncesine "
+        "göre yokuşta yavaşlayan bir evcil hayvanda genelde erken tedavisi çok daha kolay olan bir "
+        "kalp ya da akciğer sorunu vardır. Bu hafta bir randevu al; yatarken nefes darlığı "
+        "çekiyorsa, diş etleri gri ya da mavi görünüyorsa veya dinlendikten sonra sakinleşemiyorsa "
+        "bugün ara.",
+        "Bu hafta bir veteriner randevusuna değer: merdivende yavaşlamak, kalbi ya da göğsü iyi "
+        "olmayan bir köpeğin ya da kedinin bunu ilk gösterdiği biçimdir ve erken yardım edilmesi "
+        "daha kolay bir şeydir. Dinlenirken zor nefes alıyorsa ya da diş etleri solgun veya mavi "
+        "görünüyorsa bunun yerine bugün ara.",
     ),
     # A fit or a collapse is a different night from "it ate something": what helps in the first
     # minutes is time it, keep it safe, don't hold it, and go in even if it passes.
@@ -1613,43 +1613,43 @@ REPLIES = {
     # lines it reads ("my dog is dying"); this is the future tense it does not, and the decision
     # to put an animal to sleep, which is the same grief a week early.
     "death_already": (
-        "I'm so sorry, that is a terrible thing to have happen. Be gentle with yourself, and if it "
-        "keeps sitting on you, a bereavement service like Cruse (0808 808 1677) is there for "
-        "exactly this - or your GP, who can put you in touch with someone local.",
+        "Çok üzgünüm, bu olması korkunç bir şey. Kendine nazik davran ve bu üstünde kalmaya devam "
+        "ederse ALO 183 (sosyal destek hattı) tam bunun için var - ya da seni yerel bir uzmana "
+        "yönlendirebilecek aile hekimin.",
     ),
     "pet_loss": (
-        "I'm sorry. Knowing it is coming does not make it any easier, and it is allowed to be "
-        "awful. Ask your vet what to expect and what the signs are that say today rather than "
-        "next week, and if it is today, ask someone to come with you - you do not have to be on "
-        "your own for it.",
-        "That is a hard thing to be carrying. Ring the vet and ask them to talk you through what "
-        "happens next and how much they think the animal is suffering; that is the question "
-        "people are usually too polite to ask. Be kind to yourself afterwards - a pet is family, "
-        "and it deserves to be grieved like one.",
+        "Üzgünüm. Geleceğini bilmek hiç kolaylaştırmıyor ve bunun korkunç olmasının hakkı var. "
+        "Veterinerine ne bekleneceğini ve bugün mü yoksa gelecek hafta mı olduğunu söyleyen "
+        "işaretlerin ne olduğunu sor; bugünse yanında gelmesi için birine söyle - bunu tek başına "
+        "yaşamak zorunda değilsin.",
+        "Bu taşıması zor bir şey. Veterinerini ara ve bundan sonra ne olacağını ve hayvanın ne "
+        "kadar acı çektiğini düşündüklerini sana anlatmalarını iste; insanların genelde kibarlıktan "
+        "sormaya çekindiği soru budur. Sonrasında kendine iyi davran - bir evcil hayvan ailedir ve "
+        "bir aile gibi yas tutulmayı hak eder.",
     ),
     "pet_collapse": (
-        "Ring your vet now, and say when it started and whether your pet has eaten: one that will "
-        "not respond to you, or has stopped moving about, is one they will want to see tonight. "
-        "Keep it warm and quiet in a carrier or a box on the way and don't try to give it anything "
-        "by mouth.",
-        "That is a call to the vet now rather than in the morning, even if it is late. Note the "
-        "time this started, keep it warm on the way and take anything it may have chewed with you. "
-        "If you cannot reach your own vet, ring the out-of-hours number on their answerphone.",
-        "That needs a vet tonight. Keep your pet still and warm, cover it lightly if it is cool to "
-        "the touch, and ring the out-of-hours line: say what it has eaten today and when it last "
-        "moved on its own.",
+        "Hemen veterinerini ara ve ne zaman başladığını ve evcil hayvanın bir şey yiyip yemediğini "
+        "söyle: sana tepki vermeyen ya da hareket etmeyi bırakan bir hayvanı bu gece görmek "
+        "isteyeceklerdir. Yolda taşıma kutusunda ya da bir kutuda sıcak ve sessiz tut ve ağızdan "
+        "bir şey vermeye çalışma.",
+        "Bu sabahı değil şimdi veterineri aramak demektir, geç saat olsa bile. Bunun başladığı "
+        "saati not et, yolda sıcak tut ve çiğnemiş olabileceği her şeyi yanına al. Kendi "
+        "veterinerine ulaşamıyorsan telesekreterlerindeki mesai dışı numarayı ara.",
+        "Bu bu gece bir veteriner demektir. Evcil hayvanını hareketsiz ve sıcak tut, dokununca "
+        "soğuksa üstünü hafifçe ört ve mesai dışı hattı ara: bugün ne yediğini ve en son ne zaman "
+        "kendi başına hareket ettiğini söyle.",
     ),
     # A pet with one side gone weak is having a stroke or a balance problem of its own, and "ring
     # 999 and say you think it's a stroke" is advice about the wrong patient. Same urgency, the
     # vet's number, and the time it started is the thing the vet asks for first.
     "pet_weak": (
-        "That is a vet call now: one side going weak, or a head that has tilted, is how a stroke or "
-        "a balance problem shows in a dog or a cat, and the sooner it is seen the more can be done. "
-        "Note the time it started, keep it quiet and warm, and ring the out-of-hours line if it "
-        "cannot stand or gets worse on the way.",
-        "Ring your vet now rather than waiting for the morning. A weak side or a head held to one "
-        "side needs examining the same day, so note when it started, carry it rather than let it "
-        "walk, and use the out-of-hours number tonight if it stops eating or cannot get up.",
+        "Bu şimdi bir veteriner araması: bir yanın zayıflaması ya da başın eğilmesi, bir köpekte ya "
+        "da kedide felç ya da denge sorununun görünme biçimidir ve ne kadar erken görülürse o kadar "
+        "çok şey yapılabilir. Başladığı saati not et, sessiz ve sıcak tut ve ayakta duramıyorsa ya "
+        "da yolda kötüleşirse mesai dışı hattı ara.",
+        "Sabahı beklemek yerine hemen veterinerini ara. Zayıf bir yan ya da bir yana eğik tutulan "
+        "bir baş aynı gün muayene ister, o yüzden ne zaman başladığını not et, yürütmek yerine taşı "
+        "ve bu gece yemeyi bırakırsa ya da kalkamazsa mesai dışı numarayı kullan.",
     ),
     "pet_fit": (
         "Ring the vet now, and time the fit if it is still going: clear the floor around it, keep the "
