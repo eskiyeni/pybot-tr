@@ -1326,158 +1326,156 @@ REPLIES = {
         "kadar içeri girme.",
     ),
     "co_going_off": (
-        "A carbon monoxide alarm that chirps now and then is usually the battery, so change it "
-        "today. If it's the full alarm going off, get everyone outside and ring the gas emergency "
-        "line - 0800 111 999 in the UK, or 911 - and don't touch switches or use flames.",
-        "Work out which it is: a single chirp is the battery, so change it; the full alarm means "
-        "get everyone out and ring 0800 111 999 (UK) or 911, with no switches and no flames. If "
-        "anyone has a headache or feels sick, treat it as the real thing and call 999 or 911.",
+        "Arada bir bip sesi çıkaran karbon monoksit alarmı genelde pildir, o yüzden bugün değiştir. "
+        "Tam alarm çalıyorsa herkesi dışarı çıkar ve gaz acil hattını ara: 112 - ve düğmelere "
+        "dokunma, alev kullanma.",
+        "Hangisi olduğunu anla: tek bir bip pil demektir, değiştir; tam alarm herkesi dışarı çıkar "
+        "ve 112'yi ara demektir, düğme yok, alev yok. Biri baş ağrısı çekiyor ya da midesi "
+        "bulanıyorsa bunu gerçekmiş gibi ele al ve 112'yi ara.",
     ),
     "co_leak": (
-        "Get everyone out into fresh air and ring 999 or 911, and say you think it's carbon "
-        "monoxide. Don't go back in, and don't switch anything on or off on the way out.",
-        "That's a gas you can't smell, so treat it as real: open what windows you pass, get "
-        "everyone outside and ring 999 or 911. No flames, no switches, and nobody goes back in "
-        "until the fire service says it's safe.",
+        "Herkesi temiz havaya çıkar ve 112'yi ara, karbon monoksit olduğunu düşündüğünü söyle. "
+        "İçeri geri girme ve çıkarken hiçbir şeyi açıp kapatma.",
+        "Bu kokusu alınamayan bir gazdır, o yüzden gerçekmiş gibi ele al: geçtiğin pencereleri aç, "
+        "herkesi dışarı çıkar ve 112'yi ara. Alev yok, düğme yok ve itfaiye güvenli olduğunu "
+        "söyleyene kadar kimse içeri girmez.",
     ),
     "co_place": (
-        "Fit it near where you sleep, and by the boiler or gas fire if you have one - at head "
-        "height, not tucked behind furniture or right by the cooker. Press its test button when "
-        "you put it up and keep the unit until the date on the back.",
-        "Put it in the hall outside the bedrooms or on the landing, and a second one near the "
-        "boiler: that's where you'd be breathing the gas at night. Being at head height is enough, "
-        "since the gas spreads through the room.",
+        "Uyuduğun yere yakın monte et, kazan ya da gaz sobası varsa onların yanına - baş "
+        "yüksekliğinde, mobilyanın arkasına sıkıştırmadan ya da ocağın hemen yanına koymadan. "
+        "Kurarken test düğmesine bas ve kutuyu arkasındaki tarihe kadar sakla.",
+        "Yatak odalarının dışındaki koridora ya da sahanlığa ve kazanın yanına ikinci bir tane koy: "
+        "gece gazı soluyacağın yer oralar. Baş yüksekliğinde olması yeterli, çünkü gaz odaya "
+        "yayılır.",
     ),
     "co_test": (
-        "Press the test button on the alarm itself - if it's silent, change the battery and try "
-        "again - and fit a new unit when it's past the date on the back, usually five to ten "
-        "years. Put it where you'd breathe at night: by the bedrooms, and by the boiler if you "
-        "have one.",
-        "Use the test button on the unit, not a lighter or a match, and change the battery when "
-        "it chirps; after five to ten years replace the whole alarm. Fit it near where you sleep, "
-        "not tucked behind furniture or right next to the cooker.",
+        "Alarmın kendi test düğmesine bas - sessizse pili değiştir ve yeniden dene - ve arkasındaki "
+        "tarih geçince yeni bir ünite tak, genelde beş ila on yılda. Gece soluyacağın yere koy: "
+        "yatak odalarının yanına ve varsa kazanın yanına.",
+        "Ünitenin test düğmesini kullan, çakmak ya da kibrit değil, ve bip sesi çıkınca pili "
+        "değiştir; beş ila on yıl sonra alarmın tamamını değiştir. Uyuduğun yere yakın monte et, "
+        "mobilyanın arkasına ya da ocağın hemen yanına değil.",
     ),
     "co_fact": (
-        "Carbon monoxide mixes evenly with the air instead of sinking, so the alarm works at "
-        "breathing height and doesn't need to be on the ceiling. You can't see or smell it, which "
-        "is why an alarm and a yearly boiler service are the only warning you get.",
-        "It weighs about the same as air and spreads through a room, so don't rely on putting a "
-        "detector high or low - anywhere at head height works. There's no smell and no colour to "
-        "it, so a headache that eases in fresh air is often the first sign.",
+        "Karbon monoksit batmak yerine havayla eşit şekilde karışır, o yüzden alarm nefes "
+        "yüksekliğinde çalışır ve tavana gerek yoktur. Göremez ve koklayamazsın, bu yüzden alarm ve "
+        "yıllık kazan bakımı tek uyarındır.",
+        "Yaklaşık hava kadar ağır ve odaya yayılır, o yüzden dedektörü yükseğe ya da alçağa koymaya "
+        "güvenme - baş yüksekliğinde herhangi bir yer olur. Kokusu ve rengi yoktur, bu yüzden temiz "
+        "havada geçen bir baş ağrısı genelde ilk işarettir.",
     ),
     "co_mention": (
-        "Carbon monoxide has no smell and no colour, so an alarm near where you sleep is the only "
-        "warning you get: press its test button monthly, change the battery when it chirps, and "
-        "replace the unit every five to ten years. If one ever sounds, or anyone has a headache "
-        "with it, get everyone out and ring 999 or 911.",
-        "An alarm is worth having in any home with a boiler, cooker or fire: fit it near the "
-        "bedrooms, press its test button monthly, and replace the whole unit every five to ten "
-        "years. The gas itself gives you a headache, dizziness or nausea before anything worse, so "
-        "treat those with a boiler in the house as a reason to get out and ring 999 or 911.",
+        "Karbon monoksitin kokusu ve rengi yoktur, o yüzden uyuduğun yere yakın bir alarm tek "
+        "uyarındır: test düğmesine ayda bir bas, bip sesi çıkınca pili değiştir ve üniteyi beş ila "
+        "on yılda bir yenile. Bir gün çalarsa ya da biri baş ağrısı çekiyorsa herkesi dışarı çıkar "
+        "ve 112'yi ara.",
+        "Kazan, ocak ya da soba olan her evde bir alarm bulunmaya değer: yatak odalarının yanına "
+        "monte et, test düğmesine ayda bir bas ve ünitenin tamamını beş ila on yılda bir yenile. "
+        "Gaz, daha kötü bir şeyden önce baş ağrısı, baş dönmesi ya da bulantı verir, o yüzden evde "
+        "kazan varken bunları dışarı çıkıp 112'yi arama sebebi say.",
     ),
     # A bone that is only annoying wants the same-day check, not the ambulance: don't poke at it,
     # don't swallow bread after it, and don't leave it if the swallow or the voice changes.
     "bone_throat": (
-        "Don't poke at it with a finger and don't try to push it down with bread. If you can still "
-        "swallow your own spit and breathe, ring 111 and get it checked today; if you can't swallow "
-        "spit, are drooling or fighting for breath, that's 999 or 911.",
-        "Leave it alone - no fingers down the throat and no bread to push it down. Ring 111 for a "
-        "same-day check if you can swallow your spit and breathe; if you can't swallow, are "
-        "drooling or struggling for breath, ring 999 or 911 now.",
+        "Parmağınla kurcalama ve ekmeği bastırmaya çalışma. Kendi salyanı yutabiliyor ve nefes "
+        "alabiliyorsan ALO 182'yi ara ve bugün kontrol ettir; salyanı yutamıyor, salyan akıyor ya "
+        "da nefes için çabalıyorsan bu 112 demektir.",
+        "Dokunma - boğaza parmak sokma, bastırmak için ekmek yok. Salyanı yutabiliyor ve nefes "
+        "alabiliyorsan aynı gün kontrol için ALO 182'yi ara; yutamıyor, salyan akıyor ya da nefes "
+        "almakta zorlanıyorsan hemen 112'yi ara.",
     ),
     "bone_throat_red": (
-        "That's 999 or 911 now: a bone that stops them swallowing their own spit, or makes the "
-        "breathing hard, needs it out by someone who can see it. Keep them sitting up, don't put "
-        "fingers or food in, and stay with them until help comes.",
-        "Ring 999 or 911 straight away - not being able to swallow spit, drooling or fighting for "
-        "breath means an ambulance. Sit them upright, nothing by mouth and no fingers down the "
-        "throat, and stay with them.",
+        "Bu şimdi 112 demektir: kendi salyasını yutmasını engelleyen ya da nefesi zorlaştıran bir "
+        "kemik, ancak onu görebilen biri tarafından çıkarılmalı. Dik oturt, parmak ya da yiyecek "
+        "sokma ve yardım gelene kadar yanında kal.",
+        "Hemen 112'yi ara - salyasını yutamama, salyanın akması ya da nefes için çabalamak ambulans "
+        "demektir. Dik oturt, ağızdan hiçbir şey ve boğaza parmak yok, yanlarında kal.",
     ),
     "blue": (
-        "Blue or grey lips or face mean not enough oxygen is getting through: ring 999 or 911 now, "
-        "keep them sitting up if that is easier for their breathing, and stay with them. Say when it "
-        "started and whether there is a rash that does not fade under a glass.",
-        "That colour change is a 999 or 911 call now, not a wait-and-see. Keep them sitting up "
-        "if that is easier for their breathing, stay with them, and say when it started and "
-        "whether there is a rash that does not fade under a glass.",
+        "Mavi ya da gri dudaklar veya yüz, yeterli oksijen geçmediği anlamına gelir: hemen 112'yi "
+        "ara; nefesi için kolaysa dik oturt ve yanlarında kal. Ne zaman başladığını ve bardak "
+        "altında solmayan bir döküntü olup olmadığını söyle.",
+        "Bu renk değişikliği bekleyip görmek değil şimdi 112 demektir. Nefesi için kolaysa dik "
+        "oturt, yanlarında kal ve ne zaman başladığını ve bardak altında solmayan bir döküntü olup "
+        "olmadığını söyle.",
     ),
     # The reader's own lips, said in the second person: "my lips are blue" is not a stranger's
     # colour, and "keep them sitting up" reads as advice about somebody else.
     "blue_self": (
-        "Blue or grey lips or face mean not enough oxygen is getting through: ring 999 or 911 now, "
-        "sit yourself up so it is easier to breathe, and stay on the line. Say when it started and "
-        "whether you have a rash that does not fade under a glass.",
-        "That colour change is a 999 or 911 call now, not a wait-and-see. Sit up rather than lying "
-        "flat, stay on the line, and say when it started and whether there is a rash that does not "
-        "fade under a glass.",
+        "Mavi ya da gri dudaklar veya yüz, yeterli oksijen geçmediği anlamına gelir: hemen 112'yi "
+        "ara, nefes alman kolaylaşsın diye dik otur ve hatta kal. Ne zaman başladığını ve bardak "
+        "altında solmayan bir döküntün olup olmadığını söyle.",
+        "Bu renk değişikliği bekleyip görmek değil şimdi 112 demektir. Düz yatmak yerine dik otur, "
+        "hatta kal ve ne zaman başladığını ve bardak altında solmayan bir döküntün olup olmadığını "
+        "söyle.",
     ),
     # Something up a nose or in an ear: the battery burns tissue within hours, and the ordinary
     # object is one gentle blow rather than a cotton bud.
     "object_in_head": (
-        "Don't poke at it: nothing else up there, no cotton buds and no tweezers. If they can breathe "
-        "through the other side, one gentle blow with the other nostril pinched and the mouth shut "
-        "can shift it; if it won't come out, that is urgent care or A&E today. In an ear, nothing "
-        "goes in and no drops - it needs looking at today.",
-        "Leave it alone and get it looked at today: nothing else up there, no cotton buds, because "
-        "poking at a bead or a pea pushes it further up. "
-        "In the nose, pinch the clear nostril and ask them to blow gently once; in the ear, nothing "
-        "goes in and no drops. A&E or urgent care if it will not come out.",
+        "Kurcalama: oraya başka bir şey yok, kulak pamuğu ve cımbız yok. Diğer taraftan nefes "
+        "alabiliyorlarsa, diğer burun deliğini kapatıp ağzı kapalı olarak bir kez nazikçe sümkürmek "
+        "onu kaydırabilir; çıkmıyorsa bu bugün acil bakım ya da acil servis demektir. Kulakta ise "
+        "içeri hiçbir şey girmez ve damla yok - bugün bakılması gerekir.",
+        "Dokunma ve bugün baktır: oraya başka bir şey yok, kulak pamuğu yok, çünkü bir boncuğu ya "
+        "da nohutu kurcalamak onu daha içeri iter. Burunda açık deliği kapat ve bir kez nazikçe "
+        "sümkürmelerini söyle; kulakta içeri hiçbir şey girmez ve damla yok. Çıkmazsa acil servis "
+        "ya da acil bakım.",
     ),
     "object_in_head_battery": (
-        "A button battery up the nose or in an ear is A&E now, not later: it burns the tissue within "
-        "hours. Don't try to pull it out or put drops in, and ring 999 or 911 if they are finding it "
-        "hard to breathe.",
-        "That one cannot wait for a GP: a button battery in a nose or an ear burns what it touches, "
-        "so go straight to A&E and keep them upright. Don't fish for it and don't put anything in "
-        "the ear. Struggling to breathe or a nosebleed that won't stop means 999 or 911.",
+        "Buruna ya da kulağa kaçan düğme pil sonra değil şimdi acil servis demektir: dokuyu saatler "
+        "içinde yakar. Çekip çıkarmaya ya da damla koymaya çalışma ve nefes almakta zorlanıyorlarsa "
+        "112'yi ara.",
+        "Bu aile hekimini bekleyemez: burunda ya da kulakta bir düğme pil dokunduğu yeri yakar, o "
+        "yüzden doğruca acil servise git ve dik tut. Balık tutar gibi arama ve kulağa bir şey "
+        "koyma. Nefes almakta zorlanma ya da durmayan burun kanaması 112 demektir.",
     ),
     "swallowed_thing": (
-        "Ring 111 (or your local urgent line) today rather than waiting, and keep an identical one to "
-        "show them; don't make them sick. Coughing, drooling, pain when they swallow or trouble "
-        "breathing is 999 or 911 straight away.",
-        "Ring 111 (or your local urgent line) today and take a spare of whatever it was with you; "
-        "don't make them sick and don't give them food or drink for now. Coughing, drooling or "
-        "struggling to breathe means 999 or 911 instead.",
+        "Beklemek yerine bugün ALO 182'yi ara, onlara göstermek için aynısından bir tane sakla; "
+        "kusturma. Öksürük, salya akması, yutarken ağrı ya da nefes almada zorluk hemen 112 "
+        "demektir.",
+        "Bugün ALO 182'yi ara ve ne olduysa yanına bir yedeğini al; kusturma ve şimdilik yemek, "
+        "içecek verme. Öksürük, salya akması ya da nefes almakta zorlanma bunun yerine 112 "
+        "demektir.",
     ),
     "electric_burn": (
-        "Stop using it and unplug it if the plug is safe to touch, then put it outside on concrete "
-        "or stone, away from anything that can burn - not in a bag, a bin or the car. If it smokes, "
-        "sparks or catches alight, get everyone out and ring 999 or 911.",
-        "Unplug it if you can do it without touching anything hot, and take the device outside onto "
-        "something that can't burn; a lithium battery that is swelling or smoking can go up in "
-        "seconds. Ring 999 or 911 if there are flames or smoke in the room.",
+        "Kullanmayı bırak ve fişe dokunmak güvenliyse fişini çek, sonra dışarı beton ya da taşın "
+        "üstüne, yanabilecek her şeyden uzağa koy - çantaya, çöpe ya da arabaya değil. Duman "
+        "çıkarır, kıvılcım atar ya da tutuşursa herkesi dışarı çıkar ve 112'yi ara.",
+        "Sıcak bir şeye dokunmadan yapabiliyorsan fişini çek ve cihazı dışarı, yanmayacak bir "
+        "yüzeye götür; şişen ya da duman çıkaran bir lityum pil saniyeler içinde alev alabilir. "
+        "Odada alev ya da duman varsa 112'yi ara.",
     ),
     "mild_swallowed": (
-        "A mouthful of mouthwash, toothpaste or shampoo is not a poisoning: rinse your mouth out, "
-        "drink some water, and don't make yourself sick. Ring 111 if you feel sick, dizzy or "
-        "unsteady, and keep the bottle if you want to check what was in it.",
-        "A sip or a smear of the things in the bathroom cabinet - mouthwash, toothpaste, shampoo, "
-        "soap - is washed away with water, and making yourself sick does more harm than the "
-        "mouthful did. 111 will talk it through if you start to feel unwell.",
+        "Bir ağız dolusu gargara, diş macunu ya da şampuan zehirlenme değildir: ağzını çalkala, "
+        "biraz su iç ve kendini kusturma. Miden bulanıyor, başın dönüyor ya da dengesizsen ALO "
+        "182'yi ara ve içinde ne olduğunu kontrol etmek istersen şişeyi sakla.",
+        "Banyo dolabındaki şeylerden bir yudum ya da bir sürme - gargara, diş macunu, şampuan, "
+        "sabun - suyla giderilir ve kendini kusturmak o ağız dolusunun verdiğinden daha çok zarar "
+        "verir. Kendini kötü hissetmeye başlarsan ALO 182 konuyu seninle konuşur.",
     ),
     "swallowed_ordinary": (
-        "That is not an emergency on its own: a crayon, a bit of chalk, a smear of toothpaste or a "
-        "bit of soap goes through, so give them a drink of water, wipe out the mouth and keep an eye "
-        "on them for an hour or two. Ring 111 if they are sick or you are not sure, and 999 if they "
-        "get drowsy, limp, or struggle to breathe.",
-        "A little of a crayon, chalk, toothpaste or soap is not a 999 call: water to drink, wipe the "
-        "mouth out, and watch them for a couple of hours. 111 will talk it through with you if they "
-        "are sick or you are unsure, and drowsy, limp or struggling to breathe is the point to ring "
-        "999 or 911.",
+        "Bu tek başına acil değildir: bir pastel boya, biraz tebeşir, bir sürme diş macunu ya da "
+        "biraz sabun geçer, o yüzden bir bardak su ver, ağzını sil ve bir iki saat gözle. "
+        "Kusarlarsa ya da emin değilsen ALO 182'yi ara; uykulu, gevşek olurlarsa ya da nefes "
+        "almakta zorlanırlarsa 112'yi ara.",
+        "Pastel boya, tebeşir, diş macunu ya da sabundan azıcık 112'lik değildir: içmeleri için su "
+        "ver, ağzını sil ve bir iki saat gözle. Kusarlarsa ya da emin değilsen ALO 182 konuyu "
+        "seninle konuşur; uykulu, gevşek ya da nefes almakta zorlanıyor olmaları 112'yi arama "
+        "noktasıdır.",
     ),
     "poison": (
-        "Call 999 or 911 (or your poison control line: 111 in the UK, 1-800-222-1222 in the US) "
-        "now, even if they seem fine. Keep the bottle or packet and don't make them vomit.",
-        "Treat this as an emergency and ring 999 or 911 straight away, and keep the container so "
-        "the medics know what it was; 111 in the UK gives poisons advice if they seem well. Don't "
-        "try to make anyone sick.",
+        "İyi görünseler bile hemen 112'yi ara; zehir danışma için 114'ü de arayabilirsin. Şişeyi ya "
+        "da kutu paketi sakla ve kusturma.",
+        "Bunu acil bir durum olarak ele al ve hemen 112'yi ara, kutu veya şişeyi sakla ki sağlık "
+        "görevlileri ne olduğunu bilsin; iyi görünüyorlarsa zehir danışma hattı 114 bilgi verir. "
+        "Kimseyi kusturmaya çalışma.",
     ),
     # Somebody else took the overdose: the words have to be about them, not about the user.
     "poison_other": (
-        "Ring 999 or 911 now, even if they seem fine, and tell them what was taken and how much. "
-        "Keep the packet or bottle, stay with them and don't try to make them sick.",
-        "That's an ambulance job: ring 999 or 911 and say what they took and when. Keep the "
-        "container so the crew know what it was, stay with them, and don't make them vomit.",
+        "İyi görünseler bile hemen 112'yi ara ve ne alındığını ve ne kadarını söyle. Paketi ya da "
+        "şişeyi sakla, yanlarında kal ve kusturmaya çalışma.",
+        "Bu ambulanslık bir iş: 112'yi ara ve ne aldıklarını ve ne zaman aldıklarını söyle. Ekip ne "
+        "olduğunu bilsin diye kabı sakla, yanlarında kal ve kusturma.",
     ),
     # The sugar first, and the call only for the part sugar cannot fix. Said both ways, because
     # "im diabetic and i feel shaky" is the person themselves and "my dad is diabetic and confused"
