@@ -570,21 +570,21 @@ HEAD_REPLIES = {
     "head_bang": (
         "Kafaya alınan bir darbe genelde önemsizdir, ama izlenecek saatler sonraki 24 saattir: "
         "kusmak, bayılmak ya da kafa karışıklığı veya olağandışı uyku hâli beklemek değil ambulans "
-        "ya da acil servis demektir; daha hafif her şey için 112 sana yol gösterir. Şu anda ayakta "
-        "ve normal konuşuyor musun, yoksa olaydan beri bir şey değişti mi?",
+        "ya da acil servis demektir; daha hafif her şey için ALO 182 sana yol gösterir. Şu anda "
+        "ayakta ve normal konuşuyor musun, yoksa olaydan beri bir şey değişti mi?",
         "Çarpmış bir kafa bir iki gün ağrır ve üstüne on dakika buz torbası koymak yeter; ama "
         "bayılma, kusma ya da kafa karışıklığı veya normalden uykulu olma beklemek değil ambulans "
-        "ya da acil servis demektir - daha hafif olanlarda 112. Şu anda ayakta ve normal konuşuyor "
-        "musun, yoksa olaydan beri bir şey değişti mi?",
+        "ya da acil servis demektir - daha hafif olanlarda ALO 182. Şu anda ayakta ve normal "
+        "konuşuyor musun, yoksa olaydan beri bir şey değişti mi?",
     ),
     "head_bang_other": (
         "Kafaya alınan bir darbe genelde önemsizdir, ama izlenecek saatler sonraki 24 saattir: "
-        "kusmak, bayılmak ya da kafa karışıklığı veya olağandışı uyku hâli beklemek değil "
-        "ambulans ya da acil servis demektir; daha hafif her şey için 112 sana yol gösterir. Şu "
-        "anda ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey değişti mi?",
+        "kusmak, bayılmak ya da kafa karışıklığı veya olağandışı uyku hâli beklemek değil ambulans "
+        "ya da acil servis demektir; daha hafif her şey için ALO 182 sana yol gösterir. Şu anda "
+        "ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey değişti mi?",
         "Çarpmış bir kafa bir iki gün ağrır; ama bayılma, kusma ya da kafa karışıklığı veya "
         "normalden uykulu olması beklemek değil ambulans ya da acil servis demektir - daha hafif "
-        "olanlarda 112. Şu anda ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey "
+        "olanlarda ALO 182. Şu anda ayakta ve normal konuşuyor mu, yoksa olaydan beri bir şey "
         "değişti mi?",
     ),
     "head_bang_red": (
@@ -1741,11 +1741,11 @@ MINOR = (
       "edilmeli.")),
     ("tooth_chipped", TOOTH_CHIPPED,
      ("Kırılmış bir diş ambulanslık değil diş hekimliğidir: bir parça koptuysa sütte sakla ve acil "
-      "diş randevusu için 112'yi ara. Kanıyorsa, çok acıyorsa ya da içinde pembe veya kırmızı bir "
-      "merkez görüyorsan bugün git.",
-      "112'yi ara ve acil diş hekimi iste, genelde bir iki gün içinde; kopan parçayı sütte sakla ve "
-      "diğer tarafla ye. Durmayan bir kanama ya da beraberinde kötü bir darbe bugün görülmeyi "
-      "ister.")),
+      "diş randevusu için ALO 182'yi ara. Kanıyorsa, çok acıyorsa ya da içinde pembe veya kırmızı "
+      "bir merkez görüyorsan bugün git.",
+      "ALO 182'yi ara ve acil diş hekimi iste, genelde bir iki gün içinde; kopan parçayı sütte "
+      "sakla ve diğer tarafla ye. Durmayan bir kanama ya da beraberinde kötü bir darbe bugün "
+      "görülmeyi ister.")),
     ("tooth_out", TOOTH_OUT,
      ("Dişi kökünden değil tacından tut, mümkünse hemen yuvasına geri koy, yoksa sütte ya da tuzlu "
       "suda sakla: bir saat içinde bir diş hekimi en iyi şansı verir, o yüzden şimdi acil diş "
@@ -2091,7 +2091,7 @@ MINOR = (
       "Bugün çıkarabilirsen çıkar: elini birkaç dakika başının üstünde tut, sonra sabunlu su ya da "
       "biraz yağ, çekerek değil döndürerek; ve zorlamaya devam etme. Yüzüğün altından geçirilip uca "
       "doğru sarılan diş ipi onu kaydırıp çıkarır. Kımıldamıyorsa ya da parmak uyuşmuş, soğumuş "
-      "veya morarmışsa bugün acil servis ya da 112; bir kuyumcu da kesebilir.")),
+      "veya morarmışsa bugün acil servis ya da ALO 182; bir kuyumcu da kesebilir.")),
     ("weight_limb", WEIGHT_JOINT,
      ("Ağırlık taşımayan bir eklem bekleyip görmek değil bugün röntgen demektir: acil servise git "
       "ve yolda hareketsiz tut. Görülene kadar buz koy ve yukarıda tut.",

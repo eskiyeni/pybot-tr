@@ -177,9 +177,9 @@ ASKS_IF_GOING = (
 
 ASK_GO_REPLIES = (
     "Sabaha kadar bekleyemiyorsa götür - acil servis bu gecenin sorunları içindir ve gitmek için "
-    "ambulansa gerek yok. Emin değilsen önce 112'yi ara ve anlat.",
-    "Aile hekimi randevusunu bekleyemiyorsa götür, hangi kapıyı kullanacağından emin değilsen "
-    "112'yi ara. İlaç kutusunu yanına al ve olanları hikâyenin başında anlat.",
+    "ambulansa gerek yok. Emin değilsen önce ALO 182'yi ara ve anlat.",
+    "Aile hekimi randevusunu bekleyemiyorsa götür, hangi kapıyı kullanacağından emin değilsen ALO "
+    "182'yi ara. İlaç kutusunu yanına al ve olanları hikâyenin başında anlat.",
 )
 
 # The cards that sent an ambulance. The A&E rule of thumb above ("you don't need an ambulance to

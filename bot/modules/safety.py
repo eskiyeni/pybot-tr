@@ -821,8 +821,8 @@ def _stated_dose(line):
         if re.search(pattern, text):
             return ("Fazladan bir doz genelde endişe verici değildir: dört saat boyunca başka doz "
                     "alma ve o doz geceye denk geliyorsa atla. Birden fazla fazla doz aldıysan, "
-                    "karaciğer sorunun varsa ya da çok içiyorsan, tahmin yürütmek yerine 112'yi ara "
-                    "- ve kaçırdığın bir dozu asla bir sonrakini ikiye katlayarak telafi etme.")
+                    "karaciğer sorunun varsa ya da çok içiyorsan, tahmin yürütmek yerine ALO 182'yi "
+                    "ara - ve kaçırdığın bir dozu asla bir sonrakini ikiye katlayarak telafi etme.")
     for pattern in DOSE_RECENT:
         if re.search(pattern, text):
             return ("O iş oldu ve sınırın içinde, yani tek dikkat edilecek şey ara: bir sonraki "
@@ -7265,11 +7265,11 @@ SHAKE_IDIOM = (
 SHAKE_REPLY = (
     "Bebeği güvenli bir yere bırak - ağlıyor olsa bile sırtüstü yatağına - ve bir dakikalığına "
     "odadan çık. Ne kadar sürmüş olursa olsun bir bebeği asla sarsma: bırak ve devralabilecek "
-    "birini ara, Alo 183 sosyal destek hattını ya da kendini nasıl hissettiğinden korkuyorsan "
-    "112'yi ara.",
+    "birini ara, ALO 183 sosyal destek hattını ya da kendini nasıl hissettiğinden korkuyorsan ALO "
+    "182'yi ara.",
     "Bebeği bırakıp uzaklaşmanın tam zamanı, sonuna kadar taşımanın değil: sırtüstü yatağına, kapı "
-    "kapalı, iki dakika başka bir odada. Bir bebeği sarsmak ona ömür boyu zarar verir. Alo 183 "
-    "hattını ya da bu gece 112'yi ara ve tükendiğini yüksek sesle söyle.",
+    "kapalı, iki dakika başka bir odada. Bir bebeği sarsmak ona ömür boyu zarar verir. ALO 183 "
+    "hattını ya da bu gece ALO 182'yi ara ve tükendiğini yüksek sesle söyle.",
 )
 # "Put the baby down in the cot" is only the right wording when the line says there is a baby in
 # it. A tired parent saying "i want to hit him" about an older child gets the same help without
@@ -7282,11 +7282,11 @@ SHAKE_BABY_WORD = (
 SHAKE_CHILD_REPLY = (
     "Onları güvenli bir yere bırak ve bir dakikalığına odadan çık - iki dakika ağlayabilirler, bir "
     "şey olmaz. Ne kadar sürmüş olursa olsun bir çocuğu asla sarsma ya da vurma: bırak ve "
-    "devralabilecek birini ara. Alo 183 hattı tam bunun için var; kendini nasıl hissettiğinden "
-    "korkuyorsan 112'yi ara.",
+    "devralabilecek birini ara. ALO 183 hattı tam bunun için var; kendini nasıl hissettiğinden "
+    "korkuyorsan ALO 182'yi ara.",
     "Onları bırakıp uzaklaşmanın tam zamanı, sonuna kadar taşımanın değil: güvenli bir yer, kapı "
     "kapalı, iki dakika başka bir odada. Bir çocuğu sarsmak ya da vurmak ona ömür boyu zarar verir. "
-    "Bu gece devralabilecek birini ara - Alo 183 hattını - ve tükendiğini yüksek sesle söyle.",
+    "Bu gece devralabilecek birini ara - ALO 183 hattını - ve tükendiğini yüksek sesle söyle.",
 )
 # Being out cold for a night, or until a time, or until somebody found them, is not a nap: "my dad
 # was out cold all night" and "she was out cold until 3am" were answered with a shrug, because the
@@ -7555,9 +7555,9 @@ OUT_COLD_WONT_WAKE = (
 # Said to whoever had the fit, so the actions in it are ones the reader can take either way:
 # "ring 111 and say what *they* did" was being said to people who had the fit themselves.
 PAST_FIT_WEEK_REPLY = (
-    "Bir hafta önceki bir nöbet bile bugün görülmeyi gerektirir, beklemeyi değil: 112'yi ya da aile "
-    "hekimliğini ara, ne zaman olduğunu ve nasıl göründüğünü söyle. Bir yenisi başlar ve durmazsa "
-    "bu ambulanstır: yan yatır, ağzına bir şey koyma."
+    "Bir hafta önceki bir nöbet bile bugün görülmeyi gerektirir, beklemeyi değil: ALO 182'yi ya da "
+    "aile hekimliğini ara, ne zaman olduğunu ve nasıl göründüğünü söyle. Bir yenisi başlar ve "
+    "durmazsa bu ambulanstır: yan yatır, ağzına bir şey koyma."
 )
 PAST_FIT_REPLY = (
     "Bunu aile hekimine söyle: bir nöbet yalnızca bir kez olmuş olsa bile araştırılır; test gerekip "
