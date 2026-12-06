@@ -11,66 +11,66 @@ REPLIES = {
     # A rope burn, a carpet burn and a mat burn are the same story: cool it, keep it clean, cover
     # what is broken, and know when it needs seeing.
     "friction_burn": (
-        "A rope or carpet burn is friction rather than heat: run it under the tap for a few "
-        "minutes, pat it dry, and cover it with a non-stick dressing if the skin is broken. Leave "
-        "any blister whole and keep it clean for a few days. One over a joint, across a big area, "
-        "or one that gets hot, red and spreading needs to be seen the same day.",
-        "A rope or carpet burn is friction rather than heat: hold it under the tap for a few "
-        "minutes, pat it dry, and cover it with a non-stick dressing if the skin has come off. "
-        "Leave blisters whole and keep it clean for a few days. Anything over a joint, across a big "
-        "area, or hot and spreading needs looking at the same day.",
+        "İp ya da halı yanığı ısıdan değil sürtünmeden olur: birkaç dakika musluğun altında tut, "
+        "kurula ve deri açıldıysa yapışmayan bir pansumanla kapat. Su topladıysa patlatma, birkaç "
+        "gün temiz tut. Eklem üstünde olan, geniş bir alanı kaplayan ya da ısınıp kızaran ve "
+        "yayılan bir yanık aynı gün görülmelidir.",
+        "İp ya da halı yanığı ısıdan değil sürtünmeden olur: birkaç dakika musluğun altında tut, "
+        "kurula ve deri soyulduysa yapışmayan bir pansumanla kapat. Su topladıysa patlatma, birkaç "
+        "gün temiz tut. Eklem üstünde olan, geniş bir alanı kaplayan ya da ısınıp yayılan her şey "
+        "aynı gün görülmelidir.",
     ),
     # Two sentences and the timeframe, because the timeframe is the whole point: the first days are
     # the risky stretch and the surgery can make them safe. "Do not do it alone" is the one
     # instruction that matters most and it is easy to miss.
     "alcohol_withdrawal": (
-        "The first three days after stopping are the risky stretch: the shakes, sweats, a racing "
-        "heart and being sick are withdrawal, and coming off it is safer with help than alone. "
-        "Ring 111 today and ask about a home detox - the surgery can give medicine that stops it "
-        "getting worse - and do not be alone for the next few days.",
+        "Bıraktıktan sonraki ilk üç gün riskli dönemdir: titreme, terleme, çarpıntı ve kusma "
+        "yoksunluktur ve yardımla bırakmak tek başına bırakmaktan daha güvenlidir. Bugün 112'yi ara "
+        "ve evde detoks sor - aile hekimi kötüleşmeyi durduran ilaç verebilir - ve önümüzdeki "
+        "birkaç gün yalnız kalma.",
     ),
     # Said after the card, to a person who is still shaking a turn later. Short on purpose: the
     # card has the plan, and this only says yes, that is the withdrawal and here is the next step.
     # The one question where the answer is no, and it has to say why or it reads as a rule: the
     # drink works for an hour or two and then the shakes come back harder.
     "alcohol_withdrawal_hair": (
-        "No - a drink to stop the shakes or to get to sleep only works for an hour or two, and then "
-        "the shakes come back harder than they were. That is the loop that ends in a seizure, and it "
-        "is the reason a home detox is done with medicine instead of a drink. Ring 111 today and ask "
-        "about it: a short course of tablets is what the NHS uses to make this stretch safe.",
+        "Hayır - titremeyi durdurmak ya da uykuya dalmak için içilen bir içki yalnızca bir iki saat "
+        "işe yarar, sonra titreme eskisinden daha şiddetli geri gelir. Nöbetle biten kısır döngü "
+        "budur ve evde detoksun içkiyle değil ilaçla yapılmasının nedeni de budur. Bugün 112'yi ara "
+        "ve bunu sor: kısa bir tablet kürü bu dönemi güvenli geçirmenin yoludur.",
     ),
     # Getting worse rather than better is the 111 day, and the 999 words are named so the person
     # knows which is which. It is also the answer to "im scared", which asks for the next step
     # more than for the diagnosis.
     "alcohol_withdrawal_worse": (
-        "That is a frightening thing to be going through, and it is safer with someone with you. "
-        "Getting worse rather than better - more shakes, a racing heart, being sick, not sleeping "
-        "at all - is a 111 call today rather than a wait and see, and 999 if there is confusion, "
-        "a fit, or they cannot be woken.",
+        "Yaşanması korkutucu bir şey ve yanında biri olması daha güvenli. İyileşmek yerine "
+        "kötüleşmek - daha çok titreme, çarpıntı, kusma, hiç uyuyamama - bekleyip görmek değil "
+        "bugün 112'yi aramak demektir; kafa karışıklığı, nöbet ya da uyandırılamama varsa "
+        "beklemeden 112'yi ara.",
     ),
     "alcohol_withdrawal_more": (
-        "That is the withdrawal, and it is usually worst in the first three days and then eases. "
-        "Ring 111 today and ask about medicine that makes it safe rather than riding it out, and "
-        "999 if they get confused, see things or have a fit.",
+        "Bu yoksunluk ve genelde ilk üç günde en kötü olur, sonra hafifler. Bekleyip atlatmak "
+        "yerine bugün 112'yi ara ve bunu güvenli kılan ilacı sor; kafası karışırsa, bir şeyler "
+        "görürse ya da nöbet geçirirse beklemeden 112'yi ara.",
     ),
     # The two questions the card invites, answered instead of passed on.
     "alcohol_withdrawal_when": (
-        "The worst of it is usually over in three to five days, though sleep and mood can take a "
-        "few weeks to settle. Ring 111 today if it is getting worse rather than better, and 999 for "
-        "confusion, seeing or hearing things, or a fit.",
+        "En kötüsü genelde üç ile beş gün arasında geçer, ama uyku ve ruh hâlinin oturması birkaç "
+        "hafta sürebilir. İyileşmek yerine kötüleşiyorsa bugün 112'yi ara; kafa karışıklığı, bir "
+        "şeyler görme ya da duyma veya nöbet için beklemeden 112'yi ara.",
     ),
     "alcohol_withdrawal_danger": (
-        "It can be: withdrawal is what causes the fits and the delirium tremens, which is why it "
-        "does not wait for the morning. Ring 111 today about a home detox and medicine that makes "
-        "it safe, and 999 now if there is confusion, seeing or hearing things, a fit, or they "
-        "cannot keep water down.",
+        "Olabilir: nöbetlere ve deliryum tremense yol açan şey yoksunluktur, bu yüzden sabahı "
+        "beklemez. Bugün 112'yi ara, evde detoks ve bunu güvenli kılan ilacı sor; kafa karışıklığı, "
+        "bir şeyler görme ya da duyma, nöbet ya da suyu bile tutamama varsa şimdi 112'yi ara.",
     ),
     # Confusion, hallucinations and fits are the delirium tremens, and the answer is the ambulance
     # and company while it comes.
     "alcohol_withdrawal_severe": (
-        "That is delirium tremens and it is an emergency, not something to ride out: confusion, "
-        "seeing or hearing things, or a fit a day or two after the last drink needs 999 now. Stay "
-        "with them, keep the room quiet and bright enough to see by, and do not leave them alone.",
+        "Bu deliryum tremens ve acil bir durum, atlatılacak bir şey değil: son içkiden bir iki gün "
+        "sonra kafa karışıklığı, bir şeyler görme ya da duyma veya nöbet şimdi 112'yi aramak "
+        "demektir. Yanlarında kal, odayı sessiz ve görebilecek kadar aydınlık tut ve onları yalnız "
+        "bırakma.",
     ),
     # The numbing wears off and the slurring goes with it. No red flags in the text: a drooping
     # face or a weak limb is caught by its own pattern before this card is reached, and a card
@@ -85,112 +85,114 @@ REPLIES = {
     # No number and no case noted: the drink wears off, and a line after it ("will he be ok for
     # work tomorrow") is an ordinary question, not an emergency continuation.
     "slur_drink": (
-        "If it is the drink, it wears off: water, something to eat, and no driving until the "
-        "speech is back to normal. Give it an hour or two, and if it has not cleared by then, or "
-        "a side is weak or the face droops with it, that is not the drink: ring 999.",
+        "İçkidense geçer: su, bir şeyler yemek ve konuşma normale dönene kadar araba kullanmamak. "
+        "Bir iki saat ver; o zamana kadar geçmezse ya da bir yan zayıflar veya yüzüyle birlikte "
+        "sarkarsa bu içki değildir: beklemeden 112'yi ara.",
     ),
     "slur_small_child": (
-        "Toddlers' words come out thick a lot of the time, and on its own that is a health visitor "
-        "or GP question. Has it come on suddenly, or is that how he has always sounded? A droopy "
-        "side, a fever or a fit with it would change what to do.",
+        "Yeni yürümeye başlayan çocukların sözcükleri çoğu zaman kalın çıkar ve tek başına bu, aile "
+        "hekimine sorulacak bir konudur. Aniden mi başladı, yoksa hep böyle mi konuşuyordu? Bir "
+        "yanın sarkması, ateş ya da nöbet eşlik ediyorsa yapılacak şey değişir.",
     ),
     "dental_numb": (
-        "The numbing from a filling slurs the words for a few hours and wears off on its own; "
-        "keep to soft food, and nothing hot until the feeling is back. If it is the same "
-        "tomorrow, that is worth a word with the dentist.",
+        "Dolgu uyuşukluğu sözcükleri birkaç saat kalınlaştırır ve kendi kendine geçer; yumuşak "
+        "gıdada kal, his geri gelene kadar sıcak bir şey alma. Yarın da aynıysa diş hekimine bir "
+        "danışmakta yarar var.",
     ),
     # Said of a class or a sport with the words of recovery, "i cant catch my breath after spin
     # class" is a person who has just worked hard, not an ambulance. The answer says what settles
     # it and what does not.
     "breath_effort": (
-        "Being that puffed after hard exercise is normal and it settles: sit down, lean forward with "
-        "your hands on your knees, and breathe in through your nose and out through your mouth, a "
-        "little slower each time. If it has not eased after ten minutes of sitting, or it comes with "
-        "chest pain, dizziness, a racing heart or blue lips, ring 999 rather than wait.",
-        "That is what hard effort does, and it comes back down: sit down, drop your shoulders and "
-        "slow your breathing, and take small sips of water. Ring 111 if it is still there after ten "
-        "minutes at rest, and 999 if there is chest pain, fainting or you cannot speak in "
-        "sentences.",
+        "Ağır egzersizden sonra bu kadar nefessiz kalmak normaldir ve geçer: otur, ellerini "
+        "dizlerine dayayarak öne eğil ve burnundan alıp ağzından ver, her seferinde biraz daha "
+        "yavaş. Oturduktan on dakika sonra hâlâ geçmediyse ya da göğüs ağrısı, baş dönmesi, "
+        "çarpıntı veya morarmış dudaklar eşlik ediyorsa beklemek yerine 112'yi ara.",
+        "Ağır eforun yaptığı şey budur ve geri iner: otur, omuzlarını indir, nefesini yavaşlat ve "
+        "azar azar su iç. Dinlendikten on dakika sonra hâlâ sürüyorsa bugün 112'yi ara; göğüs "
+        "ağrısı, bayılma ya da cümle kuramama varsa beklemeden 112'yi ara.",
     ),
     # A laugh emptying the lungs in short bursts is one of the few breathlessness lines that is
     # allowed to be ordinary - and it still says when it is not, because a person reading it
     # deserves the test as well as the reassurance.
     "breath_laugh": (
-        "That is a laugh doing what a laugh does: the air goes out in short bursts and comes back "
-        "within a few seconds, so there is nothing to worry about. Worth a word with the GP only "
-        "if it also catches you when you are not laughing, or you go dizzy with it.",
-        "A good laugh empties the lungs in bursts, so the breath goes for a few seconds and then "
-        "comes back - that one is normal. See the GP if it happens when you are not laughing too, "
-        "or if you feel faint or see stars with it.",
+        "Bu, gülmenin yaptığı şeydir: hava kısa atışlarla çıkar ve birkaç saniye içinde geri gelir, "
+        "yani endişelenecek bir şey yok. Yalnızca gülmediğin zamanlarda da oluyorsa ya da başın "
+        "dönüyorsa aile hekimine bir danışmaya değer.",
+        "İyi bir kahkaha akciğerleri atışlarla boşaltır, bu yüzden nefes birkaç saniye kesilir "
+        "sonra geri gelir - bu normaldir. Gülmediğin zamanlarda da oluyorsa ya da başın dönüyor "
+        "veya gözlerin kararıyorsa aile hekimine görün.",
     ),
     "sting_watch": (
-        "A sting swells where it went in and itches for a day or two: wash it, put a cold pack on "
-        "for ten minutes at a time, and an antihistamine eases the itch. A swelling that keeps "
-        "spreading, hives anywhere else, a puffy lip or face, or any trouble breathing is 999.",
-        "Cool it, keep it clean and take an antihistamine for the itch: a wasp or bee sting is "
-        "sore and swollen for a day or two and settles. Ring 999 if the swelling spreads up the "
-        "arm or onto the face, the throat or breathing changes, or they feel faint.",
+        "Bir arı sokması girdiği yerde şişer ve bir iki gün kaşınır: yıka, onar dakikalık aralarla "
+        "soğuk uygula ve bir antihistaminik kaşıntıyı hafifletir. Yayılmaya devam eden şişlik, "
+        "başka yerlerde kurdeşen, şişmiş dudak ya da yüz veya nefes almada herhangi bir zorluk 112 "
+        "demektir.",
+        "Soğut, temiz tut ve kaşıntı için bir antihistaminik al: eşek arısı ya da arı sokması bir "
+        "iki gün ağrır ve şişer, sonra geçer. Şişlik kola ya da yüze yayılırsa, boğazda ya da "
+        "nefeste bir değişiklik olursa veya bayılacak gibi olurlarsa 112'yi ara.",
     ),
     "allergy_watch": (
-        "Stop giving them that and note the time: a reaction to a food usually shows within "
-        "minutes to a couple of hours. An antihistamine helps the itch and the hives if you have "
-        "one and know it suits them, and a baby or a child with a swollen lip or a rash after a "
-        "food should be seen today - ring 111 or the GP. If the tongue or throat swells, the voice "
-        "changes or the breathing does, that is 999.",
-        "Note what was eaten and when, because that is what a doctor will ask. An antihistamine "
-        "drops the itch and the hives; a swollen lip, a puffy face or hives all over want a "
-        "same-day call to 111 or the GP. A swelling tongue, a thick throat, a changed voice or "
-        "trouble breathing is 999 or 911 straight away.",
+        "Onu vermeyi bırak ve saati not et: bir gıdaya tepki genelde dakikalar ile bir iki saat "
+        "arasında ortaya çıkar. Elinde varsa ve ona iyi geldiğini biliyorsan bir antihistaminik "
+        "kaşıntıya ve kurdeşene iyi gelir; bir gıdadan sonra dudağı şişen ya da döküntüsü olan bir "
+        "bebek veya çocuk bugün görülmelidir - 112'yi ya da aile hekimini ara. Dil ya da boğaz "
+        "şişerse, ses değişirse ya da nefes değişirse bu 112 demektir.",
+        "Ne yendiğini ve saatini not et, çünkü doktorun soracağı şey budur. Bir antihistaminik "
+        "kaşıntıyı ve kurdeşeni azaltır; şişmiş dudak, şişmiş yüz ya da her yere yayılmış kurdeşen "
+        "aynı gün 112'yi ya da aile hekimini aramak demektir. Şişen dil, tıkanan boğaz, değişen ses "
+        "ya da nefes alma zorluğu hemen 112 demektir.",
     ),
     "breath_heat": (
         "That is the heat, not your lungs: sit in the shade or a cool room, loosen anything tight "
         "at the neck, drink water and put a cool wet cloth on your neck and wrists. The breath "
         "should ease within ten or fifteen minutes of cooling. If it does not, or your chest hurts, "
         "you feel confused or faint, ring 999.",
-        "Heat does that: the blood goes to the skin to lose the heat, so the breath has to work "
-        "harder. Get out of the sun, drink water, cool your neck and wrists, and it should settle "
-        "in a quarter of an hour. If you are still fighting for it after that, or you feel faint, "
-        "confused or have a chest pain, ring 999.",
+        "Bu sıcak, akciğerlerin değil: gölgeye ya da serin bir odaya geç, boynunda sıkan ne varsa "
+        "gevşet, su iç ve boynuna ve bileklerine serin ıslak bir bez koy. Serinledikten sonra nefes "
+        "on ile on beş dakika içinde rahatlamalı. Rahatlamazsa ya da göğsün ağrırsa, kafan "
+        "karışırsa veya bayılacak gibi olursan 112'yi ara.",
     ),
     "breath_weeks": (
-        "Weeks of being short of breath is worth having looked at today rather than waiting: ring 111 "
-        "or your GP and say how long it has been going on, because anaemia, a chest infection and a "
-        "heart that is working harder than it should all start this way. Call 999 straight away if it "
-        "gets suddenly worse, comes on at rest, or you cannot finish a sentence.",
-        "That is a good few days of it, so get it looked at today - ring 111 or your GP and say how "
-        "long it has been going on, and mention any cough, swelling or tiredness with it. 999 straight "
-        "away if it suddenly gets worse, or comes with chest pain, blue lips or being unable to speak "
-        "in sentences.",
+        "Haftalardır nefes darlığı çekmek beklemek değil bugün görülmek demektir: 112'yi ya da aile "
+        "hekimini ara ve ne zamandır sürdüğünü söyle, çünkü kansızlık, göğüs enfeksiyonu ve olması "
+        "gerekenden çok çalışan bir kalp hep böyle başlar. Aniden kötüleşirse, dinlenirken başlarsa "
+        "ya da cümleyi tamamlayamıyorsan hemen 112'yi ara.",
+        "Epey gündür sürüyor, o yüzden bugün görülmesi gerekiyor - 112'yi ya da aile hekimini ara, "
+        "ne zamandır sürdüğünü söyle ve varsa öksürük, şişlik ya da yorgunluğu da anlat. Aniden "
+        "kötüleşirse ya da göğüs ağrısı, morarmış dudaklar veya cümle kuramama eşlik ediyorsa hemen "
+        "112'yi ara.",
     ),
     "night_breath": (
-        "Waking up in the night unable to breathe, or only breathing when propped up, needs a doctor "
-        "today rather than a wait: ring 111 or your GP this morning and say it happened in your "
-        "sleep. If it happens again, or you can't get your words out, that is 999.",
-        "That is a same-day call, not something to sit on: ring 111 or your GP today and tell them "
-        "you woke in the night short of breath, because the heart and the lungs are the two things "
-        "worth checking for it. If it comes back, or the breathing is bad right now, that is 999.",
+        "Gece nefes alamayarak uyanmak ya da yalnızca yükseltilmiş yastıkla nefes alabilmek "
+        "beklemek değil bugün doktora görünmek demektir: bu sabah 112'yi ya da aile hekimini ara ve "
+        "uykunda olduğunu söyle. Tekrarlarsa ya da sözcükleri çıkaramıyorsan bu 112 demektir.",
+        "Bu aynı gün aranacak bir şey, üstünde oturulacak değil: bugün 112'yi ya da aile hekimini "
+        "ara ve gece nefes darlığıyla uyandığını söyle, çünkü bunun için bakılacak iki şey kalp ve "
+        "akciğerlerdir. Tekrarlarsa ya da nefes şu anda kötüyse bu 112 demektir.",
     ),
     "night_breath_child": (
-        "A baby or a small child who stops breathing or gasps in his sleep needs 999 or 911 now, "
-        "not an appointment - ring tonight and say he stopped breathing in his sleep. If he went "
-        "blue, limp or floppy, or he is hard to wake, say that first. Keep him on his front on your "
-        "arm while you wait, and start CPR and 999 together if he is not breathing at all.",
-        "Ring 999 or 911 tonight for this one: a child who struggles for breath in his sleep is not "
-        "something to watch until morning. Tell them how old he is and whether he went blue, limp or "
-        "floppy, and stay with him - if he is not breathing properly, start CPR and keep the phone "
-        "on speaker.",
+        "Uykusunda nefes almayı durduran ya da nefes nefese kalan bir bebek veya küçük çocuk "
+        "randevu değil şimdi 112 demektir - bu gece ara ve uykusunda nefesinin durduğunu söyle. "
+        "Morardıysa, gevşediyse ya da pelte gibi olduysa veya uyandırmak zorsa önce bunu söyle. "
+        "Beklerken onu kolunun üstünde yüzüstü tut ve hiç nefes almıyorsa kalp masajına başla ve "
+        "aynı anda 112'yi ara.",
+        "Bunun için bu gece 112'yi ara: uykusunda nefes almakta zorlanan bir çocuk sabaha kadar "
+        "izlenecek bir şey değildir. Kaç yaşında olduğunu ve morarıp morarmadığını, gevşeyip "
+        "gevşemediğini söyle ve yanında kal - düzgün nefes almıyorsa kalp masajına başla ve "
+        "telefonu hoparlörde tut.",
     ),
     "shot": (
-        "That needs 999 or 911 now, and say someone has been shot. Press hard on the wound with a "
-        "cloth, add more cloths rather than lifting the one you have, and don't move them unless "
-        "they are still in danger where they are.",
-        "Ring 999 or 911 straight away and tell them there is a gunshot wound. Keep pressing on it "
-        "with something clean and don't stop to look, and let the ambulance crew move them.",
+        "Bu şimdi 112 demektir ve birinin vurulduğunu söyle. Yaranın üstüne bir bezle sertçe "
+        "bastır, elindekini kaldırmak yerine üstüne bez ekle ve bulundukları yer hâlâ tehlikeli "
+        "değilse onları kıpırdatma.",
+        "Hemen 112'yi ara ve ateşli silah yarası olduğunu söyle. Temiz bir şeyle bastırmaya devam "
+        "et, bakmak için durma ve onları ambulans ekibi taşısın.",
     ),
     "fall_hip": (
-        "A hip that hurts after a fall needs an X-ray today, so ring 111 or get to A&E rather than "
-        "letting them walk it off. If they cannot put any weight on it, or one leg looks shorter or "
-        "turned out, that is an ambulance - do not move them, ring 999 or 911.",
+        "Düşmeden sonra ağrıyan bir kalça bugün röntgen çektirmek demektir, o yüzden yürüyüp "
+        "geçiştirmelerine izin vermek yerine 112'yi ara ya da acil servise git. Üstüne hiç ağırlık "
+        "veremiyorlarsa ya da bir bacak daha kısa veya dışa dönük görünüyorsa bu ambulans demektir "
+        "- onları kıpırdatma, 112'yi ara.",
         "Do not try to walk on it: a hip that hurts after a fall is an X-ray today, so ring 111 or "
         "get to A&E. If it cannot take any weight, or the leg looks shortened or turned outwards, "
         "that is 999 or 911 and they should stay exactly where they are.",
