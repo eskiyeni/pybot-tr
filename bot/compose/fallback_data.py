@@ -6517,15 +6517,15 @@ BODY_HUNGRY = (
     "Öyleyse git bir şeyler ye — elinde ne var?",
     "Bu, vücudunun istediği. Protein içeren bir şey, bir bisküviden daha uzun tok tutar.",
     "Önce ye, gerisini sonra düşün. En çabuk elinde olan ne?",
-    "You are running on empty there. Toast and an egg beats waiting for a proper meal.",
-    "Go and get something now, even if it is small - a sandwich is enough to steady you.",
+    "Pil bitmiş gibi. Kızarmış ekmek ve bir yumurta, düzgün bir yemek beklemekten iyidir.",
+    "Git şimdi bir şeyler al, az bile olsa — bir sandviç seni toparlamaya yeter.",
 )
 
 BODY_THIRSTY = (
-    "Get a glass of water in you now - are you at home, or out?",
-    "Thirsty means you are already behind. A full glass of water, not a sip.",
-    "Water first, then whatever you were doing. Is there a tap handy?",
-    "Have a proper drink of water and keep the glass next to you afterwards.",
+    "Şimdi bir bardak su iç — evde misin, yoksa dışarıda mı?",
+    "Susamak, zaten geride kaldığın anlamına gelir. Bir yudum değil, dolu bir bardak su.",
+    "Önce su, sonra ne yapıyorsan. Yakında bir musluk var mı?",
+    "Düzgünce bir su iç ve bardağı sonrasında yanında tut.",
 )
 
 # Light in the head is the one of these that has to be answered with sitting down first and the
@@ -6533,30 +6533,27 @@ BODY_THIRSTY = (
 # nurse asks, and "if it keeps happening, get it looked at" is the only advice that belongs on a
 # bare faint.
 BODY_LIGHT_HEAD = (
-    "Sit down before anything else - did it come on when you stood up?",
-    "Get sat down and have some water. Does it settle if you stay still for a minute?",
-    "Take that slowly and hold on to something. Has it been creeping up on you, or was it "
-    "sudden?",
-    "Sit down and put your head down for a minute. If it keeps happening it is worth getting "
-    "looked at.",
-    "Have you eaten anything today? Low blood sugar does that - get something in you and "
-    "sit down.",
+    "Her şeyden önce otur — ayağa kalkınca mı geldi?",
+    "Otur ve biraz su iç. Bir dakika hareketsiz kalırsan geçiyor mu?",
+    "Yavaş yap ve bir yere tutun. Sinsi sinsi mi geldi, yoksa birden mi?",
+    "Otur ve bir dakika başını eğ. Sürüp gidiyorsa baktırmaya değer.",
+    "Bugün bir şey yedin mi? Kan şekeri düşünce böyle olur — bir şeyler ye ve otur.",
 )
 
 BODY_QUEASY = (
-    "Sit up rather than lie flat and sip water - is anything staying down?",
-    "Plain and dry beats anything rich right now: toast, a bit of rice. When did it start?",
-    "Go steady with small sips. Is it just queasy, or have you been sick?",
-    "Fresh air and water, and nothing heavy for an hour or two. Does it come in waves?",
-    "That is a rotten way to spend an evening. Is it something you ate, do you think?",
+    "Düz yatmak yerine doğrul ve suyu yudumla — midende bir şey duruyor mu?",
+    "Şu an sade ve kuru, ağır her şeyden iyidir: kızarmış ekmek, biraz pirinç. Ne zaman başladı?",
+    "Küçük yudumlarla sakin git. Sadece miden mi bulanıyor, yoksa kustun mu?",
+    "Temiz hava ve su, bir iki saat ağır bir şey yok. Dalgalar hâlinde mi geliyor?",
+    "Akşamı geçirmenin berbat bir yolu. Sence yediğin bir şeyden mi?",
 )
 
 BODY_BUNGED = (
-    "Something hot to drink and ten minutes of steam in the bathroom - is it a cold coming on?",
-    "That is usually the cold starting in the nose and throat. Is it blocked, or running?",
-    "Honey in hot water and rest your voice - how long has it been like that?",
-    "Keep the fluids up and get an early night. Is it the nose, the throat, or both?",
-    "A cold runs its week and there is no rushing it. Are you blocked up, or is it sore?",
+    "Sıcak bir şey iç ve banyoda on dakika buhar — üşütüyor musun?",
+    "Bu genelde nezlenin burun ve boğazda başlamasıdır. Tıkalı mı, akıyor mu?",
+    "Sıcak suya bal ve sesini dinlendir — ne zamandır böyle?",
+    "Sıvı alımını sürdür ve erken yat. Burun mu, boğaz mı, yoksa ikisi de mi?",
+    "Nezle bir haftasını sürer ve aceleye gelmez. Tıkalı mı, yoksa acıyor mu?",
 )
 
 # A cold sweat is not the warm end of the weather, which is what "im clammy" was answered as. It
@@ -6565,56 +6562,51 @@ BODY_BUNGED = (
 # The one serious reading is a cold sweat with a faint or confusion in it, and that is the only
 # thing here worth sending anyone to a phone about.
 BODY_CLAMMY = (
-    "Clammy is a cold sweat rather than being too warm. Have you eaten anything today?",
-    "Get sat down and have something sweet if you have not eaten in a while. Does it come with "
-    "feeling dizzy?",
-    "That is usually your body working hard at something: a fever coming on, low blood sugar or "
-    "a shock. Is it just your hands, or all over?",
-    "Wash your hands and sit somewhere cool for a minute - has this come on today, or is it "
-    "something you get? Cool water and a sit-down is the thing that helps most.",
-    "Cold and clammy with the room at a normal temperature is worth taking slowly. Sit down, "
-    "have a drink, and if you feel faint or muddled with it, ring 111.",
+    "Yapış yapış, çok ısınmak değil soğuk terlemektir. Bugün bir şey yedin mi?",
+    "Otur ve bir süredir yemediysen tatlı bir şey al. Baş dönmesiyle mi geliyor?",
+    "Bu genelde vücudun bir şeye çok çalışmasıdır: gelen bir ateş, düşük kan şekeri ya da bir şok. "
+    "Sadece ellerin mi, yoksa her yerin mi?",
+    "Ellerini yıka ve bir dakika serin bir yerde otur — bugün mü başladı, yoksa hep olan bir şey "
+    "mi? Soğuk su ve oturmak en çok yardımcı olan şey.",
+    "Oda normal sıcaklıktayken soğuk ve yapış yapış olmak yavaş gitmeye değer. Otur, bir şeyler iç "
+    "ve bununla birlikte baygınlık ya da kafa karışıklığı hissedersen ALO 182'yi ara.",
 )
 
 # Pale, grey and washed out. Nothing in the app can look at a person, so the pool asks whether it
 # came on suddenly and puts the practical thing first: sit down, eat and drink. A colour that came
 # on with a faint, a lot of blood or a confusion belongs to the safety cards, not here.
 BODY_PALE = (
-    "Pale usually means something is going round, or you have not eaten. Have you had anything "
-    "today?",
-    "Sit down and have a drink, then something to eat - did it come on suddenly, or have you been "
-    "like this a while?",
-    "Grey and washed out with it is worth getting looked at rather than waiting. Is there any "
-    "dizziness with it?",
-    "Has anyone said you look pale, or does it just feel like it? Pale with a bug is normal "
-    "enough; pale and dizzy is the one to get seen.",
-    "Put your feet up for ten minutes and have something with sugar in it. If you are clammy or "
-    "muddled with it, get seen today.",
+    "Solukluk genelde bir şeyin dolaştığını ya da bir şey yemediğini gösterir. Bugün bir şey yedin "
+    "mi?",
+    "Otur, bir şeyler iç, sonra bir şeyler ye — birden mi geldi, yoksa bir süredir böyle misin?",
+    "Bununla birlikte gri ve bitkin olmak, beklemek yerine baktırmaya değer. Beraberinde baş "
+    "dönmesi var mı?",
+    "Sana solgun göründüğünü söyleyen oldu mu, yoksa öyle mi hissediyorsun? Bir salgınla solgunluk "
+    "yeterince normaldir; solgun ve baş dönmeli olan baktırılacak olandır.",
+    "On dakika ayaklarını uzat ve şekerli bir şey al. Bununla birlikte yapış yapış ya da kafa "
+    "karışıklığın varsa bugün baktır.",
 )
 
 BODY_PUFFY = (
-    "Bloated usually settles if you go easy on salt and fizzy drinks for a day. Is it worse after "
-    "eating?",
-    "Puffy ankles and hands are worth getting checked if it is new. Is it just your stomach, or "
-    "your ankles too?",
-    "That is your body holding water. Drink more rather than less and cut the salt for a few days "
-    "- does it ease overnight?",
-    "Which bit is puffy? After a big meal and a late night it is nothing, but swelling that stays "
-    "is worth a look.",
-    "Go steady with salt and fizz and see if it settles by tomorrow. Is it tender with it?",
+    "Şişkinlik, bir gün tuzu ve gazlı içecekleri azaltırsan genelde geçer. Yemekten sonra mı daha "
+    "kötü?",
+    "Yeni başladıysa şiş ayak bilekleri ve eller baktırmaya değer. Sadece karnın mı, ayak "
+    "bileklerin de mi?",
+    "Bu, vücudunun su tutması. Az içmek yerine daha çok iç ve birkaç gün tuzu kes — gece boyunca "
+    "hafifliyor mu?",
+    "Hangi kısım şiş? Büyük bir yemek ve geç bir geceden sonra bir şey değildir, ama süren şişlik "
+    "bakmaya değer.",
+    "Tuzu ve gazlıyı azalt ve yarına kadar geçip geçmediğine bak. Dokununca acıyor mu?",
 )
 
 BODY_SPOTTY = (
-    "Spotty skin is usually hormones and nothing to worry about. Is it your face, or your back "
-    "too?",
-    "Wash with a plain cleanser twice a day and keep your hands off them. How long has it been "
-    "like that?",
-    "A GP can help if they are sore or leaving marks - are you picking at them, or leaving them "
-    "alone?",
-    "That is common enough and it does pass. Does it bother you, or is someone else commenting "
-    "on it?",
-    "Spotty and itchy after a new cream or washing powder could be a reaction. Has anything "
-    "changed lately?",
+    "Sivilceli cilt genelde hormondur ve endişelenecek bir şey yok. Yüzün mü, sırtın da mı?",
+    "Günde iki kez sade bir temizleyiciyle yıka ve elini üstlerinden çek. Ne zamandır böyle?",
+    "Acıyorlarsa ya da iz bırakıyorlarsa bir aile hekimi yardımcı olabilir — onları sen mi "
+    "sıkıyorsun, yoksa kendi hâline mi bırakıyorsun?",
+    "Yeterince yaygın ve geçer. Seni rahatsız mı ediyor, yoksa başkası mı üstüne yorum yapıyor?",
+    "Yeni bir krem ya da çamaşır deterjanından sonra sivilceli ve kaşıntılı olmak bir tepki "
+    "olabilir. Son zamanlarda bir şey değişti mi?",
 )
 
 BODY_POOLS = {"cold": BODY_COLD, "hot": BODY_HOT, "hungry": BODY_HUNGRY,
@@ -6659,20 +6651,20 @@ HABIT_ACT = (r"(?:\w+ing|say|says|do|does|did|end|leave|put|finish|start|ask|tex
 # One question back, and the useful one: what happens around it, how long it has been going,
 # what has been tried. Not "say more" - the person has just said the whole of it.
 HABIT_REPLY = (
-    "That sounds like a pattern rather than a one-off. What happens just before it?",
-    "Habits like that are usually a trigger and a shortcut, not a lack of will. When does it "
-    "bite most?",
-    "How long has it been like that, and has anything ever made it better for a while?",
-    "What have you tried so far? What did not work usually points at what would.",
-    "Worth looking at what sets it off rather than trying harder at it. What tends to come "
-    "just before?",
+    "Bu, tek seferlik değil bir örüntü gibi geliyor. Hemen öncesinde ne oluyor?",
+    "Böyle alışkanlıklar genelde bir tetik ve bir kestirme, irade eksikliği değil. En çok ne zaman "
+    "kapıyor?",
+    "Ne zamandır böyle ve bir ara düzelmesini sağlayan bir şey oldu mu?",
+    "Şimdiye kadar ne denedin? İşe yaramayan şey genelde neyin yarayacağını gösterir.",
+    "Daha çok zorlamak yerine onu neyin tetiklediğine bakmaya değer. Genelde hemen öncesinde ne "
+    "geliyor?",
 )
 
 BAD_STRETCH_REPLIES = (
-    "That sounds like a rough one. What's been the worst of it?",
-    "Fair enough — that takes it out of you. What has been going on?",
-    "Sorry. Do you want to tell me what has made it like that?",
-    "That is a lot to hold at once. What has been the hardest part?",
+    "Kulağa zor bir tane gibi geliyor. En kötü yanı neydi?",
+    "Anlaşıldı — bu insanı tüketir. Neler oluyordu?",
+    "Üzgünüm. Neyin onu böyle yaptığını anlatmak ister misin?",
+    "Bir anda taşımak için çok şey. En zor kısmı neydi?",
 )
 
 # The lines here that comfort a mood, and only those: "that sounds rough", "what's been the worst
@@ -6744,26 +6736,25 @@ A_BIRTHDAY_STILL_TO_COME = (
 # give: a method in two sentences, and one question back. The honest shrug ("a search should
 # sort you out") is the one reply that helps nobody here, and it was what these lines got.
 ROUTINE = (
-    "Pick the one thing that would make the day easier and give it a fixed slot; everything "
-    "else can move around it. What is the thing you keep not getting to?",
-    "Make it small enough that a bad day cannot beat it — two minutes, the same trigger each "
-    "time — and add to it once it holds. What would it look like on your worst day?",
-    "Work back from when you have to leave: what time to get up, what has to happen before "
-    "that, and what can be dropped. Where does the morning usually go wrong?",
-    "Write tomorrow down tonight — three things, one of them small — and do the smallest "
-    "first, before the day fills up. Where does the time usually go?",
+    "Günü kolaylaştıracak tek bir şey seç ve ona sabit bir dilim ayır; gerisi onun etrafında "
+    "kayabilir. Bir türlü yetiştiremediğin şey ne?",
+    "Kötü bir günün bile bozamayacağı kadar küçük yap — iki dakika, her seferinde aynı tetik — ve "
+    "tutunca üstüne ekle. En kötü gününde nasıl görünürdü?",
+    "Çıkman gereken saatten geriye doğru çalış: ne zaman kalkacaksın, ondan önce ne olmalı ve ne "
+    "gözden çıkarılabilir. Sabah genelde nerede ters gidiyor?",
+    "Yarını bu gece yaz — üç şey, biri küçük — ve gün dolmadan en küçüğünü önce yap. Zaman genelde "
+    "nereye gidiyor?",
 )
 
 # The same complaint with the list already too long ("i have too much on", "im spread too
 # thin"): advice about slots and triggers is the wrong answer when the problem is the size of
 # the list, so this pool takes something off it instead of rearranging it.
 TOO_MUCH = (
-    "Then something has to come off the list. Which of it would actually go wrong if it waited "
-    "a week?",
-    "That is more than anyone can hold in their head — get it out of your head and onto paper, "
-    "then mark the two things that are really due. What is on the list?",
-    "When it is this much, the useful question is what to drop rather than how to fit it in. "
-    "What is the one thing that cannot slip?",
+    "Öyleyse listeden bir şeyin çıkması gerek. Hangisi bir hafta beklerse gerçekten ters gider?",
+    "Bu, kimsenin kafasında tutamayacağından fazla — kafandan çıkarıp kâğıda dök, sonra gerçekten "
+    "vakti gelen iki şeyi işaretle. Listede ne var?",
+    "Bu kadarken faydalı soru, nasıl sığdıracağın değil neyi çıkaracağın. Kaymasına izin "
+    "verilemeyecek tek şey ne?",
 )
 
 # A routine, a habit, or being organised: the words a person uses for the shape of their day.
@@ -6881,7 +6872,7 @@ SOMEBODY_HURT = (
 # giving. A friend takes it as part of what was said and adds something warm, and does not ask
 # how it went again - the question has just been asked and answered.
 A_REST_OF_A_GOOD_DAY = (
-    "That fits the day you have had. Good ones are worth saying out loud.",
+    "Geçirdiğin güne uyuyor. İyi şeyler yüksek sesle söylenmeye değer.",
     "The rest of a good day, then. Hold on to that one.",
     "Lovely. Those are the days that stick.",
     "That is a nice thing to have in a week. Enjoy the rest of it.",
