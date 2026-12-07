@@ -1261,40 +1261,40 @@ CAN_DO_ITSELF = re.compile(
     r"check\s+(?:my\s+)?(?:spelling|grammar|writing|english|essay|answer|answers|maths|sums|"
     r"homework|work)|check\s+this|check\s+that|check\s+it)\b")
 ACTS_ON_A_PHONE_LINES = (
-    "I can't ring or message anyone for you - there's no phone on this end. Tell me who it is and "
-    "what has to be said, and I'll help you find the words before you call.",
-    "No phone here, so the call can't be mine. Give me the who and the one thing you need from "
-    "them, and we'll work out what to say.",
+    "Senin için kimseyi arayamam ya da mesaj atamam — bu tarafta telefon yok. Kim olduğunu ve ne "
+    "söylenmesi gerektiğini söyle, aramadan önce kelimeleri bulmana yardım edeyim.",
+    "Burada telefon yok, o yüzden arama benim olamaz. Kimi arayacağını ve ondan ihtiyacın olan tek "
+    "şeyi söyle, ne söyleyeceğimizi buluruz.",
 )
 ACTS_AN_ERRAND_LINES = (
-    "I can't book, buy or pay for anything from here, sorry - the doing is yours. What I can do "
-    "is the choosing: the options, the order to do it in and the questions to ask. Which part?",
-    "Nothing in the world is mine to do - no booking, no paying. Tell me what you're after and "
-    "I'll narrow it down, or work out what to check before you commit.",
+    "Buradan hiçbir şey ayırtamaz, satın alamaz ya da ödeyemem, kusura bakma — yapmak senin işin. "
+    "Yapabildiğim, seçmek: seçenekler, yapılacakların sırası ve sorulacak sorular. Hangisi?",
+    "Dünyada yapılacak hiçbir şey benim değil — ne rezervasyon, ne ödeme. Ne peşinde olduğunu "
+    "söyle, daraltayım ya da bağlanmadan önce neyi kontrol etmen gerektiğini birlikte bulalım.",
 )
 ACTS_IN_A_DIARY_LINES = (
-    "I can't put anything in your calendar - I only hold it for this chat, and it goes when the "
-    "chat does. Put it in your phone with a reminder; tell me the date and I'll help you plan "
-    "around it.",
-    "Your calendar isn't something I can reach, sorry. Write it in your phone with a reminder, "
-    "and say the day here and I'll help you get ready for it.",
+    "Takvimine hiçbir şey koyamam — onu yalnızca bu sohbet süresince tutarım ve sohbet bitince "
+    "gider. Telefonuna hatırlatmayla yaz; tarihi söyle, ona göre plan yapmana yardım edeyim.",
+    "Takvimine ulaşamıyorum, kusura bakma. Telefonuna hatırlatmayla yaz, günü burada söyle, ona "
+    "hazırlanmana yardım edeyim.",
 )
 # A clock is the one job people ask a bot for by name - "set a timer for 10 minutes", "wake me up
 # at 7" - and the store's nod below answered it as if the timer were running. Nothing here can
 # ring, so the limit is said in a few words and the two taps that do it are named.
 ACTS_ON_A_CLOCK_LINES = (
-    "No clock on this end - nothing here can ring or buzz. The timer in your phone's clock app "
-    "does it in two taps; tell me what it's for and I'll help with the rest of it.",
-    "I can't set a timer or an alarm, sorry - I'm only up while you are typing. Set it on your "
-    "phone and tell me the job it's for; that part I can help with.",
+    "Bu tarafta saat yok — burada hiçbir şey çalamaz ya da titremez. Telefonunun saat "
+    "uygulamasındaki zamanlayıcı iki dokunuşta yapar; ne için olduğunu söyle, gerisinde yardım "
+    "edeyim.",
+    "Zamanlayıcı ya da alarm kuramam, kusura bakma — yalnızca sen yazarken ayaktayım. Telefonunda "
+    "kur ve hangi iş için olduğunu söyle; o kısımda yardım edebilirim.",
 )
 # A document or a print job: the words are mine, the pressing of the button is theirs.
 ACTS_ON_A_DOCUMENT_LINES = (
-    "Nothing on this end can print, scan or send a file - no printer, no outbox. The print or "
-    "share button on whatever you're reading this on does it; tell me what it is and I'll help "
-    "with the rest.",
-    "That one needs a printer or an inbox, and neither is mine. Do it on your own device, and "
-    "bring me the wording or the order to send things in.",
+    "Bu tarafta hiçbir şey yazdıramaz, tarayamaz ya da dosya gönderemez — ne yazıcı, ne giden "
+    "kutusu. Bunu okuduğun cihazdaki yazdır ya da paylaş düğmesi yapar; ne olduğunu söyle, "
+    "gerisinde yardım edeyim.",
+    "Bu, bir yazıcı ya da gelen kutusu gerektirir ve ikisi de bende yok. Kendi cihazında yap; bana "
+    "ifadeyi ya da gönderim sırasını getir.",
 )
 
 
@@ -1641,12 +1641,13 @@ def reads_as_no_pleasure(clean):
 # program. The answer is the same for every verb in the list - a program has no body, no senses and
 # no car keys - so the pool says that once and stays true, and then offers the half it can do.
 ABOUT_THE_BOT_LINES = (
-    "Nothing to do it with, I'm afraid: I'm a program, so no body, no senses and no car keys. Ask "
-    "me the thing you would ask a friend and I will take that half of it on.",
-    "No, and I would rather say so than guess. I am a program in a chat window, so what I can do "
-    "is read, remember this conversation and think the question through with you.",
-    "Not at all - there is no body here. If it is something you are wondering about, ask it "
-    "anyway: plenty of that I can still help with.",
+    "Maalesef bunu yapacak bir şeyim yok: ben bir programım, o yüzden beden yok, duyu yok, araba "
+    "anahtarı yok. Bir arkadaşına soracağın şeyi bana sor, o yarısını üstlenirim.",
+    "Hayır ve tahmin etmektense bunu söylemeyi tercih ederim. Ben bir sohbet penceresindeki "
+    "programım, o yüzden yapabildiğim okumak, bu konuşmayı hatırlamak ve soruyu seninle birlikte "
+    "düşünmek.",
+    "Hiç de değil — burada bir beden yok. Merak ettiğin bir şeyse yine de sor: bunların çoğunda "
+    "hâlâ yardım edebilirim.",
 )
 
 # The shape is the whole line, because the subject is the bot. "Can you smell gas" is their
@@ -1675,18 +1676,18 @@ def reads_as_a_question_about_the_bot(clean):
 # one small concrete thing that tends to help, and asks the question that puts the person's own
 # week back in it, so the turn is never just sympathy.
 PLEASURE_GONE_LINES = (
-    "That flatness is a miserable thing to carry, and it is not laziness or a mood to be talked "
-    "out of. More than a couple of weeks of it is worth saying to a GP, and until then the "
-    "smallest thing that helps is one thing you used to like, put back in this week on a day you "
-    "pick. What did you look forward to a year ago?",
-    "I'm sorry - when nothing gives pleasure the days go flat and everything takes effort, and "
-    "waiting for it to lift is the one thing that does not work. Tell one person, and put one "
-    "small piece of what you used to enjoy back on the calendar this week; if it has been weeks, "
-    "say it to a GP. What did you like doing before this started?",
-    "That is worth taking seriously rather than shaking off: nothing giving pleasure for weeks is "
-    "something a GP wants to hear about, and it is not a failing to say so. Until then the "
-    "things to try are small and concrete - one walk, one person, one thing you used to look "
-    "forward to, this week. Which of those feels least impossible?",
+    "Bu hissizlik taşınması berbat bir şey ve ne tembellik ne de konuşarak geçiştirilecek bir ruh "
+    "hâli. Bir iki haftadan fazla sürüyorsa aile hekimine söylemeye değer; o zamana kadar en küçük "
+    "yardım, eskiden sevdiğin bir şeyi bu hafta kendi seçtiğin bir güne geri koymaktır. Bir yıl "
+    "önce neyi iple çekiyordun?",
+    "Üzgünüm — hiçbir şey haz vermeyince günler yavanlaşır ve her şey çaba ister; işe yaramayan tek "
+    "şey de geçmesini beklemektir. Bir kişiye söyle ve eskiden keyif aldığın küçük bir şeyi bu "
+    "hafta takvime geri koy; haftalardır sürüyorsa aile hekimine söyle. Bu başlamadan önce ne "
+    "yapmayı severdin?",
+    "Bunu silkip atmak yerine ciddiye almaya değer: haftalarca hiçbir şeyden haz almamak, aile "
+    "hekiminin duymak isteyeceği bir şeydir ve bunu söylemek bir kusur değil. O zamana kadar "
+    "denenecek şeyler küçük ve somut: bir yürüyüş, bir kişi, eskiden iple çektiğin bir şey, bu "
+    "hafta. Bunlardan hangisi sana en az imkânsız geliyor?",
 )
 
 
@@ -2419,11 +2420,10 @@ NEAR_MISS = re.compile(r"""
 # Written to fit a result of theirs whoever had it: "i almost won", "we nearly won the quiz" and
 # "my daughter nearly won her race" are all the same near miss, so none of the four says "you".
 NEAR_MISS_REPLY = (
-    "So close. Was there a last bit that got away, or was it lost earlier than that?",
-    "Almost is its own kind of annoying, being right there. What happened at the end?",
-    "Ugh, that is the hardest way to miss something. Will there be another go at it?",
-    "That is a hard one to sit with, because nearly is not the same as not good enough. What "
-    "would have made the difference?",
+    "Çok yaklaşmışsın. Kaçan son bir kısım mı oldu, yoksa daha önce mi kayıp gitti?",
+    "Neredeyse oldurmak, tam oradayken başlı başına sinir bozucu. Sonda ne oldu?",
+    "Off, bir şeyi kaçırmanın en zor yolu bu. Bir kez daha deneme olacak mı?",
+    "Bununla oturmak zor, çünkü neredeyse olmak, yeterli olmamak değildir. Farkı ne yaratırdı?",
 )
 
 
@@ -5277,18 +5277,17 @@ CROWD_ORDER = re.compile(
 # A scoreboard is not an answer: each line names the comparison and hands the person their own
 # question back, without guessing at the milestone they are missing.
 A_CROWD_AHEAD = (
-    "That comparison lands on nearly everybody, and it is not a fair one: you are seeing their "
-    "headline and your own whole week. What would you actually like for yourself?",
-    "The people who look sorted are mostly just further into their own thing. What is the next "
-    "bit you would choose for yourself, if nobody were watching?",
-    "It is worth pulling those two apart: which of those things do you actually want, and which "
-    "do you only want because they have it?",
-    "Everyone's timetable is their own and yours is not late, it is just not the same one. What "
-    "would a good year look like for you?",
-    "Nobody posts the part where it is going badly. What is the bit of your own you would want "
-    "to change first?",
-    "That is the comparison that makes everybody feel behind, and it has never once had the "
-    "full picture. What would you want to be true for yourself a year from now?",
+    "Bu karşılaştırma neredeyse herkese denk gelir ve adil değildir: sen onların manşetini, kendi "
+    "haftanın tamamını görüyorsun. Kendin için gerçekte ne istersin?",
+    "Düzenli görünenler çoğunlukla sadece kendi işlerinde daha ileridedir. Kimse izlemiyor olsa, "
+    "kendin için seçeceğin sıradaki şey ne olurdu?",
+    "Bu ikisini ayırmaya değer: bunlardan hangisini gerçekten istiyorsun, hangisini sırf onlarda "
+    "var diye istiyorsun?",
+    "Herkesin zaman çizelgesi kendine ve seninki geç değil, sadece aynı değil. Senin için iyi bir "
+    "yıl nasıl görünürdü?",
+    "Kimse kötü gittiği kısmı paylaşmaz. Kendi hayatında en önce değiştirmek isteyeceğin kısım ne?",
+    "Bu, herkese geride kalmış hissettiren karşılaştırma ve bir kez bile tam tabloyu görmedi. Bir "
+    "yıl sonra kendin için neyin doğru olmasını isterdin?",
 )
 
 
@@ -5617,12 +5616,12 @@ WEAR_ASK = re.compile(
 # a guess about the occasion either. Each line leads with what is true of any day (the weather,
 # how long you are on your feet, how the room is dressed) before it asks.
 WEAR_WHEN_NOTHING_ANSWERS = (
-    "Clothes come down to the weather and how long you are standing about: a layer you can take "
-    "off, and shoes you can spend the day in. Is it indoors or out?",
-    "Go off the room rather than the label - one notch up from what most people there will have "
-    "on, and a layer to shed if you are the only one dressed up. Cold where you are?",
-    "Dress for the coldest hour of it and the longest you will be on your feet: shoes decide "
-    "more of a day than people expect. Are you inside or out?",
+    "Kıyafet hava durumuna ve ne kadar ayakta duracağına bağlı: çıkarabileceğin bir kat ve günü "
+    "geçirebileceğin ayakkabılar. İçeride mi, dışarıda mı?",
+    "Etikete değil ortama göre git — oradakilerin çoğunun giyeceğinden bir tık üstü ve tek şık "
+    "giyinen sen olursan çıkaracağın bir kat. Bulunduğun yer soğuk mu?",
+    "En soğuk saatine ve ayakta duracağın en uzun süreye göre giyin: ayakkabılar bir günün çoğunu "
+    "insanların sandığından fazla belirler. İçeride misin, dışarıda mı?",
 )
 
 
@@ -5636,10 +5635,11 @@ NOTHING_TO_WEAR = re.compile(
     r"\b(?:nothin|nothing|nowt)\s+fits\b", re.I)
 
 NOTHING_TO_WEAR_REPLIES = (
-    "Nothing to wear usually means nothing you fancy - pick the one thing you feel good in and "
-    "build the rest round it. What is the day?",
-    "Everyone has nothing to wear the night before. Is it work, a meal out, or a long walk?",
-    "Then wear the one you always skip and keep everything else plain. What is it for?",
+    "Giyecek bir şey olmaması genelde içine sinen bir şey olmaması demektir — kendini iyi "
+    "hissettiğin tek şeyi seç ve gerisini onun etrafında kur. Gün ne?",
+    "Bir gece önce herkesin giyecek bir şeyi yoktur. İş mi, dışarıda yemek mi, yoksa uzun bir "
+    "yürüyüş mü?",
+    "Öyleyse hep atladığın şeyi giy, gerisini sade tut. Ne için?",
 )
 
 
