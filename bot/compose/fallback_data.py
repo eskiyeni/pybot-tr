@@ -2015,52 +2015,48 @@ DATES_KEEP_SLIPPING = (
     "Zaten baktığın yere yaz — kâğıt parçasına değil, telefonunun takvimine — ve hatırlatmayı planı "
     "yaptığın anda kur, bir gün öncesine ve o sabaha bir daha. Kayan şey hiçbir zaman tarih "
     "değildir; ikinci adımdır.",
-    "One diary, and it has to be the one you check anyway. Set two alarms as you write the date "
-    "in: the night before and an hour before, so the remembering is already done.",
-    "The reminder has to be made while the plan is still in front of you - a day before and "
-    "again that morning. Written down later, it is a note about something that already happened.",
+    "Tek bir ajanda, üstelik zaten baktığın olmalı. Tarihi yazarken iki alarm kur: bir önceki gece "
+    "ve bir saat önce; böylece hatırlama işi çoktan halledilmiş olur.",
+    "Hatırlatma, plan hâlâ önündeyken kurulmalı — bir gün önce ve o sabaha bir daha. Sonradan "
+    "yazılan şey, çoktan olup bitmiş bir şey hakkında not olur.",
 )
 
 DOUBLE_BOOKED = (
-    "Say yes to the plan only once it is in the diary, and check that diary before you agree to "
-    "the next one. Booking things twice is a diary that lives in two places, so it is one place "
-    "that fixes it.",
-    "One calendar, and every yes goes into it while the person is still in front of you. The "
-    "clash is not the forgetting - it is the second diary that only exists in your head.",
-    "Before you say yes, open the day and look at it. Two things at once is what a diary in your "
-    "phone and a diary in your head come to in the end.",
+    "Plana ancak ajandaya girdikten sonra evet de ve bir sonrakine evet demeden önce o ajandaya "
+    "bak. İki kez randevu almak, iki yerde yaşayan bir ajandadır; çözümü de tek yerde tutmaktır.",
+    "Tek bir takvim ve her evet, karşındaki kişi oradayken ona girer. Çakışma unutkanlık değil — "
+    "yalnızca kafanda var olan ikinci ajandadır.",
+    "Evet demeden önce o günü aç ve bak. Telefondaki ajanda ile kafandaki ajanda, sonunda iki işin "
+    "aynı anda olduğu yere varır.",
 )
 
 SECRETS_KEEP_SLIPPING = (
-    "Let something else remember them: a password manager fills them in, and you only keep one "
-    "strong passphrase in your head. If you would rather not use one, a notebook kept at home and "
-    "never in your bag beats reusing the same two.",
-    "The remembering is the part to give away - a password manager does the filling in and the "
-    "generating, and the browser on your phone already offers one. Then there is nothing to "
-    "forget but the one passphrase.",
-    "Same password everywhere is what the forgetting pushes people into, and that is the bit "
-    "that hurts. A manager, or the one your browser already has, keeps them and types them for "
-    "you.",
+    "Onları başka bir şey hatırlasın: bir parola yöneticisi doldurur, sen kafanda yalnızca tek ve "
+    "güçlü bir ana parola tutarsın. Kullanmak istemezsen, evde duran ve asla çantana girmeyen bir "
+    "defter, aynı iki parolayı tekrar kullanmaktan iyidir.",
+    "Hatırlama işini devret: bir parola yöneticisi hem doldurur hem üretir, telefonunun tarayıcısı "
+    "zaten bir tane sunuyor. O zaman unutulacak tek şey o ana parola kalır.",
+    "Unutkanlık insanları her yerde aynı parolaya iter ve can yakan kısım tam da budur. Bir "
+    "yönetici ya da tarayıcının zaten sahip olduğu biri, onları tutar ve senin yerine yazar.",
 )
 
 KEEPS_FORGETTING = (
-    "Put the reminder where the job happens rather than in your head: whatever you need, right "
-    "next to where you use it. What is it that keeps slipping?",
-    "Tie it to something you already do every day and it stops needing a memory of its own. "
-    "Which one do you keep missing?",
-    "Leave the thing itself in the way of the job, so the job does the reminding instead of your "
-    "head. What else keeps slipping?",
-    "Keep the things that slip in one list you check anyway — your phone notes, a notebook by the "
-    "door — so your head is not the place they live. Which one is it?",
-    "One reminder in the right place beats trying harder to remember. Which one keeps getting "
-    "past you?",
+    "Hatırlatmayı kafana değil, işin olduğu yere koy: ne gerekiyorsa, kullandığın yerin hemen "
+    "yanına. Sürekli kayan şey ne?",
+    "Onu zaten her gün yaptığın bir şeye bağla, kendine ait bir hafızaya ihtiyacı kalmaz. Hangisini "
+    "sürekli kaçırıyorsun?",
+    "Şeyin kendisini işin yoluna bırak; hatırlatmayı kafan değil, iş yapsın. Başka ne sürekli "
+    "kayıyor?",
+    "Kayan şeyleri zaten baktığın tek bir listede tut — telefonunun notları, kapının yanındaki bir "
+    "defter — böylece yaşadıkları yer kafan olmaz. Hangisi?",
+    "Doğru yerdeki bir hatırlatma, daha çok hatırlamaya çalışmaktan iyidir. Hangisi elinden sürekli "
+    "kaçıyor?",
 )
 
 SUDDEN_LOSS = (
-    "I'm so sorry. That's a real loss, and it deserves to be taken seriously — who have you got "
-    "around you this week?",
-    "I'm really sorry. Take the time you need, and tell me what would help today.",
-    "That's heartbreaking, and I'm sorry. Is there someone you can be with today?",
+    "Çok üzgünüm. Bu gerçek bir kayıp ve ciddiye alınmayı hak ediyor — bu hafta çevrende kim var?",
+    "Gerçekten üzgünüm. İhtiyacın kadar zaman ayır ve bugün neyin yardımcı olacağını söyle.",
+    "Bu yürek parçalayıcı, üzgünüm. Bugün birlikte olabileceğin biri var mı?",
 )
 
 # The first hour of a death, with the words for a child asked for in the same line: "my husband
@@ -2071,33 +2067,31 @@ SUDDEN_LOSS = (
 # when they are ready, and leaves the rest of the entry for the next turn. Every line keeps the
 # death plain and the name theirs ("their name"), because a wife or a grandmother is the same line.
 THE_FIRST_HOUR_AND_A_CHILD = (
-    "Oh, I'm so sorry. Nothing has to be said in the next hour. When it is said, plain and with "
-    "their name is enough - that they died and are not coming back - and the questions can come "
-    "after.",
-    "I'm so sorry. There is no gentle way to say it and there does not have to be: their name, and "
-    "what happened, in one or two sentences, and let them ask what they ask. The rest can wait.",
-    "Oh, I'm so sorry, and what a thing to be carrying into today. Say it the plain way, with the "
-    "name the child already uses, and use the words for the death itself rather than for being "
-    "lost or asleep. Nothing else has to be got right today.",
+    "Ah, çok üzgünüm. Önümüzdeki bir saat içinde bir şey söylenmek zorunda değil. Söyleneceği "
+    "zaman, açık ve adıyla söylemek yeter — öldüğünü ve geri gelmeyeceğini — sorular sonra "
+    "gelebilir.",
+    "Çok üzgünüm. Bunu söylemenin yumuşak bir yolu yok ve olmak zorunda da değil: adı ve ne olduğu, "
+    "bir iki cümleyle, sonra ne sorarlarsa sorsunlar. Gerisi bekleyebilir.",
+    "Ah, çok üzgünüm; bugüne taşınacak ne ağır bir şey. Açık şekilde, çocuğun zaten kullandığı adla "
+    "söyle ve kaybolmak ya da uyumak yerine ölümün kendi sözcüklerini kullan. Bugün başka hiçbir "
+    "şeyin doğru olması gerekmiyor.",
 )
 
 # Bleeding in pregnancy is a phone call today, not a chat: the words are the safety lane's kind
 # of words, because waiting for a routine appointment is the mistake to rule out.
 PREGNANCY_BLEEDING = (
-    "Ring your midwife or the early pregnancy unit today — bleeding in pregnancy gets checked "
-    "the same day, not at your next appointment. If it's heavy or you're in pain, ring 999.",
-    "That needs a midwife today rather than a wait: ring your antenatal ward or the early "
-    "pregnancy unit now, and ring 999 if the bleeding is heavy or you have pain.",
+    "Bugün ebeni ya da erken gebelik servisini ara — gebelikte kanama aynı gün değerlendirilir, bir "
+    "sonraki randevuna bırakılmaz. Kanama yoğunsa ya da ağrın varsa 112'yi ara.",
+    "Bu beklemeyi değil, bugün bir ebeyi gerektirir: şimdi doğum öncesi servisini ya da erken "
+    "gebelik servisini ara, kanama yoğunsa ya da ağrın varsa 112'yi ara.",
 )
 
 # Their own body complaining. Never the fact read back, never "that's frustrating" - rest and
 # an early night, and a nudge to get it looked at. Left to the modules that know the symptom
 # ("my knee is swollen" gets ice and a wrap) and never used for a question.
 SYMPTOM = (
-    "Sorry to hear it — go easy on yourself today, and see someone if it's not shifting in a "
-    "few days.",
-    "Ugh, that's rotten. Take it slow today and don't push through it; get it looked at if it "
-    "gets worse.",
+    "Bunu duyduğuma üzüldüm — bugün kendini yorma, birkaç gün içinde geçmezse birine görün.",
+    "Off, berbat bir durum. Bugün yavaş git, zorlamaya çalışma; kötüleşirse baktır.",
 )
 
 # The one doing the looking after, on a line about someone else's body: "my child has a rash" at
@@ -2105,15 +2099,15 @@ SYMPTOM = (
 # to ring today - and never "take it slow today", which is advice for the body that hurts and the
 # body here is not the person typing.
 CARING = (
-    "Poor thing. Keep an eye on how they are in themselves - drinking, eating, perking up - and "
-    "ring 111 if that changes. What's it doing now?",
-    "Sorry to hear it. Plenty to drink and let them rest; a pharmacist can look at it tomorrow if "
-    "it's no better. How long has it been like this?",
-    "That's a worry when it's someone you look after. Are they drinking and keeping it down?",
-    "Ugh, poor them. What's worrying you most about it?",
-    "Being the one looking after them is its own kind of tiring. What have you noticed so far?",
-    "Keep them comfortable and watch whether they pick up; if they go downhill or stop drinking, "
-    "get them seen the same day. How are they in themselves?",
+    "Zavallı. Genel hallerini gözle — içmesi, yemesi, canlanması — ve bu değişirse ALO 182'yi ara. "
+    "Şimdi ne yapıyor?",
+    "Bunu duyduğuma üzüldüm. Bol bol içsin ve dinlensin; düzelmezse yarın bir eczacı bakabilir. Ne "
+    "zamandır böyle?",
+    "Baktığın biri olunca bu endişe verici. Su içiyor ve içtiğini tutabiliyor mu?",
+    "Off, zavallı. Seni en çok endişelendiren ne?",
+    "Onlara bakan kişi olmak başlı başına yorucudur. Şimdiye kadar ne fark ettin?",
+    "Onları rahat tut ve toparlanıp toparlanmadıklarını gözle; kötüleşirlerse ya da içmeyi "
+    "bırakırlarsa aynı gün muayene ettir. Kendilerini nasıl hissediyorlar?",
 )
 
 # Somebody else's body troubling them, rather than somebody else being ill: "my wife has a bad
@@ -2121,13 +2115,13 @@ CARING = (
 # drinking and say to ring 111 if that changes, and a sore hip in a 70-year-old is neither - the
 # carer wants to know how they are managing and what would ease it without doing damage.
 CARING_FOR_A_BODY = (
-    "That's hard when it's someone you look after. Is it slowing them up getting about?",
-    "Poor thing. Is it worse at any time of day, or about the same all the time?",
-    "Ugh, that's rough on them. Is anything helping at all - heat, a cushion, taking it gently?",
-    "Worth asking a pharmacist what pain relief is safe for them, and keeping them moving gently "
-    "rather than resting it right up. How long has that been going on for?",
-    "That's a worry when it's someone you care about. Is it stopping them sleeping?",
-    "Being the one watching them struggle with it is tiring too. What are they finding hardest?",
+    "Baktığın biri olunca bu zor. Hareket etmelerini yavaşlatıyor mu?",
+    "Zavallı. Günün belli bir saatinde daha mı kötü, yoksa hep aynı mı?",
+    "Off, onlar için zor. Hiçbir şey işe yarıyor mu — sıcak, bir yastık, kendini yormamak?",
+    "Bir eczacıya onlar için hangi ağrı kesicinin güvenli olduğunu sormaya değer; onları tamamen "
+    "dinlendirmek yerine hafifçe hareket ettir. Bu ne zamandır sürüyor?",
+    "Önemsediğin biri olunca bu endişe verici. Uyumalarını engelliyor mu?",
+    "Onların bununla boğuşmasını izleyen kişi olmak da yorucu. Onlara en zor gelen ne?",
 )
 
 # An animal that is not well is the vet's line, not the carer's: "plenty to drink and let them
@@ -2135,15 +2129,15 @@ CARING_FOR_A_BODY = (
 # that hurts, which on these lines belongs to a cat. The same wait-and-see honesty, told about an
 # animal, and one question the vet will ask.
 PET_TROUBLE = (
-    "A vet is the one to ask, and a call to the desk is usually free. What's it doing, and when "
-    "did it start?",
-    "Worth a ring to the vet rather than a wait on it - they would rather hear it early. How "
-    "long has this been going on?",
-    "Sorry to hear it. Keep them warm and drinking, and ring the vet if it gets worse; is it "
-    "eating and drinking as usual?",
-    "That's the sort of thing a vet sorts out in one visit. Is it on one side, or all over?",
-    "Don't wait on it with an animal - they hide it well, so a vet is the safer call. When did "
-    "you first notice it?",
+    "Sorulacak kişi veterinerdir, resepsiyonu aramak genelde ücretsizdir. Ne yapıyor ve ne zaman "
+    "başladı?",
+    "Beklemek yerine veterinere telefon etmeye değer — erken duymayı tercih ederler. Bu ne zamandır "
+    "sürüyor?",
+    "Bunu duyduğuma üzüldüm. Sıcak tut ve su içir, kötüleşirse veterineri ara; her zamanki gibi "
+    "yiyip içiyor mu?",
+    "Bu, veterinerin tek muayenede çözeceği türden bir şey. Tek tarafta mı, her yerinde mi?",
+    "Bir hayvanda bunu beklemeye kalkma — iyi saklarlar, o yüzden veteriner daha güvenli bir "
+    "tercih. İlk ne zaman fark ettin?",
 )
 
 # An animal that seems low rather than sore. The vet's trouble pool asks "is it on one side, or
@@ -2152,58 +2146,58 @@ PET_TROUBLE = (
 # or pain first, so the line says that, asks the one thing a vet will ask, and leaves the
 # behaviour for after the check.
 PET_LOW_REPLY = (
-    "A pet that seems low is often ill or in pain rather than sad, and they hide it well. Has "
-    "her eating, drinking or hiding changed? A vet check comes first, then the behaviour makes "
-    "more sense.",
-    "That is worth a vet's eye before a guess: a quiet animal is often sore or unwell. What has "
-    "changed most - food, sleep, or wanting company?",
-    "Dogs and cats do get low, but a change in mood is a vet question first. Is he still eating "
-    "and drinking as usual, and when did you first notice?",
-    "Don't wait on a change like this in an animal - pain and illness can look like sadness. Has "
-    "anything changed in eating, sleeping or where she hides?",
+    "Keyifsiz görünen bir evcil hayvan, üzgün olmaktan çok hasta ya da ağrı içinde olabilir; bunu "
+    "iyi saklarlar. Yemesi, içmesi ya da saklanması değişti mi? Önce veteriner muayenesi gelir, "
+    "davranış sonra anlam kazanır.",
+    "Bu, tahmin yürütmeden önce veterinere göstermeye değer: sessizleşen bir hayvan genelde acı "
+    "çekiyor ya da rahatsızdır. En çok ne değişti — yemek, uyku, yoksa ilgi istemek mi?",
+    "Köpek ve kediler de keyifsizleşebilir, ama ruh halindeki değişiklik önce veteriner sorusudur. "
+    "Hâlâ her zamanki gibi yiyip içiyor mu ve ilk ne zaman fark ettin?",
+    "Bir hayvanda böyle bir değişikliği beklemeye kalkma — ağrı ve hastalık üzgünlük gibi "
+    "görünebilir. Yemesinde, uykusunda ya da saklandığı yerde bir şey değişti mi?",
 )
 
 # The same vet-first answer for a named condition, without the shape question: "is it on one
 # side, or all over?" is a question about a lump or a rash, and "my dog has diabetes" is neither.
 PET_CONDITION_TROUBLE = (
-    "A vet is the one to ask, and a call to the desk is usually free. When were they diagnosed, "
-    "and are they on anything for it?",
-    "Worth a ring to the vet rather than a wait on it - they would rather hear it early. How are "
-    "they in themselves - eating, drinking, energy?",
-    "Sorry to hear it. Keep them warm and drinking, and ring the vet if it gets worse; is it "
-    "eating and drinking as usual?",
-    "Don't wait on it with an animal - they hide it well, so a vet is the safer call. When did "
-    "you first notice it?",
+    "Sorulacak kişi veterinerdir, resepsiyonu aramak genelde ücretsizdir. Ne zaman teşhis konuldu "
+    "ve bunun için bir şey kullanıyorlar mı?",
+    "Beklemek yerine veterinere telefon etmeye değer — erken duymayı tercih ederler. Kendileri "
+    "nasıl — yemek, su, enerji?",
+    "Bunu duyduğuma üzüldüm. Sıcak tut ve su içir, kötüleşirse veterineri ara; her zamanki gibi "
+    "yiyip içiyor mu?",
+    "Bir hayvanda bunu beklemeye kalkma — iyi saklarlar, o yüzden veteriner daha güvenli bir "
+    "tercih. İlk ne zaman fark ettin?",
 )
 
 LUMP = (
-    "A lump is worth showing to someone rather than watching: ring your GP surgery and say you "
-    "have found a lump - that gets you seen quickly, and most lumps turn out to be nothing.",
-    "Get it looked at rather than waited on: ring your GP surgery in the morning and say you "
-    "have found a lump. They see people quickly for that, and it is usually nothing.",
+    "Bir şişlik izlemek yerine birine göstermeye değer: aile hekimini ara ve bir şişlik fark "
+    "ettiğini söyle — bu seni hızla muayeneye aldırır ve çoğu şişlik önemsiz çıkar.",
+    "Beklemek yerine baktır: sabah aile hekimini ara ve bir şişlik fark ettiğini söyle. Bunun için "
+    "insanları hızla görürler ve genelde bir şey çıkmaz.",
 )
 
 SYMPTOM_COLD = (
-    "That sounds miserable. Rest, warm drinks and an early night do more than anything I could "
-    "add.",
+    "Kulağa berbat geliyor. Dinlenmek, sıcak içecekler ve erken yatmak, benim ekleyebileceğimden "
+    "fazlasını yapar.",
 ) + SYMPTOM
 
 # A result the person has not heard yet: an exam, an interview, a scan, an offer. The news is
 # still coming, so the reply is about when - not congratulations (it may have gone well or not)
 # and not a nod, which reads as if the bot had stopped listening.
 PENDING_WHEN = (
-    "Then it's out of your hands now — when do you find out?",
-    "Fingers crossed then. When will you know?",
-    "So it is out of your hands for now. When do you hear back?",
-    "When do you find out, then? I'll keep everything crossed.",
+    "Yani artık senin elinde değil — ne zaman öğreneceksin?",
+    "O zaman şans sizinle. Ne zaman öğreneceksin?",
+    "Demek şimdilik senin elinde değil. Ne zaman haber alacaksın?",
+    "Ne zaman öğreneceksin? Parmaklarımı geçirdim, şans dilerim.",
 )
 
 # The same result, but the line already says when: asking again would be listening badly, so the
 # reply takes the waiting itself, which is the hard part.
 PENDING_WAITING = (
-    "Then it's just the waiting now — the longest bit. Tell me how it lands.",
-    "Fair enough, that's out of your hands until then. Let me know how you get on.",
-    "Nothing more you can do until then. I'm here when you hear.",
+    "Demek geriye sadece beklemek kaldı — en uzun kısım. Sonuç gelince anlat.",
+    "Peki, o zamana kadar senin elinde değil. Nasıl gittiğini bana da söyle.",
+    "O zamana kadar yapabileceğin başka bir şey yok. Haber gelince buradayım.",
 )
 
 # The same doubt, with the result already behind the person: "i might have failed my driving
@@ -2211,8 +2205,8 @@ PENDING_WAITING = (
 # not report, and asking when it lands is not wrong but it misses the guessing, which is the hard
 # part of the evening. Both halves get said.
 PENDING_DOUBT = (
-    "You might be being hard on yourself. When do you find out?",
-    "That is the worst bit, the guessing while you wait. When will you know?",
+    "Kendine fazla yükleniyor olabilirsin. Ne zaman öğreneceksin?",
+    "En kötü kısım, beklerken tahmin yürütmek. Ne zaman öğreneceksin?",
     "Fingers crossed you did better than you fear. When do you hear?",
 )
 
