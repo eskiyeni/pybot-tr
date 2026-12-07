@@ -5831,16 +5831,14 @@ TIPS_THING = (
 TIPS_LINES = (
     "Yardım etmekten memnuniyet duyarım — şimdiye kadar elinde ne olduğunu söyle, elimden geldiğini "
     "ekleyeyim.",
-    "Sure. What have you tried so far? That tells me where to start.",
+    "Tabii. Şimdiye kadar neyi denedin? Bu bana nereden başlayacağımı söyler.",
 )
 
 # The way in when the bot has already answered the thing the ask is about: nothing here asks
 # what they have tried, because the answer is what they are asking about.
 HELP_ALREADY = (
-    "That's most of what I know on it — say which part is still unclear and I'll come at it "
-    "another way.",
-    "That's the lot I have on that one. Tell me which bit isn't landing and I'll try a "
-    "different angle.",
+    "Bu konuda bildiğimin çoğu bu — hangi kısım hâlâ belirsiz, söyle, başka türlü yaklaşayım.",
+    "Bu konuda elimde olanın hepsi bu. Hangi kısım oturmuyor, söyle, farklı bir açıdan deneyeyim.",
 )
 
 # A line that asks again what the reply above it answered gets this, not HELP_ALREADY: "say which
@@ -5848,10 +5846,10 @@ HELP_ALREADY = (
 # did not say anything was unclear - they asked again, or asked a narrower version. The reply
 # says the answer above is all of it and offers to go over it, without claiming it failed.
 SAME_AGAIN = (
-    "That is all of what I know on it - say if you want any part of it again, or slower.",
-    "That was the whole of my answer on it. Tell me which part to take further and I will.",
-    "That is everything I have on that one, so I would only repeat myself. Which bit do you want "
-    "me to go into?",
+    "Bu konuda bildiğimin tamamı bu — bir kısmını yeniden ya da daha yavaş istersen söyle.",
+    "Cevabımın tamamı buydu. Hangi kısmı daha ileri götürmemi istersin, götürürüm.",
+    "Bu konuda elimde olan her şey bu, o yüzden ancak kendimi tekrarlardım. Hangi kısmına girmemi "
+    "istersin?",
 )
 
 # The same turn, when the answer is still on the screen: a repeat has to carry what it repeats.
@@ -5905,10 +5903,9 @@ VIEW_ASK_LINES = (
 # is worse still, because no search settles whether to buy the bike. What a friend does there is
 # name what the decision turns on and ask for the two things being weighed.
 VIEW_DECIDE = (
-    "Same as before: that one is yours to call. What it turns on is what you gain against what "
-    "you would give up — say both and I will help you weigh them.",
-    "It stays your call rather than mine. Tell me the two things you are weighing and I will lay "
-    "them side by side.",
+    "Eskisi gibi: buna sen karar verirsin. Belirleyen şey, kazandığınla vazgeçtiğin şey — ikisini "
+    "de söyle, tartmana yardım edeyim.",
+    "Karar senin, benim değil. Tarttığın iki şeyi söyle, yan yana koyayım.",
 )
 
 # The handback itself, so it is recognised whatever wording the pool gave it.
@@ -5935,10 +5932,10 @@ PRAISE = ("congratulations", "congrats", "well done", "nice one", "brilliant", "
           "love that", "that's great", "thats great", "weight off", "good for you", "enjoy it")
 
 VIEW_ON_GOOD_NEWS = (
-    "Nothing to weigh up there - that is just good news. Enjoy it: what is the first thing "
-    "you will do about it?",
-    "Honest answer: take the win. There is no decision in it, and I would not spoil it hunting "
-    "for one. What happens next?",
+    "Tartılacak bir şey yok — bu sadece iyi haber. Tadını çıkar: bunun hakkında yapacağın ilk şey "
+    "ne?",
+    "Dürüst cevap: kazancı kabul et. Bunda bir karar yok ve bir karar arayıp da bunu kaçırmazdım. "
+    "Sırada ne var?",
 )
 
 # Every pool whose line means "I do not know enough": the bot must not stand behind one of those
@@ -5953,12 +5950,12 @@ HEDGE_POOL = (UNKNOWN, UNKNOWN_DECIDE, UNKNOWN_MONEY, UNKNOWN_HEALTH, UNKNOWN_WO
               finding_out.WRECKED_POOL, finding_out.PLACE_ROUTE_POOL)
 
 OUTCOME_LINES = (
-    "Nobody can say for certain yet, and anyone who does is guessing. Ask the staff looking after "
-    "them what they are watching for over the next day or two, and what would be a good sign.",
-    "There is no honest yes or no from here - the ward is the only place with a real answer. Ask "
-    "the nurse in charge what has to improve before the next step, and ask again tomorrow.",
-    "No one can tell you that yet. The people treating them can say what they are watching for "
-    "and what a good day would look like, and that is the question worth asking today.",
+    "Kimse henüz kesin bir şey söyleyemez, söyleyen tahmin ediyordur. Onlarla ilgilenen görevlilere "
+    "önümüzdeki bir iki gün neyi izleyeceklerini ve iyi bir işaretin ne olacağını sor.",
+    "Buradan dürüst bir evet ya da hayır yok — gerçek cevabın olduğu tek yer servis. Bir sonraki "
+    "adımdan önce neyin iyileşmesi gerektiğini servis hemşiresine sor ve yarın yine sor.",
+    "Bunu henüz kimse söyleyemez. Onları tedavi edenler neyi izlediklerini ve iyi bir günün nasıl "
+    "görüneceğini söyleyebilir; bugün sorulmaya değer soru bu.",
 )
 
 # A view given back after one of those openers is not "my view": the answer it stands behind is
@@ -5973,12 +5970,11 @@ VIEW_MIRROR_LINES = (
 # one reply a bereavement must not get: "my dog died" / "honest view?" was "I don't know enough
 # to answer that honestly. A search should sort you out quickly".
 VIEW_COMPANY = (
-    "Nothing to add to that, and no view of mine worth putting on top of it. What I said still "
-    "stands, and I am here if you want to say more.",
-    "I have not got a view to give you on top of that - only the same thing again, which is that "
-    "it matters. Tell me how you are doing with it.",
-    "Nothing I could add would beat what I already said. If you want to say more about it, I am "
-    "listening.",
+    "Buna ekleyecek bir şey yok ve üstüne koymaya değer bir görüşüm de yok. Söylediğim hâlâ "
+    "geçerli, daha fazlasını anlatmak istersen buradayım.",
+    "Bunun üstüne sana verecek bir görüşüm yok — sadece aynı şeyi tekrar, ki o da önemli olduğu. "
+    "Bununla nasıl gittiğini anlat.",
+    "Zaten söylediğimden iyi bir şey ekleyemem. Daha fazlasını anlatmak istersen dinliyorum.",
 )
 
 # "whats your honest view" as the first thing said names no subject at all: the person has
@@ -5986,9 +5982,9 @@ VIEW_COMPANY = (
 # online will get you a solid answer") points at nothing, and "no strong view on that one, honestly"
 # pretends to have heard a subject. What a friend says is one short question that gets the subject.
 VIEW_NO_SUBJECT = (
-    "On what? Give me the thing you are weighing up and I will tell you straight.",
-    "Happy to - what's it about? Name the choice you are stuck on and I'll give you my honest take.",
-    "What is it about? Name the thing you are stuck on and I will give you my honest take.",
+    "Ne hakkında? Tarttığın şeyi ver, açıkça söyleyeyim.",
+    "Memnuniyetle — ne hakkında? Takıldığın seçimi söyle, dürüst görüşümü vereyim.",
+    "Ne hakkında? Takıldığın şeyi söyle, dürüst görüşümü vereyim.",
 )
 
 # After a death, a "what do you think" is not asking the bot to grade the condolence, and the
@@ -5998,12 +5994,12 @@ VIEW_NO_SUBJECT = (
 # stand behind here, so the view is the one thing a friend does say, and it is about the person's
 # grief rather than the bot's opinion.
 VIEW_AFTER_A_DEATH = (
-    "If it is my view you want: nobody gets this right, and being all over the place is not doing "
-    "it wrong.",
-    "Honestly? There is no right way to do it, and no timetable you have to be on.",
-    "My view is only that it is allowed to be this hard. You are not doing it wrong.",
-    "Nothing I could add would help more than what I said. Tell me about them, or don't - either "
-    "is fine by me.",
+    "Benim görüşümü istiyorsan: kimse bunu doğru yapamaz ve dağınık olmak yanlış yapmak değil.",
+    "Dürüst olayım mı? Bunu yapmanın doğru bir yolu yok ve uymak zorunda olduğun bir zaman "
+    "çizelgesi de yok.",
+    "Benim görüşüm sadece bunun bu kadar zor olmasına izin olduğu. Yanlış yapmıyorsun.",
+    "Söylediğimden daha yardımcı olacak bir şey ekleyemem. Onları anlat, ya da anlatma — ikisi de "
+    "bana uyar.",
 )
 
 # A lead-in names the form of what follows rather than the thing itself: "The things that work:
@@ -6044,10 +6040,10 @@ WHERE_SOMETHING_WRONG = SICKNESS | frozenset((
     "tooth", "teeth", "gum", "gums", "mouth", "skin", "joint", "joints", "ribs", "breast"))
 
 QUOTE_LINES = (
-    "Get one more quote for the same job in writing, and ask what is included: the parts list is "
-    "what makes two prices comparable.",
-    "Ask for a written quote split into parts and labour, then ring one other firm for the same "
-    "job. That pair of numbers tells you more than any rule of thumb.",
+    "Aynı iş için yazılı bir teklif daha al ve nelerin dahil olduğunu sor: fiyatları "
+    "karşılaştırılabilir yapan şey parça listesidir.",
+    "Parça ve işçilik olarak ayrılmış yazılı bir teklif iste, sonra aynı iş için başka bir firmayı "
+    "ara. O iki sayı sana herhangi bir pratik kuraldan fazlasını söyler.",
 )
 
 # A present for a new baby is a gift question, and a baby mentioned in one is not a symptom:
@@ -6196,9 +6192,9 @@ police firemen firefighters
 # bad week, and it is not the floor either ("I'm listening - say more if it helps"), which a person
 # reads as not being listened to. It is the light question a friend asks.
 A_DREAD = (
-    "Fair enough - what's the part you're dreading?",
-    "That's understandable. What's coming up that you're not looking forward to?",
-    "I don't blame you. What is it about it?",
+    "Anlaşıldı — çekindiğin kısım ne?",
+    "Bu anlaşılır. İple çekmediğin, yaklaşan ne var?",
+    "Seni suçlamıyorum. Nesi var?",
 )
 
 # A thing the person wants behind them - "i cant wait for this week to end", "cant wait for the
@@ -6207,24 +6203,24 @@ A_DREAD = (
 # goes") congratulates them on it and the floor says nothing. What a friend says is that it sounds
 # like a long one and asks what has made it so.
 A_WANT_IT_OVER = (
-    "Sounds like it's been a long one - what's been the worst of it?",
-    "Fair enough. What's making it drag?",
-    "That sort of week does that to people. What do you most want behind you?",
+    "Kulağa uzun bir tane gibi geliyor — en kötü yanı neydi?",
+    "Anlaşıldı. Uzatmasına sebep olan ne?",
+    "Böyle bir hafta insanlara bunu yapar. En çok neyi geride bırakmak istersin?",
 )
 
 # Not `A_THING_AHEAD`: that name is already the pool for a job the person is about to do
 # ("im painting it tomorrow", "im doing my essay tonight"), which is a different reading, and
 # giving the two one name sent every job to this pool.
 A_DAY_AHEAD = (
-    "Something to look forward to, then - what's the plan?",
-    "Nice. How are the plans going?",
-    "Good. Is there much to sort out first?",
+    "Demek iple çekilecek bir şey var — plan ne?",
+    "Güzel. Planlar nasıl gidiyor?",
+    "Güzel. Öncesinde halledilecek çok şey var mı?",
 )
 
 A_DAY_AHEAD_TENSE = (
-    "How are you feeling about it?",
-    "How ready do you feel for it?",
-    "Is there much to get ready before it?",
+    "Bunun hakkında ne hissediyorsun?",
+    "Kendini buna ne kadar hazır hissediyorsun?",
+    "Öncesinde hazırlanacak çok şey var mı?",
 )
 
 # The words a reason for the gap is introduced with ("work has been mad so sorry for the silence",
@@ -6297,10 +6293,10 @@ THANKS_ONLY = MANNERS_ONLY | frozenset("""
 # taken as said; how it went is not claimed, because "it's stopped" and "the boiler is fine now" are
 # their own words and "glad to hear it" is true of the lot.
 THANKS_THEN_SAID = (
-    "Glad to hear it — and thanks for coming back to say so.",
-    "Good. Thanks for letting me know.",
-    "Pleased for you. Thanks for telling me how it went.",
-    "That's good to hear. Thanks for saying so.",
+    "Bunu duyduğuma sevindim — ve söylemek için geri geldiğin için teşekkürler.",
+    "Güzel. Haber verdiğin için teşekkürler.",
+    "Senin adına sevindim. Nasıl geçtiğini anlattığın için teşekkürler.",
+    "Bunu duymak güzel. Söylediğin için teşekkürler.",
 )
 
 # Which of the composer's own replies a line gets when it is not an ordinary line. A line inside
@@ -6403,11 +6399,10 @@ ABOUT_THEM_BEFORE_COPULA = frozenset((
     "things", "life", "it", "this", "today"))
 
 RUMINATION_REPLIES = (
-    "That sounds like it is still sitting with you. What is the part that keeps coming back?",
-    "A worry at 2am is rarely the same shape as one in daylight. What actually happened?",
-    "Going round it that many times is exhausting. Say it out to me — what keeps coming back?",
-    "Fair enough — that kind of thing does not let go on its own. What is the bit you keep "
-    "landing on?",
+    "Kulağa hâlâ seninle oturuyormuş gibi geliyor. Tekrar tekrar geri gelen kısım ne?",
+    "Gece ikideki bir endişe, gündüzkiyle nadiren aynı şekildedir. Gerçekte ne oldu?",
+    "Bunu bu kadar çok kez düşünmek yorucu. Bana sesli söyle — tekrar geri gelen ne?",
+    "Anlaşıldı — bu tür şeyler kendi kendine geçmez. Tekrar tekrar takıldığın kısım ne?",
 )
 
 # A body state and nothing else in the line: "im cold", "im freezing", "im starving", "im
@@ -6503,26 +6498,25 @@ BODY_ALSO = frozenset(("tired", "knackered", "exhausted", "shattered", "grumpy",
                        "achy", "sweaty", "miserable", "worn", "wet", "hungry", "thirsty"))
 
 BODY_COLD = (
-    "Wrap up and get a hot drink in you - is the heating on where you are?",
-    "Hot water bottle and something warm inside you. That beats waiting for the heating.",
-    "Cold gets into everything. Is there a radiator you can sit next to?",
-    "Another layer and something hot to drink. Is it the whole place, or just the room you "
-    "are in?",
-    "That is too cold to think straight in. Get the heating on and a jumper on top of that.",
+    "Sarılıp sıcak bir şey iç — bulunduğun yerde ısıtma açık mı?",
+    "Sıcak su torbası ve içine sıcak bir şey. Bu, ısıtmayı beklemekten iyidir.",
+    "Soğuk her yere girer. Yanında oturabileceğin bir radyatör var mı?",
+    "Bir kat daha ve sıcak bir içecek. Her yer mi, yoksa sadece bulunduğun oda mı?",
+    "Bu, düzgün düşünemeyecek kadar soğuk. Isıtmayı aç, üstüne bir kazak giy.",
 )
 
 BODY_HOT = (
-    "Get a cold drink in you and some air moving - is there a window you can open?",
-    "Cold water on your wrists and a bit of a draught is the quickest way down.",
-    "That kind of heat is draining. Have you got somewhere cooler to be?",
-    "Take it slowly in this, and get out of it for five minutes if you can.",
-    "Too warm to think straight in. Open a window and put a cold drink in you.",
+    "Soğuk bir içecek al ve biraz hava gelsin — açabileceğin bir pencere var mı?",
+    "Bileklerine soğuk su ve biraz hava akımı, serinlemenin en hızlı yoludur.",
+    "Bu tür sıcak insanı tüketir. Daha serin olabileceğin bir yer var mı?",
+    "Bunda yavaş git, yapabiliyorsan beş dakika da olsa dışına çık.",
+    "Düzgün düşünemeyecek kadar sıcak. Bir pencere aç ve soğuk bir içecek al.",
 )
 
 BODY_HUNGRY = (
-    "Then go and eat something - what have you got in?",
-    "That is your body asking. Something with protein in it holds you longer than a biscuit.",
-    "Eat first and sort the rest out after. What is quickest to hand?",
+    "Öyleyse git bir şeyler ye — elinde ne var?",
+    "Bu, vücudunun istediği. Protein içeren bir şey, bir bisküviden daha uzun tok tutar.",
+    "Önce ye, gerisini sonra düşün. En çabuk elinde olan ne?",
     "You are running on empty there. Toast and an egg beats waiting for a proper meal.",
     "Go and get something now, even if it is small - a sandwich is enough to steady you.",
 )
