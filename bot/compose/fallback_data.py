@@ -3985,17 +3985,17 @@ MOVE_ON_AFTER = (
 EMERGENCY_NOT_WORKED = (
     "Evde denenecek bir şey kalmadı: henüz aramadıysan şimdi 112'yi ara ve söylediklerini uygula.",
     "Geçmesini bekleme. 112'yi ara ve bana anlattığını tam olarak onlara anlat.",
-    "Ringing is the thing that works here — 999 or 911 now, and stay on the line with them.",
+    "Burada işe yarayan şey aramak — şimdi 112'yi ara ve hatta kal.",
 )
 
 CARE_AFTER = (
-    "If it's still worrying you, get it looked at today — a pharmacist or a walk-in centre "
-    "can check it faster than waiting.",
-    "Keep an eye on it and tell me if anything changes; being seen early beats waiting.",
+    "Hâlâ seni endişelendiriyorsa bugün baktır — bir eczacı ya da semt polikliniği, beklemekten "
+    "hızlı kontrol edebilir.",
+    "Gözün üstünde olsun, bir şey değişirse söyle; erken muayene olmak beklemekten iyidir.",
 )
 
 CARE_AFTER_STILL = CARE_AFTER + (
-    "Still going on, so don't sit with it: get it looked at today and say how long it has been.",
+    "Hâlâ sürüyor, o yüzden bununla oturma: bugün baktır ve ne zamandır sürdüğünü söyle.",
 )
 
 # A care answer names the place to go, and the person's next line is about that answer, not a new
@@ -4009,10 +4009,10 @@ CARE_AFTER_STILL = CARE_AFTER + (
 # words for a person who has just described the thing they were told to watch for - not the 111
 # that the same answer named first, which would send them to bed to wait for the morning.
 THRESHOLD_CROSSED = (
-    "That is the thing I said to ring 999 for, so do it now: ring 999 or 911 and stay on the "
-    "line. Tell them what has changed and when it started.",
-    "Ring 999 or 911 now. That is what the answer above said to call for, and this is it - say "
-    "what has changed since we spoke and let them talk you through it.",
+    "İşte 112'yi aramanı söylediğim şey bu, o yüzden şimdi yap: 112'yi ara ve hatta kal. Neyin "
+    "değiştiğini ve ne zaman başladığını söyle.",
+    "Şimdi 112'yi ara. Yukarıdaki cevap bunun için aramanı söylüyordu ve o an bu — konuştuktan beri "
+    "neyin değiştiğini söyle, onlar seni yönlendirsin.",
 )
 
 # The next line after that one: the 999 has been said and not yet made, so every line here makes
@@ -4023,24 +4023,25 @@ THRESHOLD_CROSSED = (
 # #8509). One line always names the number, because this is the pool that answers "what do i say
 # to them" and "ok i will", and both are a person about to dial.
 THE_CALL_STANDS = (
-    "Ring 999 or 911 now, as I said - tell them what has changed since we spoke and stay on the "
-    "line until they tell you what to do.",
-    "The call is still the thing to do: 999 or 911, now. Say what has happened since this "
-    "started, and let them talk you through it.",
-    "Make the call now - 999 or 911 - and describe what has changed since we first spoke. Stay "
-    "on the line and follow what they say.",
+    "Dediğim gibi şimdi 112'yi ara — konuştuktan beri neyin değiştiğini söyle ve ne yapacağını "
+    "söyleyene kadar hatta kal.",
+    "Arama hâlâ yapılacak şey: 112, şimdi. Bu başladığından beri ne olduğunu söyle, onlar seni "
+    "yönlendirsin.",
+    "Şimdi ara — 112 — ve ilk konuştuğumuzdan beri neyin değiştiğini anlat. Hatta kal ve "
+    "dediklerini uygula.",
 )
 
 CARE_ROUTE_BACK = {
     "111": (
-        "Ring 111 today, as I said - they will say how soon it needs seeing, and ring 999 if "
-        "anything gets suddenly worse.",
+        "Dediğim gibi bugün ALO 182'yi ara — ne kadar çabuk görülmesi gerektiğini söylerler, birden "
+        "kötüleşirse 112'yi ara.",
         "111 is still the one to ring: describe it as you did to me and say what has changed.",
     ),
     "gp": (
-        "Your GP today, as I said - describe it as you did to me and let them decide how soon.",
-        "Ring the surgery when it opens and say what has changed since we spoke; that is the "
-        "appointment to be asking for.",
+        "Dediğim gibi bugün aile hekimin — bana anlattığın gibi anlat, ne kadar çabuk olacağına "
+        "onlar karar versin.",
+        "Aile hekimliği açılınca ara ve konuştuktan beri neyin değiştiğini söyle; istemen gereken "
+        "randevu bu.",
     ),
     # The route back, and nothing about the state of the tooth: the line that follows a dentist
     # answer is as often "it doesnt hurt" or "its not painful" as it is "its getting worse", and
@@ -4048,18 +4049,17 @@ CARE_ROUTE_BACK = {
     # call" - a claim about a tooth the person had just said was fine. The words here carry what
     # the person has to do next (ring, today, say what has changed) and leave the tooth to them.
     "dentist": (
-        "The dentist today, as I said - ring when they open and say what has changed since we "
-        "spoke, and ring 111 for the out-of-hours number if it starts to hurt.",
-        "Ring the dentist and say what has changed; a broken or aching tooth is seen quickly.",
+        "Dediğim gibi bugün diş hekimi — açılınca ara ve konuştuktan beri neyin değiştiğini söyle; "
+        "acımaya başlarsa mesai dışı numara için ALO 182'yi ara.",
+        "Diş hekimini ara ve neyin değiştiğini söyle; kırık ya da ağrıyan bir diş hızla görülür.",
     ),
     "pharmacist": (
-        "The pharmacist as I said - take the packet, or say what you have taken, and ask them to "
-        "check it.",
-        "Ask the pharmacist, and say what has changed since I first said it.",
+        "Dediğim gibi eczacı — kutuyu götür ya da ne aldığını söyle, kontrol etmelerini iste.",
+        "Eczacıya sor ve ilk söylediğimden beri neyin değiştiğini anlat.",
     ),
     "walk-in": (
-        "A walk-in centre today, as I said - no appointment, and they can look at it properly.",
-        "Get to a walk-in centre and say how long it has been going on.",
+        "Dediğim gibi bugün semt polikliniği — randevu gerekmez ve düzgünce bakabilirler.",
+        "Semt polikliniğine git ve ne zamandır sürdüğünü söyle.",
     ),
 }
 
@@ -4068,14 +4068,14 @@ CARE_ROUTE_BACK = {
 # right shape of answer at a building an animal cannot go to. The vet's desk will say on the phone
 # whether it needs seeing, which is what the person is asking.
 CARE_AFTER_ANIMAL = (
-    "If it is still worrying you, ring the vet today - the desk will say on the phone whether it "
-    "needs seeing, and asking is usually free.",
-    "Keep an eye on it and tell the vet if anything changes; with an animal, being seen early "
-    "beats waiting.",
+    "Hâlâ seni endişelendiriyorsa bugün veterinere telefon et — telefonda görülmesi gerekip "
+    "gerekmediğini söylerler ve sormak genelde ücretsizdir.",
+    "Gözün üstünde olsun, bir şey değişirse veterinere söyle; bir hayvanda erken muayene "
+    "beklemekten iyidir.",
 )
 
 CARE_AFTER_ANIMAL_STILL = CARE_AFTER_ANIMAL + (
-    "Still going on, so don't wait with it: ring the vet today and say how long it has been.",
+    "Hâlâ sürüyor, o yüzden bekleme: bugün veterinere telefon et ve ne zamandır sürdüğünü söyle.",
 )
 
 # A hello a few lines after a burn is still a hello, and the care pools answer it as if the
@@ -4088,13 +4088,12 @@ CARE_AFTER_ANIMAL_STILL = CARE_AFTER_ANIMAL + (
 # mid-emergency wants to know the bot is still with them and what still stands, so the hello
 # answers the hello and points back at what they were told rather than asking "how are things".
 HELLO_STILL_THERE = (
-    "Hello. I'm still here - keep doing what the emergency line told you, and tell me if "
-    "anything changes.",
-    "Hi. Still here, and so is what they told you: stay with it and say if it gets worse.",
-    "Hello again. I'm not going anywhere - carry on with what the emergency line said, and tell "
-    "me how it is when you can.",
-    "Hi. I'm right here. The emergency line's advice still stands, so keep going and say if "
-    "anything changes.",
+    "Merhaba. Buradayım — acil hattın sana söylediğini yapmaya devam et, bir şey değişirse söyle.",
+    "Merhaba. Hâlâ buradayım ve onların sana söylediği de öyle: buna devam et, kötüleşirse söyle.",
+    "Yine merhaba. Hiçbir yere gitmiyorum — acil hattın dediğine devam et, fırsat bulunca nasıl "
+    "olduğunu anlat.",
+    "Merhaba. Tam buradayım. Acil hattın tavsiyesi hâlâ geçerli, o yüzden devam et ve bir şey "
+    "değişirse söyle.",
 )
 
 # The same hello in a thread where the person is the one in danger. The cheerful pool is wrong
@@ -4102,35 +4101,35 @@ HELLO_STILL_THERE = (
 # the hello asks about company instead: a person on their own tonight is the thing that matters,
 # and it is the one part of the safety plan a greeting can carry without repeating the card.
 HELLO_WITH_YOU = (
-    "Hello. I'm still here, and I'm not going anywhere - is anyone with you just now?",
-    "Hi again. Still here. Are you with someone tonight?",
-    "Hello. I haven't gone anywhere - is there someone you can be with tonight?",
+    "Merhaba. Buradayım ve hiçbir yere gitmiyorum — şu an yanında biri var mı?",
+    "Yine merhaba. Buradayım. Bu gece biriyle misin?",
+    "Merhaba. Hiçbir yere gitmedim — bu gece yanında olabileceğin biri var mı?",
 )
 
 # "how are you" in the middle of an emergency is someone checking the bot is still there, not
 # small talk: the chat pool answered it with "Doing well, thanks - what about you?", which is a
 # light voice in a serious thread. The answer says it is here and turns the question back.
 CARE_HERE = (
-    "Still here, and not going anywhere. How are you doing just now?",
-    "I'm all right — more use to you than to myself. How are you holding up?",
-    "Here, and in no hurry. How are you doing right now?",
+    "Buradayım ve hiçbir yere gitmiyorum. Şu an nasılsın?",
+    "Ben iyiyim — kendimden çok sana yararım. Nasıl dayanıyorsun?",
+    "Buradayım ve acelesi yok. Şu an nasıl gidiyor?",
 )
 
 GREETING_AFTER = (
-    "Hello again. How is it doing now?",
-    "Hi. Any change since we spoke?",
-    "Morning. How is it today?",
-    "Hello — how is it holding up?",
+    "Yine merhaba. Şimdi nasıl?",
+    "Merhaba. Konuştuktan beri bir değişiklik var mı?",
+    "Günaydın. Bugün nasıl?",
+    "Merhaba — nasıl dayanıyor?",
 )
 
 # The one question a person asks after a first-aid answer: "should i get it seen". It is a
 # yes/no about the injury, so it gets a straight answer rather than "it'll probably settle".
 CARE_SEEN = (
-    "If you're wondering, that's reason enough to have it seen today — a walk-in centre or "
-    "a&e will tell you quickly.",
-    "Worth having it looked at today: a&e or a walk-in centre can say for certain, and that "
-    "beats waiting to see.",
-    "Get it seen today — you'll know either way, and nothing about that is a fuss.",
+    "Merak ediyorsan bu bile bugün baktırman için yeterli bir sebep — bir semt polikliniği ya da "
+    "acil servis hızla söyler.",
+    "Bugün baktırmaya değer: acil servis ya da semt polikliniği kesin söyleyebilir ve bu, görmeyi "
+    "beklemekten iyidir.",
+    "Bugün baktır — iki türlü de öğrenirsin ve bunun hiçbir yanı telaş değil.",
 )
 
 # The same question about an animal. "my cat ate a lily" then "should i take her tonight" was
@@ -4139,14 +4138,14 @@ CARE_SEEN = (
 # desk will say on the phone whether she needs to come in tonight. A pet is read from the line and
 # from the thread, because the question about it does not name the animal a second time.
 CARE_SEEN_ANIMAL = (
-    "Ring the vet now and say what she got into and when. They will tell you on the phone whether "
-    "she needs to come in tonight, and that is usually free to ask.",
-    "Yes - the vet is the one to ask, today rather than tomorrow. Say exactly what it was and how "
-    "long ago, and ask the desk whether she should be seen tonight.",
-    "Ring the vet and describe it, and ask whether she needs to be seen tonight. With an animal it "
-    "is the only place that can say for certain.",
-    "Take her, or ring first and ask - a vet would rather hear it tonight than find out tomorrow. "
-    "Say what she ate and when.",
+    "Şimdi veterinere telefon et ve neye, ne zaman bulaştığını söyle. Telefonda bu gece gelmesi "
+    "gerekip gerekmediğini söylerler ve sormak genelde ücretsizdir.",
+    "Evet — sorulacak kişi veteriner, yarına değil bugüne. Tam olarak ne olduğunu ve ne kadar önce "
+    "olduğunu söyle, bu gece görülmesi gerekip gerekmediğini danışmaya sor.",
+    "Veterineri ara ve durumu anlat, bu gece görülmesi gerekip gerekmediğini sor. Bir hayvanda "
+    "kesin söyleyebilecek tek yer orası.",
+    "Götür ya da önce telefon edip sor — bir veteriner bunu yarına öğrenmektense bu gece duymayı "
+    "tercih eder. Ne yediğini ve ne zaman yediğini söyle.",
 )
 
 # The other question a person asks in a care thread, and it is not about the injury at all:
@@ -4159,11 +4158,11 @@ CARE_SEEN_ANIMAL = (
 # bad cut, so the visit is caught first, by its own verbs, and a line naming a medical place
 # ("should i go up to a&e") stays with the injury.
 CARE_VISIT = (
-    "Go if you can. Being there settles you both, and the questions are easier to ask in "
-    "person than down a phone.",
-    "Yes, go up. A short visit tonight is worth more than a long one next week, and you can ask "
-    "the question in person.",
-    "Go, even briefly. Sitting with them for half an hour beats a long visit you put off.",
+    "Gidebiliyorsan git. Orada olmak ikinizi de rahatlatır ve soruları telefonla sormaktan daha "
+    "kolay sorarsın.",
+    "Evet, uğra. Bu gece kısa bir ziyaret, gelecek hafta uzun bir ziyaretten daha değerlidir ve "
+    "soruyu yüz yüze sorabilirsin.",
+    "Git, kısa bile olsa. Onlarla yarım saat oturmak, ertelediğin uzun bir ziyaretten iyidir.",
 )
 
 # The ward only exists when somebody is in one. A visit question turns up without a hospital
@@ -4172,10 +4171,10 @@ CARE_VISIT = (
 # and a nurse that nobody has mentioned. So the ward wording is its own pool, chosen only when
 # the line or the last few turns name a place that keeps someone in.
 CARE_VISIT_WARD = (
-    "Go if you can. Being there settles you both, and it is easier to catch the ward nurse in "
-    "the evening to ask what the plan is.",
-    "Go, even briefly. Take a notebook and ask whoever is on the ward what happens tomorrow "
-    "before you leave.",
+    "Gidebiliyorsan git. Orada olmak ikinizi de rahatlatır ve akşam servis hemşiresine planın ne "
+    "olduğunu sormak daha kolaydır.",
+    "Git, kısa bile olsa. Bir defter al ve ayrılmadan önce servisteki kime denk gelirsen yarın ne "
+    "olacağını sor.",
 )
 
 # The visit is movement towards somebody, so somebody has to be there to go to: "should i go over
@@ -4191,22 +4190,20 @@ VISIT_PRONOUNS = frozenset("""he she they him her them his hers their mum mums m
 # both are the kind of thing a knowledge entry can match on a word ("oven", "butter") and answer
 # about something else entirely, so the thread holds and this is what it says.
 BURN_AFTER = (
-    "Nothing on it: butter, toothpaste, cream and ice all hold the heat in or set up an "
-    "infection. Cool running water for twenty minutes is the treatment, then cover it loosely "
-    "with cling film or a clean non-fluffy cloth.",
-    "Don't put anything on a burn — not butter, not cream, not ice. Twenty minutes under cool "
-    "running water, then a loose clean dressing; painkillers help while it cools.",
-    "Cool water only, I'm afraid. Grease, toothpaste and ice are the three things that make a "
-    "burn worse; twenty minutes under the tap, cover it loosely, and get it seen if it blisters "
-    "or is bigger than your palm.",
+    "Üstüne hiçbir şey sürme: tereyağı, diş macunu, krem ve buz hepsi ısıyı içeride tutar ya da "
+    "enfeksiyona yol açar. Yirmi dakika soğuk akan su tedavidir, sonra üstünü gevşekçe streç film "
+    "ya da temiz, tüy bırakmayan bir bezle ört.",
+    "Yanığa hiçbir şey sürme — tereyağı da, krem de, buz da. Yirmi dakika soğuk akan suyun altında "
+    "tut, sonra gevşek ve temiz bir sargı; soğurken ağrı kesici işe yarar.",
+    "Maalesef sadece soğuk su. Yağ, diş macunu ve buz, yanığı kötüleştiren üç şeydir; yirmi dakika "
+    "musluğun altında tut, gevşekçe ört ve kabarırsa ya da avucundan büyükse baktır.",
 )
 
 BURN_BLISTER = (
-    "Leave the blister whole — popping it is how a burn gets infected. Keep it covered loosely "
-    "and get it seen if it is bigger than your palm, on the face or hands, or the skin is white "
-    "or charred.",
-    "Don't pop it. A blister is a sterile dressing of its own; cover it loosely and let it settle, "
-    "and have a burn that blistered looked at today.",
+    "Kabarcığı patlatmadan bırak — patlatmak yanığın enfeksiyon kapmasının yoludur. Gevşekçe örtülü "
+    "tut ve avucundan büyükse, yüzde ya da ellerdeyse, yoksa deri beyaz veya kömürleşmişse baktır.",
+    "Patlatma. Kabarcık kendi başına steril bir sargıdır; gevşekçe ört ve otursun, kabaran bir "
+    "yanığı da bugün baktır.",
 )
 
 # The question after the answer. Once the bot has said what to do, most people ask about the
@@ -4216,24 +4213,23 @@ BURN_BLISTER = (
 # "search online", which is the worst thing to say to someone standing over a sink. The pools are
 # per shape rather than per injury, so a burn, a cut and a nosebleed all get the same true thing.
 ADVICE_TIME = (
-    "Keep going to the end of the time. That part is doing the work, and stopping early is "
-    "usually what makes it start again.",
-    "Longer than it feels like it should be, I know. The whole of the time is what settles it; "
-    "cut it short and it often comes back.",
-    "Give it the full time rather than a guess. It is a dull twenty minutes standing there, and "
-    "it is the bit that matters most.",
+    "Süreyi sonuna kadar sürdür. İşi yapan kısım o ve erken bırakmak genelde yeniden başlamasına "
+    "yol açar.",
+    "Olması gerektiği gibi hissettirdiğinden uzun, biliyorum. Onu oturtan sürenin tamamı; "
+    "kısaltırsan genelde geri gelir.",
+    "Tahmin yerine sürenin tamamını ver. Orada durup geçen yirmi sıkıcı dakika ve en çok önem "
+    "taşıyan kısım bu.",
 )
 
 ADVICE_COOL = (
-    "Cool is enough. It is the running water and the time that do the work, not how cold it is - "
-    "cold enough to numb it is too much.",
-    "Lukewarm is fine. Keep it running over the area rather than sitting in a bowl, and give it "
-    "the whole of the time.",
+    "Soğuk yeter. İşi yapan akan su ve süre, ne kadar soğuk olduğu değil — uyuşturacak kadar soğuk "
+    "fazladır.",
+    "Ilık da olur. Bir kapta oturtmak yerine bölgenin üstünden akıt ve sürenin tamamını ver.",
 )
 
 ADVICE_AGAIN = (
-    "You can go back to it. If it starts again, the same thing for the same time is right - that "
-    "is repeating the answer, not overdoing it.",
+    "Buna geri dönebilirsin. Yeniden başlarsa aynı şeyi aynı süreyle yapmak doğru — bu cevabı "
+    "tekrarlamak, abartmak değil.",
     "Yes, and doing it twice is not a mistake. The time in the answer is a round rather than a "
     "limit.",
 )
