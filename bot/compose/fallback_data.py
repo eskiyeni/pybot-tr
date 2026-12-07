@@ -1577,14 +1577,14 @@ NEWS_TO_COME = (
     "Ne güzel bir haber — ve iple çekilecek bir şey. Planlar nasıl gidiyor?",
     "Demek iple çekilecek bir şey var. En çok neye seviniyorsun?",
     "Süper. Öncesinde halledilecek çok şey var mı?",
-    "That's worth looking forward to. Tell me how it goes.",
+    "İple çekmeye değer. Nasıl gittiğini anlat.",
 )
 
 POSITIVE = (
-    "That's great news — nice one. What's next?",
-    "Lovely to hear. Enjoy it!",
-    "Good for you! That's really lovely news.",
-    "Brilliant. Thanks for telling me.",
+    "Harika haber — aferin. Sırada ne var?",
+    "Duymak güzel. Tadını çıkar!",
+    "Süper! Gerçekten güzel bir haber.",
+    "Muhteşem. Söylediğin için teşekkürler.",
 )
 
 # Good news told as an event rather than as a word ("my sister had her baby", "we got the keys").
@@ -1592,10 +1592,10 @@ POSITIVE = (
 # The body doing the ordinary thing again. "i feel better today" is news, but congratulations
 # belong to an exam or a baby: what a person wants here is relief said back.
 RELIEF = (
-    "Glad to hear it — that's the news you want.",
-    "That's good to hear. Fingers crossed it keeps going that way.",
-    "Good. Take it gently for a day or two and let it stick.",
-    "That's a relief. Say if it comes back.",
+    "Bunu duyduğuma sevindim — istediğin haber bu.",
+    "Bunu duymak güzel. Umarım böyle devam eder.",
+    "Güzel. Bir iki gün kendini yormadan geçir, otursun.",
+    "Buna sevindim. Geri gelirse söyle.",
 )
 
 # The other half of a landing: the answer came back and it was bad news. Asking "what did they
@@ -1603,16 +1603,16 @@ RELIEF = (
 # results back and it's not good") is worse - it hands them their own words at the worst moment.
 # One line says sorry, one asks nothing of them, and none of them explains the news away.
 LANDED_BAD = (
-    "I'm sorry - that's a blow. Do you want to talk it through?",
-    "Sorry to hear that. Want a hand working out what to do next?",
-    "That's really hard. I'm here if you want to say more about it.",
-    "Ugh, I'm sorry. No wonder you're upset - what would help most?",
+    "Üzgünüm — bu ağır bir darbe. Enine boyuna konuşmak ister misin?",
+    "Bunu duyduğuma üzüldüm. Sırada ne yapacağını bulmaya yardım ister misin?",
+    "Bu gerçekten zor. Daha fazlasını anlatmak istersen buradayım.",
+    "Off, üzgünüm. Üzülmen çok normal — en çok ne yardımcı olurdu?",
 )
 
 CONGRATS = (
-    "Congratulations — that's lovely news.",
-    "Brilliant. Really pleased for you.",
-    "That's great news. Congratulations!",
+    "Tebrikler — ne güzel bir haber.",
+    "Muhteşem. Senin adına gerçekten sevindim.",
+    "Harika bir haber. Tebrikler!",
     "Lovely news — well done.",
 )
 
@@ -1651,20 +1651,20 @@ DETAILS_IN_A_WARM_LINE = (
 # alone is deaf to the second half and a question about the win alone is worse, so the pool names
 # both and asks which one they want to start on.
 WIN_AND_A_COST = (
-    "So it is good news and a headache in the same line. Which of the two do you want to start on?",
-    "The win and the cost landing together - that is usually how it goes. What is the part you "
-    "have to deal with first?",
-    "Lovely and annoying at once, then. What does the second half need from you?",
+    "Yani aynı satırda hem iyi haber hem dert var. İkisinden hangisiyle başlamak istersin?",
+    "Kazanç ve bedeli aynı anda gelmiş — genelde böyle olur. Önce uğraşman gereken kısım hangisi?",
+    "Demek hem güzel hem sinir bozucu birden. İkinci yarı senden ne istiyor?",
 )
 
 WIN_IN_A_SILENCE = (
-    "That's a real win - and it stings that they said nothing. Have you told anyone who will get it right?",
-    "Well done, honestly. The quiet after it is the part that hurts, and it says more about them "
-    "than about the thing you did.",
-    "Brilliant news, and no wonder you noticed who said nothing. Say it out loud to someone today - "
-    "you earned it.",
-    "That's worth saying out loud. It's a letdown that the people closest said nothing, so tell one "
-    "of them straight - most of them will be pleased and ashamed they missed it.",
+    "Bu gerçek bir başarı — kimsenin bir şey söylememesi de canını yakıyor. Bunu hakkını verecek "
+    "birine anlattın mı?",
+    "Açıkçası aferin. Sonrasındaki sessizlik can yakan kısım ve bu, senin yaptığın şeyden çok onlar "
+    "hakkında bir şey söylüyor.",
+    "Muhteşem haber; kimin bir şey söylemediğini fark etmen de çok normal. Bugün birine yüksek "
+    "sesle söyle — bunu hak ettin.",
+    "Bunu yüksek sesle söylemeye değer. En yakınlarının bir şey söylememesi hayal kırıklığı, o "
+    "yüzden birine açıkça söyle — çoğu sevinir, kaçırdıkları için de utanır.",
 )
 
 # An occasion ahead is good news with a date on it, and you wish somebody a happy birthday rather
@@ -1678,9 +1678,9 @@ OCCASION = {
         "Happy birthday when it comes. Anything planned?",
     ),
     "anniversary": (
-        "Happy anniversary — anything planned for it?",
-        "An anniversary, lovely. What are you two doing for it?",
-        "Happy anniversary when it comes. Are you doing anything for it?",
+        "Yıl dönümünüz kutlu olsun — bir plan var mı?",
+        "Bir yıl dönümü, ne güzel. İkiniz ne yapıyorsunuz?",
+        "Geldiğinde kutlu olsun. Bir şey yapıyor musunuz?",
     ),
     # A wish with nobody named in it. The person may be telling the bot it is their day or
     # trying a card line out on it, so the greeting is given and the question asks whose it is -
@@ -1691,9 +1691,9 @@ OCCASION = {
         "Happy birthday! Is it yours, or someone you're off to see?",
     ),
     "wedding": (
-        "A wedding to look forward to — how are the plans going?",
-        "Lovely. How is the planning going?",
-        "Congratulations! How far off is it, and how are the plans going?",
+        "İple çekilecek bir düğün — hazırlıklar nasıl gidiyor?",
+        "Ne güzel. Hazırlıklar nasıl gidiyor?",
+        "Tebrikler! Ne kadar kaldı ve hazırlıklar nasıl gidiyor?",
     ),
 }
 
@@ -1704,12 +1704,12 @@ SOMEONE_ELSES_DAY = {
     "birthday": (
         "Happy birthday to them — are you doing something for it?",
         "A birthday to get something for. Any idea what yet?",
-        "Lovely. Are you seeing them for it?",
+        "Ne güzel. O gün onları görecek misiniz?",
     ),
     "anniversary": (
-        "Happy anniversary to them — are you doing anything for it?",
-        "Lovely. Are you part of the plans for it?",
-        "Nice. Is there something you are giving them for it?",
+        "Onların yıl dönümü kutlu olsun — siz bir şey yapıyor musunuz?",
+        "Ne güzel. Planların içinde sen de var mısın?",
+        "Güzel. Onlara bir hediye alacak mısın?",
     ),
 }
 
@@ -1719,9 +1719,9 @@ SOMEONE_ELSES_DAY = {
 # question got the hedge about searching online. Nothing here should offer a next step or a
 # question about which event it is: the person has already told you.
 MILESTONE = (
-    "The dates that never happened are the hardest ones. How are you doing with it?",
-    "Those days come round whether you brace for them or not. What is it like for you?",
-    "That's a heavy thing to carry. Is anyone around you at the moment?",
+    "Hiç gelmeyen tarihler en zorlarıdır. Bununla nasıl baş ediyorsun?",
+    "O günler, hazırlansan da hazırlanmasan da gelip çatar. Senin için nasıl?",
+    "Taşıması ağır bir şey. Şu an çevrende biri var mı?",
 )
 
 MILESTONE_EVENT = (r"anniversar\w*|birthday|wedding(?:\s+day)?|first\s+day|christening|graduation|"
@@ -1747,10 +1747,10 @@ SELF_NOUN = (r"(?:idiot|id10t|muppet|moron|fool|clown|disaster|waste of space|wa
 # is not a person who called it hopeless, so no line puts that word in their mouth, and none of
 # them argues with the rating ("rather than a pep talk" was a debate the person did not start).
 ONE_SKILL_RATED = (
-    "That's a skill to learn, not a thing about you. What's the bit that goes wrong?",
-    "Most people who say that are better at it than they think. What happens when you try?",
-    "Then let's take it apart and see where it goes wrong. What have you tried so far?",
-    "That's worth a proper fix, not a verdict on you. Where does it fall apart?",
+    "Bu öğrenilecek bir beceri, seninle ilgili bir kusur değil. Ters giden kısım ne?",
+    "Bunu söyleyen çoğu insan, sandığından daha iyidir. Deneyince ne oluyor?",
+    "O zaman parçalara ayırıp nerede ters gittiğine bakalım. Şimdiye kadar ne denedin?",
+    "Bu senin hakkında bir hüküm değil, düzgün bir çözüm ister. Nerede dağılıyor?",
 )
 
 # The same rating asked instead of said: "am i any good at my job", "am i good at this". It is the
@@ -1761,11 +1761,10 @@ ONE_SKILL_RATED = (
 # answers a question, so the ask has its own lines: no mark, no pep talk, and the one question that
 # finds what happened.
 ASKED_A_RATING = (
-    "I can't give you a mark for that, and you wouldn't believe me if I did. What's been going "
-    "wrong?",
-    "Nobody can score that from the outside. What happened that made you wonder?",
-    "Most people who ask that are better at it than they think. What goes wrong when you try?",
-    "That's not something I can call for you, but something has shaken it. What happened?",
+    "Buna bir not veremem, versem de inanmazdın. Neler ters gidiyor?",
+    "Bunu dışarıdan kimse puanlayamaz. Seni merak ettiren ne oldu?",
+    "Bunu soran çoğu insan, sandığından daha iyidir. Deneyince ne ters gidiyor?",
+    "Buna senin adına karar veremem, ama bir şey bunu sarsmış. Ne oldu?",
 )
 
 # And the same question about the person rather than a skill: "am i a good mum", "am i good
@@ -1773,10 +1772,10 @@ ASKED_A_RATING = (
 # search link is the coldest possible reply to it. A friend says the asking is the answer, then
 # asks about the day that put it in their head.
 ASKED_IF_GOOD = (
-    "Anyone asking that is usually already trying hard at it. What happened today?",
-    "That's not a thing anybody can grade for you. What's making you wonder?",
-    "You wouldn't ask if it hadn't been a rough one. What's gone on?",
-    "The fact that it worries you says more than any answer I could give. What happened?",
+    "Bunu soran biri genelde zaten elinden geleni yapıyordur. Bugün ne oldu?",
+    "Bunu kimse senin adına notlayamaz. Seni merak ettiren ne?",
+    "Zor bir gün olmasaydı sormazdın. Neler oldu?",
+    "Bunun seni endişelendirmesi, verebileceğim her cevaptan çok şey söylüyor. Ne oldu?",
 )
 
 # "nobody" is the one word of that family that is also a complaint about other people:
@@ -1789,10 +1788,10 @@ SELF_NOBODY = (r"|\b(?:i'm|i am|im)\s+(?:such\s+)?(?:a\s+|an\s+)?nobody\b"
 SELF_JOB = r"(?:mum|mom|mother|dad|father|parent|husband|wife|partner|friend|person|son|daughter)"
 
 SELF_BLAME = (
-    "That's a heavy way to feel about yourself. What's been making you feel like that?",
-    "I'm sorry it feels like that. What would make today a bit easier?",
-    "That sounds like a hard thing to carry. What happened that started it?",
-    "I hear you, and it's worth saying out loud. What's the part that bothers you most?",
+    "Kendin hakkında böyle hissetmek ağır bir yük. Sana böyle hissettiren ne?",
+    "Böyle hissettiğine üzüldüm. Bugünü biraz kolaylaştıracak ne olurdu?",
+    "Kulağa taşınması zor bir yük geliyor. Bunu başlatan ne oldu?",
+    "Seni duyuyorum ve bunu yüksek sesle söylemeye değer. En çok canını sıkan kısım ne?",
 )
 
 # Being turned away from work - "nobody will interview me", "i cant even get an interview now im
@@ -1801,18 +1800,18 @@ SELF_BLAME = (
 # a hand with?") is colder than saying nothing. These name the door and ask the one question worth
 # asking, so the person can go on.
 CLOSED_DOOR = (
-    "That's a hard thing to keep going back to. What sort of work are you after?",
-    "Applying and hearing nothing wears a person down, and it is not about what you are worth. "
-    "How long has this been going on?",
-    "A door that keeps closing is exhausting. What have you been trying for?",
-    "It's a rough time to be looking. What is the job you are chasing?",
+    "Sürekli geri dönmek zor bir şey. Ne tür bir iş arıyorsun?",
+    "Başvurup hiç ses duymamak insanı yıpratır, bu senin değerinle ilgili değil. Ne zamandır böyle "
+    "sürüyor?",
+    "Kapısı üst üste yüzüne kapanan bir şey insanı yorar. Neler için deniyorsun?",
+    "İş aramak için zor bir dönem. Peşinde olduğun iş hangisi?",
 )
 
 NEGATIVE = (
-    "That sounds rough. If you want, I can help you think through what to do next.",
-    "Ugh, that's a lot to carry. What would make today a bit easier?",
-    "I'm sorry — that's frustrating. Want a hand working out the next step?",
-    "Sorry to hear that. What would help most right now?",
+    "Kulağa zor geliyor. İstersen sırada ne yapacağını birlikte düşünebiliriz.",
+    "Of, taşıması ağır bir yük. Bugünü biraz kolaylaştıracak ne olurdu?",
+    "Üzgünüm — sinir bozucu bir durum. Bir sonraki adımı bulmaya yardım ister misin?",
+    "Bunu duyduğuma üzüldüm. Şu an en çok ne yardımcı olurdu?",
 )
 
 # The same pool with the word for a setback taken out, for the news that has a name in it: a dad
@@ -1832,11 +1831,11 @@ NAMED_NEGATIVE = tuple(line for line in NEGATIVE if "frustrating" not in line)
 # because the pool is picked for any of these (a heart attack, a cancer, an operation) and a line
 # that fits one of them is wrong for the others.
 SOMEONE_SERIOUSLY_ILL = (
-    "That's frightening news about someone close. How are you doing?",
-    "That is the kind of news that puts everything else on hold. How is it going now?",
-    "Worrying about someone you love is its own kind of tiring. What do you need first?",
-    "That's a lot to have land at once. What is the hardest part of it today?",
-    "I'm sorry. That is frightening, and it is a lot to carry. Who is looking after you in it?",
+    "Yakınındaki biri hakkında korkutucu bir haber. Nasılsın?",
+    "Böyle bir haber her şeyi bir kenara bıraktırır. Şimdi nasıl gidiyor?",
+    "Sevdiğin biri için endişelenmek başlı başına yorucudur. Önce neye ihtiyacın var?",
+    "Aynı anda gelen çok şey var. Bugün en zor kısmı ne?",
+    "Üzgünüm. Bu korkutucu ve taşıması ağır. Bu süreçte sana kim bakıyor?",
 )
 
 # A family member they love, said plainly ("i love my mum", "i love my wife"), is not a fact to
@@ -1844,24 +1843,24 @@ SOMEONE_SERIOUSLY_ILL = (
 # and a shrug at affection. A friend takes it in and asks about the person, with "they/them" so
 # the same pool fits a mum, a son or a wife, and without a condition that the person is alive.
 A_LOVE_FOR_SOMEONE = (
-    "That's a lovely thing to say. What do they mean to you?",
-    "That's a warm thing to say. What are they like?",
-    "That's lovely. What's the best thing about them?",
-    "That's good to hear. What do you two do together?",
-    "That's lovely to hear. What is it about them that makes you say that?",
-    "That's a good thing to have. What do you two talk about?",
+    "Ne güzel bir söz. Onlar senin için ne ifade ediyor?",
+    "Ne sıcak bir söz. Nasıl biriler?",
+    "Ne güzel. Onların en iyi yanı ne?",
+    "Bunu duymak güzel. İkiniz birlikte ne yapıyorsunuz?",
+    "Bunu duymak çok güzel. Bunu söylemene onların neyi sebep oluyor?",
+    "Bu güzel bir şey. İkiniz nelerden konuşuyorsunuz?",
 )
 
 # Two or more of their people in one line ("i love my mum and dad", "i love my wife and kids").
 # The questions stay plural and open, so the pool fits a couple, a family or a line that names
 # the people who matter to them.
 A_LOVE_FOR_PEOPLE = (
-    "That's a lovely thing to say. What are they like?",
-    "That's warm. What's the best thing about them?",
-    "Good to hear. What do you all do together?",
-    "Lovely. What is it about them that you love most?",
-    "That's lovely to hear. What are they like together?",
-    "That's a good thing to have. What do you all talk about?",
+    "Ne güzel bir söz. Nasıl biriler?",
+    "Ne sıcak. Onların en iyi yanı ne?",
+    "Duymak güzel. Hep birlikte ne yapıyorsunuz?",
+    "Ne güzel. Onlarda en çok sevdiğin ne?",
+    "Bunu duymak çok güzel. Birlikte nasıllar?",
+    "Bu güzel bir şey. Hep birlikte nelerden konuşuyorsunuz?",
 )
 
 # Being left is the same news whether it is said in the past or the present, and it is not a bad
@@ -1869,19 +1868,19 @@ A_LOVE_FOR_PEOPLE = (
 # go, and it is the one line of the gentle pool a friend would not say. These name the leaving and
 # ask the one thing worth asking, so the person can go on from it.
 LEFT_POOL = (
-    "That's a hard thing to hear. Where are you with it - has it sunk in yet?",
-    "Sorry. That is a lot to be carrying. Is there anyone you can say it to tonight?",
-    "That's rough, the person you live with saying that. What's it like in the house?",
-    "I'm sorry. Do you want to say what has been going on?",
+    "Duyması zor bir şey. Sen neredesin — kafana yerleşti mi?",
+    "Üzgünüm. Taşıması çok ağır. Bu akşam bunu söyleyebileceğin biri var mı?",
+    "Birlikte yaşadığın kişinin bunu söylemesi zor. Evde durum nasıl?",
+    "Üzgünüm. Neler olup bittiğini anlatmak ister misin?",
 )
 
 # The same pool without the question about the house, for a leaving that has already happened:
 # "my husband left me last month" and "my ex left me for my best friend" are not living with the
 # person any more, so "the person you live with saying that" asks about a house they are not in.
 LEFT_POOL_GONE = (
-    "That's a hard thing to hear. Where are you with it - has it sunk in yet?",
-    "Sorry. That is a lot to be carrying. Is there anyone you can say it to tonight?",
-    "I'm sorry. Do you want to say what has been going on?",
+    "Duyması zor bir şey. Sen neredesin — kafana yerleşti mi?",
+    "Üzgünüm. Taşıması çok ağır. Bu akşam bunu söyleyebileceğin biri var mı?",
+    "Üzgünüm. Neler olup bittiğini anlatmak ister misin?",
 )
 
 # A thing with a mood word on it - "my lawn looks sad", "my curtains look miserable", "my bike is
@@ -1891,10 +1890,10 @@ LEFT_POOL_GONE = (
 # is "other"), so the pool asks the thing's own question instead: what it is doing, which is what
 # the next answer needs to know.
 A_THING_LOOKS_SAD = (
-    "Fair - what's it doing that looks sorry for itself?",
-    "A sad-looking thing usually has one thing wrong with it. What have you noticed?",
-    "Ha, things do get like that. What's it up to?",
-    "Tell me what it looks like and I'll say what usually fixes it.",
+    "Peki — kendini perişan gösteren ne yapıyor?",
+    "Mutsuz görünen bir şeyin genelde tek bir sorunu olur. Ne fark ettin?",
+    "Ha, şeyler böyle olabiliyor. Ne yapıyor?",
+    "Nasıl göründüğünü anlat, genelde ne düzeltir söylerim.",
 )
 
 # Somebody they love is leaving - a child off to university, a friend moving away, a neighbour
@@ -1905,13 +1904,13 @@ A_THING_LOOKS_SAD = (
 # about a thing that may be half proud. So the reply names the change and asks the one question
 # worth asking: how it feels, or what they will miss.
 SOMEONE_LEAVING = (
-    "That's a real change to your week. What will you miss most?",
-    "How far is it, and are you a phone-call pair or a message-one?",
-    "Are you getting one more evening together before they go?",
-    "Nobody has done anything wrong and it still hurts — that is how it goes when someone moves "
-    "away. Will you get to visit?",
-    "Somebody going leaves a hole in the week, not just the town. Do you keep in touch much as "
-    "it is?",
+    "Bu, haftan için gerçek bir değişiklik. En çok neyi özleyeceksin?",
+    "Ne kadar uzak ve siz telefonla mı konuşanlardansınız, mesajlaşanlardan mı?",
+    "Gitmeden önce bir akşam daha birlikte olacak mısınız?",
+    "Kimse yanlış bir şey yapmadı ama yine de acıyor — biri taşınınca böyle olur. Ziyarete "
+    "gidebilecek misin?",
+    "Birinin gitmesi sadece şehirde değil, haftanda da bir boşluk bırakır. Şu an çok görüşüyor "
+    "musunuz?",
 )
 
 # A child leaving home is its own shape, because the quiet house is the thing in it: a friend
@@ -1919,12 +1918,12 @@ SOMEONE_LEAVING = (
 # the person still lives in. One pool for both said "a friend moving away" to a parent whose son
 # had left, so the person word picks the pool.
 A_CHILD_LEAVING = (
-    "The house is about to get quieter. Which part of it are you dreading?",
-    "Proud and a bit hollow at the same time, I'd guess. Has it been on the cards long?",
-    "So there's going to be an empty room in your house. How are you feeling about it?",
-    "How far away is it going to be? That usually decides how it feels.",
-    "Are you doing something together before they go? Those last meals tend to be how it gets "
-    "marked.",
+    "Ev birazdan sessizleşecek. Bunun hangi kısmından çekiniyorsun?",
+    "Tahminimce hem gurur hem biraz boşluk birden. Uzun zamandır gündemde miydi?",
+    "Yani evinde boş bir oda olacak. Bu konuda ne hissediyorsun?",
+    "Ne kadar uzakta olacak? Nasıl hissedeceğini genelde bu belirler.",
+    "Gitmeden önce birlikte bir şey yapacak mısınız? Bu tür vedalar genelde son yemeklerle "
+    "işaretlenir.",
 )
 
 # The same change once it has happened. A move that is over is not a plan and the questions are
@@ -1933,18 +1932,18 @@ A_CHILD_LEAVING = (
 # month, or telling somebody whose daughter has gone that the house is "about to get quieter", is
 # the kind of reply that makes a person stop telling you things.
 SOMEONE_GONE = (
-    "That leaves a gap in the week, not just the town. What do you miss most?",
-    "How far away are they now, and are you a phone-call pair or a message-one?",
-    "Nobody did anything wrong and it still stings — that is how a move lands. Have you been out "
-    "to see them yet?",
-    "The first weeks are the odd ones. Does it feel more like a visit when they come back?",
+    "Bu sadece şehirde değil, haftanda da boşluk bırakıyor. En çok neyi özlüyorsun?",
+    "Şimdi ne kadar uzaktalar ve siz telefonla mı konuşanlardansınız, mesajlaşanlardan mı?",
+    "Kimse yanlış bir şey yapmadı ama yine de can yakıyor — bir taşınma böyle oturur. Onları "
+    "görmeye gittin mi?",
+    "İlk haftalar tuhaftır. Geri geldiklerinde daha çok ziyaret gibi mi geliyor?",
 )
 
 A_CHILD_LEFT = (
-    "The room being empty is the hard bit. How long has it been quiet?",
-    "How far away are they now? That usually decides how often you actually see each other.",
-    "Proud and a bit hollow at once, and both are allowed. What do you miss most?",
-    "Does the house feel different, or is it the evenings that are strange?",
+    "Zor kısmı odanın boş olması. Ne zamandır sessiz?",
+    "Şimdi ne kadar uzaktalar? Gerçekte ne sıklıkla görüşeceğinizi genelde bu belirler.",
+    "Hem gurur hem biraz boşluk birden; ikisi de olur. En çok neyi özlüyorsun?",
+    "Ev farklı mı hissettiriyor, yoksa tuhaf olan akşamlar mı?",
 )
 
 # A pregnancy that has ended, or someone who took their own life, is the family of lines the
@@ -1956,44 +1955,44 @@ A_CHILD_LEFT = (
 # the order that works. A card or a wallet keeps the answers module's freeze-it line, which is
 # better and answers first.
 FOUND_IT = (
-    "Nice. Where did it turn up? It is usually the boring place after all.",
-    "Good. That is the relief - where was it hiding?",
-    "Oh good. Was it somewhere you had already looked?",
+    "Güzel. Nereden çıktı? Sonunda genelde sıkıcı yer oluyor.",
+    "Güzel. İşte rahatlama bu — nerede saklanıyormuş?",
+    "Aa güzel. Daha önce baktığın bir yerde miydi?",
 )
 
 LOST_A_THING = (
-    "Retrace your steps in order and check the boring places again - coat pocket, under the car "
-    "seat, the last counter you were at. It is almost always in one you have already looked.",
-    "Go back to the last place you definitely had it while someone there can still help, and ring "
-    "it if it is a phone. Start where you took it out last, not where you think it is.",
-    "Check the two places you would swear it is not, slowly. That is where it turns up once the "
-    "quick look has already failed.",
+    "Adımlarını sırayla geri sar ve sıkıcı yerlere yeniden bak — mont cebi, araba koltuğunun altı, "
+    "en son durduğun tezgâh. Neredeyse her zaman zaten baktığın yerlerden birindedir.",
+    "Kesin olarak onda olduğu son yere, orada hâlâ yardım edebilecek biri varken geri dön; "
+    "telefonsa orayı ara. Sandığın yerde değil, en son çıkardığın yerden başla.",
+    "Kesinlikle orada olmadığına yemin edeceğin iki yere yavaşça bak. Hızlı bakış tutmayınca "
+    "genelde oradan çıkar.",
 )
 
 # Shut out of the house or the car: the way back in, before any advice about searching. A
 # person standing in the street does not need "retrace your steps" first.
 LOCKED_OUT_LINES = (
-    "The way in comes first: the spare, a neighbour who has one, the landlord or letting agent, "
-    "then a locksmith who quotes before setting off. The keys can turn up after you are inside.",
-    "Get back in before you look for anything: spare key, neighbour, landlord, then a locksmith. "
-    "Ask the price on the phone before they come out.",
-    "Don't force the door — a spare with a neighbour or family is the cheap way, then the "
-    "landlord or a locksmith. Once you are in, one hook by the door stops it happening again.",
+    "Önce içeri girmek: yedek anahtar, elinde yedek olan bir komşu, ev sahibi ya da emlakçı, sonra "
+    "yola çıkmadan fiyat veren bir çilingir. Anahtarlar içeri girdikten sonra da bulunabilir.",
+    "Bir şey aramadan önce içeri gir: yedek anahtar, komşu, ev sahibi, sonra çilingir. Gelmeden "
+    "önce telefonda fiyatını sor.",
+    "Kapıyı zorlama — komşuda ya da ailede yedek anahtar en ucuz yol, sonra ev sahibi ya da "
+    "çilingir. İçeri girdikten sonra kapının yanına bir askı bunun tekrar olmasını engeller.",
 )
 
 # A car has its own way in, so the same reading gets its own lines rather than a locksmith.
 LOCKED_OUT_OF_THE_CAR = (
-    "The car comes first: the spare set at home, then a breakdown service or a locksmith who "
-    "does cars — cheaper than the window. The keys can be found once you are moving again.",
-    "Don't break the window unless someone is in danger. Spare set, breakdown cover, or a "
-    "locksmith who does cars; the keys are a problem for after that.",
+    "Önce araba: evdeki yedek takım, sonra bir yol yardım servisi ya da arabalara bakan bir "
+    "çilingir — camdan ucuz. Anahtarlar yeniden yola çıkınca bulunabilir.",
+    "Biri tehlikede değilse camı kırma. Yedek takım, yol yardım kapsamı ya da arabalara bakan bir "
+    "çilingir; anahtarlar ondan sonraki sorun.",
 )
 
 LOST_A_THING_AGAIN = (
-    "Give it one home - a bowl by the door, the same pocket every time - and use it for a week. "
-    "Losing the same thing twice is usually the place moving, not the memory.",
-    "Pick one spot now and put it there every time you come in, even when you are tired. That is "
-    "the whole trick, and it works better than trying to remember harder.",
+    "Ona tek bir yer ver — kapının yanında bir kâse, her seferinde aynı cep — ve bir hafta öyle "
+    "kullan. Aynı şeyi iki kez kaybetmek genelde hafızanın değil, yerin değişmesidir.",
+    "Şimdi bir yer seç ve her girdiğinde, yorgun olsan bile oraya koy. Bütün mesele bu ve daha çok "
+    "hatırlamaya çalışmaktan iyi işler.",
 )
 
 # A habit the person keeps failing at ("i keep forgetting to water the plants", "i keep
@@ -2013,9 +2012,9 @@ FORGET_A_THING = (r"forget(?:s|ting)?\s+(?:to\s+\w+|my\b|the\b|our\b|his\b|her\b
 # problem with its own pool below: "say yes only once it is in the diary" is not advice about a
 # birthday.
 DATES_KEEP_SLIPPING = (
-    "Write it down where you already look - the phone calendar, not a bit of paper - and set the "
-    "reminder at the moment you make the plan, a day before and again that morning. The date is "
-    "never the thing that slips; the second step is.",
+    "Zaten baktığın yere yaz — kâğıt parçasına değil, telefonunun takvimine — ve hatırlatmayı planı "
+    "yaptığın anda kur, bir gün öncesine ve o sabaha bir daha. Kayan şey hiçbir zaman tarih "
+    "değildir; ikinci adımdır.",
     "One diary, and it has to be the one you check anyway. Set two alarms as you write the date "
     "in: the night before and an hour before, so the remembering is already done.",
     "The reminder has to be made while the plan is still in front of you - a day before and "
