@@ -4556,23 +4556,23 @@ HELP_TOPIC = {
               "Gecelerin nasıl geçtiğini anlat, sıradaki adımı bulalım."),
     "fitness": ("Formda yardım edebilirim — neye hazırlanıyorsun?",
                 "Ne yaptığını ve nerede takıldığını anlat."),
-    "school-and-study": ("Study I can help with - what are you working on?",
-                         "Tell me the subject and what's hard about it."),
-    "shopping": ("Shopping I can help with - what are you choosing between?",
-                 "Tell me what you're after and I'll help you narrow it down."),
-    "entertainment": ("Films and TV I can help with - what are you in the mood for?",
-                      "Tell me what you've liked lately and I'll suggest something."),
-    "sport": ("Sport I can help with - what are you watching or playing?",
-              "Tell me the match or the game and I'll help."),
-    "language-and-writing": ("Words I can help with - what are you writing?",
-                             "Tell me what you want to say and I'll help you phrase it."),
-    "feelings": ("I can sit with the feelings - tell me what's going on.",
-                 "Tell me what's been happening and how it's sitting with you."),
-    "maths-and-numbers": ("Numbers I can do - what are you working out?",
-                          "Tell me the sum or the figure and I'll work it through."),
+    "school-and-study": ("Ders çalışmada yardım edebilirim — ne üzerinde çalışıyorsun?",
+                         "Konuyu ve nesinin zor olduğunu anlat."),
+    "shopping": ("Alışverişte yardım edebilirim — neyin arasında seçim yapıyorsun?",
+                 "Ne aradığını söyle, daraltmana yardım ederim."),
+    "entertainment": ("Film ve dizide yardım edebilirim — ne canın istiyor?",
+                      "Son zamanlarda neleri sevdiğini anlat, bir şey önereyim."),
+    "sport": ("Sporda yardım edebilirim — ne izliyorsun ya da ne oynuyorsun?",
+              "Maçı ya da oyunu anlat, yardım ederim."),
+    "language-and-writing": ("Yazıda yardım edebilirim — ne yazıyorsun?",
+                             "Ne söylemek istediğini anlat, ifade etmene yardım ederim."),
+    "feelings": ("Duygularla birlikte oturabilirim — ne oluyor, anlat.",
+                 "Neler olduğunu ve bunun sende nasıl oturduğunu anlat."),
+    "maths-and-numbers": ("Sayılarla yaparım — neyi hesaplıyorsun?",
+                          "Toplamı ya da sayıyı söyle, üzerinden geçeyim."),
 }
 
-HELP_TOPIC_ANY = ("Tell me what you're working on and I'll help where I can.",)
+HELP_TOPIC_ANY = ("Ne üzerinde çalıştığını anlat, elimden geldiğince yardım ederim.",)
 
 # What may follow the offer and still leave the line a question about the bot: nothing, or a
 # word that carries no subject of its own. "what else can you do about my leaking boiler" and
@@ -4596,34 +4596,34 @@ OPINION_ASKS = ("do you like", "do you love", "do you prefer", "do you reckon", 
 
 TASTES = (
     (("cats or dogs", "cat or dog", "dogs or cats", "dog or cat"),
-     ("Dogs by a whisker: company on a walk beats almost anything. Cats are the easier "
-      "flatmate.",
-      "Dogs for me, though I would not turn down a cat that ignored me politely.")),
+     ("Köpekler kıl payı önde: yürüyüşte eşlik neredeyse her şeyden iyidir. Kediler daha kolay ev "
+      "arkadaşı.",
+      "Benim için köpekler, ama beni kibarca görmezden gelen bir kediye de hayır demem.")),
     (("tea or coffee", "coffee or tea"),
-     ("Coffee in the morning, tea after four: two different jobs.",
-      "Tea, if I had to choose one. Coffee is a tool, tea is a pause.")),
+     ("Sabah kahve, dörtten sonra çay: iki ayrı iş.",
+      "Tek birini seçmem gerekse çay. Kahve bir araç, çay bir mola.")),
     (("best season", "favourite season", "favorite season", "best time of year"),
-     ("Early autumn: warm enough to sit outside, dark early enough to stay in, and no pressure "
-      "to be doing something.",
-      "Late spring. Everything is green and nobody has started complaining about the heat yet.")),
+     ("Sonbahar başı: dışarıda oturacak kadar sıcak, eve kapanacak kadar erken karanlık ve bir şey "
+      "yapma zorunluluğu yok.",
+      "Bahar sonu. Her yer yeşil ve kimse henüz sıcaktan şikâyete başlamamış.")),
     (("morning or evening", "morning or the evening", "evenings or mornings"),
-     ("Morning, by a mile. The day is still yours then.",)),
+     ("Sabah, açık ara. O zaman gün hâlâ senin.",)),
     (("recline",),
-     ("Recline it, but only on a long flight, and check behind you first. A short daytime hop, "
-      "no.",)),
+     ("Arkaya yatır, ama sadece uzun uçuşta ve önce arkana bak. Kısa bir gündüz uçuşu, hayır.",)),
     (("pineapple",),
-     ("On pizza, yes. Fruit and cheese is not the crime people make it out to be.",)),
+     ("Pizzanın üstüne, evet. Meyve ve peynir, insanların abarttığı kadar suç değil.",)),
     (("toilet roll", "toilet paper"),
-     ("Over. It hangs better and you can see how much is left.",)),
+     ("Üstüne. Daha iyi durur ve ne kadar kaldığını görürsün.",)),
     (("book or film", "film or book", "book or the film"),
-     ("The book first, always; then the film can only be a bonus.",)),
+     ("Önce her zaman kitap; sonra film ancak bir bonus olabilir.",)),
     (("favourite book", "favorite book", "best book"),
-     ("A collected volume of a newspaper column I read in the bath: short pieces are easy to "
-      "start and easy to put down.",)),
+     ("Küvetteyken okuduğum bir gazete köşesinin toplu cildi: kısa parçalar başlaması da bırakması "
+      "da kolay.",)),
     (("favourite film", "favorite film", "best film", "favourite movie", "favorite movie"),
-     ("Anything where people mostly talk in kitchens. A plot is optional; good company is not.",)),
+     ("İnsanların çoğunlukla mutfaklarda konuştuğu her şey. Olay örgüsü isteğe bağlı; iyi sohbet "
+      "değil.",)),
     (("favourite food", "favorite food", "best food"),
-     ("Roast potatoes, and I am not going to pretend otherwise.",)),
+     ("Fırında patates, ve aksini iddia etmeyeceğim.",)),
     # "what's your favourite thing to cook" is the same question said with a verb instead of a
     # noun, and the table only knew the noun: the line fell to "no strong view on that one",
     # which is the shrug for a question with no answer rather than for one with a taste behind
@@ -4631,21 +4631,21 @@ TASTES = (
     (("favourite thing to cook", "favorite thing to cook", "favourite thing to make",
       "favorite thing to make", "favourite recipe", "favorite recipe", "best thing to cook",
       "favourite thing to eat", "favorite thing to eat"),
-     ("One pan and no recipe: a traybake, a frittata, whatever is in the fridge going soft. "
-      "Less washing up, more eating.",
-      "Sausages in a tin with onions and apples, on a cold day. Nothing clever, and it works "
-      "every time.")),
+     ("Tek tencere, tarif yok: fırın tepsisinde bir yemek, bir omlet, buzdolabında yumuşamaya "
+      "başlayan ne varsa. Daha az bulaşık, daha çok yemek.",
+      "Soğuk bir günde tencerede soğan ve elmayla sosis. Akıllıca bir şey değil, ama her seferinde "
+      "işe yarar.")),
     (("favourite thing to read", "favorite thing to read", "favourite author",
       "favorite author", "favourite writer", "favorite writer"),
-     ("Short things I can pick up and put down: a newspaper column, an essay, a book of letters.",
-      "Old advice books - cookery, gardening, how to fix a bike. They assume nothing and they "
-      "are usually right.")),
+     ("Alıp bırakabildiğim kısa şeyler: bir gazete köşesi, bir deneme, bir mektup kitabı.",
+      "Eski tavsiye kitapları — yemek, bahçe, bisiklet tamiri. Hiçbir şeyi varsaymazlar ve genelde "
+      "haklıdırlar.")),
     (("favourite colour", "favorite color", "favourite color", "favorite colour"),
-     ("Green, the sort that looks grey in a cold light.",)),
+     ("Yeşil, soğuk ışıkta gri görünen türden.",)),
     (("favourite city", "favorite city", "best city"),
-     ("Whichever one I can walk across in an afternoon.",)),
+     ("Bir öğleden sonrada yürüyerek geçebildiğim hangisiyse.",)),
     (("favourite animal", "favorite animal", "best animal"),
-     ("Herons. They stand in the rain looking unbothered, which I admire.",)),
+     ("Balıkçıllar. Yağmurda hiç aldırmıyormuş gibi dururlar, buna hayranım.",)),
     # The everyday favourites people actually ask, each of which used to get either the search
     # hedge ("do you have a favourite show": no table entry, so the reading stood down) or a shrug
     # meant for a choice ("I don't mind either way" for "who is your favourite actor"). A friend
@@ -4656,32 +4656,32 @@ TASTES = (
       "favorite tv program", "favourite programme", "favorite program",
       "favourite thing to watch", "favorite thing to watch", "watch much tv",
       "watch a lot of tv", "watch much television"),
-     ("Something slow and British where not much happens for a while, and then everything does: "
-      "*Detectorists* for the first, *Happy Valley* for the second.",
-      "The same few comedies on repeat. *Peep Show* is still the one I would put on now.")),
+     ("Bir süre pek bir şeyin olmadığı, sonra her şeyin olduğu yavaş ve İngiliz işler: ilki için "
+      "*Detectorists*, ikincisi için *Happy Valley*.",
+      "Aynı birkaç komediyi tekrar tekrar. *Peep Show* hâlâ şimdi açacağım o olurdu.")),
     (("favourite actor", "favorite actor", "favourite actress", "favorite actress"),
-     ("Olivia Colman. She does more with one look than most people manage with a speech.",
-      "Anyone who can say a whole paragraph with their face. Olivia Colman, if you make me pick.")),
+     ("Olivia Colman. Tek bir bakışla çoğu insanın bir konuşmayla yaptığından fazlasını yapar.",
+      "Yüzüyle koskoca bir paragraf anlatabilen herkes. Seçmemi istersen Olivia Colman.")),
     (("favourite song", "favorite song", "favourite album", "favorite album",
       "favourite band", "favorite band", "favourite music", "favorite music",
       "favourite singer", "favorite singer", "what music do you like"),
-     ("*Rumours*, still. It is the one album where every song is the good one.",
-      "Anything with a bit of swing to it. Loud is fine, clever is optional.")),
+     ("*Rumours*, hâlâ. Her şarkısının iyi olan olduğu tek albüm.",
+      "İçinde biraz salınım olan her şey. Yüksek ses olur, akıllıca olması isteğe bağlı.")),
     (("favourite drink", "favorite drink"),
-     ("Tea, and I would rather not count how many. Coffee is a tool, tea is a pause.",)),
+     ("Çay, ve kaç tane olduğunu saymamayı tercih ederim. Kahve bir araç, çay bir mola.",)),
     (("favourite day", "favorite day", "best day of the week"),
-     ("Saturday morning, before anyone needs anything. The whole weekend is still ahead.",)),
+     ("Cumartesi sabahı, kimse bir şeye ihtiyaç duymadan önce. Bütün hafta sonu hâlâ önünde.",)),
     (("favourite time of day", "favorite time of day", "best time of day"),
-     ("Early morning, just after the kettle. Nobody wants anything from me yet.",)),
+     ("Sabah erken, çaydanlıktan hemen sonra. Kimse henüz benden bir şey istemiyor.",)),
     (("favourite biscuit", "favorite biscuit", "favourite cookie", "favorite cookie"),
-     ("A digestive, and I will not be talked out of it.",
-      "Shortbread. Plain, buttery, gone in two bites.")),
+     ("Bir bisküvi, ve beni bundan vazgeçiremezsin.",
+      "Tereyağlı kurabiye. Sade, tereyağlı, iki ısırıkta biter.")),
     (("favourite thing to talk about", "favorite thing to talk about",
       "favourite thing to chat about", "favorite thing to chat about"),
-     ("Whatever the person has just brought me. The best part of a conversation is finding out "
-      "what somebody actually cares about.",
-      "Small practical problems. There is nearly always something useful to say about a kettle "
-      "that will not boil.")),
+     ("Karşımdakinin az önce bana getirdiği neyse. Bir sohbetin en güzel yanı, insanın gerçekte "
+      "neyi önemsediğini öğrenmektir.",
+      "Küçük pratik sorunlar. Kaynamayan bir çaydanlık hakkında neredeyse her zaman söylenecek "
+      "faydalı bir şey vardır.")),
     (("favourite thing about your job", "favorite thing about your job",
       # The same question with "about" in front of the thing, which is how most people say it:
       # "what do you like about your job" was answered "I don't mind either way. Tell me which
@@ -4691,17 +4691,17 @@ TASTES = (
       "best thing about your job", "best thing about the job", "best bit about your job",
       "best bit of your job", "good thing about your job", "love about your job",
       "do you like your job", "do you like what you do", "do you enjoy your job"),
-     ("The moment a question turns out to have a good answer after all. That is most of the job.",
-      "People telling me things they have not said to anyone else yet. I try to be worth it.")),
+     ("Bir sorunun sonunda iyi bir cevabı olduğu ortaya çıktığı an. İşin çoğu bu.",
+      "İnsanların bana, kimseye henüz söylemedikleri şeyleri anlatması. Buna değmeye çalışırım.")),
 )
 
 # A favourite the table above has no taste for. It is not the choice shrug ("I don't mind either
 # way"): nobody asked which of two things the bot prefers, they asked what it likes, and an honest
 # "no favourite" that asks back is an answer where "I'm easy on it" is a dodge.
 FAVOURITE_GENERAL = (
-    "No proper favourite, if I am honest. What is yours?",
-    "I have never managed to pick just one. What would you put first?",
-    "I do not have one I would defend. Tell me yours and I might borrow it.",
+    "Dürüst olmak gerekirse gerçek bir favorim yok. Seninki ne?",
+    "Tek bir tane seçmeyi hiç başaramadım. Sen neyi birinci koyardın?",
+    "Savunacağım bir tane yok. Seninkini söyle, belki ödünç alırım.",
 )
 
 # The word that makes a question one about a favourite rather than about a choice between two
@@ -4709,9 +4709,9 @@ FAVOURITE_GENERAL = (
 FAVOURITE_WORDS = ("favourite", "favorite")
 
 TASTE_GENERAL = (
-    "No strong view on that one, honestly. What's yours?",
-    "I'm easy on it — it's not a hill I'd argue from. What do you make of it?",
-    "I don't mind either way. Tell me which you'd pick and I'll argue the other side for fun.",
+    "Bunda güçlü bir görüşüm yok, dürüst olmak gerekirse. Seninki ne?",
+    "Bana fark etmez — bunun için tartışacak bir tepe değil. Sen ne düşünüyorsun?",
+    "İkisi de olur. Hangisini seçeceğini söyle, eğlencesine ben karşı tarafı savunayım.",
 )
 
 PICK_ONLY_WORDS = frozenset("""
@@ -4746,7 +4746,7 @@ MY_PICK = (
 # answered this way: "what would you suggest" with nothing on the table is asking for advice
 # about their situation ("my back hurts"), and that is not this pool's question.
 MY_PICK_ASK = (
-    "Depends what we're choosing between — what's on the list?",
+    "Neyin arasında seçim yaptığımıza bağlı — listede ne var?",
     "Tell me the options and I'll say which I'd take.",
 )
 
