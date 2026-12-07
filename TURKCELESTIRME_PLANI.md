@@ -699,15 +699,22 @@ Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
 ### İP-07 ilerleme (2026-12-07)
 
 `bot/compose/fallback.py` **bitti** (95 düzyazı dizesi, `8401ed2`).
-`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **350'si** Türkçe
-(`bfc78d2`, `e776015`, `aff30f9`); **949 dize kaldı**.
+`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **710'u** Türkçe
+(`bfc78d2`…`3f99b5b`); **598 dize kaldı** (~10 pencere).
+
+Çevrilen büyük havuzlar: "I'm listening" (2283) ve "Go on / What do you need"
+(2308-2310) artık Türkçe — her bilinmeyen satırda Türkçe yanıt dönüyor (probe
+doğrulandı). Ayrıca iyi/kötü haber, para/maaş, yaralanma, iyileşme seyri,
+yaşlı ebeveyne yardım kabul ettirme ve güvenlik/yangın/ayrılma blokları.
+S16 güvenlik numaraları bu havuzlarda da uygulandı (999/911→112,
+0808 2000 247 / 1-800-799-7233→ALO 183).
 
 Araçlar genelleştirildi: `listbatch.py <rel> <start> <count> [--with-ph]` —
 herhangi bir dosyada pencere açar; `apply_generic.py` aynen çalışır.
 Yer tutuculu dize sayısı `fallback_data.py`'de 88; onlar ayrı turda ele alınacak
 (`{subj}/{obj}/{they}` İngilizce zamirle doluyor — çeviriden önce doldurma kararı gerek).
 
-**Kalan iş:** `fallback_data.py`'de ~16 pencere; sonra `fallback_chain.py`,
+**Kalan iş:** `fallback_data.py`'de ~10 pencere; sonra `fallback_chain.py`,
 `fallback_pools.py`, `LINGERED_LINE` ve `compose/` kalanı.
 
 ### Sıradaki iki hedef (öneri sırası)
