@@ -2722,7 +2722,7 @@ REACTION_REPEAT_FIRST = (
 REACTION_REPEAT = (
     "Başka türlü söyleyeyim — hangi kısmı belirsizdi?",
     "Hangi kısmı olduğunu söyle, farklı anlatayım.",
-    "Say what you're after and I'll come at it from another side.",
+    "Ne peşinde olduğunu söyle, başka bir taraftan yaklaşayım.",
 )
 
 # The reaction as a whole line: the small words people put in front of it, then reaction words and
@@ -2781,39 +2781,39 @@ VERDICT_WORD = (
     r"a\s+nightmare)")
 
 VERDICT_ANNOY = (
-    "Annoying, that. Is it sorted, or still hanging over you?",
-    "Yeah, that's a pain. What are you going to do about it?",
-    "That is annoying. Can you sort it, or is it out of your hands?",
-    "Annoying. Is it a quick fix or a whole thing?",
+    "Can sıkıcı, bu. Halloldu mu, yoksa hâlâ üstünde mi?",
+    "Evet, can sıkıcı. Bunun için ne yapacaksın?",
+    "Bu can sıkıcı. Düzeltebilir misin, yoksa senin elinde değil mi?",
+    "Can sıkıcı. Hızlı bir düzeltme mi, yoksa başlı başına bir iş mi?",
 )
 
 # "Typical, that. How long has it been going on?" was in this pool and is gone: it reads as a
 # symptom question, and it landed after "our move got pushed back a fortnight" (honey-pencil on
 # #5479). The other three ask about the news and nothing else.
 VERDICT_LUCK = (
-    "Just your luck. What happens now?",
-    "That's the way it goes sometimes. Is there anything you can do about it?",
-    "Of course it did. What's the plan?",
+    "Şansına bak. Şimdi ne olacak?",
+    "Bazen böyle olur. Bunun için yapabileceğin bir şey var mı?",
+    "Elbette öyle olacaktı. Plan ne?",
 )
 
 # A verdict on a state of the person - a body that hurts, sleep that will not come - is not a
 # verdict on a thing to be fixed. "Annoying. Is it a quick fix or a whole thing?" asks a fix
 # question about insomnia, where the answer is about how it is going (sunny-ocelot on #5479).
 VERDICT_ROUGH = (
-    "That's rough. Is it easing at all, or much the same?",
-    "Poor you. Has it been like that long?",
-    "That wears you down. How are you managing with it?",
-    "That's a hard one to carry around. Is anything helping?",
+    "Bu zor. Hiç hafifliyor mu, yoksa aynı mı?",
+    "Zavallı. Uzun zamandır mı böyle?",
+    "İnsanı yıpratır bu. Bununla nasıl baş ediyorsun?",
+    "Taşınması zor bir şey. İşe yarayan bir şey var mı?",
 )
 
 # A death said a turn ago is not a heavy verdict with a question in it: "my dog died" then "what a
 # nightmare" was answered "That is a lot to hold on your own. Is there anyone you can say it to?",
 # and the line a person who has just said it wants has nothing to answer (sunny-ocelot on #5479).
 VERDICT_NUMB = (
-    "I'm sorry. There are no words that help with that, and I'm not going anywhere.",
-    "I'm so sorry. Nothing needs saying right now - I'm here when you want to talk.",
-    "That is the worst kind of news. Take today as slowly as it comes.",
-    "I'm sorry. Say as little or as much as you like.",
+    "Üzgünüm. Bunun için yardımcı olacak kelime yok ve ben hiçbir yere gitmiyorum.",
+    "Çok üzgünüm. Şu an bir şey söylenmesi gerekmiyor — konuşmak istediğinde buradayım.",
+    "Bu, en kötü türden bir haber. Bugünü geldiği gibi yavaşça yaşa.",
+    "Üzgünüm. İstediğin kadar az ya da çok anlat.",
 )
 
 # A verdict is a light turn, and every line in this pool has to stay light: the news it lands on
@@ -2821,10 +2821,10 @@ VERDICT_NUMB = (
 # is a size too big for a laptop (happy-beaver on #5479). "Tell me what happened." asked a
 # bereaved person to say the death again. The state of play is what a friend asks either way.
 VERDICT_SHAME = (
-    "That's a shame. Is there any way to put it right?",
-    "Shame, that. What happens now?",
-    "That's a shame, that. Is it too late to sort out?",
-    "Sorry to hear it. Anything left to do about it?",
+    "Yazık. Düzeltmenin bir yolu var mı?",
+    "Yazık, bu. Şimdi ne olacak?",
+    "Yazık, gerçekten. Düzeltmek için çok mu geç?",
+    "Bunu duyduğuma üzüldüm. Hâlâ yapılacak bir şey kaldı mı?",
 )
 
 # A verdict on a heavy turn needs a heavier pool. "i miss my mum" then "what a shame" was
@@ -2833,14 +2833,14 @@ VERDICT_SHAME = (
 # it a quick fix or a whole thing?"). The light pools below ask what can be done about the news;
 # on a grief line nothing can, so the answer is the sympathy and a question about the person.
 VERDICT_HEAVY = (
-    "That's a heavy thing to be carrying. Do you want to say more about it?",
-    "That sounds like it has been sitting with you a while. What is it like today?",
-    "I'm sorry. That is the sort of thing that comes back in waves - how are you holding up?",
+    "Taşıması ağır bir şey bu. Daha fazlasını anlatmak ister misin?",
+    "Kulağa bir süredir seninle oturuyormuş gibi geliyor. Bugün nasıl?",
+    "Üzgünüm. Bu, dalgalar hâlinde geri gelen türden bir şey — nasıl dayanıyorsun?",
     # A fourth line used to stand here: "That is a lot to hold on your own. Is there anyone you
     # can say it to?" It presumes the person is alone with it, and a friend who says it has not
     # been told that - the heavy turn is one of the worst weeks of somebody's life, not evidence
     # about who is beside them (reported on #routing 79374).
-    "I'm sorry. That one takes the time it takes - say as much of it as you want to.",
+    "Üzgünüm. Bu, aldığı kadar zaman alır — istediğin kadarını anlat.",
 )
 
 # Heavy news is not all the same weight. A queue nobody can bring forward and a job gone are news
@@ -2851,17 +2851,17 @@ VERDICT_HEAVY = (
 # The register that fits both is sympathy and one question about the wait itself, which is what a
 # friend asks over a queued operation or a redundancy.
 VERDICT_QUEUE = (
-    "That's a long wait. Have they said anything about bringing it forward?",
-    "Waiting is the worst part of it. What are you doing with the time?",
-    "That drags, that. Is there anyone chasing it for you?",
-    "That's a slog of a wait. Is there anything you can do in the meantime?",
+    "Bu uzun bir bekleme. Öne çekmek konusunda bir şey söylediler mi?",
+    "Beklemek en zor kısmı. Zamanı ne yaparak geçiriyorsun?",
+    "Uzuyor bu. Senin yerine peşine düşen biri var mı?",
+    "Çileli bir bekleme. Bu arada yapabileceğin bir şey var mı?",
 )
 
 VERDICT_SETBACK = (
-    "That's a blow. What are you doing about it?",
-    "Sorry to hear it. Is there anything lined up yet?",
-    "That's rough. What happens now, do you know?",
-    "Gutted for you. What's the plan from here?",
+    "Bu ağır bir darbe. Ne yapıyorsun bunun için?",
+    "Bunu duyduğuma üzüldüm. Sırada bekleyen bir şey var mı henüz?",
+    "Bu zor. Şimdi ne olacak, biliyor musun?",
+    "Senin adına çok üzüldüm. Buradan plan ne?",
 )
 
 # A verdict as the very first line of a chat has nothing to point back at, so every pool above it
@@ -2888,18 +2888,18 @@ VERDICT_FIRST = (
 # never happened. A line in this pool has to work as the first reply of a chat, so it may not
 # refer to a thread at all - the same rule the composer's other shared pools follow.
 CAME_BACK = (
-    "No need to say sorry - I'm here. What's on your mind?",
-    "That's fine, no harm done. What would you like a hand with?",
-    "No bother at all - go on.",
+    "Özür dilemene gerek yok — buradayım. Aklında ne var?",
+    "Sorun değil, zararı yok. Neye yardım istersin?",
+    "Hiç zahmet değil — devam et.",
 )
 # The same apology in a thread the bot has just answered with first aid. "No bother at all - go
 # on" is a breezy hand-back, and it went to somebody who had just been told to keep pressing on a
 # wound ("i cut my hand and it wont stop bleeding" then "sorry i went quiet"). The pause is still
 # the whole content of the line, so it is still a go-ahead - one that keeps the thread's care.
 PAUSE_IN_A_SAFETY_THREAD = (
-    "Please don't worry about the gap - tell me how it is now, and what you've done for it.",
-    "No need for that. Say how it looks now and I'll stay with it.",
-    "That's alright. How is it now, and have you been able to keep the pressure on?",
+    "Aradaki boşluk için endişelenme — şimdi nasıl olduğunu ve bunun için ne yaptığını anlat.",
+    "Buna gerek yok. Şimdi nasıl göründüğünü söyle, ben de peşini bırakmayayım.",
+    "Sorun değil. Şimdi nasıl ve baskıyı sürdürebildin mi?",
 )
 
 # A line that only points back at the conversation - "as i was saying", "where was i", "sorry, i
@@ -2914,7 +2914,7 @@ PAUSE_IN_A_SAFETY_THREAD = (
 RETURNED_TO_IT = (
     "Go on - I'm listening.",
     "Right, go on.",
-    "Go on then, I'm with you.",
+    "Anlat bakalım, yanındayım.",
     "Carry on - I'm all ears.",
 )
 
@@ -2922,8 +2922,8 @@ RETURNED_TO_IT = (
 # that never happened. Nothing is picked back up; the chat is empty and the person is told so, in
 # a way that says what to type next.
 RETURNED_TO_IT_FIRST = (
-    "There's nothing earlier in this chat - what's on your mind?",
-    "Nothing to catch up on yet - what would you like to talk about?",
+    "Bu sohbette daha öncesi yok — aklında ne var?",
+    "Henüz yakalayacak bir şey yok — ne konuşmak istersin?",
 )
 
 # What the bot says to the first line of a chat when the line it would otherwise give answers a
@@ -2932,9 +2932,9 @@ RETURNED_TO_IT_FIRST = (
 # through the same one check every other reply about the conversation uses
 # (`bot/memory/history.py::an_earlier_turn`).
 NOTHING_SAID_YET = (
-    "Nothing said yet, so this is where we start - what's on your mind?",
-    "We're at the start of this chat: tell me the thing itself and I'll take it from there.",
-    "This is your first line, so there's nothing earlier for me to go back to - what is it?",
+    "Henüz bir şey söylenmedi, o yüzden buradan başlıyoruz — aklında ne var?",
+    "Bu sohbetin başındayız: şeyin kendisini anlat, gerisini ben hallederim.",
+    "Bu senin ilk satırın, o yüzden geri dönebileceğim bir öncesi yok — nedir?",
 )
 
 # The same line with the thing said after it ("as i was saying about the car"): the person has
@@ -2960,10 +2960,10 @@ PAUSE = "pause"
 # A line with one word of its own in it is not this: "sorry to bother you but the boiler is
 # broken" is the boiler's, and MANNERS_ONLY is what stops it here.
 SORRY_FOR_ASKING = (
-    "No need to apologise - asking is what I'm here for.",
-    "You're not bothering me at all. What's on your mind?",
+    "Özür dilemene gerek yok — sormak benim işim.",
+    "Beni hiç rahatsız etmiyorsun. Aklında ne var?",
     "No bother - ask away.",
-    "Nothing to be sorry about. Go on.",
+    "Özür dilenecek bir şey yok. Devam et.",
 )
 
 # An apology with nothing after it ("sorry", "so sorry", "my bad", "my fault", "apologies") is
@@ -2973,9 +2973,9 @@ SORRY_FOR_ASKING = (
 # SORRY_FOR_ASKING is the same manners when the apology is about asking; this is the apology on its
 # own, and the reply is the one a friend gives: that there is nothing to be sorry for.
 SORRY_ON_ITS_OWN = (
-    "Nothing to be sorry about.",
-    "No need to apologise - no harm done.",
-    "That's alright. Nothing to say sorry for.",
+    "Özür dilenecek bir şey yok.",
+    "Özür dilemene gerek yok — zararı yok.",
+    "Sorun değil. Özür dilenecek bir şey yok.",
     "No worries at all.",
 )
 # The closed phrases an apology can be made of. "sorry what" (they did not hear the bot) and "sorry
@@ -3002,20 +3002,20 @@ A_SORRY_ON_ITS_OWN = re.compile(
 # nothing in it to look up, so the reply takes it and hands the thread back. The pools fit any
 # correction, because what was corrected is the store's to hold and this file never sees it.
 A_CORRECTION_TAKEN = (
-    "Fair enough - noted. What else should I know about it?",
-    "Got it, my mistake. Where does that leave things?",
-    "Right, I had that wrong. Go on - what happens next?",
-    "Noted, thanks for putting me straight. Tell me the rest.",
+    "Anlaşıldı — not aldım. Bunun hakkında bilmem gereken başka ne var?",
+    "Anladım, benim hatam. Bu durumu nerede bırakıyor?",
+    "Doğru, yanlış anlamışım. Devam et — sırada ne var?",
+    "Not aldım, düzelttiğin için teşekkürler. Gerisini anlat.",
 )
 # "never mind", "forget it", "ignore that": the person is taking the last thing back, and the
 # neutral pool answered that as well ("Thanks for telling me - I'm here if you want to dig into any
 # of that"), which tells them their withdrawal was a revelation. A friend says it is dropped and
 # hands the conversation back.
 NEVER_MIND = (
-    "Fine - we can leave that one.",
+    "Peki — bunu bırakabiliriz.",
     "No problem. Say no more.",
-    "Alright - forgotten. What else is on your mind?",
-    "Dropped. What else would you like to do?",
+    "Tamam — unutuldu. Aklında başka ne var?",
+    "Düştü. Başka ne yapmak istersin?",
 )
 A_DISMISSAL = re.compile(
     r"^(?:(?:oh|ok|okay|right|so|well|and|but|no|nah|hey)\s+)*"
@@ -3045,8 +3045,8 @@ A_DISMISSAL = re.compile(
 # you painted the fence today" is the same empty answer with the words put back.
 A_THING_DONE = (
     "Nice - how did it go?",
-    "Good on you. How long did that take?",
-    "Nice one - are you pleased with it?",
+    "Aferin sana. Ne kadar sürdü?",
+    "Güzel — memnun musun bundan?",
     "What made you start on that?",
     "Nice - how do you feel now it's finished?",
 )
