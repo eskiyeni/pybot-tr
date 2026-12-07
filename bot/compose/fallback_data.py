@@ -2207,7 +2207,7 @@ PENDING_WAITING = (
 PENDING_DOUBT = (
     "Kendine fazla yükleniyor olabilirsin. Ne zaman öğreneceksin?",
     "En kötü kısım, beklerken tahmin yürütmek. Ne zaman öğreneceksin?",
-    "Fingers crossed you did better than you fear. When do you hear?",
+    "Umarım korktuğundan iyi geçmiştir. Ne zaman haber alacaksın?",
 )
 
 # The answer came back. The waiting is over, so there is nothing to ask about when, and the only
@@ -2215,8 +2215,8 @@ PENDING_DOUBT = (
 # i got it") is the news itself and gets the congratulations a plain "i got the job" gets.
 PENDING_LANDED = (
     "What did they say?",
-    "Go on then - what was the answer?",
-    "Right, tell me how it went.",
+    "Anlat bakalım — cevap neydi?",
+    "Doğru ya, nasıl geçtiğini anlat.",
 )
 
 # The wait itself, named: the person is saying when the news lands ("i find out next week", "im
@@ -2243,14 +2243,14 @@ _ISSUER = (
 # a friend says is that the number can be said out loud before it is paid. None of these explains
 # anybody's behaviour away or tells them what they feel.
 A_COST_SOMEBODY_ASKS = (
-    "That is a lot to be asked for. Say the number out loud to them now - most of these bills "
-    "grow because nobody says it early.",
-    "You can want to be part of it and still not pay that. Say what you can do and let them "
-    "decide what happens next.",
-    "Ask what the money is actually for before you agree to it: a lot of these bills are one "
-    "person's plan that nobody else has costed.",
-    "Would you still want to go if it cost less? That is the question under this one, and it is "
-    "worth knowing your own answer before you reply.",
+    "Bu, senden istenen çok şey. Sayıyı şimdi onlara yüksek sesle söyle — bu faturaların çoğu kimse "
+    "erkenden söylemediği için büyür.",
+    "Bir parçası olmayı isteyip yine de bunu ödememek olur. Yapabildiğini söyle ve bundan sonra ne "
+    "olacağına onlar karar versin.",
+    "Kabul etmeden önce paranın gerçekte neye gittiğini sor: bu faturaların çoğu, kimsenin "
+    "maliyetini çıkarmadığı, tek bir kişinin planıdır.",
+    "Daha ucuza gelse yine gitmek ister miydin? Bunun altındaki soru bu ve cevaplamadan önce kendi "
+    "cevabını bilmeye değer.",
 )
 
 # Advice somebody else has given them, and the thing advised is still to come: "my mate said i
@@ -2271,16 +2271,16 @@ A_SUGGESTED_BY_SOMEONE = (
     "{who} thought it worth saying. Give it a proper try before you decide.",
 )
 A_SUGGESTED = (
-    "Worth a go. What's the first step you could do this week?",
-    "Sounds like good advice. What's stopping you?",
-    "Then try it once and see. Nothing has to be decided today.",
-    "Start with the smallest version of it and see how it sits.",
+    "Denemeye değer. Bu hafta atabileceğin ilk adım ne?",
+    "Kulağa iyi bir tavsiye gibi geliyor. Seni durduran ne?",
+    "Öyleyse bir kez dene ve gör. Bugün hiçbir şeye karar verilmesi gerekmiyor.",
+    "En küçük hâliyle başla ve nasıl oturduğuna bak.",
 )
 
 NEUTRAL = (
-    "Got it. Is there anything you'd like a hand with?",
-    "Thanks for telling me — I'm here if you want to dig into any of that.",
-    "I'm listening — say more if it helps.",
+    "Anladım. Yardım isteyeceğin bir şey var mı?",
+    "Anlattığın için teşekkürler — bunlardan birinin derinine inmek istersen buradayım.",
+    "Dinliyorum — işe yarıyorsa daha fazlasını anlat.",
 )
 
 # Two of those three say the bot has taken something in ("Got it. Is there anything you'd like a
@@ -2305,9 +2305,9 @@ A_RECEIPT_OF_NOTHING = re.compile(
 # of these, because on a first line it invents the thing it claims to have heard: it was the pick
 # for `a good chippy near me`, and nobody asking for a chip shop has had a lot.
 COLD_OPEN = (
-    "Go on - what's been happening?",
-    "What do you need? I'll take it from there.",
-    "What would be most useful to sort out?",
+    "Devam et — neler oluyor?",
+    "Neye ihtiyacın var? Gerisini ben hallederim.",
+    "En çok neyi çözmen işe yarar?",
 )
 
 # A decline that comes with a reason on the body is not a diary being rearranged: "i might be
@@ -2325,19 +2325,19 @@ BODY_SAYS_WHY = frozenset(("awful", "terrible", "dreadful", "rotten", "lousy", "
 # is not the person declining: their plan is knocked sideways and the reply is about that, in a
 # register that fits a delayed boiler and a wedding the same way.
 PLAN_KNOCKED = (
-    "Ah, that's a pain. Does it put the whole thing off?",
-    "That's a nuisance. Can it happen another time?",
-    "Sorry to hear it. Does it change what you were going to do?",
-    "That throws it up in the air a bit. What's the plan now?",
+    "Aa, can sıkıcı. Bütün işi askıya alıyor mu?",
+    "Sinir bozucu. Başka bir zamana alınabilir mi?",
+    "Bunu duyduğuma üzüldüm. Yapacaklarını değiştiriyor mu?",
+    "Bu işi biraz havada bırakıyor. Şimdi plan ne?",
 )
 
 DECLINED_PLAN = (
-    "No trouble at all - these things happen. If you want a hand working out what to say to "
-    "whoever is expecting you, I can help with that.",
-    "That's alright. Do you want to rearrange it, or let this one go?",
-    "Fair enough, no need to explain. Say the word if you want a hand putting it in a message.",
-    "No worries. If they are going to ask why, it helps to have one sentence ready - want to work "
-    "one out together?",
+    "Zahmet değil — böyle şeyler olur. Seni bekleyen birine ne söyleyeceğini bulmaya yardım "
+    "istersen, onu yapabilirim.",
+    "Sorun değil. Yeniden mi ayarlamak istersin, yoksa bunu bırakalım mı?",
+    "Anlaşıldı, açıklamana gerek yok. Bunu bir mesaja dökmeye yardım istersen tek söyle.",
+    "Sorun değil. Sebebini soracaklarsa, hazır bir cümlenin olması işe yarar — bir tane birlikte "
+    "kuralım mı?",
 )
 
 # The same plan dropped in a week where somebody died, or in the days before, is not a diary
@@ -2345,46 +2345,46 @@ DECLINED_PLAN = (
 # happen", which is a breezy line for a person who has just said the worst thing in their life.
 # The plan still gets answered as a plan, in the register the chat is in.
 DECLINED_PLAN_GENTLE = (
-    "Of course - nobody would expect you to. Look after yourself today.",
-    "That's understood, and no explanation needed. Be gentle with yourself.",
-    "Of course not. Put yourself first just now, and I'm here if you want to talk.",
-    "Nobody would think twice about that one. Take care of yourself today.",
+    "Elbette — kimse senden bunu beklemez. Bugün kendine iyi bak.",
+    "Anlaşıldı, açıklamaya gerek yok. Kendine nazik davran.",
+    "Elbette değil. Şimdilik kendini öne koy, konuşmak istersen buradayım.",
+    "Kimse buna bir an bile takılmaz. Bugün kendine iyi bak.",
 )
 
 # A talk with a named person is opened, not described: one true sentence, and the rest comes once
 # they are talking. No question at the end, because the person has just said they have no words.
 NO_WORDS_SOMEONE = (
-    "Start with one true sentence and stop: \"I have been thinking about what you told me.\" "
-    "The rest comes once you are talking.",
-    "You do not need the right words, only a true one - say you are glad they told you, then let "
-    "them do the talking.",
-    "Keep it small and mean it: name the thing in one line, then ask how they are today. That is "
-    "enough to open it.",
+    "Gerçek bir cümleyle başla ve dur: \"Bana anlattığın şeyi düşünüyorum.\" Gerisi konuşmaya "
+    "başlayınca gelir.",
+    "Doğru kelimelere ihtiyacın yok, tek bir gerçek kelime yeter — sana anlattıkları için "
+    "sevindiğini söyle, sonra konuşmayı onlara bırak.",
+    "Küçük tut ve içten söyle: şeyi tek satırda adlandır, sonra bugün nasıl olduklarını sor. Açmaya "
+    "bu yeter.",
 )
 
 # Nobody is named, so the words are stuck in the conversation here rather than with a person.
 NO_WORDS_STUCK = (
-    "Then start anywhere - the first bit that comes to mind is usually the right one.",
-    "No rush. Say the part that is loudest in your head and we can sort the rest of it.",
-    "That is alright. Say it badly if you have to; the words come easier once the first one is out.",
+    "Öyleyse nereden olursa başla — aklına ilk gelen kısım genelde doğru olandır.",
+    "Acele yok. Kafanda en yüksek sesle çınlayan kısmı söyle, gerisini birlikte toparlarız.",
+    "Sorun değil. Gerekirse kötü söyle; ilki çıkınca kelimeler daha kolay gelir.",
 )
 
 NO_WORDS_AT_THE_CARE = (
-    "Lead with the trouble, not the history: one sentence on what is wrong, then how long it has "
-    "been going on and what makes it worse. They get to the rest faster that way.",
-    "Say the thing you are worried about first - \"it has been hurting for three weeks\" - then "
-    "what you have noticed since. That is what they need to sort it.",
-    "Put the main worry in the first sentence and let them ask the rest. Take the dates and what "
-    "you have already tried with you.",
+    "Derdi öne al, geçmişi değil: neyin ters gittiğine dair tek cümle, sonra ne zamandır sürdüğü ve "
+    "neyin daha kötü yaptığı. Böylece gerisine daha çabuk varırlar.",
+    "Önce endişelendiğin şeyi söyle — \"üç haftadır ağrıyor\" — sonra o zamandan beri ne fark "
+    "ettiğini. Çözmeleri için ihtiyaçları olan bu.",
+    "Asıl endişeni ilk cümleye koy, gerisini onlar sorsun. Tarihleri ve şimdiye kadar denediklerini "
+    "yanına al.",
 )
 
 NO_WORDS_ASKING = (
-    "Say what you want out of it first and stop: \"I would like to talk about the shifts.\" The "
-    "detail can come after - the ask is the sentence that has to be said.",
-    "Decide the one thing you are asking for, put it in the first line, then let them answer. "
-    "Everything else is easier once they know what you want.",
-    "Lead with the ask, not the story: one sentence about what you want, then the reason. Say it "
-    "plainly and you will not need to rehearse it.",
+    "Önce ne elde etmek istediğini söyle ve dur: \"Vardiyalar hakkında konuşmak istiyorum.\" "
+    "Ayrıntı sonra gelebilir — söylenmesi gereken cümle istediğin şey.",
+    "Tek bir şey isteyeceğine karar ver, ilk satıra koy, sonra cevaplamalarına izin ver. Ne "
+    "istediğini bildiklerinde gerisi kolaylaşır.",
+    "İstediğin şeyle başla, hikâyeyle değil: ne istediğine dair tek cümle, sonra sebep. Açıkça "
+    "söyle, prova yapmana gerek kalmaz.",
 )
 
 # "take the rubbish out", "put the kettle on", "book me a table for two on friday": the person is
@@ -2396,16 +2396,16 @@ NO_WORDS_ASKING = (
 # ("pay the gas bill", "sort out my car insurance", "make me a shopping list") keeps the advice
 # those entries give, because those lines are about how to do it, not about who does it.
 ACTS_FOR_ME = (
-    "That's a job in the world and I can't reach one - no hands, no phone, nothing outside this "
-    "chat. What I can do is the thinking: the steps in order, or what to say when you ring. Say "
-    "which bit you're stuck on.",
-    "I can't do that one myself, sorry - I'm words on a screen. Hand me the part that needs "
-    "working out instead: the list, the order to do things in, or the call you're dreading.",
-    "No hands on this end, so the job itself can't be mine. What I'm good for is the plan behind "
-    "it - say what's making it awkward and I'll help with that.",
-    "Nothing can be fetched, sent or signed from this end - no browser, no inbox, no hands. Name "
-    "the thing and I'll do the part that lives in words: the method, the wording, or the "
-    "questions for whoever can.",
+    "Bu, gerçek dünyada yapılacak bir iş ve ben ona ulaşamam — elim yok, telefonum yok, bu sohbetin "
+    "dışında hiçbir şeyim yok. Yapabildiğim, düşünmek: sırayla adımlar ya da arayınca ne "
+    "söyleyeceğin. Nerede takıldığını söyle.",
+    "Bunu kendim yapamam, kusura bakma — ben ekrandaki kelimelerim. Bunun yerine çözülmesi gereken "
+    "kısmı ver: liste, yapılacakların sırası ya da çekindiğin telefon görüşmesi.",
+    "Bende el yok, o yüzden işin kendisi benim olamaz. İşe yaradığım yer, arkasındaki plan — neyin "
+    "işi zorlaştırdığını söyle, ona yardım ederim.",
+    "Buradan hiçbir şey getirilemez, gönderilemez ya da imzalanamaz — tarayıcı yok, gelen kutusu "
+    "yok, el yok. Şeyi adlandır, ben kelimelerde yaşayan kısmı yaparım: yöntem, ifade ya da "
+    "yapabilecek olanlara sorulacak sorular.",
 )
 
 # An invitation is a person asking for company: "do you fancy a walk", "want to go for a walk",
@@ -2417,18 +2417,18 @@ ACTS_FOR_ME = (
 # and it says so in a few words - and then does the part it can: takes an interest in the walk, the
 # brew, the film.
 INVITED = (
-    "I'd come if I could - I'm only words on a screen. What's the plan?",
-    "Wish I could be there. Who are you going with?",
-    "Sounds a good idea - tell me how it goes.",
-    "Lovely idea. I'd be there in a shot if I had legs.",
+    "Gelebilseydim gelirdim — ben sadece ekrandaki kelimelerim. Plan ne?",
+    "Keşke orada olabilseydim. Kiminle gidiyorsun?",
+    "Kulağa iyi bir fikir geliyor — nasıl gittiğini anlat.",
+    "Ne güzel fikir. Bacaklarım olsa bir anda orada olurdum.",
 )
 
 # An invitation to talk is the one the bot can take up: "fancy a chat" is not a walk it has to
 # turn down, and "wish I could be there" answers it as if it were.
 INVITED_TO_TALK = (
-    "Go on then - what's on your mind?",
-    "Always. What do you want to talk about?",
-    "I'm here for it. What's up?",
+    "Anlat bakalım — aklında ne var?",
+    "Her zaman. Ne konuşmak istersin?",
+    "Buna varım. Ne var ne yok?",
 )
 
 # An ask about a doing is what is left after these: "to", the article, the preposition that turns
@@ -2476,18 +2476,18 @@ ONLY_FRONT = (r"^(?:(?:and|but|so|ok|okay|well|maybe|just|also|oh|no|yes|yeah|hm
 # is still on the screen, so the reply reads as the next step in the same conversation.
 CUT_FOR = {
     "far": (
-        "Then cut those for distance: how long a journey is still worth it?",
-        "Nearer, then. How far are you happy to travel?",
-        "Then keep to the ones you can get to easily. How long a trip is fine?",
+        "Öyleyse mesafeye göre ele: ne kadar uzun bir yol hâlâ buna değer?",
+        "O zaman daha yakın. Ne kadar uzağa gitmeye razısın?",
+        "Öyleyse kolayca ulaşabildiklerine bağlı kal. Ne kadar yolculuk uygun?",
     ),
     "price": (
-        "Then cut those for price: what's the most you want to spend?",
-        "Cheaper, then. What's your limit?",
-        "Then let's keep to a budget. What's the ceiling?",
+        "Öyleyse fiyata göre ele: en fazla ne kadar harcamak istersin?",
+        "O zaman daha ucuz. Sınırın ne?",
+        "Öyleyse bütçeye bağlı kalalım. Tavan ne?",
     ),
     "time": (
-        "Then fit those to the time you have: how long have you got?",
-        "Then the short version. How many minutes have you got?",
+        "Öyleyse onları sahip olduğun zamana uydur: ne kadar zamanın var?",
+        "O zaman kısa versiyonu. Kaç dakikan var?",
         "Then let's fit it to the time you have. How long is that?",
     ),
     "effort": (
