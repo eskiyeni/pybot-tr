@@ -3047,8 +3047,8 @@ A_THING_DONE = (
     "Nice - how did it go?",
     "Aferin sana. Ne kadar sürdü?",
     "Güzel — memnun musun bundan?",
-    "What made you start on that?",
-    "Nice - how do you feel now it's finished?",
+    "Bunu yapmaya seni ne itti?",
+    "Güzel — bitince ne hissediyorsun?",
 )
 
 # The same news, said before it is done: "im doing my essay tonight", "im writing my essay",
@@ -3062,28 +3062,28 @@ A_THING_DONE = (
 # these ask for it and leave the preparing alone until the person says what it is.
 A_BOOKING_AHEAD = (
     "Nice one. When is it?",
-    "Good stuff - when is it, and is there anything to sort before then?",
-    "Then there is that to look forward to. What day is it?",
-    "Good. Is it soon, or a while off?",
-    "Nice. Does that give you much time to get ready for it?",
+    "Güzel iş — ne zaman ve o zamana kadar halledilecek bir şey var mı?",
+    "Demek iple çekilecek bir şey var. Hangi gün?",
+    "Güzel. Yakında mı, yoksa bir süre sonra mı?",
+    "Güzel. Hazırlanmak için yeterince zamanın var mı?",
 )
 
 # The same, when the date is on the line already: asking when it is would ask for the thing just
 # said, so these take the date as given and ask about the rest of it.
 A_BOOKING_AHEAD_DATED = (
-    "Then there is that in the diary to look forward to. Who are you going with?",
-    "Good - and the date in the diary is half the job. What do you need to sort before then?",
-    "Then there is something to look forward to. Are you going on your own or with someone?",
-    "Nice. Does that give you long enough to get ready for it?",
+    "Demek ajandada iple çekilecek bir şey var. Kiminle gidiyorsun?",
+    "Güzel — ajandadaki tarih işin yarısıdır. O zamana kadar neyi halletmen gerekiyor?",
+    "Demek iple çekilecek bir şey var. Yalnız mı gidiyorsun, yoksa biriyle mi?",
+    "Güzel. Buna hazırlanmak için yeterince uzun bir süren var mı?",
 )
 
 A_THING_AHEAD = (
-    "Good luck with it - what are you doing first?",
-    "Nice. How long do you reckon it'll take?",
-    "Hope it goes smoothly. Anything you're not sure how to start?",
-    "Get stuck in. What's the first bit?",
-    "Good luck with it - how far do you want to get?",
-    "Nice. Is there any of it you're not looking forward to?",
+    "Kolay gelsin — önce ne yapıyorsun?",
+    "Güzel. Sence ne kadar sürer?",
+    "Umarım sorunsuz geçer. Nasıl başlayacağından emin olmadığın bir şey var mı?",
+    "Balıklama dal. İlk kısım ne?",
+    "Kolay gelsin — nereye kadar varmak istiyorsun?",
+    "Güzel. İçinde iple çekmediğin bir kısmı var mı?",
 )
 
 # A thing seen to rather than made - "booked the hotel last night", "paid the deposit", "sent the
@@ -3094,9 +3094,9 @@ A_THING_AHEAD = (
 # the hotel last night" got the choose-a-hotel card, and "cancelled the gym" got the cancel one.
 A_THING_SEEN_TO = (
     "Good - that's that done.",
-    "Nice one. One less thing to see to.",
-    "Good - was it straightforward?",
-    "Good - that's that off your mind now.",
+    "Güzel. Bakılacak bir şey eksildi.",
+    "Güzel — kolay mıydı?",
+    "Güzel — artık bu kafandan çıktı.",
 )
 
 # Something bought or ordered is a thing done too, but the question is about the thing: "how did it
@@ -3104,9 +3104,9 @@ A_THING_SEEN_TO = (
 # other - both are chosen by the verb, never by the noun, so "ordered the new sofa" and "ordered
 # the repeat prescription" read the same and neither reads the object.
 A_THING_BOUGHT = (
-    "Nice one - is it what you were after?",
-    "Good. Was that a happy buy or a sensible one?",
-    "Nice - what made you go for that one?",
+    "Güzel — aradığın şey miydi?",
+    "Güzel. Bu keyif alışverişi miydi, yoksa mantıklı bir tercih mi?",
+    "Güzel — bunu neden seçtin?",
 )
 
 # A walk, a run or a bike ride is a thing done but not a thing made, and "how do you feel now it's
@@ -3121,9 +3121,9 @@ GONE_VERB = frozenset(("walked", "cycled", "ran", "swam", "hiked", "jogged", "ga
 
 A_THING_GONE = (
     "Nice - how did it go?",
-    "Good on you. How long did that take?",
-    "What made you start on that?",
-    "Nice one - how did that feel?",
+    "Aferin sana. Ne kadar sürdü?",
+    "Bunu yapmaya seni ne itti?",
+    "Güzel — bu nasıl hissettirdi?",
 )
 
 # The same afternoon said while it is still going: "i've been painting the fence all morning",
@@ -3134,8 +3134,8 @@ A_THING_GONE = (
 # reply.
 A_THING_ON = (
     "Good - how's it going?",
-    "Good - is that it done now?",
-    "Good on you. How much longer have you got?",
+    "Güzel — artık bitti mi?",
+    "Aferin sana. Daha ne kadarın var?",
 )
 
 # A job named with no time span at all ("im painting my kitchen") is a different line from the
@@ -3144,19 +3144,19 @@ A_THING_ON = (
 # about the job itself, which is what a friend does when they hear what you are in the middle of.
 A_JOB_ON = (
     "Good - how's it going?",
-    "Nice - is it the messy bit yet?",
-    "Good on you. What made you start on it?",
-    "Nice one - nearly there, or still in the middle of it?",
-    "Good - and is it going to plan?",
+    "Güzel — dağınık kısmına geldin mi?",
+    "Aferin sana. Buna başlamana ne sebep oldu?",
+    "Güzel — neredeyse bitti mi, yoksa hâlâ ortasında mısın?",
+    "Güzel — plana göre mi gidiyor?",
 )
 
 # The job said with a day still to come: "im painting it tomorrow", "im doing the garden this
 # weekend". Asking whether it is done yet of a thing that has not started is the cold reply, so
 # the future tense gets the questions a friend asks of a job they are about to start.
 A_JOB_SOON = (
-    "Good - how's the plan for it looking?",
-    "Nice one. Have you got everything you need for it?",
-    "Good on you. What made you decide to do it?",
+    "Güzel — planı nasıl görünüyor?",
+    "Güzel. Bunun için ihtiyacın olan her şey var mı?",
+    "Aferin sana. Bunu yapmaya neden karar verdin?",
     "Nice - is it a big job?",
 )
 
@@ -3183,10 +3183,9 @@ NOT_CHOSEN = frozenset(("prescription", "prescriptions", "script", "scripts", "m
 # Somewhere to be, with people waiting: the reply is the one line to send and the time, because
 # that is the whole of what a late person owes anybody.
 LATE_NOW_LINES = (
-    "Say it before they notice - one line and the time you will be there - then get moving. "
-    "What has held you up?",
-    "Tell them now, with the time you will actually be in, and stop apologising after that. "
-    "What is holding you up?",
+    "Fark etmeden önce söyle — tek satır ve orada olacağın saat — sonra yola koyul. Seni ne tuttu?",
+    "Şimdi söyle, gerçekte orada olacağın saatle, ve sonrasında özür dilemeyi bırak. Seni durduran "
+    "ne?",
 )
 
 # Something slipping rather than somewhere to be ("im running behind on the decorating", "im
@@ -3194,10 +3193,9 @@ LATE_NOW_LINES = (
 # anyone has to ask" is the wrong thing to say to somebody whose washing is behind. The reply is
 # about the work itself: pick the piece that finishes soonest and give it a fixed go.
 LATE_BEHIND_LINES = (
-    "Pick the piece of it that finishes soonest and do that one now - the rest can wait. "
-    "What is slowing you down?",
-    "Being behind is a list problem, not a character one: do the smallest piece today and "
-    "write down the rest. What is in the way?",
+    "En erken bitecek parçayı seç ve onu şimdi yap — gerisi bekleyebilir. Seni ne yavaşlatıyor?",
+    "Geride kalmak bir liste sorunudur, karakter sorunu değil: bugün en küçük parçayı yap ve "
+    "gerisini yaz. Önünde ne var?",
 )
 
 # The verb has to be a thing done with the day, so "i needed a break today" and "i wanted to go
@@ -3297,11 +3295,10 @@ BECOMING_STATE = frozenset((
 # telling me - I'm here if you want to dig into any of that". A receipt for a sore thumb. A friend
 # says ouch and gives the one thing that helps, and asks the person in pain nothing.
 KNOCKED = (
-    "Ouch. Something cold on it for ten minutes, then take it easy tonight.",
-    "Ouch - that's a sore one. Ice it and rest it, and see how it is in the morning.",
-    "That smarts. A cold pack for ten minutes, and keep it up if you can.",
-    "Ouch. Cold water or a cold pack, and if it swells up or you can't use it tomorrow, get it "
-    "looked at.",
+    "Ah. On dakika soğuk bir şey koy, sonra bu akşam kendini yorma.",
+    "Ah — can acıtan bir tane. Buz koy ve dinlendir, sabah nasıl olduğuna bak.",
+    "Can yakıyor. On dakika soğuk kompres, yapabiliyorsan ayağını yukarıda tut.",
+    "Ah. Soğuk su ya da soğuk kompres; şişerse ya da yarın kullanamazsan baktır.",
 )
 
 # A fall or a nail underfoot, said as an account of the day, where no card answered: the reply is
@@ -3310,11 +3307,11 @@ KNOCKED = (
 # else in the line; these lines have their own story in them, so the question is about the
 # aftermath rather than about what happened.
 MISHAP_BACK = (
-    "How bad is it - sore, or something that needs a look?",
-    "Is it bad enough to get checked, or has it settled?",
-    "Did it need a look, or was it just a fright?",
-    "Ouch. How is it now - still sore, or has it eased?",
-    "How is it now? The knock is one thing; how it feels after is the bit that matters.",
+    "Ne kadar kötü — can acıtacak kadar mı, yoksa baktırmak gereken bir şey mi?",
+    "Baktırılacak kadar kötü mü, yoksa geçti mi?",
+    "Baktırmak gerekti mi, yoksa sadece korkuttu mu?",
+    "Ah. Şimdi nasıl — hâlâ acıyor mu, yoksa hafifledi mi?",
+    "Şimdi nasıl? Çarpma bir şey; sonrasında nasıl hissettirdiği önemli olan kısım.",
 )
 
 # The blunt verbs only. A cut and a burn have their own cards in safety and their own aftercare,
@@ -3328,10 +3325,10 @@ KNOCKED_SPOTS = (
     r"palm|heel|ribs|neck|calf|thigh")
 
 WALKED_INTO_POOL = (
-    "Ouch - those come out of nowhere. Is it bruising up?",
-    "Ouch. Are you alright? Those catch you right on the bone.",
-    "Ouch - that'll sting for a bit. Is it sore to touch?",
-    "Ouch. Does it hurt to put weight on it?",
+    "Ah — bunlar birden çıkagelir. Morarıyor mu?",
+    "Ah. İyi misin? Bunlar tam kemiğin üstüne denk gelir.",
+    "Ah — bir süre sızlar. Dokununca acıyor mu?",
+    "Ah. Üstüne basmak acıtıyor mu?",
 )
 
 # A person saying something hard about themselves ("i feel like im not doing enough at work",
@@ -3349,27 +3346,26 @@ MY_DOING = (r"(?:best|work|effort|parenting|teaching|grades|marks|results|cookin
             r"revision|study|studies|business|portfolio|body|appearance|looks|speed|output)")
 
 NOT_ENOUGH_REPLY = (
-    "That sounds like a heavy thing to be carrying, and it usually means you care about it more "
-    "than the people who don't. What would \"enough\" actually look like for you?",
-    "Feeling like that is rough, and it is rarely the true picture. What has the week actually "
-    "held?",
-    "That is a hard standard to hold yourself to. Whose is it - yours, or somebody else's?",
+    "Taşıması ağır bir şey gibi geliyor ve bu genelde onu, umursamayanlardan çok önemsediğini "
+    "gösterir. Senin için \"yeterli\" gerçekte nasıl görünürdü?",
+    "Böyle hissetmek zor ve nadiren gerçek tablodur. Hafta gerçekte neleri barındırdı?",
+    "Kendine karşı tutmak zor bir ölçüt bu. Kimin — senin mi, başkasının mı?",
 )
 
 NO_DIRECTION_REPLY = (
-    "Plenty of people who look settled are quietly making it up too; they just don't say so. "
-    "What is the last thing you did that you actually looked forward to?",
-    "Not knowing is normal at any age, whatever it looks like from the outside. If money were "
-    "not the problem, what would you want the next few years to look like?",
-    "That is a fair thing to be stuck on, and picking faster does not fix it. What have you "
-    "tried that you would happily never do again?",
+    "Düzenli görünen pek çok insan da sessizce uydurup duruyordur; sadece söylemezler. Gerçekten "
+    "iple çektiğin en son şey neydi?",
+    "Bilmemek her yaşta normaldir, dışarıdan nasıl görünürse görünsün. Para sorun olmasaydı, "
+    "önümüzdeki birkaç yılın nasıl görünmesini isterdin?",
+    "Takılıp kalınacak makul bir şey bu ve daha hızlı seçmek onu çözmez. Bir daha asla yapmayacağın "
+    "kadar pişman olduğun neyi denedin?",
 )
 
 GRIEF_AFTER = (
-    "People grieve at different speeds, and going quiet is common. Have you been able to say "
-    "how you are finding it?",
-    "That is hard, and it is lonely when you are both carrying it differently. What would you "
-    "want to say to them, if it were easy?",
+    "İnsanlar farklı hızlarda yas tutar ve sessizleşmek yaygındır. Bunu nasıl yaşadığını "
+    "söyleyebildin mi?",
+    "Bu zor ve ikiniz de farklı taşıyınca yalnız hissettirir. Kolay olsaydı ona ne söylemek "
+    "isterdin?",
     "Most people go quiet with it rather than talk. Tell me what it is like at home and we can "
     "work out how to open it up.",
     "That sounds like a lot to sit with on your own. Is there anyone you can say this to?",
