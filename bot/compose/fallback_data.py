@@ -3747,8 +3747,8 @@ EMERGENCY_BETTER = (
     "çünkü daha iyi hissetmek, tehlikeden çıkmış olmakla aynı şey değildir.",
     "Daha kolay gelmesine sevindim. Yine de bugün muayene ol ve telefonun yanında kal — bazı şeyler "
     "iyileşmeden çok önce daha iyi hissettirir.",
-    "Good to hear. Keep the line open and say the moment anything changes; I would still get "
-    "seen today.",
+    "Bunu duymak güzel. Hattı açık tut ve bir şey değiştiği anda söyle; ben yine de bugün muayene "
+    "olurdum.",
 )
 
 # The advice was a page of it, and this line is the report on it. "i tried that and it helped a
@@ -3796,15 +3796,15 @@ REPORT_FILLER = frozenset(
     s""".split())
 
 CARE_BETTER = (
-    "Good - keep an eye on it today and get it looked at if it comes back.",
-    "That's a relief. Take it easy, and say if it starts up again.",
-    "Glad to hear it. Go steady for the rest of the day and ring back if anything changes.",
+    "Güzel — bugün gözün üstünde olsun, tekrarlarsa baktır.",
+    "Buna sevindim. Kendini yorma, yeniden başlarsa söyle.",
+    "Bunu duymak güzel. Günün kalanında sakin git, bir şey değişirse yine ara.",
 )
 
 TRIED_HELPED_REPLIES = (
-    "Good - that is the one to keep doing. Most of it does its work over weeks, not days.",
-    "That's what you want to hear. Keep it going, and ease off if it starts hurting again.",
-    "Right, keep going with it. It is usually three or four weeks before you can call it done.",
+    "Güzel — devam edilmesi gereken bu. Çoğu şey etkisini günlerde değil haftalarda gösterir.",
+    "Duymak istediğin bu. Devam et, yeniden acımaya başlarsa azalt.",
+    "Doğru, buna devam et. Genelde bitmiş sayman için üç dört hafta gerekir.",
 )
 
 # A thing that is now fine is the end of it, and the helped pool above is written for a regime
@@ -3812,40 +3812,40 @@ TRIED_HELPED_REPLIES = (
 # which is the wrong thing to say to somebody whose oven is clean. Nothing here asks them to
 # keep at it, and nothing names a time.
 TRIED_SORTED_REPLIES = (
-    "Good - that is that sorted.",
-    "Nice one. That is the fix, then - worth remembering for next time it does it.",
-    "Good. Say if it comes back and we will take the next step.",
-    "Right, that is it sorted. Worth writing down what you did, because it usually works again.",
-    "Good - that is the end of it, then.",
+    "Güzel — o halledildi.",
+    "Güzel. Çözüm buymuş o zaman — bir daha olunca hatırlamaya değer.",
+    "Güzel. Geri gelirse söyle, sıradaki adımı atarız.",
+    "Doğru, halledildi. Ne yaptığını yazmaya değer, çünkü genelde yine işe yarar.",
+    "Güzel — artık sonu geldi o zaman.",
 )
 
 # Nothing here names a length of time: "no change yet" says nothing about how long they have
 # been at it, and "a week is not long enough" invents one.
 TRIED_NO_CHANGE_REPLIES = (
-    "Then it is worth a phone call rather than a longer try: a pharmacist or a doctor can look "
-    "at it and tell you what else is worth trying.",
-    "If it has had a fair run, get it looked at rather than pushing on with the same thing.",
-    "Time to change tack rather than try harder - a phone call today is a better use of the next "
-    "week than another go at the same thing.",
-    "That is the point to ask rather than to try harder - say what you have already done and "
-    "whether there is something else worth trying.",
-    "If it has not shifted after a fair go, say so where you got the advice. More of the same is "
-    "not the answer at this stage.",
+    "Öyleyse daha uzun denemektense bir telefon görüşmesine değer: bir eczacı ya da doktor bakıp "
+    "başka neyin denenmeye değer olduğunu söyleyebilir.",
+    "Yeterince denendiyse, aynı şeyde ısrar etmek yerine baktır.",
+    "Daha çok zorlamak yerine rota değiştirme zamanı — bugün bir telefon, önümüzdeki haftayı aynı "
+    "şeyi tekrar denemekten daha iyi değerlendirir.",
+    "Daha çok denemek yerine sormanın tam zamanı — şimdiye kadar ne yaptığını ve başka denenmeye "
+    "değer bir şey olup olmadığını söyle.",
+    "İyi bir denemeden sonra değişmediyse, tavsiyeyi aldığın yerde söyle. Bu aşamada aynısının "
+    "devamı cevap değil.",
 )
 
 TRIED_WORSE_REPLIES = (
-    "Then stop it. Something that makes it worse is not a thing to push through - let me know "
-    "what it did and we will go a different way.",
-    "Stop there, and get it looked at. Worse is the point to ask for help, not to keep going.",
-    "Leave it off. I would get that looked at rather than persevere - worse is a reason to ask.",
-    "Stop there and get it looked at. Worse than before is a reason to ask, not a stage to work "
-    "through.",
+    "Öyleyse bırak. Daha kötü yapan bir şey, zorlanacak bir şey değil — ne yaptığını söyle, başka "
+    "bir yoldan gidelim.",
+    "Orada dur ve baktır. Daha kötü, yardım isteme zamanıdır, devam etme değil.",
+    "Bırak. Ben ısrar etmektense baktırırdım — daha kötü, sormak için bir sebeptir.",
+    "Orada dur ve baktır. Öncesinden kötü olmak sormanın sebebidir, üstesinden gelinecek bir aşama "
+    "değil.",
 )
 
 TRIED_IT_REPLIES = (
-    "How is it going with it so far?",
-    "Any change since you started?",
-    "Has it made any difference yet?",
+    "Şimdiye kadar bununla nasıl gidiyor?",
+    "Başladığından beri bir değişiklik var mı?",
+    "Henüz bir fark yarattı mı?",
 )
 
 # The same four outcomes for advice that was not about the body: a boiler, a slug, a bill or a
@@ -3853,22 +3853,22 @@ TRIED_IT_REPLIES = (
 # home are most of what a person asks about, so the outcome pools cannot all be written for a
 # symptom - the reading that picks the pool is "was this thread about the body", not the topic.
 TRIED_HELPED_ELSEWHERE = (
-    "Good - keep at it. This kind of thing usually takes a few weeks before you can tell.",
-    "That's the sign it was the right fix. Give it the time it needs, and change one thing at a "
-    "time so you can tell what is doing the work.",
-    "That's what you want to hear. Carry on with it, and change something if it stops working.",
-    "Right, keep going with it. It is usually three or four weeks before you can call it done.",
+    "Güzel — devam et. Bu tür şeyler genelde anlaşılmadan önce birkaç hafta alır.",
+    "Doğru düzeltme olduğunun işareti bu. Gereken zamanı ver ve neyin işe yaradığını anlayabilmek "
+    "için her seferinde tek şeyi değiştir.",
+    "Duymak istediğin bu. Buna devam et, işe yaramaz olursa bir şeyi değiştir.",
+    "Doğru, buna devam et. Genelde bitmiş sayman için üç dört hafta gerekir.",
 )
 
 TRIED_NO_CHANGE_ELSEWHERE = (
-    "Then stop doing more of the same and change one thing instead.",
-    "If it has had a fair run, stop and change one thing rather than repeating it.",
-    "Stop pushing the same way: change one thing, then give it a day so you can see which part "
-    "did what.",
-    "That is the point to stop and ask rather than push on: say what you tried and what it did, "
-    "and get a different idea rather than a harder one.",
-    "Two goes at the same thing is enough. What it needs now is a different approach, not more "
-    "of the same - change one thing rather than trying harder.",
+    "Öyleyse aynısını daha çok yapmayı bırak ve bunun yerine tek şeyi değiştir.",
+    "Yeterince denendiyse, tekrarlamak yerine dur ve tek şeyi değiştir.",
+    "Aynı yönde zorlamayı bırak: tek şeyi değiştir, sonra hangi kısmın ne yaptığını görebilmek için "
+    "bir gün bekle.",
+    "Zorlamak yerine durup sormanın tam zamanı: ne denediğini ve ne yaptığını söyle, daha sert bir "
+    "fikir yerine farklı bir fikir al.",
+    "Aynı şeyi iki kez denemek yeter. Şimdi gereken daha fazlası değil, farklı bir yaklaşım — daha "
+    "çok zorlamak yerine tek şeyi değiştir.",
 )
 
 # How somebody is treating them is not a request that can be asked again with one change in it:
@@ -3878,77 +3878,80 @@ TRIED_NO_CHANGE_ELSEWHERE = (
 TREATMENT_HARM = GRIEVANCE_HARM
 
 REFUSED_REPLIES = (
-    "Ask once more, and ask what would make it a yes. A no with a reason is something you can "
-    "plan around; one without leaves you guessing.",
-    "Worth one more go, put as a question: what would have to change? If it is still no, at "
-    "least you know where you stand.",
-    "Then ask why not, and what would move it. What they say is worth more than the no itself.",
-    "Ask once more with one change in it: name the smallest version they could say yes to, and "
-    "ask what would make the bigger one possible.",
-    "Put it to them once more in your own words and ask what would change their mind. Either "
-    "answer helps you decide what to do next.",
+    "Bir kez daha sor ve \"evet\" olması için neyin değişmesi gerektiğini sor. Sebebi olan bir "
+    "\"hayır\" plan yapabileceğin bir şeydir; sebepsiz olan ise seni tahminle baş başa bırakır.",
+    "Bir kez daha denemeye değer, soru olarak sor: neyin değişmesi gerekir? Yine \"hayır\"sa, en "
+    "azından nerede durduğunu bilirsin.",
+    "Öyleyse neden olmadığını ve neyin işi değiştireceğini sor. Söyledikleri, \"hayır\"ın "
+    "kendisinden daha değerlidir.",
+    "İçinde tek bir değişiklikle bir kez daha sor: \"evet\" diyebilecekleri en küçük hâli adlandır "
+    "ve büyüğünü mümkün kılacak şeyi sor.",
+    "Kendi sözlerinle bir kez daha önlerine koy ve fikirlerini neyin değiştireceğini sor. İki cevap "
+    "da sırada ne yapacağına karar vermene yardım eder.",
 )
 
 # Somebody close refusing the thing that would help them. The line visits the person's worry, not
 # their own: "she refuses a pendant alarm" is a son or daughter at the end of their tether, and the
 # one thing worth saying is what the refusal is usually about, plus the person whose word carries.
 ELDER_AID_REPLIES = (
-    "It is rarely the stick or the pendant they are refusing - it is being the sort of person who "
-    "needs one. Offer two so there is a choice: a plain stick rather than a hospital one, a wrist "
-    "alarm instead of the pendant, the frame for the walk to the shop only. And let the GP or an "
-    "occupational therapist say it, because from them it is advice and from you it is fuss.",
-    "Then give them something to choose between rather than something to agree to. The council's "
-    "occupational therapist will come out free and bring the options with them, and the one they "
-    "picked themselves is the one they will use.",
-    "A hearing aid, a stick and an alarm all say the same thing out loud - that they are older than "
-    "they were - and that is the bit being refused. Ask what they would take: something that does "
-    "not look medical, only for the parts they find hard, and suggested by somebody other than you.",
+    "Nadiren reddettikleri şey baston ya da kolye olur — ihtiyaç duyan türden biri olmaktır. "
+    "Seçenek olsun diye iki şey sun: hastane bastonu yerine sade bir baston, kolye yerine bileklik "
+    "alarm, sadece bakkala gidiş için baston. Ve bunu aile hekimi ya da bir ergoterapist söylesin, "
+    "çünkü onlardan gelince tavsiye, senden gelince telaş olur.",
+    "Öyleyse onlara kabul edecekleri bir şey yerine aralarından seçebilecekleri bir şey ver. "
+    "Belediyenin ergoterapisti ücretsiz gelir ve seçenekleri yanında getirir; kendi seçtikleri de "
+    "kullanacaklarıdır.",
+    "İşitme cihazı, baston ve alarm yüksek sesle aynı şeyi söyler — artık eskisinden yaşlı "
+    "olduklarını — ve reddedilen kısım da bu. Neyi kabul edeceklerini sor: tıbbi görünmeyen bir "
+    "şey, sadece zorlandıkları kısımlar için ve senden başkası tarafından önerilmiş.",
 )
 # The aids that come from a clinic rather than from an occupational therapist: a refusal of these
 # is settled by the number on a test or by a shape they like, not by a home visit.
 ELDER_CLINIC_REPLIES = (
-    "Take them with you and let the optician or the audiologist make the case - the number on the "
-    "test is the argument, and it is not yours to make. Frames in a style they like, or an aid that "
-    "sits behind the ear instead of in it, is usually what settles it.",
-    "Then ask what they would wear or use, rather than what they should: the small ones, the ones "
-    "that look like ordinary glasses, the ones that only come out for the television. Book the test "
-    "so the answer comes from the person doing it, and go along to the appointment.",
+    "Onları yanına al ve savunmayı göz doktoru ya da odyolog yapsın — testteki sayı delildir ve "
+    "bunu senin söylemen gerekmez. Sevdiği tarzda çerçeveler ya da kulağın içinde değil arkasında "
+    "duran bir cihaz genelde işi çözer.",
+    "Öyleyse ne yapmaları gerektiğini değil, neyi takacaklarını ya da kullanacaklarını sor: küçük "
+    "olanları, sıradan gözlük gibi görünenleri, sadece televizyon için çıkarılanları. Testi ayarla "
+    "da cevap testi yapan kişiden gelsin ve randevuya birlikte git.",
 )
 ELDER_DOCTOR_REPLIES = (
-    "Ring the surgery yourself and describe what you have seen, then ask what they suggest - a GP "
-    "can usually find a reason to call them in that a son or daughter cannot. Offer to book it and "
-    "go with them; being driven and having somebody in the waiting room makes a difference.",
-    "Then do not argue the appointment, argue the one thing that has changed and when it started. If "
-    "the trip out is the problem, ask for a phone call instead of a visit, and let the GP ask them to "
-    "come in. A no to the surgery is often a no to the journey.",
-    "Say what you have noticed and leave the diagnosis to the doctor - what they will not hear from "
-    "you is what is wrong with them. A district nurse, a pharmacist or a friend of their own age can "
-    "often get them there when a relative cannot.",
+    "Aile hekimliğini kendin ara ve gördüklerini anlat, sonra ne önerdiklerini sor — bir aile "
+    "hekimi genelde bir oğlun ya da kızın bulamayacağı bir sebeple onları çağırabilir. Randevuyu "
+    "ayarlamayı ve birlikte gitmeyi öner; arabayla götürülmek ve bekleme salonunda birinin olması "
+    "fark yaratır.",
+    "Öyleyse randevu konusunda değil, değişen tek şey ve ne zaman başladığı konusunda tartış. Sorun "
+    "dışarı çıkmaksa, ziyaret yerine telefon görüşmesi iste ve aile hekimi onları çağırsın. Aile "
+    "hekimliğine \"hayır\", çoğu zaman yolculuğa \"hayır\"dır.",
+    "Fark ettiklerini söyle, teşhisi doktora bırak — senden duymayacakları şey, nesi olduğudur. Bir "
+    "semt hemşiresi, bir eczacı ya da kendi yaşından bir arkadaş, bir akrabanın yapamadığı yere "
+    "onları genelde götürebilir.",
 )
 ELDER_HELP_REPLIES = (
-    "Ask what they would take instead of what they will not: one morning a week, somebody to do the "
-    "garden, you doing the shopping. The council's care needs assessment is free and it is the door "
-    "to all of it, and it arrives as them asking rather than you arranging.",
-    "Start with the job they hate rather than the word carer - nobody wants to be looked after, and "
-    "plenty of people will take help with the bins, the windows and the bedding. Their GP or Age UK "
-    "will suggest it as well, which lands better than it coming from family.",
-    "Then find out what the no is really to: a stranger in the house, being watched, or paying for "
-    "something they think they can still do. Fix that one and the help becomes a smaller yes - and "
-    "say what you will not be able to keep doing, plainly, so it is not a surprise later.",
+    "Ne yapmayacaklarını değil, neyi kabul edeceklerini sor: haftada bir sabah, bahçeyle "
+    "ilgilenecek biri, alışverişi senin yapman. Belediyenin bakım ihtiyacı değerlendirmesi "
+    "ücretsizdir ve hepsinin kapısıdır; üstelik sen düzenlemiş gibi değil, onlar istemiş gibi "
+    "gelir.",
+    "Bakıcı kelimesiyle değil, nefret ettikleri işle başla — kimse bakılmak istemez ve çoğu insan "
+    "çöp, pencere ve çamaşır konusunda yardımı kabul eder. Aile hekimleri ya da yaşlı destek "
+    "dernekleri de bunu önerir; aileden gelmesindense bu daha iyi karşılanır.",
+    "Öyleyse \"hayır\"ın gerçekte neye olduğunu bul: eve bir yabancı, izlenmek, yoksa hâlâ "
+    "kendilerinin yapabildiğini düşündükleri bir şeye para ödemek. O tek şeyi düzelt, yardım daha "
+    "küçük bir \"evet\"e dönüşür — ve artık yapamayacağın şeyleri açıkça söyle, sonradan sürpriz "
+    "olmasın.",
 )
 
 # ...and no "put it back as it was": a car that will not start was never put right in the first
 # place, so the undo is an instruction the person cannot follow. Worse is a reason to stop and
 # ask, which is true of a pan, a slug, a bill and a car alike.
 TRIED_WORSE_ELSEWHERE = (
-    "Then stop there and put it back how it was. Something that makes it worse is not a thing to "
-    "push through - tell me what it did and we will go a different way.",
-    "Stop and leave it alone. Worse is the answer, and it is worth another pair of hands rather "
-    "than you carrying on.",
-    "Leave it off for now. Worse is a reason to ask, not to persevere - I can take it from here "
-    "if you tell me what changed.",
-    "Stop, and treat it as the wrong fix rather than one to try harder at: say what happened, so "
-    "the next idea is not the same one again.",
+    "Öyleyse orada dur ve eski hâline getir. Daha kötü yapan bir şey, zorlanacak bir şey değil — ne "
+    "yaptığını söyle, başka bir yoldan gidelim.",
+    "Dur ve elini çek. Cevap \"daha kötü\" ve senin devam etmen yerine bir çift el daha değer.",
+    "Şimdilik bırak. Daha kötü, ısrar etmenin değil sormanın sebebidir — ne değiştiğini söylersen "
+    "gerisini ben alırım.",
+    "Dur ve bunu daha çok denenecek bir şey değil, yanlış çözüm olarak gör: ne olduğunu söyle ki "
+    "sıradaki fikir yine aynısı olmasın.",
 )
 
 # The easing has to be the line, not a word in it. "im ok now, where do i get a tetanus jab" asks
@@ -3970,9 +3973,9 @@ EASING_FILLER = frozenset((
 # Asking to leave the emergency behind is a good sign, and it is the person's call: the thread
 # lets go and the bot says yes rather than answering the easing with more advice.
 MOVE_ON_AFTER = (
-    "Of course. What would you like to talk about?",
-    "Fair enough - what is on your mind instead?",
-    "Yes, let's. What would you rather talk about?",
+    "Elbette. Ne konuşmak istersin?",
+    "Anlaşıldı — bunun yerine aklında ne var?",
+    "Evet, konuşalım. Daha çok neyi konuşmak istersin?",
 )
 
 # A report that the advice did not work, inside an answer that named the emergency services: the
@@ -3980,9 +3983,8 @@ MOVE_ON_AFTER = (
 # ends on "a pharmacist or a doctor can look at it", and handed back after "ring 999" that reads as
 # permission to wait - the one reply a frightened person must never get from this bot.
 EMERGENCY_NOT_WORKED = (
-    "There is nothing left to try at home for this: ring 999 or 911 now if you haven't, and follow "
-    "what they tell you.",
-    "Don't wait for it to settle. Ring 999 or 911, and tell them exactly what you told me.",
+    "Evde denenecek bir şey kalmadı: henüz aramadıysan şimdi 112'yi ara ve söylediklerini uygula.",
+    "Geçmesini bekleme. 112'yi ara ve bana anlattığını tam olarak onlara anlat.",
     "Ringing is the thing that works here — 999 or 911 now, and stay on the line with them.",
 )
 
