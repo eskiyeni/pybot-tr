@@ -551,8 +551,8 @@ Türkçe karakter içermeyen dosya sayısı: **83** (43 knowledge, 35 modules, 5
 | İP-04 | Dokümantasyon | `README.md` (yeniden gözden geçir), `AGENTS.md`, CLI yardım metinleri | İP-02 | ✅ Tamam (2026-12-06) |
 | İP-05 | CLI / kullanıcı arayüzü | `pybot.py` (tagline, LOGO altı, `/reset`, `/help`, hata mesajları) | İP-02 | ✅ Tamam (`FALLBACK`=Merhaba!, "Yeni konuşma.") |
 | İP-06 | `modules/` çevirisi | 110 dosya, 5–10 dosyalık gruplar; `arbiter`, `safety` öncelikli | İP-03 | 🚧 `chat_replies.py` (449 dize) + `chat.py` sabitleri + `safety*` (160 dize) ✅ · `arbiter.py` çıktı dizesi yok |
-| İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | Bekliyor |
-| İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | Bekliyor |
+| İP-07 | `compose/` çevirisi | 126 dosya, kalıp grupları; `fallback.py` (16.9k) öncelikli | İP-03 | 🚧 `fallback.py` + `fallback_data.py` + `fallback_chain.py` bitti; compose 38,2% (3.970 dizede 1.517 TR) |
+| İP-08 | `memory/` çevirisi | 117 dosya, 5–10 dosyalık gruplar | İP-03 | 🚧 %0,6 (1.269 dizede 7 TR) — neredeyse hiç başlanmadı |
 | İP-09 | `knowledge/` — pilot | 3 büyük alan (örn. `home`, `cooking`, `health`) — anahtar+yanıt birlikte | İP-03 | 🚧 `crisis_replies.py` bitti: 533/533 dize, 226 kart (§ 0.5) |
 | İP-10 | `knowledge/` — kalan | 156 dosya + boşaltılmış 4 dosyanın (`babyfood`, `bikes`, `animals`, `caring`) upstream'den tamamlanması | İP-09 | Bekliyor |
 | İP-11 | Testlerin Türkçeleştirilmesi | `tests/test_cli.py` etiket/tagline; TR karakter ve case-folding testleri | İP-05 | ✅ Tamam (2026-12-06; 29 test OK, 1 SKIP) |
@@ -701,6 +701,8 @@ Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
 `bot/compose/fallback.py` **bitti** (95 düzyazı dizesi, `8401ed2`).
 `bot/compose/fallback_data.py` **bitti** — dosyanın kullanıcıya görünen tüm
 düzyazısı Türkçe (`bfc78d2`…`78b334b`).
+`bot/compose/fallback_chain.py` **bitti** (32 dize, `fcf4434`).
+`bot/compose/fallback_pools.py` — çevrilecek düzyazı yok (0 dize).
 
 İngilizce kalanlar bilinçli: modül docstring'i, tetik sözcük listeleri ve
 regex sabitleri (bunlar anlama motorunun anahtarları; köprü çeviriyor).
@@ -725,16 +727,45 @@ herhangi bir dosyada pencere açar; `apply_generic.py` aynen çalışır.
 Yer tutuculu dize sayısı `fallback_data.py`'de 88; onlar ayrı turda ele alınacak
 (`{subj}/{obj}/{they}` İngilizce zamirle doluyor — çeviriden önce doldurma kararı gerek).
 
-**Kalan iş:** `fallback_chain.py` (en büyük dosya), sonra
-`fallback_pools.py`, `LINGERED_LINE` ve `compose/` kalanı.
+**Kalan iş:** `compose/LINGERED_LINE` (`bot/compose/__init__.py`) ve
+`compose/` içindeki diğer dosyalar.
+
+### Durum ölçümü (2026-12-07 akşamı, `progress.py`)
+
+Ölçüt: 25+ karakterlik düzyazı dizesi; "Türkçe" sezgisel (TR karakter ya da
+yaygın TR sözcük). Regex/tetik tabloları ve docstring'ler sayılmaz.
+
+| Dizin | Dize | Türkçe | % | Hacim |
+|---|---:|---:|---:|---:|
+| `bot/knowledge` | 15.093 | 1.177 | 7,8% | 4,35 M kar (%85) |
+| `bot/compose` | 3.970 | 1.517 | 38,2% | 469 bin |
+| `bot/modules` | 1.651 | 581 | 35,2% | 193 bin |
+| `bot/memory` | 1.269 | 7 | 0,6% | 100 bin |
+| **TOPLAM** | **21.989** | **3.284** | **14,9%** | 5,13 M |
+
+**Hacme göre gerçek ilerleme ~%10** — çünkü metnin %85'i `bot/knowledge/`
+içinde ve orası henüz açılmadı (planın öngörüsüyle uyumlu: İP-09/10 = işin
+~%65'i).
+
+**Kalan:** 18.705 dize / 4,59 M kar, 346 dosyada. İlk 25 dosya kalan hacmin
+**%65'i** ve hepsi `knowledge/`:
+`science` (676 dize), `travel` (893), `home` (486), `pets` (460), `money` (391),
+`health` (406), `family` (389), `technology` (419), `cooking_entries` (445),
+`entertainment` (597)...
+
+**Tempo ve tahmin:** doğrulanmış batch = 60 dize; oturum başına ~15–25 batch
+→ **~1.000–1.500 dize/oturum**. Kalan iş ≈ **15 çalışma oturumu**; bunun ~14'ü
+`knowledge/`.
 
 ### Sıradaki iki hedef (öneri sırası)
 
-1. **İP-07 — `bot/compose/fallback_chain.py`** (en büyük dosya; ardından
-   `fallback_pools.py` ve `compose/LINGERED_LINE`).
-2. **İP-06 — `bot/modules/` kalanı**: `chat.py` diğer tabloları (`NEWS_REPLIES`,
-   `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra `answers.py` (151), `grief.py` (79),
-   `carers_turn.py`, `chasing_a_body.py`, `dreams.py`.
+1. **İP-07 kalanı — `bot/compose/`**: önce `compose/LINGERED_LINE`
+   (`bot/compose/__init__.py`; `chat.py` `REPLIES["ill_lasting"]` bunu kullanıyor),
+   sonra diğer compose dosyaları.
+2. **İP-06 — `bot/modules/` kalanı** (1.070 dize): `chat.py` diğer tabloları
+   (`NEWS_REPLIES`, `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra
+   `answers.py` (151), `grief.py` (79), `verdict.py` (172), `remark.py` (67),
+   `rotten_luck.py` (63), `habit.py` (60), `findout.py` (60), `loss.py` (128).
 
 ### Depo durumu değişikliği — fork kaldırıldı (2026-12-07)
 
@@ -765,3 +796,31 @@ gecikebilir.
 | S18 | "bebeğim hareket etmiyor" `pregnancy_quiet` kartına ulaşmıyor; İngilizcede de aynı — yönlendirme hatası |
 | S15 | Köprü sözcük dağarcığı: kriz fiilleri eklendi, genel fiil listesi hâlâ 23 gövde |
 | S17 | `_repaired()` varsayımı; İP-12 bütünlük taramasında yeniden bakılmalı |
+
+### Kaldığımız yer (2026-12-07, gün sonu)
+
+**Durum:** `main` = `origin/main`, son commit `fcf4434`, çalışma ağacı temiz.
+`unittest discover` → **37 test OK (1 SKIP)**. Probe: bilinmeyen satırlar artık
+Türkçe dönüyor ("Dinliyorum — işe yarıyorsa daha fazlasını anlat.").
+
+**Bu oturumda biten:**
+
+| Dosya | Dize | Commit |
+|---|---:|---|
+| `compose/fallback.py` | 95 | `8401ed2` |
+| `compose/fallback_data.py` | ~1.430 | `bfc78d2`…`78b334b` |
+| `compose/fallback_chain.py` | 32 | `fcf4434` |
+| `compose/fallback_pools.py` | 0 (düzyazı yok) | — |
+
+**Sıradaki adım (tek komutla başlanır):**
+`python listbatch.py bot/compose/__init__.py 0 60` → `LINGERED_LINE`.
+Sonra `bot/modules/` kalanı, sonra `bot/knowledge/` büyük dosyaları.
+
+**Oturum başında doğrulanacaklar:**
+`git status -sb` (temiz olmalı), `python -m unittest discover -s tests`,
+`python C:\Users\eskiyeni\AppData\Local\Temp\opencode\progress.py` (ölçüm).
+
+**Not edilen araçlar:** `apply_by_value.py` (değere göre eşleme, yinelenen
+dize uyarısı), `dup_fix.py` (yinelenenleri topluca düzeltir), `progress.py`
+(dizin bazında ilerleme), `remaining.py` (dosya bazında kalan hacim).
+
