@@ -1780,27 +1780,27 @@ def _worry_is_about_the_body(clean, words):
 # with the people looking after him. Nobody here can examine anybody, so the honest line names who
 # can and asks the one thing only the person in the room can say.
 UNKNOWN_HOW_IT_GOES_FOR_SOMEONE = (
-    "Only the people looking after them can say, and they will tell you straight if you ask - "
-    "their own GP, whoever is treating them. What has changed since you last heard?",
-    "I would be guessing, and this is not a thing to guess about. Ask whoever is treating them, or "
-    "ring 111 if it has got worse today. How are they in themselves?",
-    "That one is with the people who can see them, not with me. Ask it plainly when you next speak "
-    "to them, and if they fob you off, ask again. What were you told last?",
-    "Nobody can promise how it will go, and anyone who does is guessing too. Their GP will give "
-    "you the honest picture, and asking is not fussing. What worries you most?",
-    "I cannot know that from here and I will not pretend to. Ring their GP and ask it as you asked "
-    "me - they answer this every day. How long has it been like this?",
+    "Bunu ancak onlarla ilgilenenler söyleyebilir; sorarsan açıkça söylerler — kendi aile hekimleri "
+    "ya da tedaviyi yürüten kimse. En son duyduğundan beri ne değişti?",
+    "Tahmin etmiş olurum ve bu tahmin edilecek bir şey değil. Tedaviyi yürüten kimseye sor, bugün "
+    "kötüleştiyse ALO 182'yi ara. Kendilerini nasıl hissediyorlar?",
+    "O, onları görenlere ait bir soru, bana değil. Bir dahaki konuşmanda açıkça sor; başından "
+    "savarlarsa tekrar sor. Sana en son ne söylenmişti?",
+    "Nasıl gideceğini kimse vaat edemez; vaat eden de tahmin ediyordur. Aile hekimleri sana dürüst "
+    "tabloyu verir, sormak da telaş değildir. Seni en çok ne endişelendiriyor?",
+    "Bunu buradan bilemem, biliyormuş gibi de yapmam. Aile hekimlerini ara ve bana sorduğun gibi "
+    "sor — bunu her gün yanıtlıyorlar. Ne zamandır böyle?",
 )
 # The same ask in a thread that already has somebody in a bed: "how long is she likely to be in"
 # after "my mums in hospital". A ward is the place to ask, not a GP's phone line and not 111.
 UNKNOWN_HOW_LONG_IN_HOSPITAL = (
-    "How long is the ward's to say, and they will tell you: ask for the plan in days rather than "
-    '"a while", and ask who to ring for updates. What have they said so far?',
-    "That depends on what they are treating, so it is their team's answer rather than mine. Ask "
-    "what has to happen before they can come home - that is the number that matters. Have they "
-    "given you a plan?",
-    "Nobody here can say, and the team looking after them will: they give a rough plan and revise "
-    "it as things change. Ask what to expect over the next few days. How are they in themselves?",
+    "Ne kadar süreceğini servis söyler, sana da söylerler: \"bir süre\" demek yerine planı gün "
+    "olarak sor, güncellemeler için kimi arayacağını da sor. Şimdiye kadar ne dediler?",
+    "Bu, neyi tedavi ettiklerine bağlı; yani cevap benim değil, onların ekibinin. Eve dönebilmeden "
+    "önce ne olması gerektiğini sor — önemli olan o eşik. Sana bir plan verdiler mi?",
+    "Buradaki kimse söyleyemez, onlarla ilgilenen ekip söyler: kabaca bir plan verir, işler "
+    "değiştikçe güncellerler. Önümüzdeki birkaç günde ne beklemelisin diye sor. Kendilerini nasıl "
+    "hissediyorlar?",
 )
 # A rough patch is not a patient: there is a body in a ward, and there may be nothing wrong with a
 # person who is having a hard time. Sending them to a ward names a doctor who has never heard of
@@ -1808,37 +1808,37 @@ UNKNOWN_HOW_LONG_IN_HOSPITAL = (
 # about somebody who is struggling rather than ill: only they can say, the question is worth
 # asking, and the GP is where it turns into a medical question if it goes on.
 UNKNOWN_HOW_IT_GOES_FOR_A_HARD_TIME = (
-    "Only they can say how they are doing, and asking them is worth more than a guess from me. Ask "
-    "how they are in themselves. If it has been weeks rather than days, their GP is the place to "
-    "start - that is what they are there for.",
-    "I cannot tell you how somebody else is going to be, and anyone who says they can is guessing. "
-    "Ask them straight, and ask again if the first answer is that they are fine. If it drags on, "
-    "or they are not sleeping or eating, a GP appointment is the usual next step.",
-    "That one is theirs to say, not mine. What helps most is asking how they are and then "
-    "listening rather than fixing it. If it runs for weeks, or they stop sleeping or eating "
-    "properly, that is a GP question rather than a search one.",
+    "Nasıl olduklarını ancak onlar söyleyebilir; onlara sormak benim tahminimden değerlidir. "
+    "Kendilerini nasıl hissettiklerini sor. Günler değil haftalar geçtiyse başlanacak yer aile "
+    "hekimleridir — zaten bunun için varlar.",
+    "Başkasının nasıl olacağını bilemem; bilebileceğini söyleyen de tahmin ediyordur. Doğrudan sor, "
+    "ilk cevap \"iyiyim\" olursa tekrar sor. Uzarsa ya da uyumuyor veya yemiyorlarsa sıradaki adım "
+    "genelde bir aile hekimi randevusudur.",
+    "Onu söylemek onlara düşer, bana değil. En çok işe yarayan, nasıl olduklarını sorup sonra "
+    "düzeltmeye çalışmak yerine dinlemektir. Haftalarca sürerse ya da düzgün uyumayı veya yemeyi "
+    "bırakırlarsa bu bir arama değil, aile hekimi sorusudur.",
 )
 # A dog has a vet rather than a ward, so the same ask in a thread about an animal goes there.
 UNKNOWN_HOW_IT_GOES_FOR_A_PET = (
-    "Only the vet can say, and that is why the call is the answer - they would much rather hear "
-    "it now than later. If they go wobbly, sick or sleepy, that is an evening vet, not a morning "
-    "one.",
-    "I cannot tell you that, and I would not guess about an animal. Ring the vet and say what "
-    "happened; how are they in themselves right now?",
-    "That one belongs to the vet rather than to me. While you ring, watch them: eating, moving "
-    "about, themselves - that is what the vet will ask you.",
+    "Bunu ancak veteriner söyleyebilir; aramanın cevap olması da bundan — sonradan değil şimdi "
+    "duymayı çok tercih ederler. Sendeleyip dengesizleşir, kusar ya da uyuklarsa bu sabahı bekleyen "
+    "değil, akşam gidilen bir veteriner işidir.",
+    "Bunu söyleyemem, bir hayvan hakkında da tahmin yürütmem. Veterineri ara ve ne olduğunu anlat; "
+    "şu anda kendilerini nasıl hissediyorlar?",
+    "O soru bana değil veterinere ait. Sen ararken onları izle: yemeleri, hareket etmeleri, genel "
+    "halleri — veterinerin sana soracağı bunlar.",
 )
 # "should she still be driving" at eighty-four, living on her own: the same "not mine to say" as
 # the pool above, but the person who can say is one who can see her do it, not one treating her.
 UNKNOWN_IF_THEY_STILL_CAN = (
-    "Nobody here can judge that from a line, and I would not guess at it. Their GP, or whoever "
-    "sees them day to day, will tell you straight, and it is easier to raise as a worry than as a "
-    "verdict. Has anything already gone wrong?",
-    "That is not mine to decide, and it is not a thing to guess at either. Ask their doctor, or "
-    "get an eye test done if it is about the driving; that settles it more often than people "
-    "expect. What made you wonder?",
-    "I cannot say, and I would not want to. The person who can judge it is the one who can see "
-    "them do it. Would they take it from you if you raised it?",
+    "Buradaki kimse tek bir satırdan bunu değerlendiremez, ben de tahmin etmem. Aile hekimleri ya "
+    "da onları her gün gören kimse sana açıkça söyler; bunu bir hüküm gibi değil, bir endişe olarak "
+    "dile getirmek daha kolaydır. Şimdiye kadar ters giden bir şey oldu mu?",
+    "Buna karar vermek bana düşmez, tahmin etmek de olmaz. Doktorlarına sor; araba kullanmayla "
+    "ilgiliyse bir göz muayenesi yaptır — bu, insanların sandığından daha sık kesin cevap verir. "
+    "Seni ne merak ettirdi?",
+    "Söyleyemem, söylemek de istemem. Bunu değerlendirebilecek kişi, onları yaparken görebilen "
+    "kişidir. Konuyu açsan senden kabul ederler mi?",
 )
 
 
@@ -2615,12 +2615,12 @@ REPAIR_HOW = re.compile(
     r"\bput (?:it|things|this) right\b|\bsay sorry\b|\bapolog\w*|\bforgive me\b|"
     r"\bclear the air\b)")
 REPAIR_ANSWER = (
-    "Name the one thing you did, say sorry for it in a sentence, then ask what would help. Short "
-    "and about them is what makes it land, and the explaining can come later if they want it.",
-    "Do it soon, in person if you can. Say what you did rather than why you did it, and leave "
-    "what they did out of it - that is the part that turns an apology into an argument.",
-    "One sentence of sorry, then a question: what would make it easier? Most people would rather "
-    "be asked than be given a longer apology.",
+    "Yaptığın o tek şeyi söyle, bir cümleyle özür dile, sonra neyin yardımcı olacağını sor. Kısa ve "
+    "onlarla ilgili olması söylediğini yerine oturtur; açıklama isterlerse sonra gelebilir.",
+    "Bunu yakında, mümkünse yüz yüze yap. Neden yaptığını değil, ne yaptığını söyle; onların "
+    "yaptıklarını konuya hiç katma — bir özrü tartışmaya çeviren kısım tam olarak budur.",
+    "Bir cümle özür, sonra bir soru: ne kolaylaştırır? Çoğu insan uzun bir özür yerine sorulmayı "
+    "tercih eder.",
 )
 
 
@@ -3019,28 +3019,26 @@ ALREADY_SAID_OFF = re.compile(
     r"\b(?:turn|switch|shut|power)\s+(?:it|that|this|the\s+\w+)\s+off"
     r"|\bunplug|\bleave\s+it\s+off|\boff\s+at\s+the\s+wall|\bswitch(?:ed)?\s+off|\bstop\s+the\s+cycle")
 SWITCH_OFF_ALREADY = (
-    "Yes - that is the thing to do, and I would do it now rather than after one more try. Off and "
-    "left off is the safe place for it until somebody has looked at it.",
-    "Yes, do that: off at the wall, and leave it off. Whatever is wrong with it does not get "
-    "better for being run again tonight.",
-    "Yes. Switch it off, unplug it if the plug is easy to reach, and leave it alone until it has "
-    "been looked at properly.",
+    "Evet — yapılacak şey bu, ben de bir deneme daha yerine şimdi yapardım. Biri bakana kadar "
+    "güvenli yer, kapalı ve kapalı bırakılmış olmasıdır.",
+    "Evet, öyle yap: duvardan kapat ve kapalı bırak. Ne sorunu varsa, bu akşam bir kez daha "
+    "çalıştırılınca düzelmez.",
+    "Evet. Kapat, fiş kolay ulaşılıyorsa çek ve düzgünce bakılana kadar elini sürme.",
 )
 SWITCH_OFF_ADVISE = (
-    "I would. Switch it off and leave it off, then get somebody to look at it - a fault you can "
-    "hear or see is the one thing running it again makes worse.",
-    "Yes - off, and a call to somebody who can look at it. A night without it is much cheaper "
-    "than a night with it leaking, smoking or banging away.",
-    "Turn it off and leave it off until somebody has seen it. If you can smell burning or see "
-    "anything black, stop using it today rather than waiting for it to get worse.",
+    "Ben olsam yapardım. Kapat ve kapalı bırak, sonra birine baktır — duyduğun ya da gördüğün bir "
+    "arıza, tekrar çalıştırınca daha da kötüleşen tek şeydir.",
+    "Evet — kapat ve bakabilecek birini ara. Onsuz geçen bir gece, sızdırırken, duman çıkarırken ya "
+    "da tak tuk ses çıkarırken geçen bir geceden çok daha ucuza gelir.",
+    "Kapat ve biri bakana kadar kapalı bırak. Yanık kokusu alıyor ya da kararmış bir şey "
+    "görüyorsan, kötüleşmesini beklemeden bugün kullanmayı bırak.",
 )
 # Taking the battery out of a chirping smoke alarm is the one switch-off where the safe answer is
 # no: the noise stops and so does the alarm, on the night it might be needed.
 SWITCH_OFF_BATTERY = (
-    "Swap it rather than leaving it out: a chirping alarm is annoying, an alarm with no battery in "
-    "it is useless on the night it matters. If a fresh battery does not stop the chirp, take the "
-    "whole unit down and get a new one - and if it is mains wired, take it off its base rather "
-    "than leaving it with no battery at all.",
+    "Pili değiştirmek, pilsiz bırakmaktan iyidir: öten alarm sinir bozucudur, ama içinde pil "
+    "olmayan alarm, önemli olduğu gece işe yaramaz. Yeni pil ötmeyi kesmiyorsa bütün cihazı indir "
+    "ve yenisini al — şebeke elektriğine bağlıysa da pilsiz bırakmak yerine yuvasından çıkar.",
 )
 
 
@@ -3083,12 +3081,12 @@ def _a_switch_off_asked(memory, clean):
         return SWITCH_OFF_ADVISE
     return None
 UNKNOWN = (
-    "I'm not sure about that one, sorry — I'd rather not guess. A quick search online will "
-    "get you a solid answer, and I can help you make sense of what you find.",
-    "That's beyond what I know well, sorry. Searching for it will turn up better sources than "
-    "I can offer; tell me what you find and I'll help you weigh it up.",
-    "I don't know enough to answer that honestly. A search should sort you out quickly — and "
-    "I'm happy to help with the rest of it.",
+    "Bundan emin değilim, kusura bakma — tahmin yürütmeyi tercih etmem. İnternette hızlıca bir "
+    "arama sana sağlam bir cevap verir; bulduklarını anlamlandırmaya da yardımcı olurum.",
+    "Bu, iyi bildiğim bir konunun dışında, kusura bakma. Arama yapmak benim sunabileceğimden daha "
+    "iyi kaynaklar çıkarır; bulduklarını söyle, birlikte tartalım.",
+    "Dürüstçe cevaplayacak kadar bilmiyorum. Bir arama seni hızlıca toparlar — geri kalanında da "
+    "yardıma hazırım.",
 )
 # "did you see the match last night" is not a person asking the bot to look something up: it is the
 # first half of a conversation, and the search hedge ("A quick search online will get you a solid
@@ -3318,12 +3316,12 @@ BARE_PICK = re.compile(
 # person to start over, which reads worse than the placeholder it replaced. What a friend says is
 # "it" - the thing already on the table - and the one question that cuts it down.
 LOST_IN_A_THREAD = (
-    "Then the useful question is which part of it is actually yours to move. Which part could you "
-    "change this week?",
-    "It usually breaks into smaller pieces once they have names. What is the smallest of them "
-    "that would make tomorrow easier?",
-    "You have said the whole of it already, so I will not ask again. Which bit of it would you "
-    "want to have sorted by Friday?",
+    "O zaman işe yarar soru şu: bunun hangi kısmı gerçekten senin elinde? Bu hafta hangi kısmını "
+    "değiştirebilirsin?",
+    "Bir kez adlandırılınca genelde daha küçük parçalara ayrılır. Bunlardan yarını kolaylaştıracak "
+    "en küçüğü hangisi?",
+    "Bütününü zaten anlattın, bir daha sormam. Cuma'ya kadar hangi kısmının çözülmüş olmasını "
+    "isterdin?",
 )
 
 
@@ -4315,17 +4313,17 @@ def _their_own_slip(clean, memory=None):
 # a hand with?") is colder than saying nothing. These name the door and ask the one question worth
 # asking, so the person can go on.
 CLOSED_DOOR = (
-    "That's a hard thing to keep going back to. What sort of work are you after?",
-    "Applying and hearing nothing wears a person down, and it is not about what you are worth. "
-    "How long has this been going on?",
-    "A door that keeps closing is exhausting. What have you been trying for?",
-    "It's a rough time to be looking. What is the job you are chasing?",
+    "Sürekli geri dönmek zor bir şey. Ne tür bir iş arıyorsun?",
+    "Başvurup hiç ses duymamak insanı yıpratır, bu senin değerinle ilgili değil. Ne zamandır böyle "
+    "sürüyor?",
+    "Kapısı üst üste yüzüne kapanan bir şey insanı yorar. Neler için deniyorsun?",
+    "İş aramak için zor bir dönem. Peşinde olduğun iş hangisi?",
 )
 NEGATIVE = (
-    "That sounds rough. If you want, I can help you think through what to do next.",
-    "Ugh, that's a lot to carry. What would make today a bit easier?",
-    "I'm sorry — that's frustrating. Want a hand working out the next step?",
-    "Sorry to hear that. What would help most right now?",
+    "Kulağa zor geliyor. İstersen sırada ne yapacağını birlikte düşünebiliriz.",
+    "Of, taşıması ağır bir yük. Bugünü biraz kolaylaştıracak ne olurdu?",
+    "Üzgünüm — sinir bozucu bir durum. Bir sonraki adımı bulmaya yardım ister misin?",
+    "Bunu duyduğuma üzüldüm. Şu an en çok ne yardımcı olurdu?",
 )
 # The same pool with the word for a setback taken out, for the news that has a name in it: a dad
 # with parkinsons, a daughter taken into care, a roof that has to go. "That's frustrating" is what a
@@ -6785,10 +6783,10 @@ NOT_SELF = re.compile(r"\b(?:he|she|they|him|her|them|his|their|my (?:mum|mom|da
 # two halves, and "i cant stand the way my sister talks to me" is about somebody's behaviour,
 # both of which the readings above answer better than a question about the whole clause.
 DISLIKE_ASKS = (
-    "What is it about {thing} that gets you?",
-    "Fair enough. What is it about {thing}?",
-    "What is it about {thing} you don't like?",
-    "{Thing} \u2014 what is it that gets you about it?",
+    "{thing} konusunda seni asıl ne rahatsız ediyor?",
+    "Tamam. {thing} konusunda ne var?",
+    "{thing} konusunda hoşuna gitmeyen ne?",
+    "{Thing} — bunda seni asıl ne rahatsız ediyor?",
 )
 DISLIKE_TOO_LONG = 6
 DISLIKE_HAS_TWO_HALVES = re.compile(r"\b(?:and|but|because|so|though|although|when|if)\b", re.I)
@@ -6985,26 +6983,25 @@ PROMISE_MONEY = re.compile(
 PROMISE_A_HE_OR_SHE = re.compile(r"\b(?:he|she|him|his|her|hes|shes)\b")
 
 PROMISE_A_PERSON = (
-    "A promise that moves every time is a pattern, not a date. Ask for the day itself, in a "
-    "message, so there is something written down - which day, and put it in the calendar - and "
-    "believe the answer rather than the intention. What is it they keep putting off?",
-    "Stop asking whether it will happen and ask what has happened: one small thing this week, "
-    "in writing. A day that slips again is the answer, and it is better to know that before you "
-    "count on it. What have you been counting on?",
-    "Say it once, plainly, and ask which day they mean: a promise that never gets a day is the "
-    "thing worth testing, and testing it is fairer than deciding what they are like. What would "
-    "change for you if it actually happened?",
+    "Her seferinde kayan bir söz bir kalıptır, bir tarih değil. Günün kendisini mesajla sor ki "
+    "yazılı bir şey olsun — hangi gün, takvime de ekle — ve niyete değil, cevaba inan. Sürekli "
+    "erteledikleri şey ne?",
+    "Olacak mı diye sormayı bırak, ne oldu diye sor: bu hafta, yazılı olarak küçük bir şey. Yine "
+    "kayan bir gün, cevabın ta kendisidir; bunu güvenmeden önce bilmek daha iyidir. Neye "
+    "güveniyordun?",
+    "Bir kez, açıkça söyle ve hangi günü kastettiklerini sor: hiçbir güne bağlanmayan bir söz, "
+    "sınanmaya değer şeydir ve sınamak, onların nasıl biri olduğuna karar vermekten daha adildir. "
+    "Gerçekten olsaydı senin için ne değişirdi?",
 )
 PROMISE_AN_OFFICE = (
-    "A phone-back that never comes is worth putting in writing: the reference, the day you "
-    "asked, and one clear question. The complaints address on their own site is read by "
-    "somebody who can answer it, and it leaves a record. What were you waiting on?",
-    "Ask by email so it stops being a conversation: what was promised, who said it, and the "
-    "day you want it by. That same note is the one a complaint or an ombudsman asks for, so it "
-    "is worth writing once. What is the thing they keep not doing?",
-    "Ring once more, quote the day they gave you, and ask for the answer in writing: a promise "
-    "on the record sits in a different queue from one made on a phone call. When did they first "
-    "say it?",
+    "Gelmeyen bir geri arama için yazıya dökmek işe yarar: başvuru numarası, sorduğun gün ve tek ve "
+    "net bir soru. Kendi sitelerindeki şikâyet adresini, cevaplayabilecek biri okuyor ve geride bir "
+    "kayıt kalıyor. Neyi bekliyordun?",
+    "E-postayla sor ki bir sohbet olmaktan çıksın: ne söz verildi, kim söyledi ve en geç hangi gün "
+    "istiyorsun. Aynı not, bir şikâyette ya da kamu denetçisinde de istenen nottur; bir kez yazmaya "
+    "değer. Yapmadıkları şey ne?",
+    "Bir kez daha ara, sana verdikleri günü hatırlat ve cevabı yazılı iste: kayda geçmiş bir söz, "
+    "telefonda verilmiş bir sözden farklı bir kuyruğa girer. Bunu ilk ne zaman söylediler?",
 )
 
 
@@ -7071,9 +7068,9 @@ DOABLE_NOT = re.compile(
     r"\b(?:pain|ache|hurts?|hurting|bleeding|temperature|bill|bills|debt|rent|money|pay|price|"
     r"cost|boss|mum|dad|husband|wife|partner|son|daughter|kid|kids|child|baby)\b", re.I)
 DOABLE_REPLIES = (
-    "Good \u2014 the first bit is the whole trick, so do that properly and see how you get on.",
-    "That's the way. Shout if a step of it does not make sense once you are in it.",
-    "Right. Start with the first part and tell me how it goes.",
+    "Güzel — asıl püf noktası ilk kısım, onu düzgünce yap ve nasıl gittiğini gör.",
+    "İşte böyle. İçine girince bir adımı mantıksız gelirse haber ver.",
+    "Tamam. İlk kısımla başla ve nasıl gittiğini anlat.",
 )
 
 
@@ -7145,9 +7142,9 @@ def reads_as_a_judgement(text):
 # tonight") is not asking for anything: they want it acknowledged. A flat "Got it" misses that,
 # and the sad pool would be wrong, because a plan is not bad news.
 PLAN = (
-    "Good — that sounds like the right next step. Tell me how you get on.",
-    "Nice one. Let me know how it goes.",
-    "That sounds sensible. Shout if it does not go to plan.",
+    "Güzel — doğru sonraki adım gibi görünüyor. Nasıl gittiğini anlat.",
+    "İyi iş. Nasıl gittiğini bana da söyle.",
+    "Mantıklı geliyor. Plan tutmazsa haber ver.",
 )
 
 # A next step that changes a medicine is not a next step to bless: the pool above reads every
@@ -7281,12 +7278,12 @@ def reads_as_a_change_of_medicine(text):
 # The reply to a feeling said in the shape of a plan. Short and warm, and it asks for the story,
 # because the person is telling one.
 IDIOM_SHY = (
-    "Ha — one of those days, then. What happened?",
-    "Oh no. Go on, what happened?",
+    "Ha — öyle bir gün demek. Ne oldu?",
+    "Eyvah. Anlat bakalım, ne oldu?",
 )
 IDIOM_GLAD = (
-    "Ha — that good? What are you waiting for?",
-    "Sounds like a big one. What is it?",
+    "Ha — o kadar iyi mi? Neyi bekliyorsun?",
+    "Büyük bir şey gibi duruyor. Nedir?",
 )
 PLAN_OPENING = re.compile(r"^(?:ok(?:ay)?|alright|right|so|well|thanks|cheers)?[\s,]*"
                           r"(?:i'?ll|ill|i will|i'?m going to|im going to|i'?m gonna|im gonna|"
@@ -7451,16 +7448,16 @@ def a_comparison_of_standing(clean):
 # cheered (the crowd is not the person's win) and not filed. The comparison is named, and the
 # question turns the line from the list they are on to the thing they want.
 A_COMPARISON_OF_STANDING = (
-    "That kind of comparison always picks the one thing you haven't got. Is it something you "
-    "actually want, or is it the being behind that stings?",
-    "Other people's lives look tidier from the outside than they are from the inside. What would "
-    "you want to be different?",
-    "It is easy to feel like the only one not there yet, and most people are a lot less sorted "
-    "than they look. What would actually help you right now?",
-    "That is a fair thing to feel, and the measuring is doing a lot of the work. What do you want "
-    "out of it, apart from the comparison going away?",
-    "There is no deadline on any of that, whatever the timeline looks like from where you are "
-    "standing. What is the one piece you would want to get to?",
+    "O tür bir karşılaştırma hep sende olmayan tek şeyi seçer. Gerçekten istediğin bir şey mi, "
+    "yoksa acıtan geride kalmış olmak mı?",
+    "Başkalarının hayatı dışarıdan, içeriden olduğundan daha derli toplu görünür. Neyin farklı "
+    "olmasını isterdin?",
+    "Henüz oraya varamamış tek kişi senmişsin gibi hissetmek kolay; oysa çoğu insan göründüğünden "
+    "çok daha az düzenlidir. Şu an sana gerçekten ne yardımcı olurdu?",
+    "Bunu hissetmen yersiz değil, işin çoğunu kıyaslama yapıyor. Karşılaştırma ortadan kalksa bile "
+    "bunun sana ne kazandırmasını istersin?",
+    "Bulunduğun yerden zaman çizelgesi nasıl görünürse görünsün, bunların hiçbirinin bir son tarihi "
+    "yok. Ulaşmak istediğin o tek parça hangisi?",
 )
 
 
@@ -8382,12 +8379,12 @@ CHOICE_PERSON_SIDE = re.compile(
 ORDER_SIDE_END = re.compile(r"\b(?:first|last)$", re.I)
 ORDER_BEFORE_AFTER = re.compile(r"\b(?:before|after)\s+or\s+(?:before|after)\b", re.I)
 ORDER_OF_WORK = (
-    "The step that would spoil the other one goes last, so nothing gets done twice. What are you "
-    "doing it on?",
-    "Work it out rather than guess: whatever makes a mess for the other step to clear up goes "
-    "first. Which job is it?",
-    "That is an order to work out, not a taste to pick: the messy step before the tidy one, and "
-    "dry before wet. What are you doing?",
+    "Öbürünü bozacak adım en sona gelir, böylece hiçbir şey iki kez yapılmaz. Bunu neyin üzerinde "
+    "yapacaksın?",
+    "Tahmin etmek yerine hesabını yap: öbür adımın temizlemesi gereken bir karışıklık yaratan şey "
+    "önce gelir. Hangi iş bu?",
+    "Bu bir zevk seçimi değil, çözülecek bir sıra: dağınık adım düzenden önce, kuru ıslaktan önce. "
+    "Neyi yapıyorsun?",
 )
 
 
@@ -8831,10 +8828,10 @@ MY_OWN_DOING = re.compile(
     r"(?:do|done|go|gone|see|seen|visit|visited|buy|bought|spend|spent|eat|eaten|drink|drunk|"
     r"work|worked|book|booked|order|ordered|pay|paid|take|taken|get|got|watch|watched|meet|met)\b")
 MY_OWN_DAY_LINES = (
-    "I haven't got your diary, sorry - I only know what you tell me here. Your phone's calendar or "
-    "the photos from that day will usually bring it back.",
-    "Nothing of yours to look at from this end. The calendar, the photos and the emails from that "
-    "day are where it is - tell me what you find and I'll help with the rest of it.",
+    "Takvimin bende değil, kusura bakma — yalnızca burada bana söylediklerini bilirim. Telefonunun "
+    "takvimi ya da o günün fotoğrafları genelde hatırlatır.",
+    "Benim tarafımdan bakabileceğim bir şeyin yok. Cevap o günün takviminde, fotoğraflarında ve "
+    "e-postalarında — ne bulduğunu söyle, geri kalanında yardımcı olurum.",
 )
 
 # A medicine ask has a day behind it and the same "did i take" doing, but the person who knows is
@@ -9936,18 +9933,18 @@ A_FAVOURITE_SAID = re.compile(r"\bmy (?:favourite|favorite) (\w+) (?:is|was|woul
 # what they said may have been read as something other than a favourite, and asking again is right
 # either way.
 OWN_FAVOURITE_LINES = (
-    "Remind me - which one is it?",
-    "Say it again and I will keep it in mind: which one?",
-    "I don't have that one. What is it?",
+    "Hatırlat bana — hangisiydi?",
+    "Bir daha söyle, aklımda tutayım: hangisi?",
+    "O bende yok. Nedir?",
 )
 
 # Said back when the chat does hold it: "my favourite food is curry" then "whats my favourite
 # food" is the person checking the bot was listening, and the answer is the thing they said, not
 # the bot's own taste (which was what the taste table gave) and not a shrug.
 THEIR_FAVOURITE_BACK = (
-    "You said {value} - is that still the one?",
-    "{Value}, as far as I have it. Has that changed?",
-    "{Value}, you told me. Still the one?",
+    "{value} demiştin — hâlâ o mu?",
+    "Bende kaldığı kadarıyla {Value}. Değişti mi?",
+    "{Value}, öyle söylemiştin. Hâlâ o mu?",
 )
 
 
@@ -10162,10 +10159,11 @@ def _the_scores_line():
     from ..knowledge.sport import _RESULTS_REPLY
     return (_RESULTS_REPLY,)
 LIVE_LISTING_LINES = (
-    "No live listings here, sorry. The TV guide on the box or the channel's own app has what is "
-    "on and when, and the club's page has the kick-off and which side it is on.",)
+    "Burada canlı yayın listesi yok, kusura bakma. Kutudaki TV rehberi ya da kanalın kendi "
+    "uygulamasında neyin ne zaman olduğu, kulübün sayfasında da başlama saati ve hangi kanalda "
+    "olduğu yazar.",)
 LIVE_WHICH_RESULTS = (
-    "Results of what - a match, an exam, or something you are waiting to hear about?",)
+    "Neyin sonucu — bir maçın, bir sınavın, yoksa haberini beklediğin bir şeyin mi?",)
 
 
 def _the_days_news(clean, asking):
@@ -10207,12 +10205,12 @@ def _the_days_news(clean, asking):
 # the alternative was "I'm not sure about that one, sorry" plus a search suggestion, which is the
 # bot hedging about itself.
 CANNOT_ANYTHING = (
-    "No - nothing live from this end: no searching, no pages, no today's figures. What were you "
-    "after? I'll tell you what I know, and where to look the rest up.",
-    "That's right, I can't look anything up. What I've got is what I know and whatever you tell "
-    "me. What did you want checked?",
-    "No, sorry - no browsing and nothing live. Say what it is and I'll do what I can with it, and "
-    "name the place that has the rest.",
+    "Hayır — benim tarafımdan canlı hiçbir şey yok: ne arama, ne sayfa, ne bugünün rakamları. Ne "
+    "arıyordun? Bildiğimi söylerim, gerisine nereden bakacağını da.",
+    "Doğru, hiçbir şeye bakamıyorum. Elimde olan, bildiklerim ve senin bana söylediklerin. Neyi "
+    "kontrol ettirmek istiyordun?",
+    "Hayır, kusura bakma — ne gezinme ne canlı bir şey. Ne olduğunu söyle, elimden geldiğince "
+    "yardımcı olurum ve gerisinin nerede olduğunu söylerim.",
 )
 
 
@@ -10258,18 +10256,17 @@ CANNOT_SEE_ANYTHING = re.compile(
     r"\b(?:see|read|look at)\b[^.?!]{0,12}\b(?:anything|nothing|a thing|any of it|any of them)\b"
     r"(?:\s+(?:at all|can you|could you|right|then|either|though|really|now))*[.?!]*\s*$", re.I)
 CANNOT_SEE_ANYTHING_LINES = (
-    "No, nothing on your side is visible to me - no pages, no photos, no files. I only get the "
-    "words you type, and that is enough for most things: tell me what is in it.",
-    "That's right, I can't see anything of yours. Type out the bit that matters and I'll work "
-    "with it from there.",
+    "Hayır, senin tarafındaki hiçbir şeyi göremiyorum — ne sayfa, ne fotoğraf, ne dosya. Bana "
+    "yalnızca yazdığın kelimeler ulaşır; çoğu şey için bu yeter: içinde ne olduğunu söyle.",
+    "Doğru, senin hiçbir şeyini göremiyorum. Önemli olan kısmı yaz, oradan devam ederim.",
 )
 CANNOT_YOUR_OWN = (
-    "No, I can't see your diary from here - no calendar, no bookings, nothing of yours. Tell me "
-    "what is in it and I'll work with that.",
-    "Nothing of yours is in front of me, so no. Read out the lines that matter and I can help with "
-    "what they say.",
-    "I can't see your calendar or your plans, sorry - I only know what you tell me here. Give me "
-    "the part that matters and it is as good as me having it.",
+    "Hayır, takvimini buradan göremiyorum — ne takvim, ne randevu, senin hiçbir şeyin. İçinde ne "
+    "olduğunu söyle, onunla çalışırım.",
+    "Önümde senin hiçbir şeyin yok, yani hayır. Önemli satırları oku, ne dedikleriyle yardımcı "
+    "olabilirim.",
+    "Takvimini ya da planlarını göremiyorum, kusura bakma — yalnızca burada söylediklerini bilirim. "
+    "Önemli kısmı ver, bende olması kadar işe yarar.",
 )
 
 
@@ -11257,13 +11254,12 @@ POINTING_IDIOMS = frozenset(["how come", "how comes", "what for", "how so"])
 # line names the thing pointed at with quotes, so it reads as the pointer being answered and not
 # as a shrug at the person.
 POINTING_LINES = (
-    "I can't see what you're looking at, so 'that' could be anything. Put the thing in a "
-    "couple of words and I'll answer it properly.",
-    "There's nothing on my side for 'that' to land on - tell me the thing itself and I'll take "
-    "it from there.",
-    "'That' could be a lot of things and I've none of them in front of me - say the thing "
-    "you mean and I'll come at it properly.",
-    "'That' has nothing behind it here. What is the thing you're pointing at?",
+    "Neye baktığını göremiyorum, o yüzden 'o' her şey olabilir. Şeyi birkaç kelimeyle söyle, doğru "
+    "dürüst cevaplarım.",
+    "Benim tarafımda 'o'nun oturacağı bir şey yok — şeyin kendisini söyle, oradan devam ederim.",
+    "'O' pek çok şey olabilir ve hiçbiri önümde değil — neyi kastettiğini söyle, düzgünce ele "
+    "alayım.",
+    "'O'nun burada arkasında bir şey yok. İşaret ettiğin şey ne?",
 )
 
 
@@ -11741,7 +11737,7 @@ def _the_thing_alone(thing):
 # parts" questions say nothing about the holiday, the deposit or the job; these name it.
 WHAT_TO_DO_ABOUT_FRAMES = (
     "{thing} - what's the bit of it you'd want to sort first?",
-    "Where would you want to start with {thing}?",
+    "{thing} konusunda nereden başlamak istersin?",
     "{thing} - what's the part that's bothering you most?",
     "{thing} - what would you want to change first?",
 )
@@ -11802,18 +11798,18 @@ ABOUT_THE_BOT_BORN = re.compile(
     r"(?:\s+originally)?[ ?!.,;]*$", re.I)
 # What the bot can honestly say about a feeling it does not have, and the door back to the person.
 BOT_FEELING_NAMED_LINES = (
-    "No feelings on my side at all, and no view on {thing} worth having - I am a program. How are "
-    "you finding it?",
-    "I have no feelings about it - I am a program, so there is nothing in me for {thing} to land "
-    "on. What do you make of it?",
-    "No view worth having, and no moods to have one with. You are the one living with {thing} - "
-    "how is it going?",
+    "Benim tarafımda hiç duygu yok ve {thing} hakkında kayda değer bir görüşüm de yok — ben bir "
+    "programım. Sen nasıl buluyorsun?",
+    "Bununla ilgili hiçbir duygum yok — ben bir programım, o yüzden içimde {thing} için tutunacak "
+    "bir şey yok. Sen ne düşünüyorsun?",
+    "Kayda değer bir görüşüm yok, görüş oluşturacak bir ruh halim de. {thing} ile yaşayan sensin — "
+    "nasıl gidiyor?",
 )
 BOT_BORN_LINES = (
-    "There is no born for me - I am a program, so no hometown and no childhood. Where are you "
-    "from, if you do not mind me asking?",
-    "Not born, and not from anywhere: I started as a program and stayed one. Are you far from "
-    "where you grew up?",
+    "Benim için doğmak diye bir şey yok — ben bir programım, ne memleketim ne çocukluğum var. "
+    "Sormamın sakıncası yoksa, sen nerelisin?",
+    "Doğmadım ve hiçbir yerden de değilim: bir program olarak başladım, öyle de kaldım. Büyüdüğün "
+    "yerden uzakta mısın?",
 )
 # "is there a limit to how long we can talk" is a question about this conversation, and the one
 # thing the bot can answer from where it stands - there is no clock on it. It was sent to a search
@@ -11845,16 +11841,15 @@ ABOUT_THE_BOT_CLOCK = re.compile(
     r"|how\s+long\s+has\s+this\s+been\s+going\s+on)"
     r"(?:\s+(?:to|with)\s+(?:you|me))?[ ?!.,;]*$", re.I)
 BOT_TALK_LIMIT_LINES = (
-    "No limit I know of on my side - I stay as long as you keep going, and nothing runs out. "
-    "What do you want to get to?",
-    "Nothing cuts this short at a set time as far as I know: the chat lasts while you are in it. "
-    "Where would you like to take it?",
+    "Benim tarafımda bildiğim bir sınır yok — sen devam ettikçe ben kalırım, hiçbir şey tükenmez. "
+    "Nereye varmak istiyorsun?",
+    "Bildiğim kadarıyla bunu belirli bir saatte kesen bir şey yok: sohbet sen içinde olduğun sürece "
+    "sürer. Nereye götürmek istersin?",
 )
 BOT_TALK_CLOCK_LINES = (
-    "I don't keep a clock, so I can't put a number on it - but we have been going a while, and I "
-    "am in no hurry.",
-    "No clock on my side, sorry: I hold the words, not the minutes. There is plenty of time as "
-    "far as I am concerned.",
+    "Bir saat tutmuyorum, o yüzden sayı veremem — ama bir süredir konuşuyoruz ve acelesi yok.",
+    "Benim tarafımda saat yok, kusura bakma: dakikaları değil, kelimeleri tutarım. Bana kalırsa "
+    "bolca zaman var.",
 )
 
 
@@ -12614,12 +12609,13 @@ A_PRICE_ASK = re.compile(r"^(?:and\s+|so\s+|but\s+|ok\s+|okay\s+|also\s+)?(?:is|
                          r"are|was|wasnt|wasn'?t|were|does|doesnt|do|did|didnt|would|wouldnt|"
                          r"should|shouldnt|could|will|that|this|too|seems?|looks?|sounds?)\b|\?")
 PRICE_VERDICT_LINES = (
-    "{figure} only says something next to another price: the same thing elsewhere, or the same job "
-    "from someone else. Get one of those and it is easy to call.",
-    "Whether {figure} is a lot depends on what the same thing goes for. One other price - another "
-    "shop, or another quote for the same work - settles it.",
-    "Hold {figure} against one more price for the same thing before you decide; the pair tells you "
-    "more than any rule of thumb.",
+    "'{figure}' tek başına bir şey ifade etmez, ancak başka bir fiyatın yanında anlam kazanır: aynı "
+    "şeyin başka yerdeki fiyatı ya da aynı işin başka birinden teklifi. Bunlardan birini al, karar "
+    "vermek kolaylaşır.",
+    "'{figure}' çok mu, aynı şeyin ne kadara gittiğine bağlı. Bir fiyat daha — başka bir dükkân ya "
+    "da aynı iş için başka bir teklif — bunu çözer.",
+    "Karar vermeden önce '{figure}' rakamını aynı şeyin bir fiyatıyla daha karşılaştır; bu ikili, "
+    "herhangi bir kuraldan daha çok şey söyler.",
 )
 
 
@@ -15846,11 +15842,11 @@ THANKS_GOOD_AGAIN = re.compile(
 # claims to know what is wrong; each says sorry and hands the next detail back, which is what a
 # friend does and what a card needs to answer properly.
 THANKS_NO_BETTER = (
-    "Sorry it hasn't settled. What's it doing now?",
-    "Sorry to hear that — thanks for coming back with it.",
-    "That's a nuisance. What's the worst of it now?",
-    "Sorry it's no better yet. Say what's changed and I'll go again.",
-    "Right, still not right. What's it doing now?",
+    "Geçmediğine üzüldüm. Şimdi nasıl davranıyor?",
+    "Bunu duyduğuma üzüldüm — geri dönüp anlattığın için teşekkürler.",
+    "Can sıkıcı bir durum. Şu an en kötü yanı ne?",
+    "Henüz düzelmediğine üzüldüm. Ne değiştiğini söyle, bir daha bakayım.",
+    "Tamam, hâlâ düzelmemiş. Şimdi nasıl davranıyor?",
 )
 THANKS_TAKES_A_QUESTION = re.compile(
     r"\b(?:can|could|would|should|will|shall|any\s+idea|what|how|why|when|where|who|"
