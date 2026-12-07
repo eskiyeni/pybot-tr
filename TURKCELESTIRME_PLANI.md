@@ -699,8 +699,8 @@ Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
 ### İP-07 ilerleme (2026-12-07)
 
 `bot/compose/fallback.py` **bitti** (95 düzyazı dizesi, `8401ed2`).
-`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **710'u** Türkçe
-(`bfc78d2`…`3f99b5b`); **598 dize kaldı** (~10 pencere).
+`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **1190'u** Türkçe
+(`bfc78d2`…`c15ec59`); **134 dize kaldı** (~2 pencere).
 
 Çevrilen büyük havuzlar: "I'm listening" (2283) ve "Go on / What do you need"
 (2308-2310) artık Türkçe — her bilinmeyen satırda Türkçe yanıt dönüyor (probe
@@ -714,16 +714,38 @@ herhangi bir dosyada pencere açar; `apply_generic.py` aynen çalışır.
 Yer tutuculu dize sayısı `fallback_data.py`'de 88; onlar ayrı turda ele alınacak
 (`{subj}/{obj}/{they}` İngilizce zamirle doluyor — çeviriden önce doldurma kararı gerek).
 
-**Kalan iş:** `fallback_data.py`'de ~10 pencere; sonra `fallback_chain.py`,
+**Kalan iş:** `fallback_data.py`'de ~2 pencere; sonra `fallback_chain.py`,
 `fallback_pools.py`, `LINGERED_LINE` ve `compose/` kalanı.
 
 ### Sıradaki iki hedef (öneri sırası)
 
-1. **İP-07 — `bot/compose/fallback_data.py` kalanı** (949 dize, yer tutucusuzlar önce).
+1. **İP-07 — `bot/compose/fallback_data.py` kalanı** (134 dize, yer tutucusuzlar önce).
    Ardından `compose/LINGERED_LINE` (`chat.py` `REPLIES["ill_lasting"]` bunu kullanıyor).
 2. **İP-06 — `bot/modules/` kalanı**: `chat.py` diğer tabloları (`NEWS_REPLIES`,
    `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra `answers.py` (151), `grief.py` (79),
    `carers_turn.py`, `chasing_a_body.py`, `dreams.py`.
+
+### Depo durumu değişikliği — fork kaldırıldı (2026-12-07)
+
+Profil katkı grafiğinde commit'ler görünmüyordu. Sebep GitHub kuralı: **fork
+içindeki commit'ler katkı sayılmaz** ("commits were made in a standalone
+repository, not a fork"). Yazar e-postası ve dal doğruydu.
+
+Çözüm: GitHub Settings → Danger Zone → **"Leave fork network"** kullanıldı.
+Repo silinmedi.
+
+| Öğe | Durum |
+|---|---|
+| `eskiyeni/pybot-tr` | duruyor, public |
+| `fork` | **false** (standalone) |
+| `parent` | yok — `huggingface/pybot` bağı koptu |
+| `upstream` remote | korundu (`git fetch upstream` çalışır) |
+| Takip | `main` → `origin/main` (önceden yanlışlıkla `upstream/main`'i izliyordu) |
+
+**Geri alınamaz:** GitHub, standalone olan reponun fork ağına yeniden
+katılmasına izin vermiyor. Upstream'e PR açmak gerekirse yeniden fork'lamak
+gerekir. Geçmiş commit'ler author date'e göre işlenir; grafik 24 saate kadar
+gecikebilir.
 
 ### Açık işler (krizle ilgili, çeviri değil)
 
