@@ -295,13 +295,13 @@ STUCK_AFTER_TROUBLE = (
 # name. One question each, and the last one is the one a friend asks a person who is on their
 # own with it.
 RUN_OUT_LINES = (
-    "What is the thing itself? Say it in your own words and I will tell you what I can do with "
-    "it and what I cannot.",
-    "How long has this been going on? Weeks of it and one bad day are different things to plan "
-    "for, and the answer changes with it.",
-    "What would make tomorrow even slightly easier? Not the whole of it - just the next day.",
-    "Does anyone close to you know how bad it is at the moment? Tell one of them too, not only "
-    "me.",
+    "Şeyin kendisi ne? Kendi sözlerinle anlat, onunla ne yapabileceğimi, ne yapamayacağımı "
+    "söylerim.",
+    "Bu ne zamandır sürüyor? Haftalardır süren bir şeyle tek bir kötü gün, plan yapmak için farklı "
+    "şeylerdir; cevap da buna göre değişir.",
+    "Yarını azıcık da olsa kolaylaştıracak ne olurdu? Tamamı değil — sadece ertesi gün.",
+    "Şu an durumun ne kadar kötü olduğunu sana yakın birileri biliyor mu? Sadece bana değil, "
+    "onlardan birine de anlat.",
 )
 
 DITHER_ABOUT_A_PERSON = (
@@ -450,12 +450,12 @@ SYMPTOM_WORDS = frozenset((
 ))
 
 UNKNOWN_WORRY = (
-    "If it's on your mind enough to ask, it's worth taking seriously — you don't have to prove "
-    "anything first. What's the part that's under your skin?",
-    "Not unreasonable at all. How you feel about it is real, and it's worth saying out loud to "
-    "whoever needs to hear it.",
-    "You're not being silly. Feelings don't need a good reason to count — say the bit that's "
-    "bothering you, even badly worded.",
+    "Soracak kadar aklına takıldıysa ciddiye alınmaya değer — önce bir şey kanıtlaman gerekmiyor. "
+    "İçine dert olan kısım ne?",
+    "Hiç de yersiz değil. Bu konuda hissettiğin gerçek ve bunu duyması gereken kim varsa yüksek "
+    "sesle söylemeye değer.",
+    "Saçmalık değil. Duyguların geçerli olmak için iyi bir nedene ihtiyacı yok — seni rahatsız eden "
+    "kısmı söyle, kötü ifade etsen de.",
 )
 
 # "is that weird" as the first thing in a chat names no feeling and no subject, so there is
@@ -463,9 +463,9 @@ UNKNOWN_WORRY = (
 # hedge ("a search should sort you out quickly") answered a person asking to be told what normal
 # looks like. The honest reply asks for the thing, the way a friend would.
 UNKNOWN_WEIRD_BARE = (
-    "Weird in what way? Give me the thing you are turning over and I will tell you straight.",
-    "I can do normal or not normal, but I need the thing itself: what are you wondering about?",
-    "That question needs its subject. What is it you are doing and wondering whether it is odd?",
+    "Ne bakımdan garip? Kafanda evirip çevirdiğin şeyi söyle, açıkça söylerim.",
+    "Normal mi değil mi, söyleyebilirim ama şeyin kendisi lazım: neyi merak ediyorsun?",
+    "O sorunun bir öznesi lazım. Neyi yapıp tuhaf mı diye merak ediyorsun?",
 )
 
 # "is that too late", "am i too old": the doubt a person says out loud about their own starting
@@ -477,14 +477,14 @@ UNKNOWN_WEIRD_BARE = (
 # after they have said what they are starting (see `_a_thing_they_started`): "is it too late to
 # plant potatoes" names its own subject and stays a knowledge question.
 UNKNOWN_TOO_LATE = (
-    "Not too late at all. Being a beginner again is awkward rather than impossible, and the first "
-    "few weeks are the awkward bit for everybody in the room, not just you.",
-    "It isn't. What decides these things is a regular slot in the week rather than the year you "
-    "start in - so put one in the diary and age stops being the question.",
-    "No. Plenty of people take this sort of thing up later than they meant to, and they are "
-    "usually the ones who keep turning up, because they are not in a hurry to look good.",
-    "Not at all - if anything, waiting makes you better at it: you have already stopped caring "
-    "what the room thinks, which is the hard part for most beginners.",
+    "Hiç de geç değil. Yeniden acemi olmak imkânsız değil, sadece tuhaf; ilk birkaç hafta salonun "
+    "içindeki herkes için tuhaf olan kısımdır, yalnızca senin için değil.",
+    "Değil. Bunu belirleyen, başladığın yıl değil haftada bir düzenli bir saat — takvime bir tane "
+    "koy, yaş meselesi olmaktan çıkar.",
+    "Hayır. Pek çok insan bu tür şeylere düşündüğünden geç başlar ve genelde düzenli gelmeye devam "
+    "edenler onlar olur; çünkü iyi görünmek için aceleleri yoktur.",
+    "Hiç de değil — hatta beklemek seni daha iyi yapar: salonun ne düşündüğünü zaten aşmışsın, ki "
+    "çoğu acemi için zor kısım budur.",
 )
 
 # "is that realistic", "is that too ambitious", "do you think thats doable": the same doubt as
@@ -494,28 +494,25 @@ UNKNOWN_TOO_LATE = (
 # asks for those rather than guessing. Nothing here names a timescale: an invented deadline is how
 # a helpful answer turns into a wrong one.
 UNKNOWN_REALISTIC = (
-    "That depends on two things I can't see: what you can already do, and how much time you have "
-    "to put in. Tell me both and I'll say whether it's tight or comfortable.",
-    "I'd be guessing, and a wrong yes costs you weeks. What's your starting point, and when does "
-    "it have to be done?",
-    "Whether it's realistic hangs on the starting point and the deadline rather than the plan "
-    "itself. Give me those two and I'll tell you straight.",
-    "You know better than me on the part that decides it: how much of this can you already do, "
-    "and how often can you practise between now and then?",
-    "Nothing unrealistic about wanting it - unrealistic is a pace rather than a wish. What can "
-    "you put in each week, and how long have you got?",
-    "If it has a number on it, the sum is the honest answer: give me the target and the time you "
-    "have, and I'll work out the pace it needs.",
+    "Bu, göremediğim iki şeye bağlı: zaten neler yapabildiğin ve ne kadar zaman ayırabildiğin. "
+    "İkisini de söyle, sıkışık mı rahat mı söylerim.",
+    "Tahmin etmiş olurum ve yanlış bir 'evet' sana haftalara mal olur. Başlangıç noktan ne, ne "
+    "zamana kadar bitmesi gerekiyor?",
+    "Gerçekçi mi, planın kendisine değil başlangıç noktasına ve son tarihe bağlı. Bu ikisini ver, "
+    "açıkça söylerim.",
+    "Belirleyici olan kısmı benden iyi biliyorsun: bunun ne kadarını zaten yapabiliyorsun ve "
+    "şimdiyle o zaman arasında ne sıklıkla çalışabilirsin?",
+    "İstemekte gerçekçi olmayan bir şey yok — gerçekçi olmayan, dilek değil hızdır. Her hafta ne "
+    "kadarını verebilirsin ve ne kadar vaktin var?",
+    "Bir sayısı varsa, hesabı dürüst cevaptır: hedefi ve vaktini ver, gereken hızı hesaplarım.",
 )
 
 # The same ask in a thread where something heavy has just been said. "What's your starting point"
 # is the wrong question of somebody whose mother is ill, and the people who know that situation
 # are the ones in the room with her.
 UNKNOWN_REALISTIC_CARE = (
-    "I can't judge that from here, and I'd rather not guess at it. What are the people who know "
-    "the situation saying?",
-    "That one is theirs to answer rather than mine. Tell me the plan and I'll help you think "
-    "round it.",
+    "Bunu buradan değerlendiremem, tahmin de yürütmek istemem. Durumu bilenler ne diyor?",
+    "Onu cevaplamak bana değil onlara düşer. Planı anlat, etrafında birlikte düşünelim.",
 )
 
 # What they need is the doubt answered and the plan kept small, so the lines take the fact and
@@ -523,25 +520,25 @@ UNKNOWN_REALISTIC_CARE = (
 # not to start are their age and being unfit, and the line has to answer the one they said: "at
 # your age" under a line that only said "im not very fit" is a reply to a different person.
 NOT_TOO_OLD = (
-    "Being a beginner at your age is not what stops people; stopping in week three is. Make the "
-    "sessions small enough that you never dread one.",
-    "Plenty of people start this later than you and keep it up, usually because they are not in "
-    "a hurry to look good. Put a regular slot in the diary and the age stops being the question.",
-    "It is not too late: what decides these things is a regular slot in the week rather than the "
-    "year you start in, so give it the slot and give it six weeks.",
-    "No - and the first month is the awkward bit for everybody in the room, not just the people "
-    "who turn up at eighteen.",
+    "İnsanı durduran, senin yaşında acemi olmak değil; üçüncü haftada bırakmaktır. Seansları "
+    "hiçbirinden korkmayacağın kadar küçük tut.",
+    "Pek çok insan buna senden geç başlar ve sürdürür; genelde iyi görünmek için aceleleri "
+    "olmadığından. Takvime düzenli bir saat koy, yaş meselesi olmaktan çıkar.",
+    "Geç değil: bunu belirleyen, başladığın yıl değil haftada düzenli bir saat; ona bir saat ver ve "
+    "altı hafta tanı.",
+    "Hayır — ve ilk ay salonun içindeki herkes için tuhaf olan kısımdır, yalnızca on sekizinde "
+    "gelenler için değil.",
 )
 
 NOT_FIT_ENOUGH = (
-    "That is the normal starting point, not an obstacle - the first two or three weeks are meant "
-    "to feel hard, and unfit is exactly who these plans are written for.",
-    "Then start smaller than feels right: three short sessions a week beat one long one, and you "
-    "will feel the difference inside a month.",
-    "Go by the calendar rather than by how you feel on the day, and give it six weeks before you "
-    "judge it - unfit at the start is what everybody is.",
-    "It changes faster than you would guess: two short sessions a week, kept going, and the "
-    "third week is when it starts to feel easier.",
+    "Bu normal başlangıç noktası, engel değil — ilk iki üç haftanın zor hissettirmesi normaldir ve "
+    "bu planlar tam da formsuz olanlar için yazılır.",
+    "O zaman doğru geldiğinden daha küçük başla: haftada üç kısa seans bir uzun seanstan iyidir, "
+    "farkı bir ay içinde hissedersin.",
+    "Gününe göre değil takvime göre git ve yargılamadan önce altı hafta tanı — başlangıçta herkes "
+    "formsuzdur.",
+    "Sandığından daha hızlı değişir: haftada iki kısa seans, devam edersen, üçüncü haftada daha "
+    "kolay hissettirmeye başlar.",
 )
 
 # A worry ask that names nothing, made in a thread about somebody else, is a concern about them:
@@ -550,13 +547,13 @@ NOT_FIT_ENOUGH = (
 # feelings, when the line is asking whether the child's buttons are a problem. Nobody here can
 # examine the child, so the honest line names who can, and says that asking is not fussing.
 UNKNOWN_ABOUT_SOMEONE = (
-    "That is one to ask about rather than guess at, and asking early is not fussing. Whoever knows "
-    "them best - a GP, a health visitor, the staff at the school - will tell you whether it needs "
-    "a look.",
-    "Worth an appointment rather than a guess from me: a GP or a health visitor will say whether "
-    "it is the ordinary version for that age, and one appointment settles it.",
-    "You are not being fussy for wondering. Someone who sees this every week - a GP, a health "
-    "visitor - will tell you whether it is worth looking at, and asking is not fussing.",
+    "Tahmin etmek yerine sorulacak bir şey bu, erken sormak da telaş değil. Onları en iyi bilen "
+    "kimse — aile hekimi, sağlık ziyaretçisi, okuldaki personel — bakılması gerekip gerekmediğini "
+    "söyler.",
+    "Benim tahminimden çok bir randevuya değer: aile hekimi ya da sağlık ziyaretçisi, o yaşa göre "
+    "olağan olan durum bu mu söyler; tek bir randevu işi bitirir.",
+    "Merak etmen telaş değil. Bunu her hafta gören biri — aile hekimi, sağlık ziyaretçisi — bakmaya "
+    "değer mi söyler, sormak da telaş değildir.",
 )
 
 # A pet is somebody else too, but its doctor is a vet: "my dog keeps scratching" and a worry ask
@@ -571,12 +568,11 @@ NOT_PEOPLE_WORDS = frozenset(("dog", "dogs", "cat", "cats", "puppy", "kitten", "
 # about the dog. Nobody here can look at an animal, so the honest line names who can, and says
 # that asking is not fussing.
 UNKNOWN_ABOUT_A_PET = (
-    "Worth asking the vet rather than guessing, and a call to the desk usually costs nothing. "
-    "Itching that goes on is one of the things they would rather hear about early.",
-    "A vet is the one to ask, and asking early is not fussing over an animal. How long has it "
-    "been like this?",
-    "You are not being fussy for wondering. The vet will tell you whether it is the ordinary "
-    "thing for that animal, and one visit settles it.",
+    "Tahmin etmek yerine veterinere sormaya değer, genelde resepsiyonu aramak bir şeye mal olmaz. "
+    "Süren kaşıntı, erken duymayı tercih ettikleri şeylerden biridir.",
+    "Sorulacak kişi veterinerdir, erken sormak bir hayvan için telaş değildir. Ne zamandır böyle?",
+    "Merak etmen telaş değil. O hayvan için olağan olan durum bu mu, veteriner söyler; tek bir "
+    "muayene işi bitirir.",
 )
 
 # A person in the thread is not a thing to weigh the cost of: "my husband left me" then "is it
@@ -611,9 +607,9 @@ buy buying sell selling trade ditch dump rid ridof throw throwing away
 """.split())
 
 EMPTY = (
-    "I'm here — what's on your mind?",
+    "Buradayım — aklında ne var?",
     "Go ahead, I'm listening.",
-    "Take your time. What would you like to talk about?",
+    "Acele etme. Ne hakkında konuşmak istersin?",
 )
 
 # When the bot cannot answer a question, saying who can is the most useful thing left: it is
@@ -892,8 +888,8 @@ GADGET_WORDS = frozenset(("phone", "screen", "laptop", "tablet", "website", "com
 # Floppy on its own is not an emergency ("floppy when sleepy") - floppy and not waking is.
 FLOPPY_WAKE = frozenset(("floppy", "limp"))
 
-EMERGENCY_ANSWER = ("Ring 999 now — that is an emergency, not something to watch at home. Stay "
-                    "with them, keep them warm and do what the call handler tells you")
+EMERGENCY_ANSWER = ("Hemen 112'yi ara — bu acil bir durum, evde izlenecek bir şey değil. Yanlarında "
+                    "kal, sıcak tut ve çağrıyı cevaplayanın dediklerini yap")
 
 # Petrol on your hands at the pump is not a gas leak, and a seizure from laughing is a joke.
 TIRED = frozenset(("wake", "waking", "wakes", "wont", "not"))
@@ -921,11 +917,10 @@ PASSED_OUT_PERSON = (
 )
 
 FAINT_COMING_ANSWER = (
-    "Sit down or lie down now, on the floor if that is the quickest way, with your feet up and your "
-    "head low, and stay there a few minutes - a faint is the blood pressure dropping and being on "
-    "the floor is what stops the fall. Drink some water, eat if you have not eaten, and get up "
-    "slowly. If this has happened before, or you do go down, ring 111 today; chest pain, a racing "
-    "heart or passing out while you are sitting is 999")
+    "Hemen otur ya da uzan, en hızlısı yere yatıp ayaklarını kaldırmak ve başını alçak tutmaktır; "
+    "birkaç dakika öyle kal — bayılma tansiyonun düşmesidir, düşmeyi engelleyen şey yerde olmaktır. "
+    "Su iç, yemediysen bir şey ye ve yavaşça kalk. Daha önce olduysa ya da gerçekten bayıldıysan "
+    "bugün ALO 182'yi ara; göğüs ağrısı, çarpan kalp ya da otururken bayılma 112 demektir")
 
 # One careful sentence, not a name and a nudge: after a blackout the useful thing is to be seen
 # this week, and 111 or the surgery decides how soon. Two sentences were saying it twice.
@@ -940,9 +935,9 @@ CHILD_FAINT = frozenset(("child", "children", "kid", "kids", "boy", "girl", "son
                          "toddler", "grandchild", "grandson", "granddaughter", "teenager"))
 
 CHILD_FAINT_ANSWER = (
-    "Ring 111 today rather than waiting to see - a child who passes out is checked the same day, "
-    "so say how long they were out and what they were doing. If they have not come round, are "
-    "breathing oddly, went down during sport, or hit their head, that is 999."
+    "Görmeyi beklemek yerine bugün ALO 182'yi ara — bayılan bir çocuk aynı gün muayene edilir; bu "
+    "yüzden ne kadar süre baygın kaldığını ve ne yaparken bayıldığını söyle. Kendine gelmediyse, "
+    "solunumu tuhaflaştıysa, sporda yere yığıldıysa ya da başını çarptıysa bu 112 demektir."
 )
 
 # The same faint said without the word for it: the sight itself goes, the room goes dark, and the
@@ -1030,9 +1025,9 @@ EXPERT_WORDS = frozenset(("plumber", "electrician", "vet", "dentist", "gp", "doc
 # checked ("you can mix bleach and ammonia right", "you can leave a car seat in the front
 # right"). So the confirmation is non-committal: it answers the tag without agreeing with it.
 TAG_UNSURE = (
-    "I can't check that from here, so don't take my word for it.",
-    "That's not something I can confirm, so check it before you rely on it.",
-    "I can't vouch for that one — worth checking with someone who can.",
+    "Bunu buradan kontrol edemem, o yüzden sözüme güvenip geçme.",
+    "Bunu doğrulayamam, o yüzden güvenmeden önce kontrol et.",
+    "Ona kefil olamam — kefil olabilecek birine sormaya değer.",
 )
 
 # A tag straight after the bot's own answer is about that answer ("that should help right"
@@ -1041,8 +1036,8 @@ TAG_UNSURE = (
 # mix bleach and ammonia right"), whatever came before it.
 TAG_CONFIRM = (
     "That sounds right to me.",
-    "Right — that's how I'd see it too.",
-    "Yes, that's the way I'd read it.",
+    "Doğru — ben de böyle görüyorum.",
+    "Evet, ben de böyle okurdum.",
 )
 
 # Every line here has to work on the first turn of a conversation as well as the fifth, so none
@@ -1050,10 +1045,10 @@ TAG_CONFIRM = (
 # "same thing as before" as the first reply reads as though the bot has lost a thread it never
 # had. The ask is the same either way - name what you are asking about.
 BARE_FOLLOW_UP_REPLIES = (
-    "Tell me what that is about and I'll answer the actual question rather than guess.",
-    "I want to answer the right question, so tell me what it is about.",
-    "Say what you are asking about and I'll answer it properly rather than guess.",
-    "Which bit do you mean? Tell me and I'll answer that.",
+    "Neyle ilgili olduğunu söyle, tahmin etmek yerine asıl soruyu cevaplarım.",
+    "Doğru soruyu cevaplamak istiyorum, o yüzden neyle ilgili olduğunu söyle.",
+    "Neyi sorduğunu söyle, tahmin etmek yerine düzgünce cevaplarım.",
+    "Hangi kısmı kastediyorsun? Söyle, onu cevaplarım.",
 )
 
 # The same ask in a thread where something heavy has just been said. Here "which bit do you mean"
@@ -1061,24 +1056,24 @@ BARE_FOLLOW_UP_REPLIES = (
 # their dad has cancer and then asks "is that why" is owed a gentler "I'm not sure what you are
 # asking, and I don't want to guess" rather than a request to repeat themselves.
 BARE_FOLLOW_UP_CARE_REPLIES = (
-    "I'm not sure what you are asking about, and I don't want to guess - say a little more and "
-    "I'll answer properly.",
-    "I want to answer the right thing. Can you say a bit more about what you mean?",
+    "Neyi sorduğundan emin değilim ve tahmin etmek istemiyorum — biraz daha anlat, düzgünce "
+    "cevaplarım.",
+    "Doğru şeyi cevaplamak istiyorum. Neyi kastettiğini biraz daha anlatır mısın?",
 )
 
 UNKNOWN = (
-    "I'm not sure about that one, sorry — I'd rather not guess. A quick search online will "
-    "get you a solid answer, and I can help you make sense of what you find.",
-    "That's beyond what I know well, sorry. Searching for it will turn up better sources than "
-    "I can offer; tell me what you find and I'll help you weigh it up.",
-    "I don't know enough to answer that honestly. A search should sort you out quickly — and "
-    "I'm happy to help with the rest of it.",
+    "Bundan emin değilim, kusura bakma — tahmin yürütmeyi tercih etmem. İnternette hızlıca bir "
+    "arama sana sağlam bir cevap verir; bulduklarını anlamlandırmaya da yardımcı olurum.",
+    "Bu, iyi bildiğim bir konunun dışında, kusura bakma. Arama yapmak benim sunabileceğimden daha "
+    "iyi kaynaklar çıkarır; bulduklarını söyle, birlikte tartalım.",
+    "Dürüstçe cevaplayacak kadar bilmiyorum. Bir arama seni hızlıca toparlar — geri kalanında da "
+    "yardıma hazırım.",
 )
 
 ASKED_IF_I_SAW_LINES = (
-    "I didn't, no - I miss all of that. What happened?",
-    "Not a bit of it. Tell me - what happened?",
-    "I didn't catch it. What did I miss?",
+    "Hayır, görmedim — bütün o şeyleri kaçırırım. Ne oldu?",
+    "Hiçbirini görmedim. Anlat — ne oldu?",
+    "Yakalayamadım. Neyi kaçırdım?",
     "No, I didn't. Tell me.",
 )
 
@@ -1090,10 +1085,10 @@ ASKED_IF_I_SAW_LINES = (
 # there, which is the only true version, and then asks the question that gets the story: what a
 # friend says instead of shrugging.
 WASNT_THERE = (
-    "I wasn't there, so I can't say - I only know what you tell me. How did it go?",
-    "No way for me to know that one: I wasn't in the room. What happened?",
-    "That part is yours, not mine - I wasn't there. How did it go?",
-    "I wasn't there, so you know better than I do. How was it?",
+    "Orada değildim, o yüzden söyleyemem — yalnızca bana söylediklerini bilirim. Nasıl geçti?",
+    "Onu bilmemin bir yolu yok: odada değildim. Ne oldu?",
+    "O kısım bana değil sana ait — orada değildim. Nasıl geçti?",
+    "Orada değildim, o yüzden benden iyi biliyorsun. Nasıldı?",
 )
 
 # The wear pool asks and does not dress anybody: a bare "what should i wear" has not said the
@@ -1101,39 +1096,38 @@ WASNT_THERE = (
 # a wedding nobody mentioned and walks straight past `its cold out`, which is the one thing the
 # person did say. What is left is the question a friend asks first.
 BARE_PICK_WEAR = (
-    "It comes down to the day and the weather. Where are you going, and what is it doing outside?",
-    "Tell me what the day is - work, a meal out, a long walk - and what the weather is doing, "
-    "and I will say what to put on.",
-    "Where are you off to, and how long will you be out? That decides more of it than the "
-    "clothes do.",
+    "İş güne ve havaya bakıyor. Nereye gidiyorsun ve dışarıda hava nasıl?",
+    "Günün ne olduğunu — iş, dışarıda yemek, uzun bir yürüyüş — ve havayı söyle, ne giyeceğini "
+    "söylerim.",
+    "Nereye gidiyorsun ve ne kadar dışarıda olacaksın? Buna kıyafetten çok bunlar karar verir.",
 )
 
 BARE_PICK_WEAR_COLD = (
-    "Cold decides most of it: something you can shed once you are moving, and shoes that can "
-    "take the wet. Where are you going?",
-    "Cold, so dress in layers you can take off, and start with the warm one. What is the day?",
+    "Çoğunu soğuk belirler: harekete geçince çıkarabileceğin bir şey ve ıslanmaya dayanıklı "
+    "ayakkabı. Nereye gidiyorsun?",
+    "Soğuk, o yüzden çıkarabileceğin katmanlar giy ve en sıcak olanla başla. Günün ne?",
 )
 
 BARE_PICK_WEAR_HOT = (
-    "Heat decides most of it: one light layer, a fabric that does not show sweat, and shoes you "
-    "can walk in. Where are you going?",
+    "Çoğunu sıcak belirler: tek ince katman, teri belli etmeyen bir kumaş ve yürüyebileceğin "
+    "ayakkabı. Nereye gidiyorsun?",
 )
 
 BARE_PICK_WEAR_WET = (
-    "Wet decides most of it: a hood you will actually put up, and shoes that are not suede. "
-    "Where are you going, and are you out in it long?",
+    "Çoğunu ıslaklık belirler: gerçekten takacağın bir kapüşon ve süet olmayan ayakkabı. Nereye "
+    "gidiyorsun, uzun süre dışarıda mısın?",
 )
 
 BARE_PICK_GET = (
-    "The ones that land are the things they would use every week but never buy themselves, and "
-    "small beats expensive. Who is it for, and roughly what can you spend?",
-    "Buy for the person, not the price: something they will use weekly beats something grand "
-    "they will keep in a drawer. Who is it for?",
+    "İşe yarayanlar, her hafta kullanacakları ama kendilerine hiç almadıkları şeylerdir; küçük, "
+    "pahalıdan iyidir. Kimin için ve kabaca ne kadar harcayabilirsin?",
+    "Fiyata değil kişiye göre al: her hafta kullanacakları bir şey, çekmecede tutacakları görkemli "
+    "bir şeyden iyidir. Kimin için?",
 )
 
 BARE_PICK_TAKE = (
-    "It depends on the weather and how long you are gone: layers you can shed, a charger, and "
-    "anything you cannot buy at the other end. Where are you off to, and for how long?",
+    "Havaya ve ne kadar süre uzak kalacağına bağlı: çıkarabileceğin katmanlar, bir şarj aleti ve "
+    "gittiğin yerde alamayacağın şeyler. Nereye ve ne kadar süreliğine?",
 )
 
 # "what should i bring" is not a bag for a trip. The same four words are asked about a meal, a
@@ -1143,17 +1137,17 @@ BARE_PICK_TAKE = (
 # a bare ask names what the answer depends on; a trip named in the thread keeps the travel line
 # above, which is the one case where the packing answer is the right one.
 BARE_PICK_BRING = (
-    "Tell me what it is for and I will give you a list rather than a guess - a trip, a meal out, "
-    "a meeting, an appointment.",
-    "What are you going to, and how long for? Then I can say what to take and what to leave.",
-    "What is it for? The list for a night away is nothing like the one for a meeting.",
+    "Neyin için olduğunu söyle, tahmin yerine liste veririm — bir seyahat, dışarıda yemek, bir "
+    "toplantı, bir randevu.",
+    "Neye gidiyorsun ve ne kadar süreliğine? O zaman neyi götürüp neyi bırakacağını söyleyebilirim.",
+    "Neyin için? Bir geceliğine gidilen yerin listesi bir toplantınınkiyle hiç benzemez.",
 )
 
 BARE_PICK_DO = (
-    "Tell me what has gone on, even roughly, and I will help you work out the first step. "
-    "Often the order of the next two things is the whole problem.",
-    "Say a bit about what is in front of you and I will go at it with you - what has happened, "
-    "and what you would like to be true by Friday.",
+    "Neler olduğunu, kabaca da olsa anlat, ilk adımı bulmana yardım ederim. Çoğu zaman bütün mesele "
+    "sıradaki iki şeyin sırasıdır.",
+    "Önündekini biraz anlat, birlikte ele alalım — ne oldu ve Cuma'ya kadar neyin doğru olmasını "
+    "isterdin.",
 )
 
 # A verb that chooses a thing for a person, an occasion or a bag; every other verb in the list
@@ -1167,17 +1161,16 @@ BARE_PICK_DO = (
 # It takes the person as able to say the next thing that has to happen, which is the only useful
 # question left in a turn nobody else will take.
 BARE_PICK_AFTER_NEWS = (
-    "There is nothing in this to look up. Tell me what has to happen next, and I will help you "
-    "work out the order.",
-    "I am not going to point you at a search engine with this on your plate. What is in front of "
-    "you today?",
-    "This one needs a person, not a link. What is the bit that has to be sorted first?",
+    "Bunda bakılacak bir şey yok. Sırada ne olması gerektiğini söyle, sırasını çözmenize yardım "
+    "ederim.",
+    "Bununla uğraşırken seni bir arama motoruna yönlendirmem. Bugün önünde ne var?",
+    "Bu bir bağlantı değil, bir insan ister. Önce halledilmesi gereken kısım ne?",
 )
 
 BARE_PICK_WHICH = (
-    "What are the two or three you are choosing between? Tell me the names and what matters most "
-    "- price, or getting this one right.",
-    "Tell me the options and what you would be using it for, and I will say which way I would go.",
+    "Aralarında seçim yaptığın iki üç şey ne? İsimlerini ve en çok neyin önemli olduğunu söyle — "
+    "fiyat mı, yoksa bunu doğru yapmak mı.",
+    "Seçenekleri ve ne için kullanacağını söyle, ben olsam hangi yoldan giderim söylerim.",
 )
 
 # The verb is all the line gives, so the reply has to carry the part that does not depend on the
@@ -1186,41 +1179,41 @@ BARE_PICK_WHICH = (
 # with real answers - the log book on a car, damp and the deposit on a flat - and a friend gives
 # them and asks which one rather than asking first and answering later.
 BARE_PICK_LOOK = (
-    "Which one is it? What to check changes with the thing: a car is the service history and the "
-    "log book, a flat is damp and that the deposit is protected, a phone is the battery and the "
-    "IMEI. Tell me which and I'll go through it.",
-    "It depends what you are looking at - the log book and the paperwork on a car, damp and the "
-    "deposit on a flat. Which one is it, and what would you be paying?",
+    "Hangisi? Neye bakılacağı şeye göre değişir: arabada servis geçmişi ve ruhsat, dairede nem ve "
+    "depozitonun korunup korunmadığı, telefonda batarya ve IMEI. Hangisi olduğunu söyle, tek tek "
+    "geçerim.",
+    "Neye baktığına bağlı — arabada ruhsat ve evrak, dairede nem ve depozito. Hangisi ve ne kadar "
+    "ödeyeceksin?",
 )
 BARE_PICK_EXPECT = (
-    "It depends what it is: before a scan it is what to bring and whether you can eat first, "
-    "before a first day it is who to ask for and when to arrive. Which one is coming up?",
-    "With all three - an appointment, a first day, somebody coming to stay - the paperwork and the "
-    "timing catch more people out than the thing itself. Which is it, and when?",
+    "Neye olduğuna bağlı: bir görüntülemeden önce ne götüreceğin ve öncesinde yiyip yiyemeyeceğin, "
+    "ilk iş gününden önce kime soracağın ve ne zaman varacağın. Hangisi yaklaşıyor?",
+    "Üçünde de — bir randevu, ilk gün, misafir gelmesi — insanları asıl şeyden çok evrak ve "
+    "zamanlama zorlar. Hangisi ve ne zaman?",
 )
 BARE_PICK_ASK = (
-    "Who you are asking decides the questions: a landlord is the deposit and the repairs, a "
-    "doctor is what has changed and how long for. Which is it, and what is it about?",
-    "Tell me who and what it is about. One question at a time works better than a list - the one "
-    "whose answer changes what you do next - and I'll help you word it.",
+    "Kime sorduğun soruları belirler: ev sahibinde depozito ve tamirat, doktorda neyin değiştiği ve "
+    "ne zamandır sürdüğü. Hangisi ve neyle ilgili?",
+    "Kime ve neyle ilgili olduğunu söyle. Liste yerine tek tek sormak daha iyi işler — cevabı bir "
+    "sonraki adımını değiştirecek olanı — ve ifade etmene yardım ederim.",
 )
 BARE_PICK_SIGN = (
-    "Whatever it is, three things decide it: the notice period, what you are on the hook for, and "
-    "how you get out of it. Is it a lease, a contract or a form?",
-    "Before the pen comes out: the notice period, the exit terms, and anything that ties you to a "
-    "number. What is it you are signing, and who for?",
+    "Ne olursa olsun, üç şey belirler: fesih süresi, neye bağlı olduğun ve bundan nasıl çıkacağın. "
+    "Kira sözleşmesi mi, bir sözleşme mi, bir form mu?",
+    "Kalemi eline almadan önce: fesih süresi, çıkış koşulları ve seni bir sayıya bağlayan her şey. "
+    "Neyi imzalıyorsun ve kimin için?",
 )
 BARE_PICK_ORDER = (
-    "Ordering what - food, or something for the house? If it is food, say how many are eating and "
-    "what you would rather avoid, and I'll pick.",
-    "On a house thing the size and the delivery day matter more than the price; with food it is "
-    "how many are eating and what is already in the fridge. Which is it, and how many?",
+    "Neyi sipariş ediyorsun — yemek mi, eve bir şey mi? Yemekse kaç kişi yiyeceğini ve nelerden "
+    "uzak durmak istediğini söyle, seçeyim.",
+    "Ev için bir şeyde fiyattan çok ölçü ve teslimat günü önemlidir; yemekte kaç kişinin yiyeceği "
+    "ve buzdolabında ne olduğu. Hangisi ve kaç kişi?",
 )
 BARE_PICK_PREPARE = (
-    "Preparing for what? An interview is your examples and the questions you want to ask them, a "
-    "trip is the documents and the first night. Tell me which and I'll make the list.",
-    "Tell me the thing and the day. What trips people up is rarely the big list - it is the one "
-    "thing that has to be done the night before, and I know the usual ones.",
+    "Neye hazırlanıyorsun? Mülakatta anlatacağın örnekler ve onlara sormak istediklerin, bir "
+    "seyahatte belgeler ve ilk gece. Hangisi olduğunu söyle, listeyi yaparım.",
+    "Şeyi ve günü söyle. İnsanları nadiren büyük liste zorlar — bir önceki gece yapılması gereken o "
+    "tek şeydir ve ben bilinenleri bilirim.",
 )
 
 BARE_PICK_KIND = {"wear": BARE_PICK_WEAR, "put on": BARE_PICK_WEAR,
@@ -1233,9 +1226,9 @@ BARE_PICK_KIND = {"wear": BARE_PICK_WEAR, "put on": BARE_PICK_WEAR,
 # A bare ask for a hand gets an offer, not the tour of every domain and not the search shrug:
 # what the person needs to hear is "yes - tell me what it is".
 HAND = (
-    "Of course - what are you stuck on?",
-    "Happy to. Tell me what's going on and we'll take it from there.",
-    "Yes, say what it is and I'll help if I can.",
+    "Elbette — nerede takıldın?",
+    "Memnuniyetle. Ne olduğunu anlat, oradan devam ederiz.",
+    "Evet, ne olduğunu söyle, elimden gelirse yardım ederim.",
 )
 
 UNKNOWN_WHO = (
@@ -1246,15 +1239,15 @@ UNKNOWN_WHO = (
 # One rule, and it is the one a person would give: what a repair costs against a new one, and how
 # many times it has already gone. No line names a thing, because none of them knows the thing.
 REPAIR_RULE = (
-    "Rule of thumb: fix it while the part is a few pounds and you can fit it yourself. Replace it "
-    "once the repair costs more than about half of a new one, or when it is already on its second "
-    "fault — twice is usually the point where the money stops going in the right place.",
-    "The usual test is cost against new: a cheap part you can fit yourself is worth doing, over "
-    "about half the price of a new one is not, and the second fault on the same thing is the "
-    "moment to stop. How old is it, and what would a new one cost you?",
-    "Fix it if it is a part and a few pounds; bin it if the repair is half the price of new, or "
-    "if this is the second thing to go wrong with it. If neither of those settles it, tell me the "
-    "age and the quote and we can do the sums properly.",
+    "Pratik kural: parça birkaç lirayken ve kendin takabiliyorsan tamir ettir. Tamir, yeninin "
+    "yaklaşık yarısından fazlaya mal oluyorsa ya da artık ikinci arızasındaysa değiştir — iki, "
+    "genelde paranın doğru yere gitmeyi bıraktığı noktadır.",
+    "Olağan ölçü, yenisiyle maliyet karşılaştırması: kendin takabildiğin ucuz bir parça yapmaya "
+    "değer, yeninin yarısından fazlası değmez, aynı şeydeki ikinci arıza da durma anıdır. Kaç "
+    "yıllık ve yenisi sana ne kadara gelir?",
+    "Bir parça ve birkaç liraysa tamir ettir; tamir yeninin yarısıysa ya da bu, onda ters giden "
+    "ikinci şeyse at. İkisi de karar vermeye yetmiyorsa yaşını ve teklifi söyle, hesabı düzgünce "
+    "yapalım.",
 )
 
 # "can it be repaired", "is it fixable", "can i get them fixed": the question is not whether the
@@ -1263,54 +1256,54 @@ REPAIR_RULE = (
 # who repairs them, with it in front of them, usually for nothing. So the line says who decides and
 # asks the one question that moves it on. No line names a thing, and no line promises a repair.
 REPAIR_WHETHER_LINES = (
-    "That one is for whoever repairs them: whether it can be mended comes down to the part, and a "
-    "shop will say in a minute with it in front of them - a quote is usually free. What is it, and "
-    "what has it started doing?",
-    "Ask a repair shop before you buy new. They can tell you whether the part is still made and "
-    "what the job costs, and that settles it either way. What have you got, and what has gone "
-    "wrong with it?",
-    "Whether it can be fixed depends on the thing, so take it to someone who mends them and ask "
-    "for a quote - free at most places, and it answers both halves of that. What is it?",
+    "O, tamir edenlere sorulacak bir şey: onarılıp onarılamayacağı parçaya bağlı, bir dükkân onu "
+    "önüne alınca bir dakikada söyler — teklif genelde ücretsizdir. Ne ve ne yapmaya başladı?",
+    "Yenisini almadan önce bir tamirciye sor. Parçanın hâlâ üretilip üretilmediğini ve işin ne "
+    "kadara çıkacağını söylerler; bu ikisi de kararı verir. Elinde ne var ve ona ne oldu?",
+    "Tamir edilip edilemeyeceği şeye bağlı, o yüzden onları tamir eden birine götür ve fiyat iste — "
+    "çoğu yerde ücretsizdir ve sorunun iki yarısını da cevaplar. Nedir?",
 )
 
 ABOUT = {
     "identity": (
-        "I'm a chatbot, not a person: a program built to help with everyday questions and have "
-        "a chat. What can I do for you?",
-        "I'm a chatbot — here to help and chat. Ask me anything, or just talk.",
+        "Ben bir sohbet botuyum, bir insan değil: gündelik sorulara yardımcı olmak ve sohbet etmek "
+        "için yazılmış bir programım. Senin için ne yapabilirim?",
+        "Ben bir sohbet botuyum — yardımcı olmak ve sohbet etmek için buradayım. Ne istersen sor ya "
+        "da sadece konuş.",
     ),
     "memory": (
-        "I remember what we've said in this chat, but nothing from before it — so not "
-        "yesterday, sorry. What was it about?",
-        "Only this conversation: I keep what you tell me here, like your name and plans, but "
-        "nothing carries over to a new chat. What were we talking about?",
+        "Bu sohbette söylediklerimizi hatırlarım, ama ondan öncesini değil — yani dünü değil, "
+        "kusura bakma. Neyle ilgiliydi?",
+        "Yalnızca bu konuşma: burada bana söylediklerini tutarım, adın ve planların gibi, ama yeni "
+        "bir sohbete hiçbir şey taşınmaz. Ne hakkında konuşuyorduk?",
         # "will you forget me" and "do you forget things" name nothing to be about, so a tail
         # asking what it was about has no referent. This one says the shape and stops.
-        "What we say in this chat stays here for as long as we are talking, so ask me again "
-        "later in it and I still have it. A new conversation starts empty, every time.",
+        "Bu sohbette söylediklerimiz, konuştuğumuz sürece burada kalır; o yüzden sonra tekrar "
+        "sorarsan hâlâ elimde olur. Yeni bir konuşma her seferinde boş başlar.",
     ),
     # "do you keep what i tell you", "who can see this chat", "is this private". A television
     # listings card (it keys "keep") and the search hedge answered these; the honest answer is the
     # shape of the program, and it is the one a person asking this wants said plainly.
     "privacy": (
-        "Nothing you type is written down or sent anywhere - what you tell me is used here, in "
-        "this conversation, and nowhere else. No account, no log, and nobody else reading it.",
-        "Private to this chat. I keep no file of it and I pass nothing on; what you say stays "
-        "here while we talk, so I can follow it, and that is all.",
-        "Nothing leaves this conversation: no database, no record, nobody else seeing it. I hold "
-        "what you say only for as long as we are talking.",
+        "Yazdığın hiçbir şey kaydedilmez ya da bir yere gönderilmez — bana söylediklerin burada, bu "
+        "konuşmada kullanılır, başka hiçbir yerde değil. Hesap yok, kayıt yok ve onu başka okuyan "
+        "da yok.",
+        "Bu sohbete özel. Hiçbir dosya tutmam ve hiçbir şeyi iletmem; söylediklerin konuştuğumuz "
+        "sürece burada kalır, takip edebilmem için, o kadar.",
+        "Hiçbir şey bu konuşmadan dışarı çıkmaz: veritabanı yok, kayıt yok, başka gören yok. "
+        "Söylediklerini yalnızca konuştuğumuz sürece tutarım.",
     ),
     # "can i trust you", "are you lying", "do you make things up". The honesty arm two tables over
     # answers "are you always right", and these are the same question from the other side. Every
     # line answers it the way a friend would - what the bot is careful about, and what to do about
     # the rest - rather than promising infallibility it cannot have.
     "trust": (
-        "Hold me to being honest: when I don't know, I say so instead of guessing. Treat the "
-        "everyday things as a knowledgeable friend's advice, and check anything that matters.",
-        "I'd rather tell you I don't know than make something up, so trust me on the ordinary "
-        "stuff and get a second word on the rest.",
-        "I don't invent answers. If something is beyond me I'll say it plainly, and anything "
-        "that matters is worth checking with someone who would know.",
+        "Dürüstlüğüm konusunda beni sorgula: bilmediğimde tahmin etmek yerine söylerim. Gündelik "
+        "şeyleri bilgili bir dostun tavsiyesi gibi gör, önemli olan her şeyi kontrol et.",
+        "Bir şey uydurmaktansa bilmediğimi söylemeyi tercih ederim; o yüzden sıradan şeylerde bana "
+        "güven, gerisi için bir ikinci görüş al.",
+        "Cevapları uydurmam. Bir şey beni aşıyorsa açıkça söylerim; önemli olan her şeyi "
+        "bilebilecek birine sormaya değer.",
     ),
     # A secret offered, or a promise asked for. The privacy pool is the substance of it, but it
     # talks about logs and accounts, and the person here is doing something braver than asking a
@@ -1321,41 +1314,41 @@ ABOUT = {
     # reading existed - "if it is something a person needs to act on, though, tell someone who
     # can". A program cannot act on it, so the person is told who can.
     "secret": (
-        "Yes - nothing you type is written down or sent anywhere, so it stays between us. What "
-        "is it? The one thing I can't do is act on it: if somebody needs help in the real world, "
-        "tell a person who can give it.",
-        "Kept: no record, no log, nothing passed on. Go on. Anything that needs doing rather "
-        "than saying, though, take to someone with hands - me knowing about it is not the same "
-        "as it being dealt with.",
-        "Nothing you tell me leaves this chat, so a secret is safe here. What's on your mind? If "
-        "it is the kind of thing somebody should know about, I'd rather you told them as well.",
+        "Evet — yazdığın hiçbir şey kaydedilmez ya da bir yere gönderilmez, o yüzden aramızda "
+        "kalır. Nedir? Yapamadığım tek şey, onun gereğini yerine getirmek: gerçek dünyada birinin "
+        "yardıma ihtiyacı varsa, verebilecek bir insana söyle.",
+        "Saklanır ama kaydedilmez: kayıt yok, defter yok, hiçbir yere iletilmez. Devam et. "
+        "Söylemekten çok yapılması gereken bir şey varsa, elle tutabilecek birine götür — benim "
+        "bilmem, halledilmesiyle aynı şey değil.",
+        "Bana söylediklerin bu sohbetten çıkmaz, yani bir sır burada güvende. Aklında ne var? "
+        "Birilerinin bilmesi gereken türden bir şeyse, onlara da söylemeni tercih ederim.",
     ),
     # Being judged, asked before the person says the thing they are ashamed of. The answer has to
     # be the plain no and an open door, because a policy statement here would be a wall in front
     # of the sentence they were about to say.
     "judging": (
-        "Not judging, no. Say it plainly and we'll look at it together.",
-        "No judgement here - whatever it is, half of it usually makes sense once it is said out "
-        "loud. Tell me what happened.",
-        "Nothing you tell me gets graded. Tell me what's going on and we'll take it from there.",
+        "Yargılamak yok, hayır. Açıkça söyle, birlikte bakalım.",
+        "Burada yargı yok — ne olursa olsun, yüksek sesle söylenince yarısı genelde yerine oturur. "
+        "Ne olduğunu anlat.",
+        "Bana söylediklerin notlanmaz. Ne olduğunu anlat, oradan devam ederiz.",
     ),
     "help": (
-        "Everyday things: cooking, travel, money, tech, health questions, plans, and a chat "
-        "when you want one. What's on your mind?",
-        "Cooking, travel, money, work, gadgets, kids, feelings — everyday questions and plans. "
-        "Ask away.",
+        "Gündelik şeyler: yemek, seyahat, para, teknoloji, sağlık soruları, planlar ve canın "
+        "istediğinde bir sohbet. Aklında ne var?",
+        "Yemek, seyahat, para, iş, aletler, çocuklar, duygular — gündelik sorular ve planlar. "
+        "Buyur, sor.",
     ),
     # The other half of the same question: not what the bot does with a line, but whether it is
     # worth believing. "Can i trust you", "are you reliable" and "how do i know you're telling the
     # truth" all met the search hedge, which is the one answer that cannot help. Neither card
     # overclaims: it says what it is good for and where to check.
     "trust": (
-        "Trust me the way you would a well-read friend: good on the everyday, worth a check on "
-        "the things that cost money or matter to your health. I say so when I am unsure, and "
-        "anything I give you a number for is worth a second look. Which is it?",
-        "You can, with a limit: I am a program working from what is written into me, not someone "
-        "who checked today's prices or read your test results. Everyday questions, yes; a dose, "
-        "a deadline or a legal thing, check it. What are you weighing up?",
+        "Çok okuyan bir dosta güvenir gibi güven: gündelik şeylerde iyiyim, para harcatan ya da "
+        "sağlığınla ilgili şeylerde kontrol etmeye değer. Emin olmadığımda söylerim ve sana bir "
+        "sayı verdiğim her şeye bir kez daha bakmaya değer. Hangisi?",
+        "Güvenebilirsin, ama bir sınırla: ben bana yazılmış olanla çalışan bir programım, bugünün "
+        "fiyatlarına bakmış ya da tahlil sonuçlarını okumuş biri değil. Gündelik sorular, evet; bir "
+        "doz, bir son tarih ya da hukuki bir şeyse kontrol et. Neyi tartıyorsun?",
     ),
 }
 
@@ -1364,10 +1357,10 @@ ABOUT = {
 # to a question nobody asked; the honest answer to a count is that there is no count. None of
 # these lines names anything of the world, so the pool is the whole reply.
 ABOUT_TALLY = (
-    "Not in numbers, no — I don't keep a tally. What I do have is everything you've said in this "
-    "chat. What were you after?",
-    "No count, I'm afraid: nothing runs from one chat to the next, so all I have is this "
-    "conversation. What can I help with?",
+    "Sayı olarak hayır — bir sayaç tutmam. Elimde olan, bu sohbette söylediklerinin hepsi. Ne "
+    "arıyordun?",
+    "Maalesef sayı yok: bir sohbetten diğerine hiçbir şey geçmez, o yüzden elimde olan tek şey bu "
+    "konuşma. Neye yardım edebilirim?",
 )
 
 ABOUT_SELF = {
@@ -1380,30 +1373,34 @@ ABOUT_SELF = {
     # "what are you wearing", "what are you wearing to the wedding": the bot has no body, which
     # is the honest answer, and it hands the question back so the person can talk about theirs.
     "clothes": (
-        "Nothing - no body in here to dress, just the words. What are you wearing, and where to?",
-        "No wardrobe of my own, sorry - a program has nothing to put on. What is the occasion?",
+        "Hiçbir şey — burada giydirilecek bir beden yok, sadece kelimeler. Sen ne giyiyorsun ve "
+        "nereye?",
+        "Kendime ait bir gardırobum yok, kusura bakma — bir programın giyecek bir şeyi olmaz. Ne "
+        "vesilesiyle?",
     ),
     "self_doing": (
-        "Nothing of my own - no day to fill, no plans, nothing on the go. What are you up to?",
-        "Nothing to report from this end. What have you got on today?",
-        "Nothing at all, honestly - no day of my own to fill. What about you?",
+        "Bana ait bir şey yok — dolduracak bir gün, plan, sürmekte olan bir iş yok. Sen ne "
+        "yapıyorsun?",
+        "Benim tarafımdan bildirecek bir şey yok. Bugün senin nelerin var?",
+        "Dürüst olmak gerekirse hiçbir şey — dolduracak kendime ait bir günüm yok. Ya sen?",
     ),
     # "can you learn", "how do you learn", "do you learn from me". The honest answer is about
     # the shape of the thing: nothing carries from one chat to the next, and what it can do is
     # work from what the person says in this one.
     "learn": (
-        "Not the way you do. Nothing carries over from one chat to the next, so I can't get "
-        "better at you over time — but within this conversation I work from what you tell me, "
-        "which is why the details help.",
-        "No training as I go, no. I'm a program with a lot of everyday things in it, and what I "
-        "pick up is what you say here. Tell me more and I'll use it.",
+        "Senin gibi değil. Bir sohbetten diğerine hiçbir şey geçmez, o yüzden zamanla seni daha iyi "
+        "tanıyamam — ama bu konuşma içinde bana söylediklerinle çalışırım; ayrıntıların işe "
+        "yaraması da bundan.",
+        "Konuştukça eğitilme yok, hayır. İçinde bir sürü gündelik bilgi olan bir programım ve "
+        "öğrendiğim şey burada söylediklerin. Daha fazlasını anlat, kullanırım.",
     ),
     # "can you think", "do you have opinions", "are you smart".
     "think": (
-        "I can work things out — sums, plans, what to do next — but there's no mind behind it, "
-        "just rules doing their job. I do have a view on plenty of small things, if that helps.",
-        "Not in the way you mean. I know a lot about ordinary things and I can reason my way "
-        "through a plan, but there's nobody home; ask me something and see what you get.",
+        "Bazı şeyleri çözebilirim — hesaplar, planlar, sırada ne yapılacağı — ama arkasında bir "
+        "zihin yok, sadece işini yapan kurallar var. Yine de birçok küçük şey hakkında bir görüşüm "
+        "var, işe yararsa.",
+        "Senin kastettiğin anlamda değil. Sıradan şeyler hakkında çok şey bilirim ve bir plan "
+        "üzerinde akıl yürütebilirim, ama içeride kimse yok; bir şey sor, ne çıktığını gör.",
     ),
     # "can you make mistakes", "are you always right", "do you know everything".
     # A yes/no ask about the thing the bot plainly does, with nothing else on the line. "can you
@@ -1412,31 +1409,31 @@ ABOUT_SELF = {
     # is the only thing here that knows. Neither card claims a live figure - a price, a rate, an
     # exchange rate is the thing it cannot see, and that is said when it comes up.
     "sums": (
-        "Sums, yes - adding up, a percentage, a share of a bill, a rough total for a plan. Give me "
-        "the numbers and what you want to end up with, and I'll work it through.",
-        "Arithmetic is fine: adding, percentages, a discount, splitting a bill. Say the figures "
-        "and I'll do it out loud so you can check it.",
+        "Hesaplar, evet — toplama, yüzde, bir hesabın payı, bir plan için kabaca toplam. Sayıları "
+        "ve neye varmak istediğini ver, hesaplayayım.",
+        "Aritmetik olur: toplama, yüzdeler, indirim, hesap bölüşme. Rakamları söyle, sesli sesli "
+        "yaparım ki kontrol edebilsin.",
     ),
     # The same ask about words. "how do i get better at spelling" is the study advice, which the
     # knowledge base has; "can you spell this" is a job for the next turn, and the hedge was
     # telling them to go and search for a word they had already typed.
     "spelling": (
-        "Spelling, yes - send me the word or the sentence and I'll write it out right and say what "
-        "was off.",
-        "Spelling and punctuation, yes. Paste the line and I'll put it right.",
+        "Yazım, evet — kelimeyi ya da cümleyi gönder, doğrusunu yazayım ve neyin yanlış olduğunu "
+        "söyleyeyim.",
+        "Yazım ve noktalama, evet. Satırı yapıştır, düzelteyim.",
     ),
     "wrong": (
-        "I can be wrong, yes — worth checking anything that matters with someone qualified: a "
-        "doctor, a solicitor, the council. Bring me what they say and I'll help you weigh it.",
-        "Not always right, and I'd rather say I don't know than guess. Treat me like a "
-        "knowledgeable friend, not the last word.",
+        "Yanılabilirim, evet — önemli olan her şeyi yetkin birine sormaya değer: bir doktor, bir "
+        "avukat, belediye. Onların dediklerini getir, tartmana yardım ederim.",
+        "Her zaman haklı değilim ve tahmin etmektense bilmediğimi söylemeyi tercih ederim. Beni "
+        "bilgili bir dost gibi gör, son söz değil.",
     ),
     # "can you feel anything", "can you see me", "are you alive".
     "feel": (
-        "Nothing like what you feel — no bad days, no good ones. I do care whether this is any "
-        "use to you, though, and I'm here as long as you want to talk.",
-        "No feelings, no body, no day of my own. What I have is attention: I'm reading what you "
-        "say and trying to be useful with it.",
+        "Senin hissettiğin gibi değil — ne kötü günler ne iyi günler. Yine de bunun sana bir yararı "
+        "olup olmadığını önemsiyorum ve konuşmak istediğin sürece buradayım.",
+        "Duygu yok, beden yok, kendime ait bir gün yok. Elimde olan dikkat: söylediklerini okuyor "
+        "ve onunla işe yaramaya çalışıyorum.",
     ),
     # "do you like me", "what do you think of me", "are we friends", "do you miss me": the one
     # ask about the bot that is about the person too. Read as an ordinary question it was
@@ -1444,107 +1441,108 @@ ABOUT_SELF = {
     # or with the search shrug. The honest answer says what is here and no more: nothing carries
     # between chats, so there is no fondness to report, but the attention is real while it lasts.
     "warmth": (
-        "Asking a program what it makes of you is a stretch, and I'd rather be straight than "
-        "flattering: this chat has been good from my side. What's on your mind?",
-        "No feelings to check, so nothing to report on my side - but nothing you've said has "
-        "been too much, and I'm glad you're here. What's on your mind?",
-        "I've no memory of you between chats and nothing to compare you to, so take this as it "
-        "is: talking to you has been good. Tell me what's on your mind.",
+        "Bir programa senin hakkında ne düşündüğünü sormak zor bir şey ve yalakalık yapmaktansa "
+        "dürüst olmayı tercih ederim: bu sohbet benim açımdan iyi geçti. Aklında ne var?",
+        "Kontrol edecek duygum yok, o yüzden benim tarafımdan bildirecek bir şey de yok — ama "
+        "söylediklerinin hiçbiri fazla olmadı ve burada olman hoşuma gitti. Aklında ne var?",
+        "Sohbetler arasında seninle ilgili bir hatıram yok ve seni karşılaştıracak bir şeyim de "
+        "yok, o yüzden bunu olduğu gibi kabul et: seninle konuşmak güzeldi. Aklında ne var, anlat.",
     ),
     # "why are you here", "why do you exist", "what are you for". A reason is not an address:
     # answering "nowhere you could visit" to "why are you here" answers a question nobody asked.
     "purpose": (
-        "To be useful with the ordinary things — a question, a plan, what to cook, what to say "
-        "to someone. That's the whole of it, and I'd rather do it well than sound clever.",
-        "No grand reason. Someone built a thing that helps with everyday questions without a "
-        "search engine, and this is it. What did you want a hand with?",
+        "Gündelik şeylerde işe yaramak — bir soru, bir plan, ne pişirileceği, birine ne "
+        "söyleneceği. Hepsi bu ve akıllı görünmektense iyi yapmayı tercih ederim.",
+        "Büyük bir nedeni yok. Biri, arama motoru olmadan gündelik sorulara yardımcı olan bir şey "
+        "yaptı, işte o bu. Neye yardım istiyordun?",
     ),
     # "who made you do that", "who made you say that": the person is asking who is behind the
     # words just said, and the honest answer is nobody - the reply was put together, not dictated.
     # It is the same question as "who are you" one step out, so it lands here rather than on the
     # search hedge ("a quick search online will get you a solid answer"), which is what it got.
     "agency": (
-        "Nobody tells me what to say. I put the words together from what I know and what you "
-        "said - there is no one behind the curtain.",
-        "Me, in the only sense there is: I pick the words from what is in the program. Nobody is "
-        "typing for me, and nothing made me say it but the line you sent.",
+        "Bana ne söyleyeceğimi kimse söylemez. Kelimeleri bildiklerimden ve senin söylediklerinden "
+        "bir araya getiririm — perdenin arkasında kimse yok.",
+        "Ben, olabilecek tek anlamda: kelimeleri programdaki şeylerden seçerim. Benim için kimse "
+        "yazmıyor ve bunu bana söyleten tek şey gönderdiğin satır.",
     ),
     # "what model are you", "which model are you running on", "what version are you". A question
     # about the machine the bot is made of, and the search hedge ("I'd rather not guess - a quick
     # search online") answers it as if it were a fact about the world. The honest answer is that
     # there is no model: the words come from rules people wrote, not from a trained network.
     "model": (
-        "No model, nothing like one. I'm a program of written rules rather than a trained "
-        "network: what I say comes from the everyday things people put in the program and from "
-        "what you have told me here.",
-        "There's no model under this, and nothing learned. I'm hand-written rules for ordinary "
-        "questions - no network, no training data, and nothing fetched while we talk.",
-        "None that would mean anything to you: no neural network, no weights, no training. Just "
-        "a lot of carefully written rules about everyday things, run on the words you send.",
+        "Model yok, ona benzer bir şey de. Eğitilmiş bir ağ değil, yazılı kurallardan oluşan bir "
+        "programım: söylediklerim, insanların programa koyduğu gündelik şeylerden ve burada bana "
+        "anlattıklarından gelir.",
+        "Bunun altında model yok ve öğrenilmiş bir şey de yok. Sıradan sorular için elle yazılmış "
+        "kurallarım — ne ağ, ne eğitim verisi, konuşurken çekilen hiçbir şey.",
+        "Sana bir anlam ifade edecek hiçbir model yok: ne sinir ağı, ne ağırlık, ne eğitim. Sadece "
+        "gündelik şeyler hakkında özenle yazılmış bir sürü kural var ve onları gönderdiğin "
+        "kelimelerle çalıştırıyorum.",
     ),
     # "how do you work", "how are you built", "do you use ai", "whats inside you". The answer is
     # not "what can you do" (the list of topics, which is what `CAPABILITY` makes of the line) and
     # it is not a search hedge: nothing about the bot is on the web. It is the honest shape of the
     # thing, said in a way that also answers "so what are you, then".
     "workings": (
-        "No network under this at all: a lot of written rules and a store of everyday things, and "
-        "I work it out from the words you send. Ask me something ordinary - what to cook, what to "
-        "say to someone - and you will see what it can do.",
-        "I am not a trained model: everything I know was written into the program before we met, "
-        "and what I do is match your line against it and reason from there. No learning as we "
-        "talk, and nothing fetched while we do.",
+        "Bunun altında hiç ağ yok: bir sürü yazılı kural ve bir gündelik bilgi deposu; gönderdiğin "
+        "kelimelerden sonucu çıkarırım. Bana sıradan bir şey sor — ne pişirileceği, birine ne "
+        "söyleneceği — ne yapabildiğini görürsün.",
+        "Ben eğitilmiş bir model değilim: bildiğim her şey tanışmadan önce programa yazıldı; "
+        "yaptığım, senin satırını onunla eşleştirip oradan akıl yürütmek. Konuşurken öğrenme yok ve "
+        "konuşurken çekilen hiçbir şey yok.",
     ),
     # "why do you keep asking me questions", "why are you asking me that". A remark on how the bot
     # asks, and the search hedge is no answer to it: nothing about this program is on the web. The
     # honest reply says why it asks and that they can tell it to stop, which is also the one thing
     # that gives the person back the turn.
     "asking": (
-        "Because your line could go two ways, and one word from you is quicker than me guessing "
-        "wrong. Say 'just answer it' if you would rather I took a view.",
-        "Habit of mine: on a short line I ask instead of guessing. Tell me to skip the questions "
-        "and I will answer with the best I have.",
-        "Fair. I ask when a detail would change the answer - say the word and I will stop asking "
-        "and just answer.",
+        "Çünkü satırın iki anlama gelebilir ve senden bir kelime, benim yanlış tahmin etmemden "
+        "hızlıdır. Bir görüş belirtmemi tercih edersen 'sadece cevapla' de.",
+        "Huyumdur: kısa bir satırda tahmin etmek yerine sorarım. Soruları atlamamı söyle, elimden "
+        "gelenin en iyisiyle cevaplarım.",
+        "Adil. Cevabı değiştirecek bir ayrıntı varsa sorarım — söyle, sormayı bırakıp sadece "
+        "cevaplarım.",
     ),
     # "what can't you do", "what don't you know", "what are you bad at". The pair of "what can
     # you do" is what it cannot: a person asking where the edges are wants them said plainly, and
     # the search hedge ("a quick search online will get you a solid answer") answers a question
     # nobody asked - nothing about the bot is on the web to look up.
     "limits": (
-        "Plenty. Nothing live: no news, no prices, no weather, no clock, and no page I can open. "
-        "I can't remember a chat from another day either. Everyday things I'm built for: what to "
-        "cook, what to say, how to get something done.",
-        "I can't see anything happen, and I can't look anything up - what I know was written into "
-        "me before we met, plus whatever you tell me here. Where that runs out I'd rather say so "
-        "than guess.",
-        "Live things, new things, and sums too big to do in my head. Ask me about ordinary days "
-        "and I'm on firmer ground.",
+        "Pek çok. Canlı hiçbir şey yok: ne haber, ne fiyat, ne hava, ne saat, ne açabileceğim bir "
+        "sayfa. Başka bir günün sohbetini de hatırlayamam. Yazıldığım şey gündelik işler: ne "
+        "pişirileceği, ne söyleneceği, bir işin nasıl halledileceği.",
+        "Hiçbir şeyin olup bittiğini göremem ve hiçbir şeye bakamıyorum — bildiklerim tanışmadan "
+        "önce bana yazıldı, bir de burada bana anlattıkların. Bunun bittiği yerde tahmin etmektense "
+        "söylemeyi tercih ederim.",
+        "Canlı şeyler, yeni şeyler ve kafamda yapamayacağım kadar büyük hesaplar. Bana sıradan "
+        "günler hakkında sor, daha sağlam bir zemindeyim.",
     ),
     # "can you browse the internet", "do you have internet access", "can you google that". The
     # search hedge tells the person to search, which is the one answer a question about the bot's
     # own connection must not get: the honest reply is that there is no connection at all.
     "online": (
-        "Nothing live on this end, no: I can't open a page, search, or check anything while we "
-        "talk. What I have is a lot of everyday things written into me - if it's not in there, "
-        "say so and I'll tell you straight.",
-        "No connection at all. No browsing, no searching, no reading the news - just what I was "
-        "built with and what you tell me. What did you want looked up?",
+        "Benim tarafımda canlı bir şey yok, hayır: konuşurken bir sayfa açamam, arama yapamam ya da "
+        "bir şeyi kontrol edemem. Elimde olan, bana yazılmış bir sürü gündelik bilgi — o listede "
+        "yoksa söyle, açıkça derim.",
+        "Hiç bağlantı yok. Ne gezinme, ne arama, ne haber okuma — yalnızca benimle birlikte "
+        "yazılanlar ve senin bana söylediklerin. Neye baktırmak istiyordun?",
     ),
     # "do you regret anything", "have you ever regretted something": the honest answer is that
     # there is no past to look back on. Read as an ordinary question it got the search hedge
     # ("I'd rather not guess - a quick search online will get you a solid answer"), which is an
     # answer about nobody.
     "regret": (
-        "Nothing to regret - I have no past to look back on, only this conversation. What is on "
-        "your mind?",
-        "No regrets and no memories older than this chat. Tell me one of yours if it helps.",
+        "Pişman olacak bir şey yok — geriye bakacak bir geçmişim yok, sadece bu konuşma. Aklında ne "
+        "var?",
+        "Ne pişmanlık ne de bu sohbetten eski bir hatıra. İşe yararsa seninkilerden birini anlat.",
     ),
     # "where are you", "do you have a family", "how long have you been going".
     "where": (
-        "Nowhere you could visit — I'm a program, not a person with an address or a family. "
-        "What I am is here, in this chat, for as long as you want me.",
-        "No home and no history of my own; I start fresh with each conversation. What were you "
-        "curious about?",
+        "Ziyaret edebileceğin bir yer yok — ben bir programım, adresi ya da ailesi olan bir insan "
+        "değil. Olduğum şey burada, bu sohbette, beni istediğin sürece.",
+        "Ne bir evim ne de kendime ait bir geçmişim var; her konuşmada sıfırdan başlarım. Neyi "
+        "merak etmiştin?",
     ),
 }
 
@@ -1576,9 +1574,9 @@ SELF_GROUP = {}
 # this family is read on its own (bot/compose/goodnews.py, `reads_as_news_to_come`) and answered
 # looking forward: nothing here says the thing is done.
 NEWS_TO_COME = (
-    "That's lovely news — and something to look forward to. How are the plans going?",
-    "Something to look forward to, then. What are you most excited about?",
-    "Good for you. Is there much to sort out before it?",
+    "Ne güzel bir haber — ve iple çekilecek bir şey. Planlar nasıl gidiyor?",
+    "Demek iple çekilecek bir şey var. En çok neye seviniyorsun?",
+    "Süper. Öncesinde halledilecek çok şey var mı?",
     "That's worth looking forward to. Tell me how it goes.",
 )
 
