@@ -696,10 +696,23 @@ ALO 183 / 114 / 155. Ayrıntı § 0.5.
 PowerShell'de satır içi Python Türkçe karakteri bozar — yardımcı `.py` dosyası yaz.
 Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
 
+### İP-07 ilerleme (2026-12-07)
+
+`bot/compose/fallback.py` **bitti** (95 düzyazı dizesi, `8401ed2`).
+`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **350'si** Türkçe
+(`bfc78d2`, `e776015`, `aff30f9`); **949 dize kaldı**.
+
+Araçlar genelleştirildi: `listbatch.py <rel> <start> <count> [--with-ph]` —
+herhangi bir dosyada pencere açar; `apply_generic.py` aynen çalışır.
+Yer tutuculu dize sayısı `fallback_data.py`'de 88; onlar ayrı turda ele alınacak
+(`{subj}/{obj}/{they}` İngilizce zamirle doluyor — çeviriden önce doldurma kararı gerek).
+
+**Kalan iş:** `fallback_data.py`'de ~16 pencere; sonra `fallback_chain.py`,
+`fallback_pools.py`, `LINGERED_LINE` ve `compose/` kalanı.
+
 ### Sıradaki iki hedef (öneri sırası)
 
-1. **İP-07 — `bot/compose/fallback.py`**: bilinmeyen her satırda İngilizce
-   "I'm not sure about that one…" dönüyor; en çok görünen İngilizce metin bu.
+1. **İP-07 — `bot/compose/fallback_data.py` kalanı** (949 dize, yer tutucusuzlar önce).
    Ardından `compose/LINGERED_LINE` (`chat.py` `REPLIES["ill_lasting"]` bunu kullanıyor).
 2. **İP-06 — `bot/modules/` kalanı**: `chat.py` diğer tabloları (`NEWS_REPLIES`,
    `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra `answers.py` (151), `grief.py` (79),
