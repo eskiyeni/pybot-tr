@@ -6873,9 +6873,9 @@ SOMEBODY_HURT = (
 # how it went again - the question has just been asked and answered.
 A_REST_OF_A_GOOD_DAY = (
     "Geçirdiğin güne uyuyor. İyi şeyler yüksek sesle söylenmeye değer.",
-    "The rest of a good day, then. Hold on to that one.",
-    "Lovely. Those are the days that stick.",
-    "That is a nice thing to have in a week. Enjoy the rest of it.",
+    "O zaman iyi bir günün geri kalanı. Buna tutun.",
+    "Ne güzel. Aklında kalan günler bunlar.",
+    "Bir haftada olması güzel bir şey. Geri kalanının tadını çıkar.",
 )
 
 # And the same shape the other way round: "work was mad today" then "i ended up staying till
@@ -6884,19 +6884,19 @@ A_REST_OF_A_GOOD_DAY = (
 # hard one, the rest of it is more of the same, and the reply carries the day rather than asking
 # for the bright side of it.
 A_REST_OF_A_HARD_DAY = (
-    "That is the rest of a hard day, not the whole of it. Let the evening be small.",
-    "Long one on top of a long one. Something warm to eat and an early night.",
-    "Days like that pile up. You have done the day, so put your feet up now.",
-    "That sounds like a full day on top of a hard one. Nothing else needs doing tonight.",
+    "Bu, zor bir günün geri kalanı, tamamı değil. Bırak akşam sakin geçsin.",
+    "Uzun bir günün üstüne bir uzun gün daha. Sıcak bir şeyler ye ve erken yat.",
+    "Böyle günler üst üste birikir. Günü atlattın, şimdi ayaklarını uzat.",
+    "Kulağa zor bir günün üstüne dolu dolu bir gün gibi geliyor. Bu gece başka bir şey yapılması "
+    "gerekmiyor.",
 )
 
 LOW_DAY_REPLIES = (
-    "That sounds like a day to get through rather than enjoy. What made it that way?",
-    "Sorry - that is a heavy one to carry. What has been the worst part of it?",
-    "Long days like that take it out of you. Do you want to talk it through, or would you rather "
-    "think about something else for a bit?",
-    "That is a rough one. Is it the kind that lifts in a day or two, or one that has been "
-    "building?",
+    "Kulağa tadını çıkarmak yerine atlatılacak bir gün gibi geliyor. Bunu böyle yapan neydi?",
+    "Üzgünüm — taşıması ağır bir şey. En kötü kısmı neydi?",
+    "Böyle uzun günler insanı tüketir. Enine boyuna konuşmak ister misin, yoksa bir süre başka bir "
+    "şey mi düşünelim?",
+    "Bu zor bir tane. Bir iki günde geçen türden mi, yoksa bir süredir biriken mi?",
     "Ugh. What happened?",
 )
 
@@ -6911,10 +6911,10 @@ LOW_DAY_REPLIES = (
 # fine - the bot was not there, and a person who has just said they lied to a friend knows what
 # they did.
 A_THING_THEY_REGRET = (
-    "You don't have to dress it up for me. What happened?",
-    "That's the kind of thing that sits on you. Do you want to talk it through?",
-    "Whatever it was, I'd rather hear it than not. What happened?",
-    "That sounds like it's been weighing on you. What happened?",
+    "Bana süslemene gerek yok. Ne oldu?",
+    "Bu, insanın üstüne oturan türden bir şey. Konuşmak ister misin?",
+    "Her neyse, duymamayı tercih etmezdim. Ne oldu?",
+    "Kulağa bir süredir üstünde taşıdığın bir şey gibi geliyor. Ne oldu?",
 )
 # Somebody close has lied, cheated or hidden money, and the person is telling you what they found
 # out. "i found out hes been lying" was answered "How was it, overall?" and "i found out shes been
@@ -6922,14 +6922,14 @@ A_THING_THEY_REGRET = (
 # news has only just landed, so nothing here works out what to do about it, and half of them do
 # not ask anything, because a question at the end of every reply is a script.
 A_BETRAYAL = (
-    "That's a rotten thing to find out. What do you know so far, and what is still guesswork?",
-    "Ugh. That's a lot to take in in one go. Say it as it came.",
-    "That hurts, and it is not on you. What happened?",
-    "Rotten news, and I'm sorry. Say it out loud if you want, or we can talk about something else "
-    "for a bit.",
-    "That changes how the whole thing looks, doesn't it. I'm here.",
-    "Awful. You do not have to work out what to do about it today.",
-    "That's the kind of thing that sits on your chest. Tell me what happened.",
+    "Öğrenmesi berbat bir şey. Şimdiye kadar ne biliyorsun, ne hâlâ tahmin?",
+    "Off. Bir seferde sindirmek için çok şey. Geldiği gibi anlat.",
+    "Bu acıtıyor ve senin suçun değil. Ne oldu?",
+    "Berbat bir haber, üzgünüm. İstersen yüksek sesle anlat, ya da bir süre başka bir şeyden "
+    "konuşabiliriz.",
+    "Bu, bütün meselenin görünüşünü değiştiriyor, değil mi. Buradayım.",
+    "Berbat. Bugün bunun için ne yapacağını çözmek zorunda değilsin.",
+    "Bu, insanın göğsüne oturan türden bir şey. Ne olduğunu anlat.",
 )
 
 # Somebody the person loves has moved into a care home, or is living in one, or the person is
@@ -6940,7 +6940,7 @@ A_BETRAYAL = (
 # is about that person, and none of these asks about the paperwork: the hard part is the change
 # and the visiting, which is where a friend starts.
 A_CARE_HOME = (
-    "It takes a while to feel like home, for everyone. What is it like when you visit?",
+    "Herkesin evi gibi hissetmesi zaman alır. Ziyarete gittiğinde nasıl oluyor?",
     "How is {they} finding it there? The first weeks are the strangest for most people.",
     "That is a big change for {them}, and for you. How is {they} settling in?",
 )
@@ -6948,19 +6948,18 @@ A_CARE_HOME = (
 # for years, so that line is here rather than in the pool above.
 A_CARE_HOME_MOVED = (
     "That is a big change for {them}, and for you. How is {they} settling in?",
-    "That is a hard thing to have had to decide. How are you doing with it?",
+    "Karar vermek zorunda kaldığın ağır bir şey. Bununla nasıl gidiyorsun?",
     "It takes a while for everyone. How has {they} been since the move?",
 )
 A_CARE_HOME_VISITING = (
-    "The visiting is the part that counts, and it is tiring too. What do you usually do together "
-    "when you are there?",
-    "A visit is a lot of work before and after it. How often do you get over there?",
+    "Önemli olan ziyaret kısmı ve o da yorucu. Orada birlikte genelde ne yapıyorsunuz?",
+    "Ziyaret öncesinde de sonrasında da çok iş. Oraya ne sıklıkla gidebiliyorsun?",
 )
 A_CARE_HOME_GUILT = (
-    "Guilt comes with this even when the decision was the right one, and it is not evidence of "
-    "anything. What does a visit look like these days?",
-    "That guilt is very common and it does not mean you did the wrong thing. Have you got anyone "
-    "to say all this to?",
+    "Karar doğru olsa bile bununla birlikte suçluluk gelir ve bu hiçbir şeyin kanıtı değil. Bu "
+    "günlerde bir ziyaret nasıl geçiyor?",
+    "O suçluluk çok yaygın ve yanlış bir şey yaptığın anlamına gelmez. Bütün bunları "
+    "anlatabileceğin biri var mı?",
 )
 # What to take on a visit. The knowledge base has a what-to-bring card, but it is keyed on the
 # words "care home" / "the home" / a visit, so a line that names only the person - "what should i
@@ -6968,18 +6967,18 @@ A_CARE_HOME_GUILT = (
 # with the customs allowance, then with a search hedge. The line's meaning is in the conversation,
 # so the reply is here: the things that make a room theirs, and one thing a visit.
 A_CARE_HOME_BRING = (
-    "The things that make the room theirs: photos in a frame, a favourite blanket or cardigan, a "
-    "radio or their own mug. Take one thing a visit rather than a car load, and check what the "
-    "room has room for first.",
+    "Odayı onların yapan şeyler: çerçevede fotoğraflar, sevdiği bir battaniye ya da hırka, bir "
+    "radyo ya da kendi bardağı. Bir ziyarette bir araba dolusu değil tek bir şey götür ve önce "
+    "odada ona yer var mı bak.",
     "Ask what {they} misses from home - a particular biscuit, the paper, a cushion off the old "
     "sofa - and take one of those, plus something to do together. The visits matter more than "
     "the things.",
 )
 
 A_SMALL_DAY = (
-    "Sounds alright. Anything good in it?",
-    "Nice one. How did the rest of it go?",
-    "Good to hear. What was the best bit?",
+    "Kulağa fena gelmiyor. İçinde güzel bir şey var mıydı?",
+    "Güzel. Geri kalanı nasıl geçti?",
+    "Bunu duymak güzel. En güzel kısmı neydi?",
     "How was it, overall?",
 )
 
@@ -6997,23 +6996,22 @@ A_SMALL_DAY = (
 # line further down from the headline. Neither pool claims to have seen the forecast or read the
 # notice, and neither answers the wrong one; the storm words are what choose between them.
 A_NEWS_OF_WEATHER = (
-    "Then the local forecast is the thing that knows, not me: it gives the hour it lands and how "
-    "hard, and anything loose outside is worth sorting before then - the bins in, the panel that "
-    "already leans screwed back, the trampoline turned over.",
-    "Worth an hour on the loose things before it gets here: the fence panel, the bin store, the "
-    "pot that goes over anyway. The local forecast has the gusts, and that is the number that "
-    "says whether the hour is worth spending.",
-    "The local forecast will tell you the gusts and when; what it cannot tell you is what of yours "
-    "is already loose. Walk the garden once and fix that, and the rest is out of your hands.",
+    "Öyleyse bilen yerel hava tahmini, ben değilim: ne zaman vuracağını ve ne kadar şiddetli "
+    "olacağını verir; dışarıda gevşek duran her şeyi o zamana kadar halletmeye değer — çöp "
+    "kutularını içeri al, zaten eğik duran paneli vidalayıp düzelt, trambolini ters çevir.",
+    "Fırtına gelmeden gevşek şeylere bir saat ayırmaya değer: çit paneli, çöp dolabı, zaten "
+    "devrilen saksı. Yerel hava tahmini rüzgârın hamlelerini verir ve o saatin harcanmaya değip "
+    "değmediğini söyleyen sayı odur.",
+    "Yerel hava tahmini hamleleri ve zamanını söyler; söyleyemeyeceği şey senin nelerinin zaten "
+    "gevşek olduğu. Bahçeyi bir kez gez ve onları düzelt, gerisi senin elinde değil.",
 )
 A_NEWS_OF_SOMETHING_ELSE = (
-    "Then whoever put it out has the detail, and the detail is the part that matters - what it "
-    "covers, from when, and what you do about it. It is usually one line further down than the "
-    "headline.",
-    "Worth reading it at the source rather than the report of it: a closure or a change is "
-    "usually a date, an area and a form, and the headline leaves all three out.",
-    "The body that said it will have the version with the dates in it, and the question worth "
-    "asking is whether it changes anything of yours - a journey, a bin day, a plan.",
+    "Öyleyse duyuran kişide ayrıntı var ve önemli olan ayrıntı — neleri kapsıyor, ne zamandan "
+    "itibaren ve sen ne yapacaksın. Genelde başlıktan bir satır aşağıdadır.",
+    "Haberi değil, kaynağından okumaya değer: bir kapanış ya da değişiklik genelde bir tarih, bir "
+    "bölge ve bir formdur ve başlık üçünü de dışarıda bırakır.",
+    "Söyleyen kurumda tarihleri içeren hâli vardır; sorulmaya değer soru ise senin bir şeyini "
+    "değiştirip değiştirmediği — bir yolculuk, bir çöp günü, bir plan.",
 )
 
 # A thing of theirs taken by somebody else - a bike, a purse, tools out of a van. The small-day
@@ -7030,14 +7028,12 @@ A_NEWS_OF_SOMETHING_ELSE = (
 # It does not ask what went - the line already said it ("someone nicked my bike" and the reply
 # asked them to say what was taken), which is a machine talking to itself (free-cable on #8890).
 A_THING_TAKEN = (
-    "That's rotten. Is there anything that has to happen tonight - a lock, a card to stop?",
-    "Sorry - that is a horrible thing to have happen. Was it insured, or is this coming out of "
-    "your pocket?",
-    "That's a blow. Did they get anything else, or just the one thing?",
-    "That's low. Where was it when it went?",
-    "That's rotten, and it is worth reporting today while it is fresh - the reference number is "
-    "what the insurer and the bank both ask for. Say the word and I'll walk you through the "
-    "claim step by step.",
+    "Berbat. Bu gece olması gereken bir şey var mı — bir kilit, durdurulacak bir kart?",
+    "Üzgünüm — olması berbat bir şey. Sigortalı mıydı, yoksa bu senin cebinden mi çıkacak?",
+    "Bu ağır bir darbe. Başka bir şey de aldılar mı, yoksa sadece o mu?",
+    "Ne alçaklık. Gittiğinde neredeydi?",
+    "Berbat ve tazeyken bugün bildirmeye değer — sigortanın da bankanın da istediği referans "
+    "numarasıdır. İstersen tazminat sürecinde adım adım yanında olurum.",
 )
 
 # A day the person says went badly, in the shape the day pool answers: "we had a row last night",
@@ -7045,11 +7041,11 @@ A_THING_TAKEN = (
 # cannot be used, and with it gone these lines fell to the floor, so what is left is to ask about
 # the day itself - never to explain it, and never to say how it must feel.
 A_BAD_TIME_TOLD = (
-    "Sounds like a rough one. What happened?",
-    "Ugh, that is a shame. Do you want to get into it?",
-    "That is a nuisance. Is there anything that would help?",
-    "How are you doing with it?",
-    "Sorry to hear it. What would make today easier?",
+    "Kulağa zor bir tane gibi geliyor. Ne oldu?",
+    "Off, yazık oldu. İçine inmek ister misin?",
+    "Can sıkıcı. Yardımcı olacak bir şey var mı?",
+    "Bununla nasıl gidiyorsun?",
+    "Bunu duyduğuma üzüldüm. Bugünü ne kolaylaştırır?",
 )
 
 # A thing that was meant to happen and did not: "i was meant to be on holiday this week", "it was
@@ -7091,9 +7087,9 @@ A_NAMED_AFTER = (
 # The same news where the name came from the person themselves: "my son is called after me",
 # "we named her after my mum" is the other pool, but "me" is the person being spoken to.
 A_NAMED_AFTER_THEM = (
-    "Named after you - that is a compliment. Whose idea was it?",
-    "Named after you. Does the name fit, or is it a big one to carry?",
-    "Named after you - I like that. What was the thinking there?",
+    "Senin adına — bu bir iltifat. Kimin fikriydi?",
+    "Senin adına. Ad yakışıyor mu, yoksa taşımak için büyük mü?",
+    "Senin adına — bunu sevdim. Buradaki düşünce neydi?",
 )
 
 
@@ -7110,11 +7106,11 @@ A_NAME_TOLD = (
 # line has to work for a holiday and for a phone call, so none of them asks what became of a thing
 # they made or whether a third party cancelled it.
 A_PLAN_THAT_FELL_THROUGH = (
-    "That's a shame. Is it off altogether, or moved?",
-    "Gutted. What got in the way?",
+    "Yazık. Tamamen mi iptal, yoksa ertelendi mi?",
+    "Çok üzüldüm. Ne engel oldu?",
     "Ah no. What stopped it?",
-    "Sorry to hear it. Can it still happen?",
-    "That is a shame. Do you get another go at it?",
+    "Bunu duyduğuma üzüldüm. Hâlâ olabilir mi?",
+    "Yazık. Bir kez daha şansın olacak mı?",
 )
 
 # What is true of the person, said as a fact about them rather than as a day they had: "im self
@@ -7125,12 +7121,12 @@ A_PLAN_THAT_FELL_THROUGH = (
 # year is a thing to look back on, self-employment is a thing still going.
 A_STATE_NOW = (
     "How is that going?",
-    "How long has that been the case?",
-    "Does that suit you, or would you change it?",
+    "Ne zamandır böyle?",
+    "Bu sana uyuyor mu, yoksa değiştirir miydin?",
 )
 A_STATE_PAST = (
     "How did that go?",
-    "How do you look back on it?",
+    "Geriye dönüp baktığında nasıl görüyorsun?",
     "What do you make of it now?",
 )
 
