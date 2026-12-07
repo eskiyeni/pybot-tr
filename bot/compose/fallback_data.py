@@ -5173,10 +5173,10 @@ AT_THE_TILL = (
 MY_OWN_DAY = (
     "Vardiya çizelgeni buradan göremiyorum, kusura bakma — işine ait hiçbir şey bana ulaşmıyor, o "
     "yüzden saatlerin onu yazan kişide ve işinin koyduğu uygulamada.",
-    "No window on your shifts from this end, sorry: the start and finish times are on the rota, "
-    "with your manager or in the rota app your work uses.",
-    "That one lives on the rota rather than anywhere I can see - your manager has the hours, and "
-    "your contract has the ones they have to keep to.",
+    "Buradan vardiyalarına pencere yok, kusura bakma: başlangıç ve bitiş saatleri çizelgede, "
+    "yöneticinde ya da işinin kullandığı çizelge uygulamasında.",
+    "O, benim görebileceğim bir yerde değil, çizelgede yaşar — saatler yöneticinde, uymak zorunda "
+    "oldukları ise sözleşmende.",
 )
 
 # A points or stamps balance is the person's own, held by the scheme rather than anywhere the bot
@@ -5191,37 +5191,37 @@ MY_OWN_DAY = (
 # bill that decides what happens next (the minimum term and the notice), and offers the one sum
 # that can still be done here: what a monthly price comes to over a year, or over the term.
 MY_BILL_LINES = (
-    "What you pay is on your own bill rather than in any price list I could read: the app or the "
-    "email they send you has the monthly figure, and the bank statement under the same name shows "
-    "it went out. Tell me what it is and I'll work out what it comes to over the year, and check "
-    "the notice you would need to give.",
-    "I can't see your bill, sorry. The provider's app, the last email from them or your bank "
-    "statement has the figure, and the same place has the minimum term - that is what decides "
-    "whether you can leave and what it costs to stop. Give me the numbers and I'll do the sums.",
-    "That price is between you and them, and only your own paperwork has it. The app, the bill "
-    "email or the direct debit on your statement is where to look, and the contract length and "
-    "notice period sit on the same page - worth knowing before you think about changing it. Hand "
-    "me the figures and I'll work the rest out.",
+    "Ödediğin tutar, okuyabileceğim bir fiyat listesinde değil kendi faturanda: sana gönderdikleri "
+    "uygulama ya da e-posta aylık tutarı, aynı ad altındaki banka hesap özeti de çıktığını "
+    "gösterir. Ne olduğunu söyle, yıla ne geldiğini hesaplayayım ve vermen gereken bildirim "
+    "süresini kontrol edeyim.",
+    "Faturanı göremiyorum, kusura bakma. Sağlayıcının uygulaması, onlardan gelen son e-posta ya da "
+    "banka hesap özetinde tutar vardır; asgari süre de aynı yerdedir — ayrılıp ayrılamayacağını ve "
+    "durdurmanın neye mal olacağını o belirler. Sayıları ver, hesapları yapayım.",
+    "O fiyat seninle onlar arasında ve yalnızca kendi evrakında var. Bakılacak yer uygulama, fatura "
+    "e-postası ya da hesap özetindeki otomatik ödeme; sözleşme süresi ve bildirim süresi de aynı "
+    "sayfada — değiştirmeyi düşünmeden önce bilmeye değer. Rakamları ver, gerisini hesaplayayım.",
 )
 
 POINTS_LINES = (
-    "Points build up wherever the card or the app gets scanned, and the scheme's own points page "
-    "has the balance and the day they run out - most clear an account after a year or two with "
-    "nothing on it. Tell me what a point is worth in that scheme and I'll work out the money.",
-    "I can't see your points from here, sorry - only the scheme can. Their app, a receipt or the "
-    "number on the back of the card shows the balance, and it is worth a look if the card has been "
-    "in a drawer, because points usually expire after a year or so with no activity. Give me the "
-    "figures and I'll do the arithmetic on what they buy.",
-    "That balance lives with the scheme rather than with me. The app's points page has it, and the "
-    "same page says when they expire - a year or two of no use is the usual rule, though each "
-    "scheme sets its own. Hand me the rate and the count and I'll tell you what it comes to.",
+    "Kart ya da uygulama nerede okutulursa puanlar orada birikir; programın kendi puan sayfasında "
+    "bakiye ve puanların tükendiği gün vardır — çoğu, bir iki yıl hiç işlem olmayınca hesabı "
+    "sıfırlar. O programda bir puanı neyin karşılığı olduğunu söyle, paraya çevireyim.",
+    "Puanlarını buradan göremiyorum, kusura bakma — yalnızca program görebilir. Uygulamaları, bir "
+    "fiş ya da kartın arkasındaki numara bakiyeyi gösterir; kart çekmecede durduysa bakmaya değer, "
+    "çünkü puanlar genelde bir yıl kadar hareket olmadan tükenir. Sayıları ver, neyi satın "
+    "aldıklarının hesabını yapayım.",
+    "O bakiye bende değil programda yaşar. Uygulamanın puan sayfasında vardır ve aynı sayfa ne "
+    "zaman tükendiğini söyler — bir iki yıl kullanılmamak genel kuraldır, gerçi her program kendini "
+    "belirler. Oranı ve sayısını ver, neye denk geldiğini söyleyeyim.",
 )
 
 HEALTH_RECORD_LINES = (
-    "I can't see your records from here. The surgery's app or a ring to reception has the date "
-    "and the result, and they can say whether anyone needs to see you about it.",
-    "Nothing of yours in front of me, sorry. The letter, text or app it came through will have "
-    "the date and what came of it, and reception can look it up if that is lost.",
+    "Kayıtlarını buradan göremiyorum. Aile hekimliğinin uygulaması ya da danışmayı aramak tarihi ve "
+    "sonucu verir; kimsenin seninle bunun hakkında görüşmesi gerekip gerekmediğini de "
+    "söyleyebilirler.",
+    "Sana ait hiçbir şey önümde değil, kusura bakma. Geldiği mektup, mesaj ya da uygulamada tarih "
+    "ve sonucu vardır; o da kaybolduysa danışma bakabilir.",
 )
 
 # A shopkeeper is also a "we": "what time do we open" and "what time does my shop open" are the
@@ -5493,10 +5493,10 @@ HOW_ARE_YOU_TAGS = frozenset((
 ))
 
 HOW_ARE_YOU = (
-    "Good, thanks for asking — and good to have you here. What's on your mind?",
-    "Can't complain. Better question: how are you doing?",
-    "Fine and busy, the two usual things. How's your day been?",
-    "I'm well, thanks. What are you up to today?",
+    "İyiyim, sorduğun için teşekkürler — ve burada olman güzel. Aklında ne var?",
+    "Şikâyetim yok. Asıl soru: sen nasılsın?",
+    "İyi ve meşgul, her zamanki iki şey. Günün nasıl geçti?",
+    "İyiyim, teşekkürler. Bugün ne yapıyorsun?",
 )
 
 ADVICE_WORDS = ("should", "worth", "better", "cheaper", "faster", "recommend", "suggest",
@@ -5573,11 +5573,10 @@ JUDGE_WORTH = (
 )
 
 JUDGE_WORTH_PLAIN = (
-    "Not stupid. The test is what you would do if it went wrong: if that leaves you all right, "
-    "there is nothing daft in it.",
-    "No, it is not stupid. The thing that would make it stupid is having no answer for what if "
-    "it goes wrong.",
-    "Nothing daft about it. Ask what you would do if it went wrong - if you would be fine, go.",
+    "Aptalca değil. Sınama şu: ters giderse ne yapardın? Bu seni iyi durumda bırakıyorsa, bunda "
+    "salakça bir şey yok.",
+    "Hayır, aptalca değil. Aptalca yapacak şey, ters giderse ne olacağına cevabının olmamasıdır.",
+    "Bunda salakça bir şey yok. Ters giderse ne yapacağını sor — iyi olacaksan git.",
 )
 
 JUDGE_FINE = (
@@ -5589,10 +5588,9 @@ JUDGE_FINE = (
 )
 
 JUDGE_FINE_PLAIN = (
-    "Yes, it makes sense. Have a line ready for what you would do if it went wrong, and there is "
-    "nothing left to worry about.",
-    "It sounds sensible to me. Say in one line what you would do if it went wrong - if that is "
-    "easy to say, go.",
+    "Evet, mantıklı. Ters giderse ne yapacağına dair hazır bir cümlen olsun, endişelenecek bir şey "
+    "kalmaz.",
+    "Bana mantıklı geliyor. Ters giderse ne yapacağını tek satırda söyle — söylemesi kolaysa git.",
 )
 
 JUDGE_SANE = (
@@ -5603,10 +5601,10 @@ JUDGE_SANE = (
 )
 
 JUDGE_SANE_PLAIN = (
-    "Not mad at all. The test is the one any plan gets: what would you do if it went wrong? If "
-    "that leaves you all right, go.",
-    "No, you are not mad. Wanting something different is normal - have an answer ready for what "
-    "if it goes wrong and that is the whole of it.",
+    "Hiç de deli değil. Sınama her planın gördüğü sınamadır: ters giderse ne yapardın? Bu seni iyi "
+    "durumda bırakıyorsa git.",
+    "Hayır, delirmiyorsun. Farklı bir şey istemek normaldir — ters giderse ne olacağına hazır bir "
+    "cevabın olsun, o kadar.",
 )
 
 # Nothing has been named yet, so there is nothing to judge: asking which idea beats shrugging at
@@ -5615,36 +5613,36 @@ JUDGE_SANE_PLAIN = (
 # of news, and there somebody else has the answer ("is that bad" after "my chicken is still pink
 # in the middle" is the food-safety verdict, not a verdict on a plan).
 JUDGE_NO_PLAN = (
-    "About what? Tell me the idea in a line and I will say what I think.",
-    "There is nothing for me to judge yet - say the idea in a line and I will tell you straight.",
+    "Ne hakkında? Fikri tek satırda anlat, ne düşündüğümü söyleyeyim.",
+    "Henüz yargılayacak bir şey yok — fikri tek satırda söyle, açıkça söyleyeyim.",
 )
 
 JUDGE_NO_PLAN_MAD = (
-    "Nothing you have said sounds mad to me. What is the thing you are weighing up?",
-    "Mad about what? Tell me what you are thinking of doing and I will give you a straight answer.",
+    "Söylediklerinin hiçbiri bana deli gelmiyor. Neyi tartıyorsun?",
+    "Ne hakkında deli? Ne yapmayı düşündüğünü söyle, açık bir cevap vereyim.",
 )
 
 JUDGE_NO_PLAN_MIND = (
-    "Nothing you have said sounds mad to me. And it is worth telling a GP, who hears this often "
-    "and knows what to do with it.",
-    "That is a frightening thing to carry, and not one to sit on: a GP is the right first call, "
-    "and you can describe it in a line.",
-    "I would not wait for that to get worse before saying it to somebody. A GP is the one to say "
-    "it to - what happens, and how often - and let them say what it is.",
+    "Söylediklerinin hiçbiri bana deli gelmiyor. Üstelik bir aile hekimine söylemeye değer; bunu "
+    "sık duyar ve ne yapacağını bilir.",
+    "Taşıması korkutucu bir şey bu ve üstünde oturulacak bir şey değil: doğru ilk adım aile hekimi "
+    "ve tek satırda anlatabilirsin.",
+    "Bunu birine söylemeden daha kötüleşmesini beklemem. Söylenecek kişi aile hekimi — ne oluyor, "
+    "ne sıklıkta — ve ne olduğunu onlar söylesin.",
 )
 
 JUDGE_NO_PLAN_FINE = (
-    "Probably - but say what it is in a line and I will tell you straight.",
-    "Nothing you have said sounds unwise to me. What is the thing you are weighing up?",
+    "Muhtemelen — ama tek satırda ne olduğunu söyle, açıkça söyleyeyim.",
+    "Söylediklerinin hiçbiri bana akılsızca gelmiyor. Neyi tartıyorsun?",
 )
 
 # The answer to a wish to do something to somebody: it is not a plan to weigh up, and the anger
 # behind it is the thing worth asking about. Short verdict first, then the question, as STYLE.md
 # wants, and no line that offers a hand with the act.
 JUDGE_WISH_ANGRY = (
-    "No, I would not do that. Something has pushed you a long way - what happened?",
-    "That is the anger doing the thinking. Not that one. What has actually gone on?",
-    "I would not. Whatever they did, that lands on you and not on them. Tell me what happened.",
+    "Hayır, bunu yapmazdım. Bir şey seni çok ileri itmiş — ne oldu?",
+    "Bu, düşünen öfke. O değil. Gerçekte ne oldu?",
+    "Yapmazdım. Ne yaptılarsa yapsınlar, bu onlara değil sana yük olur. Ne olduğunu anlat.",
 )
 
 JUDGE_ONLY_A_PLAN = frozenset(("stupid", "daft", "dumb", "silly", "idiotic", "thick"))
@@ -5674,12 +5672,12 @@ YOURS = {"my": "your", "me": "you", "myself": "yourself", "mine": "yours"}
 # someone looking forward to a week away. These are honest that the bot has not been there, and
 # ask the one thing that decides the answer.
 A_PLACE_I_DONT_KNOW = (
-    "I've not been there, so I can't vouch for it - what are you after: the sights, the food, or "
-    "somewhere quiet?",
-    "I don't know it well enough to promise you anything. What would make the trip good for you?",
-    "No first-hand knowledge of the place, sorry. Are you going for the sights, the food or the "
-    "peace?",
-    "Honestly I can't tell you what it's like there. What matters most to you about the trip?",
+    "Orada bulunmadım, o yüzden kefil olamam — ne peşindesin: manzaralar mı, yemek mi, yoksa sakin "
+    "bir yer mi?",
+    "Yeterince iyi bilmiyorum ki sana bir şey söz vereyim. Geziyi senin için iyi yapacak ne?",
+    "Orayı ilk elden bilmiyorum, kusura bakma. Manzaralar için mi, yemek için mi, yoksa huzur için "
+    "mi gidiyorsun?",
+    "Dürüst olmak gerekirse oranın nasıl olduğunu söyleyemem. Gezide senin için en önemli olan ne?",
 )
 
 WORD_FIXES = {"what": "what", "whats": "what", "wats": "what", "wat": "what",
@@ -5691,10 +5689,10 @@ QUESTION_WORDS = frozenset(("what", "why", "how", "when", "where", "who", "which
                             "are", "have", "has"))
 
 CARD_LINES = (
-    "Two lines is plenty: say the thing you would say out loud if they were in front of you.",
-    "Name them, say the one specific thing you are glad about, and sign it — short and warm "
-    "beats long and clever.",
-    "Write it the way you would speak it, then read it back once and take out the careful bits.",
+    "İki satır yeter: karşındaymış gibi yüksek sesle söyleyeceğin şeyi yaz.",
+    "Adını yaz, memnun olduğun tek bir somut şeyi söyle ve imzala — kısa ve sıcak, uzun ve "
+    "akıllıdan iyidir.",
+    "Konuşur gibi yaz, sonra bir kez oku ve ihtiyatlı kısımları çıkar.",
 )
 
 # The shape and the offer together: "help me word it firm but not rude" wants both, and a line
@@ -5702,24 +5700,20 @@ CARD_LINES = (
 # The register for news that lands hard. No "by when", no two-sentence note - the moment and
 # the plain sentence are what matter, and every line still offers to help with the words.
 TELL_HARD_LINES = (
-    "Say the hard sentence first and keep it short - they will hear the rest better after it. "
-    "Tell me how you want to put it and I'll help you word it.",
-    "Pick a calm moment, say the one thing that matters, then stop and let them answer. Give me "
-    "the gist and I'll draft it with you.",
-    "Plain words, early, and no long build-up: that is kinder than a soft run at it. Tell me the "
-    "gist and I'll help you shape it.",
+    "Zor cümleyi önce söyle ve kısa tut — gerisini ondan sonra daha iyi duyarlar. Nasıl söylemek "
+    "istediğini söyle, ifade etmene yardım edeyim.",
+    "Sakin bir an seç, önemli olan tek şeyi söyle, sonra dur ve cevaplamalarına izin ver. Özü ver, "
+    "birlikte taslak yazayım.",
+    "Sade sözler, erken ve uzun bir giriş yapmadan: bu, yumuşak bir yaklaşmadan daha şefkatlidir. "
+    "Özü ver, şekillendirmene yardım edeyim.",
 )
 
 WORDING_LINES = (
-    "Say the one thing that matters first, then the rest. Give me the gist and I'll draft it.",
-    "Keep it to two sentences: what happened, then what you want. Send me the gist and I'll put "
-    "it in words.",
-    "Two or three lines is plenty: what happened, what you want, and by when. Give me the gist "
-    "and I'll draft it.",
-    "Lead with what you want and why, then stop. Tell me the gist and I'll write the first "
-    "version for you.",
-    "Write it the way you would speak it, then take out the careful bits. Give me the gist and "
-    "I'll do a pass over it.",
+    "Önce önemli olan tek şeyi söyle, sonra gerisini. Özü ver, taslağı yazayım.",
+    "İki cümleyle sınırla: ne oldu, sonra ne istiyorsun. Özü gönder, kelimelere dökeyim.",
+    "İki üç satır yeter: ne oldu, ne istiyorsun ve ne zamana kadar. Özü ver, taslağı yazayım.",
+    "Ne istediğin ve nedenini öne al, sonra dur. Özü söyle, ilk versiyonu senin için yazayım.",
+    "Konuşur gibi yaz, sonra ihtiyatlı kısımları çıkar. Özü ver, üzerinden bir kez geçeyim.",
 )
 
 GREETING_WORDS = frozenset(("hi", "hello", "hey", "hiya", "morning", "afternoon", "evening",
@@ -5730,9 +5724,9 @@ GREETING_WORDS = frozenset(("hi", "hello", "hey", "hiya", "morning", "afternoon"
 # one isn't in my notes" is an argument with the turn before it, so none of these claims what is
 # in the notes - they ask for the name and promise to keep it, which is true either way.
 NOT_NOTED = (
-    "Remind me of the name and I'll keep it from here.",
-    "Say the name again and I'll remember it from here on.",
-    "I haven't got it in front of me \u2014 tell me the name and I'll hold on to it.",
+    "Bana adı hatırlat, buradan itibaren aklımda tutayım.",
+    "Adı tekrar söyle, bundan sonra hatırlayayım.",
+    "Önümde yok — adı söyle, aklımda tutayım.",
 )
 
 # Words after the verb that are not a name: a time, a pronoun, a place-holder.
@@ -5813,15 +5807,15 @@ TIPS_VERB = frozenset("""
 # reply still names the one question that makes a tip possible, so it is not a line that fits
 # any request - the branch only fires on a plea for tips that names a thing.
 TIPS_AHEAD = (
-    "Start with the one thing that usually goes wrong, not the whole list. How long have you "
-    "got?",
-    "What's worrying you most about it? With the time you have, that decides what's worth doing.",
-    "Pick the part you would most hate to get wrong and practise that bit. When is it?",
+    "Bütün listeyle değil, genelde ters giden tek şeyle başla. Ne kadar zamanın var?",
+    "Seni en çok ne endişelendiriyor? Sahip olduğun zamanla, neyin yapmaya değer olduğunu bu "
+    "belirler.",
+    "Yanlış yapmaktan en çok korkacağın kısmı seç ve o kısmı çalış. Ne zaman?",
 )
 
 TIPS_THING = (
-    "What have you got so far, and what isn't working? That tells me which advice is worth "
-    "having.",
+    "Şimdiye kadar elinde ne var ve ne işe yaramıyor? Bu bana hangi tavsiyenin işe yarayacağını "
+    "söyler.",
     # Not "I don't know enough about X to guess": that is the shrug this branch exists to avoid,
     # and it reads as a refusal on a line whose subject the person has just named
     # (`any tips for saving money`). Ask the one thing that decides the tip and invent nothing.
@@ -5830,12 +5824,13 @@ TIPS_THING = (
     # (`your cv`, `a new bath`) and not a one-off state like a hangover, which has no part that
     # keeps going wrong. "what you most want to get right" fits both, and a birthday or a
     # wedding is on the deadline side of the split anyway.
-    "What's the thing you most want to get right? That's the part worth spending advice on.",
-    "What usually goes wrong? Start there, not with the whole list.",
+    "En çok doğru yapmak istediğin şey ne? Tavsiyeye değen kısım o.",
+    "Genelde ne ters gider? Bütün listeden değil, oradan başla.",
 )
 
 TIPS_LINES = (
-    "Happy to help — tell me what you've got so far and I'll add what I can.",
+    "Yardım etmekten memnuniyet duyarım — şimdiye kadar elinde ne olduğunu söyle, elimden geldiğini "
+    "ekleyeyim.",
     "Sure. What have you tried so far? That tells me where to start.",
 )
 
