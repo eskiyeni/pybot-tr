@@ -3366,9 +3366,9 @@ GRIEF_AFTER = (
     "söyleyebildin mi?",
     "Bu zor ve ikiniz de farklı taşıyınca yalnız hissettirir. Kolay olsaydı ona ne söylemek "
     "isterdin?",
-    "Most people go quiet with it rather than talk. Tell me what it is like at home and we can "
-    "work out how to open it up.",
-    "That sounds like a lot to sit with on your own. Is there anyone you can say this to?",
+    "Çoğu insan konuşmak yerine bununla sessizleşir. Evde nasıl olduğunu anlat, nasıl açacağımızı "
+    "birlikte buluruz.",
+    "Kulağa bunu tek başına sindirmek çok şeymiş gibi geliyor. Bunu söyleyebileceğin biri var mı?",
 )
 
 # Someone who can call the person in has asked for a word: "my sons teacher wants a word", "hr
@@ -3379,37 +3379,37 @@ GRIEF_AFTER = (
 # said back to the person ("Noted: your sons teacher wants a word"), which names the worry and
 # leaves them nowhere to put it.
 SUMMONS_SEEN = (
-    "Not knowing what it is about is the worst bit, so ask straight out at the start what it is "
-    "about. Write down the two things you want to say before you go in and you will have the "
-    "measure of it - they are usually smaller than they feel.",
-    "Ask at the start what it is about, and take a note of what they say. Waiting without "
-    "knowing is harder than the meeting itself, and you can always ask for it in writing after.",
-    "Write down what you want to ask tonight, while it is quiet, and say at the start that you "
-    "would like to know what it is about. Take someone with you if you would rather not go alone.",
+    "Neyle ilgili olduğunu bilmemek en kötü kısmı, o yüzden başta doğrudan neyle ilgili olduğunu "
+    "sor. İçeri girmeden önce söylemek istediğin iki şeyi yaz, böylece ölçüsünü almış olursun — "
+    "genelde hissettirdiğinden küçüktürler.",
+    "Başta neyle ilgili olduğunu sor ve söylediklerini not al. Bilmeden beklemek, görüşmenin "
+    "kendisinden zordur ve sonrasında her zaman yazılı olarak isteyebilirsin.",
+    "Bu gece sessizken sormak istediklerini yaz ve başta neyle ilgili olduğunu bilmek istediğini "
+    "söyle. Yalnız gitmek istemiyorsan yanına birini al.",
 )
 
 SUMMONS_WRITTEN = (
-    "Check the date they want a reply by before anything else, then answer in writing and keep a "
-    "copy. Say what you want to know at the top of the letter, so the answer comes back to you in "
-    "writing too.",
-    "Answer it in writing rather than by phone, so there is a record, and keep a copy of what you "
-    "sent. Start with the one question you most want answered and let them come back on the rest.",
+    "Her şeyden önce cevabı hangi tarihe kadar istediklerini kontrol et, sonra yazılı cevap ver ve "
+    "bir kopyasını sakla. Bilmek istediğini mektubun başına yaz, böylece cevap da sana yazılı "
+    "gelir.",
+    "Telefonla değil yazılı cevap ver, böylece kaydı olur ve gönderdiğinin bir kopyasını sakla. En "
+    "çok cevap almak istediğin tek soruyla başla, gerisine onlar dönsün.",
 )
 
 SUMMONS_RANG = (
-    "Ring them back today rather than sitting on it - the waiting is usually worse than the call. "
-    "Have your details in front of you and ask at the start what it is about.",
-    "Ring back today while you have it in your head, and ask straight out what it is about. If you "
-    "would rather not, email is fine too: say when they rang and ask them to put it in writing.",
+    "Üstünde oturmak yerine bugün onları geri ara — bekleme genelde aramadan daha kötüdür. "
+    "Bilgilerin önünde olsun ve başta neyle ilgili olduğunu sor.",
+    "Aklındayken bugün geri ara ve doğrudan neyle ilgili olduğunu sor. İstemiyorsan e-posta da "
+    "olur: ne zaman aradıklarını söyle ve yazılı olarak belirtmelerini iste.",
 )
 
 GRIEVANCE = (
-    "That would get to me too. Do you want to work out what to say to them, or is it more a "
-    "case of letting off steam?",
-    "Annoying. Tell me how it has gone so far and we'll work out what to say.",
-    "Fair enough — that wears you down. Shall we think about how to raise it, or would you "
-    "rather park it for now?",
-    "I can see why that grates. What have you tried saying so far?",
+    "Bu bana da dokunurdu. Onlara ne söyleyeceğini mi bulmak istersin, yoksa daha çok içini "
+    "boşaltmak mı?",
+    "Can sıkıcı. Şimdiye kadar nasıl gittiğini anlat, ne söyleyeceğimizi buluruz.",
+    "Anlaşıldı — bu insanı yıpratır. Bunu nasıl gündeme getireceğimizi mi düşünelim, yoksa şimdilik "
+    "rafa mı kaldıralım?",
+    "Bunun neden sinirine dokunduğunu anlıyorum. Şimdiye kadar ne söylemeyi denedin?",
 )
 
 # The person is in the line: "my sister", "our landlord", "the flatmate", or somebody.
@@ -3536,21 +3536,21 @@ THREAD_PEOPLE = frozenset(("she", "he", "they", "them", "him", "her", "his", "th
 # tonight") is not asking for anything: they want it acknowledged. A flat "Got it" misses that,
 # and the sad pool would be wrong, because a plan is not bad news.
 PLAN = (
-    "Good — that sounds like the right next step. Tell me how you get on.",
-    "Nice one. Let me know how it goes.",
-    "That sounds sensible. Shout if it does not go to plan.",
+    "Güzel — kulağa doğru bir sonraki adım gibi geliyor. Nasıl gittiğini anlat.",
+    "Güzel. Nasıl gittiğini bana da söyle.",
+    "Kulağa mantıklı geliyor. Plan tutmazsa seslen.",
 )
 
 # The reply to a feeling said in the shape of a plan. Short and warm, and it asks for the story,
 # because the person is telling one.
 IDIOM_SHY = (
-    "Ha — one of those days, then. What happened?",
-    "Oh no. Go on, what happened?",
+    "Ha — o günlerden biri o zaman. Ne oldu?",
+    "Ah hayır. Anlat bakalım, ne oldu?",
 )
 
 IDIOM_GLAD = (
-    "Ha — that good? What are you waiting for?",
-    "Sounds like a big one. What is it?",
+    "Ha — o kadar mı iyi? Neyi bekliyorsun?",
+    "Kulağa büyük bir şey gibi geliyor. Nedir?",
 )
 
 PLAN_DONE = ("booked it", "booked her in", "booked him in", "booked in", "sorted it",
@@ -3561,9 +3561,9 @@ PLAN_DONE = ("booked it", "booked her in", "booked him in", "booked in", "sorted
 # me how you get on." for a job that was finished, and "nvm i sorted it", "dw i sorted it" and "i
 # sorted it already thanks" got the same. A thing done wants the past tense and no homework.
 PLAN_DONE_ACK = (
-    "Nice — glad that's sorted. Shout if it comes back.",
-    "Good, that's one off the list. Hope it stays that way.",
-    "Glad you got it done — say the word if it turns up again.",
+    "Güzel — hallolduğuna sevindim. Geri gelirse seslen.",
+    "Güzel, listeden bir şey eksildi. Böyle kalmasını umarım.",
+    "Hallettiğine sevindim — yine çıkarsa tek söyle.",
 )
 
 # A person in the line, after a leaving word: "leaving him", "divorcing my husband".
@@ -3575,15 +3575,15 @@ A_PERSON = (r"(?:him|her|them|my boyfriend|my girlfriend|my partner|my husband|m
 # the right thing and leaving someone they still love is the hardest thing they will do this
 # year, so one neutral, kind line has to cover both.
 RELATIONSHIP_DECISION = (
-    "That sounds like a big decision. How are you feeling about it?",
-    "That is a big thing to do. How are you doing with it?",
-    "That's a lot to be carrying. Have you decided, or are you still weighing it up?",
+    "Kulağa büyük bir karar gibi geliyor. Bunun hakkında ne hissediyorsun?",
+    "Yapılacak büyük bir şey bu. Bununla nasıl gidiyorsun?",
+    "Taşıması çok şey. Karar verdin mi, yoksa hâlâ tartıyor musun?",
 )
 
 ACK = (
-    "Great — shout if you need anything else.",
-    "Ha, fair enough. I'm here if you want a hand with anything.",
-    "Right — anything else on your mind?",
+    "Harika — başka bir şeye ihtiyacın olursa seslen.",
+    "Ha, anlaşıldı. Bir şeye yardım istersen buradayım.",
+    "Peki — aklında başka bir şey var mı?",
 )
 
 # "Great" is a congratulation, and a nod after a sore knee, a job gone, a diagnosis or a laptop
@@ -3592,10 +3592,10 @@ ACK = (
 # on a subject that is still open. What a nod to trouble wants is the plain end of the turn with
 # the door left open - no congratulations, no laugh, no question.
 ACK_AFTER_TROUBLE = (
-    "Right — I'm here if you want a hand with any of it.",
-    "Fair enough. Shout if you want to go into any of it.",
-    "Alright — I'm here if you want to come back to it.",
-    "Got it. Say the word if you want more on it.",
+    "Peki — bunlardan herhangi birine yardım istersen buradayım.",
+    "Anlaşıldı. İçine inmek istersen seslen.",
+    "Tamam — geri dönmek istersen buradayım.",
+    "Anladım. Daha fazlasını istersen tek söyle.",
 )
 
 # The same nod after a hard line. ACK's first line opens on "Great", which is a farewell to
@@ -3604,9 +3604,9 @@ ACK_AFTER_TROUBLE = (
 # nod there is the person staying in the room, so it gets room and no cheer. Nothing in these
 # asks a question: the person has already said more than they wanted to.
 ACK_WARM = (
-    "I'm here. Say more if you want to.",
-    "No rush. I'm not going anywhere.",
-    "Right. Take your time with it — tell me if you want a hand.",
+    "Buradayım. İstersen daha fazlasını anlat.",
+    "Acele yok. Hiçbir yere gitmiyorum.",
+    "Peki. Acele etme — yardım istersen söyle.",
 )
 
 # A cue is a word that needs nothing after it. "passed" is left out on purpose: "i passed the
@@ -3675,11 +3675,9 @@ NEGATIVE_CUES = frozenset((
 ))
 
 EMERGENCY_AFTER = (
-    "If you haven't already, ring 999 or 911 now, and follow what they tell you — they can "
-    "hear what I can't.",
-    "Do what the emergency line says over anything I could offer, and call back the moment "
-    "something changes.",
-    "Stay in touch with them and say if anything gets worse — don't wait to see if it settles.",
+    "Henüz yapmadıysan şimdi 112'yi ara ve söylediklerini uygula — onlar benim duyamadığımı duyar.",
+    "Sunduğum her şeyden önce acil hattın dediğini yap ve bir şey değiştiği anda tekrar ara.",
+    "Onlarla bağlantıda kal ve bir şey kötüleşirse söyle — geçmesini beklemeye kalkma.",
 )
 
 # The emergency in the room, not in a body: a fire, a gas leak, a boiler or an alarm going off.
@@ -3691,19 +3689,18 @@ HAZARD_WORDS = frozenset(("fire", "fires", "smoke", "flame", "flames", "gas", "f
                           "carbon monoxide", "flue", "fire brigade", "fire service"))
 
 HAZARD_AFTER = (
-    "Stay out and ring 999 or 911 from there if you haven't already: nothing inside is worth "
-    "going back in for.",
-    "Get everyone out first and call from outside; tell the operator exactly what is burning or "
-    "leaking and where.",
-    "Keep well clear and follow what the operator tells you - they can hear what I can't.",
-    "If you can't get out, get to a room with a window, shut the door behind you and ring 999 "
-    "or 911 from there.",
+    "Dışarıda kal ve henüz aramadıysan oradan 112'yi ara: içeride geri dönmeye değecek hiçbir şey "
+    "yok.",
+    "Önce herkesi dışarı çıkar ve dışarıdan ara; görevliye tam olarak neyin yandığını ya da "
+    "sızdığını ve nerede olduğunu söyle.",
+    "İyice uzak dur ve görevlinin dediklerini uygula — onlar benim duyamadığımı duyar.",
+    "Dışarı çıkamıyorsan pencereli bir odaya geç, kapıyı arkandan kapat ve oradan 112'yi ara.",
 )
 
 THANKS_AFTER = (
-    "Anytime. Look after yourself, and reach back out if anything changes.",
-    "You're welcome — stay safe, and don't sit on anything that gets worse.",
-    "Any time. Take care — ring again if anything changes.",
+    "Her zaman. Kendine iyi bak, bir şey değişirse tekrar ulaş.",
+    "Rica ederim — güvende kal ve kötüleşen bir şeyin üstünde oturma.",
+    "Her zaman. Kendine iyi bak — bir şey değişirse yine ara.",
 )
 
 # The continuation of a domestic abuse card. An abuse thread reads as a crisis card because the
@@ -3713,25 +3710,23 @@ THANKS_AFTER = (
 # leave (cream-eel, #9929). The person asking is the one in danger here, and the question is
 # about leaving safely rather than about company tonight, so the lines plan the going out.
 ABUSE_AFTER = (
-    "If you want to go, go when it is safe to: phone, keys, any paperwork you can reach, and "
-    "somewhere to go rather than a drive with no end. The abuse line (0808 2000 247 in the UK, "
-    "1-800-799-7233 in the US) plans this for a living.",
-    "You do not have to settle all of it tonight. If you are leaving, the quiet moment when they "
-    "are out is safer than the middle of a row - and 999 if you cannot get to the door.",
-    "Yes, if you can do it without a row: take what you would not want to leave behind and go "
-    "somewhere with other people in it. The rest can be sorted from there.",
-    "Going is not the only safe answer, and it is the right one more often than not. If leaving "
-    "now would make tonight worse, ring 0808 2000 247 from somewhere private when you can, and "
-    "999 the moment it turns.",
+    "Gitmek istiyorsan, güvenli olduğunda git: telefon, anahtarlar, ulaşabildiğin evraklar ve sonu "
+    "olmayan bir sürüş yerine gidecek bir yer. İstismar hattı (Türkiye'de ALO 183) bunu "
+    "profesyonelce planlar.",
+    "Hepsini bu gece çözmen gerekmiyor. Ayrılıyorsan, onlar dışarıdayken yakalanan sessiz an, "
+    "kavganın ortasından daha güvenlidir — kapıya ulaşamıyorsan 112.",
+    "Evet, kavga çıkarmadan yapabiliyorsan: geride bırakmak istemediklerini al ve içinde başka "
+    "insanların olduğu bir yere git. Gerisi oradan çözülebilir.",
+    "Gitmek tek güvenli cevap değil ve çoğu zaman doğru olanıdır. Şimdi gitmek bu geceyi daha kötü "
+    "yapacaksa, mümkün olduğunda özel bir yerden ALO 183'ü ara ve işler döndüğü anda 112.",
 )
 
 CRISIS_AFTER = (
-    "You did the right thing telling someone. Stay with a person you trust tonight, and keep "
-    "that number handy.",
-    "Keep someone with you tonight, and ring back if it gets heavier — they'd rather hear "
-    "from you.",
-    "I'm glad you're talking about it. Stay with the person or the line that talked you "
-    "through, not on your own.",
+    "Birine söyleyerek doğru şeyi yaptın. Bu gece güvendiğin birinin yanında kal ve o numarayı "
+    "yakınında tut.",
+    "Bu gece birini yanında tut ve ağırlaşırsa tekrar ara — senden haber almayı tercih ederler.",
+    "Bunu konuşuyor olmana sevindim. Seni konuşarak yönlendiren kişinin ya da hattın yanında kal, "
+    "tek başına kalma.",
 )
 
 # A person in a crisis thread who says they are easing ("i feel a bit better now", "im calmer
@@ -3741,18 +3736,17 @@ CRISIS_AFTER = (
 # as a subject of its own. The care words do not fit either (nobody is bleeding), so the thread
 # needs a pool of its own: accept it, keep the person with them, and leave the door open.
 CRISIS_BETTER = (
-    "That's good to hear, and it can come back in waves - keep someone near you tonight and "
-    "say if it lifts again.",
-    "Good. Hold on to that, and tell one person how today went so they can check on you.",
-    "I'm glad. Stay with the person you told, and ring back here or the crisis line if it "
-    "gets heavy again.",
+    "Bunu duymak güzel ve dalgalar hâlinde geri gelebilir — bu gece birini yakınında tut ve yeniden "
+    "kalkarsa söyle.",
+    "Güzel. Buna tutun ve bugünün nasıl geçtiğini birine anlat ki seni kontrol edebilsinler.",
+    "Sevindim. Söylediğin kişinin yanında kal, yeniden ağırlaşırsa burayı ya da kriz hattını ara.",
 )
 
 EMERGENCY_BETTER = (
-    "That's good to hear, and it does not change what to do: stay with the emergency line and "
-    "get seen today, because feeling better is not the same as being out of the woods.",
-    "Glad it feels easier. Still get checked today and stay near the phone - some things feel "
-    "better well before they are better.",
+    "Bunu duymak güzel, ama yapılacak şeyi değiştirmiyor: acil hatta bağlı kal ve bugün muayene ol, "
+    "çünkü daha iyi hissetmek, tehlikeden çıkmış olmakla aynı şey değildir.",
+    "Daha kolay gelmesine sevindim. Yine de bugün muayene ol ve telefonun yanında kal — bazı şeyler "
+    "iyileşmeden çok önce daha iyi hissettirir.",
     "Good to hear. Keep the line open and say the moment anything changes; I would still get "
     "seen today.",
 )
