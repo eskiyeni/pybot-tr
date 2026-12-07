@@ -699,8 +699,19 @@ Commit mesajı: `git -c i18n.commitEncoding=utf-8 -F <dosya>`.
 ### İP-07 ilerleme (2026-12-07)
 
 `bot/compose/fallback.py` **bitti** (95 düzyazı dizesi, `8401ed2`).
-`bot/compose/fallback_data.py`: 1467 düzyazı dizesinden **1190'u** Türkçe
-(`bfc78d2`…`c15ec59`); **134 dize kaldı** (~2 pencere).
+`bot/compose/fallback_data.py` **bitti** — dosyanın kullanıcıya görünen tüm
+düzyazısı Türkçe (`bfc78d2`…`78b334b`).
+
+İngilizce kalanlar bilinçli: modül docstring'i, tetik sözcük listeleri ve
+regex sabitleri (bunlar anlama motorunun anahtarları; köprü çeviriyor).
+`listbatch.py` iki dizeyi hâlâ "çevrilmemiş" sayıyor — yanlış pozitif: o iki
+cümlede (ç/ğ/ı/ş içermeyen "Gelebilseydim…" ve "Kolay gelsin…") sezgisel
+denetim Türkçe olduklarını anlamıyor.
+
+**Doğrulama aracı eklendi:** `apply_by_value.py <rel> <plan.json>`, dizeleri
+AST konumu yerine **tam değerle** eşler; yinelenen dize varsa uyarır
+(`dup_fix.py` hepsini birden düzeltir). Çok satırlı birleşik dizeler elle
+düzenlenir.
 
 Çevrilen büyük havuzlar: "I'm listening" (2283) ve "Go on / What do you need"
 (2308-2310) artık Türkçe — her bilinmeyen satırda Türkçe yanıt dönüyor (probe
@@ -714,13 +725,13 @@ herhangi bir dosyada pencere açar; `apply_generic.py` aynen çalışır.
 Yer tutuculu dize sayısı `fallback_data.py`'de 88; onlar ayrı turda ele alınacak
 (`{subj}/{obj}/{they}` İngilizce zamirle doluyor — çeviriden önce doldurma kararı gerek).
 
-**Kalan iş:** `fallback_data.py`'de ~2 pencere; sonra `fallback_chain.py`,
+**Kalan iş:** `fallback_chain.py` (en büyük dosya), sonra
 `fallback_pools.py`, `LINGERED_LINE` ve `compose/` kalanı.
 
 ### Sıradaki iki hedef (öneri sırası)
 
-1. **İP-07 — `bot/compose/fallback_data.py` kalanı** (134 dize, yer tutucusuzlar önce).
-   Ardından `compose/LINGERED_LINE` (`chat.py` `REPLIES["ill_lasting"]` bunu kullanıyor).
+1. **İP-07 — `bot/compose/fallback_chain.py`** (en büyük dosya; ardından
+   `fallback_pools.py` ve `compose/LINGERED_LINE`).
 2. **İP-06 — `bot/modules/` kalanı**: `chat.py` diğer tabloları (`NEWS_REPLIES`,
    `THING_REPLIES`, `STANDING_*`, `FEELING_POOLS`), sonra `answers.py` (151), `grief.py` (79),
    `carers_turn.py`, `chasing_a_body.py`, `dreams.py`.
