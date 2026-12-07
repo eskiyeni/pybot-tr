@@ -640,26 +640,26 @@ SICKNESS = frozenset(("symptom", "cough", "rash", "vomit", "sick", "limp", "itch
                       "swelling", "scratch", "eating", "poo", "blood", "eye", "ear", "mange",
                       "worm", "flea", "diarrhoea"))
 
-TRADES_WHO = "A plumber or electrician will spot it in minutes"
+TRADES_WHO = 'Tesisatçı ya da elektrikçi dakikalar içinde bulur'
 
-DEVICE_WHO = "The maker's support page will have the exact steps"
+DEVICE_WHO = 'Üreticinin destek sayfasında tam adımlar vardır'
 
-SCHOOL_WHO = "The school office or a head of year is the one who can act on it"
+SCHOOL_WHO = 'Okul idaresi ya da sınıf öğretmeni harekete geçebilecek kişidir'
 
 # Named once, so a pet's line and a person's line can never swap sentences.
-VET_WHO = "Your vet is the one to ask, and a call to the desk is usually free"
+VET_WHO = 'Sorulacak kişi veteriner ve danışmayı aramak genelde ücretsizdir'
 
-HEALTH_WHO = "A pharmacist or your GP can answer that today"
+HEALTH_WHO = 'Bir eczacı ya da aile hekimin bugün cevaplayabilir'
 
-BABY_WHO = "Your health visitor or the 111 line will talk it through with you today"
+BABY_WHO = 'Sağlık ocağı hemşiren ya da ALO 182 hattı bunu bugün seninle konuşur'
 
-TENANT_WHO = "Citizens Advice answers tenant questions free, and a call beats searching"
+TENANT_WHO = 'Tüketici dernekleri kiracı sorularını ücretsiz cevaplar ve aramak araştırmaktan iyidir'
 
 # Named, because one row has to stand aside for a line about the other life of a word: a mouse is
 # a pest and a computer part, and "my mouse isnt working" is not a job for a pest controller.
-PEST_WHO = "A pest controller is the one to call, and most give a price over the phone"
+PEST_WHO = 'İlaçlama firması aranacak yerdir ve çoğu telefonda fiyat verir'
 
-DENTIST_WHO = "A dentist is the one to see, and most will fit an urgent case in"
+DENTIST_WHO = 'Görülecek kişi diş hekimi ve çoğu acil bir vakayı araya sıkıştırır'
 
 # "filling" is a food word before it is a dental one: a cake filling, a pie filling, a sandwich
 # filling. On its own it names no mouth, so it only points at a dentist next to one of these -
@@ -718,7 +718,7 @@ FILLING_FOODS = frozenset((
 # "A union rep will know. Tell me what they say" where the warm line belongs. So the row wants the
 # job to be about something - the union, or the thing a dispute is over - and the word on its own
 # is not the evidence.
-WORK_WHO = "A union rep or an employment advice service will know"
+WORK_WHO = 'Sendika temsilcisi ya da bir iş hukuku danışma hattı bilir'
 
 WORK_ABOUT = frozenset("""
     union unions rep holiday holidays leave pay paid wages salary payrise unpaid underpaid
@@ -793,10 +793,10 @@ WHO_TO_ASK = (
                 "parking ticket", "parking tickets", "parking fine", "parking fines",
                 "parking charge", "parking charges", "parking notice", "parking penalty",
                 "parking permit", "penalty charge", "penalty notice", "pcn")),
-     "Citizens Advice covers this free, and a call beats searching"),
+     'Tüketici dernekleri bunu ücretsiz karşılar ve aramak araştırmaktan iyidir'),
     (frozenset(("mortgage", "loan", "debt", "savings", "pension", "pensioner", "salary", "overdraft",
                 "credit")),
-     "Free money advice covers this — MoneyHelper in the UK does it without charge"),
+     "Ücretsiz para danışmanlığı bunu karşılar — Türkiye'de Tüketici Hakem Heyeti ücretsiz yapar"),
     (frozenset(("boss", "my manager", "union", "colleague", "employer")),
      WORK_WHO),
     # The thing that leaks, never the leak: a boot, a pen, an airbed and a bottle all leak too,
@@ -811,7 +811,7 @@ WHO_TO_ASK = (
     # cutting out" want a question about when it happens, not a support page. NETWORK_WORDS
     # keeps a named device from claiming a wifi line too.
     (frozenset(("printer", "router", "charger", "battery", "tablet")),
-     "The maker's support page will have the exact steps"),
+     'Üreticinin destek sayfasında tam adımlar vardır'),
 )
 
 # Some lines have a right action before any advice: gas gets you out of the house, and a
@@ -834,8 +834,8 @@ LANGUAGE_FLUENCY = frozenset(("fluent", "fluency", "fluently", "fluencies"))
 FUEL_WORDS = frozenset(("boiler", "cooker", "hob", "fire", "fireplace", "firewood", "heater",
                         "gas", "oven", "chimney", "flue", "woodburner", "stove"))
 
-GAS_ANSWER = ("Switch the boiler off, open the windows and get out, then ring the gas "
-              "emergency line on 0800 111 999 — fumes can be carbon monoxide")
+GAS_ANSWER = ("Kazanı kapat, pencereleri aç ve dışarı çık, sonra gaz acil hattını "
+              "ara: 187 — duman karbonmonoksit olabilir")
 
 # A person goes down, not a souffle and not a website, so the event needs someone before it.
 # An emergency has one right answer whatever the line is doing grammatically: a baby who is
@@ -924,8 +924,8 @@ FAINT_COMING_ANSWER = (
 
 # One careful sentence, not a name and a nudge: after a blackout the useful thing is to be seen
 # this week, and 111 or the surgery decides how soon. Two sentences were saying it twice.
-PASSED_OUT_ANSWER = ("Ring 111 or your surgery this week rather than waiting it out — describe "
-                     "it the way you just did and let them say how soon to come in")
+PASSED_OUT_ANSWER = ("Bu hafta ALO 182'yi ya da aile hekimliğini ara, geçmesini bekleme — az önce "
+                     "anlattığın gibi anlat, ne kadar erken gelmen gerektiğini onlar söylesin")
 
 # A child who blacks out is seen the same day, not this week: the adult sentence was the only one
 # there was, and "this week" is the wrong urgency for a school-age child. The 999 signs are the
@@ -1000,7 +1000,7 @@ TRADER_WORDS = frozenset(("builder", "builders", "tradesman", "roofer", "decorat
                           "contractor", "plumber", "electrician", "mechanic", "garage",
                           "fitter", "landscaper", "joiner", "installer"))
 
-COMPLAIN_WHO = "Citizens Advice covers complaints like this free, and a call beats searching"
+COMPLAIN_WHO = 'Tüketici dernekleri bu tür şikâyetleri ücretsiz karşılar ve aramak araştırmaktan iyidir'
 
 # If the line already names the person whose job it is, they do not need to be named again.
 # Something is wrong in the line: "cant", "behind", "wont", "broken". A money word alone is
@@ -1035,7 +1035,7 @@ TAG_UNSURE = (
 # with "can" in it is never one of those: that is the shape of the dangerous lines ("you can
 # mix bleach and ammonia right"), whatever came before it.
 TAG_CONFIRM = (
-    "That sounds right to me.",
+    'Bana doğru geliyor.',
     "Doğru — ben de böyle görüyorum.",
     "Evet, ben de böyle okurdum.",
 )
@@ -1674,7 +1674,7 @@ WIN_IN_A_SILENCE = (
 OCCASION = {
     "birthday": (
         "Happy birthday — anything planned for it?",
-        "A birthday, nice. What are you doing for it?",
+        'Doğum günü, ne güzel. Onun için ne yapıyorsun?',
         "Happy birthday when it comes. Anything planned?",
     ),
     "anniversary": (
@@ -1686,9 +1686,9 @@ OCCASION = {
     # trying a card line out on it, so the greeting is given and the question asks whose it is -
     # "Happy birthday!" alone would be wishing the person the wrong thing half the time.
     "wish": (
-        "Happy birthday to whoever it's for — is it yours today?",
-        "Aw, happy birthday — though I don't have one to celebrate. Whose is it?",
-        "Happy birthday! Is it yours, or someone you're off to see?",
+        'Kimin içinse doğum günü kutlu olsun — bugün senin mi?',
+        'Aa, doğum günün kutlu olsun — gerçi benim kutlayacak bir günüm yok. Kimin?',
+        'Doğum günün kutlu olsun! Senin mi, yoksa görmeye gideceğin birinin mi?',
     ),
     "wedding": (
         "İple çekilecek bir düğün — hazırlıklar nasıl gidiyor?",
@@ -1702,8 +1702,8 @@ OCCASION = {
 # it is and the question is what the person is doing about it - which is the thing a friend asks.
 SOMEONE_ELSES_DAY = {
     "birthday": (
-        "Happy birthday to them — are you doing something for it?",
-        "A birthday to get something for. Any idea what yet?",
+        'Onun doğum günü kutlu olsun — bir şey yapıyor musunuz?',
+        'Hediye alınacak bir doğum günü. Ne alacağına dair bir fikrin var mı?',
         "Ne güzel. O gün onları görecek misiniz?",
     ),
     "anniversary": (
@@ -2214,7 +2214,7 @@ PENDING_DOUBT = (
 # thing a friend wants next is what was said. A line that names the answer as well ("i heard back
 # i got it") is the news itself and gets the congratulations a plain "i got the job" gets.
 PENDING_LANDED = (
-    "What did they say?",
+    'Ne dediler?',
     "Anlat bakalım — cevap neydi?",
     "Doğru ya, nasıl geçtiğini anlat.",
 )
@@ -2652,12 +2652,12 @@ REACTION_LEAD = r"(?:(?:oh|ah|ooh|ooh|aw|aww|aah|my|good|god|jesus|christ|jeez|w
 REACTION_OUCH = (
     "Ouch. What happened?",
     "Eyvah. Kulağa zor geliyor — ne oldu?",
-    "Ouch is right. Go on.",
+    'Aynen öyle. Devam et.',
     "Bu zor. Ne oldu?",
 )
 
 REACTION_DISBELIEF = (
-    "Go on - what happened?",
+    'Devam et — ne oldu?',
     "Cidden mi? Ne olduğunu anlat.",
     "Yok artık. Ne oluyor?",
     "Gerçekten mi? Daha fazlasını anlat.",
@@ -2670,9 +2670,9 @@ REACTION_RELIEF = (
 )
 
 REACTION_MISHAP = (
-    "Oops. What did you do?",
+    'Eyvah. Ne yaptın?',
     "Whoops. What happened?",
-    "Oh dear. What was it?",
+    'Ah. Neydi?',
 )
 
 # "what?" on its own is the person asking for it again - or saying they cannot believe it - and the
@@ -2714,7 +2714,7 @@ REACTIONS_CARE = (
 # "what?" as the very first thing said has no last answer to put another way, so it is the person
 # asking what the bot can do: "I'll put it another way - what bit was unclear?" answers nothing.
 REACTION_REPEAT_FIRST = (
-    "What can I help with?",
+    'Neye yardım edebilirim?',
     "Kusura bakma — ne sormak istemiştin?",
     "Henüz ne demek istediğinden emin değilim. Biraz daha anlatır mısın?",
 )
@@ -2871,10 +2871,10 @@ VERDICT_SETBACK = (
 # 82965). The subject of a verdict with no answer behind it is the person's own day, so the reply
 # is the one a friend gives to the verdict alone: ask what happened.
 VERDICT_FIRST = (
-    "Go on - what happened?",
-    "What's made it that way?",
+    'Devam et — ne oldu?',
+    'Bunu böyle yapan ne?',
     "What happened, then?",
-    "Right. What has gone on?",
+    'Peki. Neler oldu?',
 )
 
 # An apology for having stepped away ("sorry, i went to get the kids", "sorry i disappeared for a
@@ -3061,7 +3061,7 @@ A_THING_DONE = (
 # nobody can answer about a thing that has not happened; the date is the part a friend wants, so
 # these ask for it and leave the preparing alone until the person says what it is.
 A_BOOKING_AHEAD = (
-    "Nice one. When is it?",
+    'Güzel. Ne zaman?',
     "Güzel iş — ne zaman ve o zamana kadar halledilecek bir şey var mı?",
     "Demek iple çekilecek bir şey var. Hangi gün?",
     "Güzel. Yakında mı, yoksa bir süre sonra mı?",
@@ -3093,7 +3093,7 @@ A_THING_AHEAD = (
 # 38585): none of these verbs was in DONE_VERB, so "paid the deposit" got the neutral nod, "booked
 # the hotel last night" got the choose-a-hotel card, and "cancelled the gym" got the cancel one.
 A_THING_SEEN_TO = (
-    "Good - that's that done.",
+    'Güzel — o da bitti.',
     "Güzel. Bakılacak bir şey eksildi.",
     "Güzel — kolay mıydı?",
     "Güzel — artık bu kafandan çıktı.",
@@ -3157,7 +3157,7 @@ A_JOB_SOON = (
     "Güzel — planı nasıl görünüyor?",
     "Güzel. Bunun için ihtiyacın olan her şey var mı?",
     "Aferin sana. Bunu yapmaya neden karar verdin?",
-    "Nice - is it a big job?",
+    'Güzel — büyük bir iş mi?',
 )
 
 # A thing seen to: the five-minute jobs of adult life. None of them makes anything, so the pool is
@@ -4035,7 +4035,7 @@ CARE_ROUTE_BACK = {
     "111": (
         "Dediğim gibi bugün ALO 182'yi ara — ne kadar çabuk görülmesi gerektiğini söylerler, birden "
         "kötüleşirse 112'yi ara.",
-        "111 is still the one to ring: describe it as you did to me and say what has changed.",
+        "Hâlâ ALO 182'yi araman gerekiyor: bana anlattığın gibi anlat ve neyin değiştiğini söyle.",
     ),
     "gp": (
         "Dediğim gibi bugün aile hekimin — bana anlattığın gibi anlat, ne kadar çabuk olacağına "
@@ -6979,7 +6979,7 @@ A_SMALL_DAY = (
     "Kulağa fena gelmiyor. İçinde güzel bir şey var mıydı?",
     "Güzel. Geri kalanı nasıl geçti?",
     "Bunu duymak güzel. En güzel kısmı neydi?",
-    "How was it, overall?",
+    'Genel olarak nasıl geçti?',
 )
 
 # Something the person has only been told about, said as if it had happened to them: "i saw on
@@ -7120,7 +7120,7 @@ A_PLAN_THAT_FELL_THROUGH = (
 # they have just said about themselves, and the tense is what says which way to ask: a diet last
 # year is a thing to look back on, self-employment is a thing still going.
 A_STATE_NOW = (
-    "How is that going?",
+    'O nasıl gidiyor?',
     "Ne zamandır böyle?",
     "Bu sana uyuyor mu, yoksa değiştirir miydin?",
 )
@@ -7143,7 +7143,7 @@ A_STATE_PAST = (
 A_DAY_ASKED_PLAIN = (
     "Genel olarak nasıl geçti?",
     "What was it like?",
-    "How did you find it?",
+    'Nasıl buldun?',
 )
 
 
@@ -7869,23 +7869,23 @@ THE_DAY_AHEAD = {
     ),
     "hot": (
         "Sıcak geliyor. Sabah perdeleri kapatmak gerçekten içeriyi daha serin tutar.",
-        "Hot forecast. Jobs in the morning, and the afternoon for nothing much.",
-        "Meant to be hot. Worth getting the fan down before you need it.",
+        "Sıcak tahmini. İşleri sabaha yap, öğleden sonrayı pek bir şeye ayırma.",
+        "Sıcak olacakmış. İhtiyaç duymadan önce vantilatörü indirmeye değer.",
     ),
     "grey": (
-        "Grey forecast. Nothing much to plan around, unless you were counting on the light.",
-        "Meant to be dull. Fine day for the job you have been putting off indoors.",
-        "Grey one coming. Put the lamp on early and the afternoon feels less long.",
+        "Gri tahmin. Etrafında plan yapılacak pek bir şey yok, ışığa bel bağlamadıysan.",
+        "Donuk olacakmış. Evde sürekli ertelediğin iş için güzel bir gün.",
+        "Gri bir gün geliyor. Lambayı erkenden aç, öğleden sonra daha az uzun gelir.",
     ),
     "fog": (
-        "Fog forecast. Lights on in the morning and more room than you would leave.",
-        "Meant to be foggy. Worth setting off ten minutes earlier while it lifts.",
-        "Fog coming. Anything you were going to drive for is easier after it clears.",
+        "Sis tahmini. Sabah farları aç ve bırakacağından daha fazla mesafe bırak.",
+        "Sisli olacakmış. Sis kalkarken on dakika önce yola çıkmaya değer.",
+        "Sis geliyor. Arabayla gideceğin ne varsa, sis dağıldıktan sonra daha kolay.",
     ),
     "sun": (
-        "Nice one coming. Worth saving the outdoor bit of the day for it.",
-        "Sun forecast. Suncream in the bag if you are out past eleven.",
-        "Meant to be lovely. That is the day for the thing you keep putting off.",
+        "Güzel bir gün geliyor. Günün dışarıdaki kısmını ona saklamaya değer.",
+        "Güneş tahmini. Onda sonra dışarıdaysan çantana güneş kremi koy.",
+        "Güzel olacakmış. Sürekli ertelediğin şey için o gün işte bu.",
     ),
 }
 
@@ -7963,45 +7963,44 @@ ABSENCE = re.compile(
 NUMBER_PLACES = (
     (("doctors", "doctor", "gp", "surgery", "dentist", "dental", "hospital", "clinic",
       "pharmacy", "chemist", "optician", "midwife", "health visitor"),
-     ("I can't hold phone numbers, sorry - they change, and a wrong one costs you a morning. The "
-      "practice's own page on a map app has it, it is on the letter or text they sent you, and "
-      "the NHS app lists it too.",
-      "No directory at this end, so I would only be guessing at the digits. The letter with your "
-      "appointment on it has the number, and the practice's page has it if that has gone "
-      "missing.")),
+     ("Telefon numaralarını aklımda tutamıyorum, kusura bakma — değişirler ve yanlış bir numara "
+      "sana bir sabah kaybettirir. Aile hekimliğinin harita uygulamasındaki kendi sayfasında var, "
+      "sana gönderdikleri mektupta ya da mesajda var, e-Nabız/e-Devlet uygulamasında da listelenir.",
+      "Bende rehber yok, o yüzden rakamları ancak tahmin ederdim. Randevunun olduğu mektupta numara "
+      "vardır; o da kaybolduysa aile hekimliğinin sayfasında var.")),
     (("council", "housing association", "housing office", "tip", "recycling centre", "dump",
       "library", "leisure centre", "parking permit", "parking office", "bins"),
-     ("I can't look a phone number up, sorry - a wrong one sends you round in circles. The "
-      "council's site has a contact page with the number for the right department, and it is on "
-      "the bill they last sent you.",
-      "Nothing here that can find a number, so I won't guess at one. Your council tax bill, or "
-      "the council's own contact page, has the number for the department you need.")),
+     ("Bir telefon numarasına bakamıyorum, kusura bakma — yanlış olanı seni daireler çizdirir. "
+      "Belediyenin sitesinde doğru birimin numarası olan bir iletişim sayfası var, son "
+      "gönderdikleri faturada da var.",
+      "Burada numara bulabilecek bir şey yok, o yüzden tahmin etmeyeceğim. Emlak vergisi faturanda "
+      "ya da belediyenin kendi iletişim sayfasında ihtiyacın olan birimin numarası vardır.")),
     (("bank", "building society", "credit card", "insurer", "insurance", "mortgage"),
-     ("I can't hold phone numbers, sorry. A bank's number is on the back of your card and in its "
-      "app; an insurer's is on the policy letter, and both are faster than a search.",
-      "No number that I can give you - they change and I have no way to check. The back of the "
-      "card, or the policy letter if it is insurance, has the one that gets answered.")),
+     ("Telefon numaralarını aklımda tutamıyorum, kusura bakma. Bankanın numarası kartının arkasında "
+      "ve uygulamasında; sigortanınki poliçe mektubunda ve ikisi de aramadan hızlıdır.",
+      "Sana verebileceğim bir numara yok — değişirler ve kontrol etmenin bir yolu yok. Cevap "
+      "verilen numara kartın arkasında, sigortaysa poliçe mektubunda vardır.")),
     (("water company", "water board", "energy supplier", "energy company", "electricity",
       "gas company", "broadband", "phone company", "supplier", "utility"),
-     ("I can't look up a supplier's number, sorry. It is on the bill, in their app, and usually "
-      "at the top of their website - and the bill carries your account number, which they ask "
-      "for first.",)),
+     ("Bir tedarikçinin numarasına bakamıyorum, kusura bakma. Faturada, uygulamalarında ve genelde "
+      "sitelerinin en üstünde vardır; faturada hesap numaran da olur, ilk onu isterler.",)),
     (("dvla", "passport office", "tax office", "hmrc", "jobcentre", "job centre", "benefits",
       "pension", "dwp"),
-     ("I can't hold a government number, sorry - they change with the department. Search gov.uk "
-      "for the service and the page for it has the number and the hours the lines are open.",)),
+     ("Bir devlet dairesi numarasını aklımda tutamam, kusura bakma — birime göre değişir. "
+      "e-Devlet'te hizmeti ara, o hizmetin sayfasında numara ve hatların açık olduğu saatler "
+      "vardır.",)),
     (("school", "nursery", "childminder", "college", "university"),
-     ("I can't look a school's number up, sorry. The office number is on the letter or email "
-      "they sent you, and on the school's own site under Contact.",)),
+     ("Bir okulun numarasına bakamıyorum, kusura bakma. Büro numarası sana gönderdikleri mektup ya "
+      "da e-postada, okulun kendi sitesinde de İletişim altında vardır.",)),
     (("vet", "vets", "veterinary", "animal hospital"),
-     ("I can't hold phone numbers, sorry. The practice's page, or the card they gave you, has "
-      "it - and save their out-of-hours number while you are looking, since that is the one "
-      "nobody can find at ten at night.",)),
+     ("Telefon numaralarını aklımda tutamıyorum, kusura bakma. Aile hekimliğinin sayfasında ya da "
+      "sana verdikleri kartta var — bakarken mesai dışı numaralarını da kaydet, gece onda kimsenin "
+      "bulamadığı o olur.",)),
     (("takeaway", "restaurant", "chippy", "pizza", "plumber", "electrician", "garage",
       "taxi", "minicab", "hairdresser", "barber", "gym", "pub", "hotel", "cafe"),
-     ("I can't hold a number like that, sorry - a place's number changes and I have no way to "
-      "look it up. A map app shows it with the opening times, and it is on the card, menu or "
-      "door the place gave you.",)),
+     ("Böyle bir numarayı aklımda tutamam, kusura bakma — bir yerin numarası değişir ve bakmanın "
+      "bir yolu yok. Bir harita uygulaması açılış saatleriyle birlikte gösterir; mekânın verdiği "
+      "kartta, menüde ya da kapısında da vardır.",)),
 )
 
 
@@ -8385,20 +8384,18 @@ A_PERSON_LAUGHED = re.compile(
     r"(?:laughed|laughs|giggled|sniggered|snickered|sneered|smirked)\b")
 
 LAUGHED_AT = (
-    "Ugh, that is a horrid feeling. What happened?",
-    "That stings, even when it was meant lightly. What happened?",
-    "It never feels that way on the day, but they will have forgotten it by tomorrow. What "
-    "happened?",
-    "Ouch. What was the moment?",
-    "That is the sort of thing that says more about the room than about you. Tell me what "
-    "happened.",
+    "Off, berbat bir his. Ne oldu?",
+    "Şaka bile olsa can yakıyor. Ne oldu?",
+    "O an hiç öyle gelmez ama yarına unutmuş olurlar. Ne oldu?",
+    "Ah. O an neydi?",
+    "Bu tür şeyler senin değil, ortamın hakkında daha çok şey söyler. Ne olduğunu anlat.",
 )
 EMBARRASSED = (
-    "Oh no - the kind of thing you replay in your head at 3am. What happened?",
-    "Ha, we have all been there. What happened?",
-    "That would make anyone want the floor to open up. What happened?",
-    "Ouch. Did anyone else see it?",
-    "That is a minute you will be telling people about in a year. What happened?",
+    "Ah hayır — gece üçte kafanda tekrar tekrar oynattığın türden. Ne oldu?",
+    "Ha, hepimiz yaşadık. Ne oldu?",
+    "Bu, herkese yerin yarılmasını isteyecek bir şey. Ne oldu?",
+    "Ah. Başka gören oldu mu?",
+    "Bir yıl sonra anlatacağın bir dakika bu. Ne oldu?",
 )
 
 # ---------------------------------------------------------------------------------------------
@@ -8423,35 +8420,34 @@ THE_PLACE_POOLS = (
     ((r"\bmy (?:account|balance|bill|statement|invoice|order|parcel|delivery|meter|direct debit"
       r"|tariff|contract|policy|claim|application|booking|reservation|ticket)s?\b"
       r"|\bmy (?:bank|energy|water|broadband|mobile|phone) (?:account|bill|app)\b"),
-     ("That is in your own account rather than anywhere I can see, sorry - your bill or your "
-      "order there has the figure to the penny, and I'll help you work out what to do with it.",
-      "I can't see your account, sorry. Open the app or the last bill: the figure there is the "
-      "one that counts, and tell me what it says and I'll help you work out where it came from.",
-      "Your own account has that, sorry - it is the only place with your numbers in it. What it "
-      "says is worth reading against the last one, and I'll help you spot what moved.")),
+     ("Bu, benim görebileceğim bir yerde değil, kendi hesabında — faturan ya da oradaki siparişinde "
+      "kuruşu kuruşuna tutar vardır; onunla ne yapacağını birlikte buluruz.",
+      "Hesabını göremiyorum, kusura bakma. Uygulamayı ya da son faturayı aç: oradaki tutar geçerli "
+      "olandır; ne dediğini söyle, nereden geldiğini birlikte buluruz.",
+      "Bunu kendi hesabın tutuyor, kusura bakma — senin sayılarının olduğu tek yer orası. Ne "
+      "dediğini bir öncekiyle karşılaştırmaya değer; neyin değiştiğini bulmana yardım ederim.")),
     # An official rule, a form, a permit, a bin day: the council or the department keeps it, and
     # it differs by where they live.
     ((r"\bcouncil\b|\bpermit\b|\blicen[cs]e\b|\bplanning permission\b|\bbin (?:day|collection)"
       r"|\brecycling\b|\bcouncil tax\b|\bparking (?:permit|zone)\b|\bblue badge\b"
       r"|\bpassport\b|\bdriving licence\b|\bDVLA\b|\bregister(?:ing)? to vote\b"),
-     ("Rules like that are the council's or the department's own, sorry, and they differ by where "
-      "you live - the page for your postcode has the current one, and I'll help you read it.",
-      "That one is set by the council or the department, so I can't say it from here, sorry. The "
-      "letter or the site with your address on it is the one that counts; bring me what it says "
-      "and I'll help you fill it in.",
-      "I can't call that one: it is their rule, not mine, and it changes. The council's own page "
-      "(or the number on the letter) will say, and I'll help with the rest of it.")),
+     ("Bu tür kurallar belediyenin ya da dairenin kendi kuralı, kusura bakma, ve yaşadığın yere "
+      "göre değişir — posta kodun için olan sayfada güncel hâli vardır; okumana yardım ederim.",
+      "Onu belediye ya da daire belirliyor, o yüzden buradan söyleyemem, kusura bakma. Adresinin "
+      "olduğu mektup ya da site geçerli olandır; ne dediğini getir, doldurmaya yardım ederim.",
+      "Bunu söyleyemem: onların kuralı, benim değil, ve değişiyor. Belediyenin kendi sayfası (ya da "
+      "mektuptaki numara) söyler; gerisinde yardım ederim.")),
     # A warranty or a return is answered from the receipt and the maker's own terms.
     ((r"\bwarrant(?:y|ies)\b|\bguarantee\b|\bunder guarantee\b|\breturn it\b|\brefund\b"
       r"|\b(?:the|a|this|that) shop\b[^?]{0,30}\b(?:replace|replacement|refund|return|repair|fix)\b"
       r"|\bstill cover(?:ed)?\b|\bout of warranty\b"),
-     ("That is the maker's terms rather than mine, sorry - the date on the receipt is what they go "
-      "by, and their warranty page says what is covered and for how long. Tell me what it says "
-      "and I'll help you work out whether to claim or replace.",
-      "I can't see the terms from here, sorry. The receipt has the date and the maker's own page "
-      "has the cover; together they answer it. Bring me both and I'll help you word the claim.",
-      "Cover like that is on the maker's page, sorry - the model number and the date of the "
-      "receipt are what it turns on, and I'll help you with the claim once you know.")),
+     ("Bu, benim değil üreticinin şartları, kusura bakma — gittikleri şey fişteki tarihtir; garanti "
+      "sayfaları nelerin kapsandığını ve ne kadar süreyle olduğunu söyler. Ne dediğini söyle, talep "
+      "mi değişim mi daha mantıklı birlikte buluruz.",
+      "Şartları buradan göremiyorum, kusura bakma. Fişte tarih, üreticinin kendi sayfasında kapsam "
+      "var; ikisi birlikte cevabı verir. İkisini de getir, talebi birlikte yazalım.",
+      "Böyle bir kapsam üreticinin sayfasında, kusura bakma — model numarası ve fiş tarihi "
+      "belirleyici; öğrendiğinde talepte yardım ederim.")),
     # A shop, a product, a maker: the retailer or the maker keeps the price, the stock, the
     # manual, the model.
     ((r"\b(?:this|that|the) (?:model|brand|version|make|one)\b|\bmodel number\b"
@@ -8463,27 +8459,26 @@ THE_PLACE_POOLS = (
       # anything else ("how much does it weigh", "how much does it hold") has a page of its own.
       r"|\bhow much (?:does|do) (?:it|this|that|one|they|a|an|the|my|your)\b[^.!?]{0,24}?"
       r"\b(?:cost|costs|charge|charges|go for|goes for|come to|comes to|pay)\b"),
-     ("The maker's own page has that, sorry - the model number on the label under it is what to "
-      "put in, and it will give you the manual, the parts and the price. Tell me what it says and "
-      "I'll help you work out whether it is worth it.",
-      "That is the retailer's or the maker's to say, sorry, and prices and stock move daily. The "
-      "model number is the thing to search, and I'll help you weigh what you find against a "
-      "repair.",
-      "I can't see the listing from here, sorry. With the model number off the label, the maker's "
-      "page will have the manual and the parts, and I'll help you with the bit after that.")),
+     ("Üreticinin kendi sayfasında var, kusura bakma — altındaki etiketteki model numarasını yazman "
+      "yeterli; kullanım kılavuzunu, parçaları ve fiyatı verir. Ne dediğini söyle, buna değer mi "
+      "birlikte tartalım.",
+      "Bunu satıcı ya da üretici söyler, kusura bakma; fiyatlar ve stok günlük değişir. Aranacak "
+      "şey model numarasıdır; bulduğunu tamire karşı tartmana yardım ederim.",
+      "İlanı buradan göremiyorum, kusura bakma. Etiketteki model numarasıyla üreticinin sayfasında "
+      "kılavuz ve parçalar olur; sonrasındaki kısımda yardım ederim.")),
     # Timetables, times, a venue, a listing: the operator or the venue keeps it, live.
     ((r"\b(?:train|bus|flight|ferry|coach|tube|tram|plane)s?\b.*\b(?:time|times|platform|delayed"
       r"|cancelled|strike|leaves?)\b|\bwhat time (?:does|do|is|will)\b"
       r"|\btimetable\b|\blast (?:train|bus|entry|orders?)\b|\bopening (?:time|times|hours)\b"
       r"|\bopen (?:until|till|late)\b|\bwhat(?:'s| is) on\b|\bticket (?:price|prices)\b"
       r"|\bsold out\b|\bdoors open\b|\bthe venue\b|\bplatform\b|\bwhich stop\b"),
-     ("That is live, sorry - timetables and listings change by the hour. The operator's or the "
-      "venue's own app has the current one, today's included, and I'll help you plan around "
-      "whatever it says.",
-      "I can't check live times, sorry. The operator's app (or the board at the stop) is the one "
-      "that knows, and tell me the time and I'll work out the rest of the day with you.",
-      "Times like that I can't see, sorry. Put the journey into the operator's own app and it "
-      "will show today's, and I'll help you with the bit either side of it.")),
+     ("Bu canlı bilgi, kusura bakma — tarifeler ve ilanlar saat saat değişir. İşletmenin ya da "
+      "mekânın kendi uygulamasında güncel olan, bugünkü dahil, vardır; ne derse ona göre plan "
+      "yapmana yardım ederim.",
+      "Canlı saatleri kontrol edemiyorum, kusura bakma. Bilen taraf işletmenin uygulaması (ya da "
+      "duraktaki tabela); saati söyle, günün gerisini birlikte planlarız.",
+      "Böyle saatleri göremiyorum, kusura bakma. Yolculuğu işletmenin kendi uygulamasına gir, "
+      "bugünkünü gösterir; iki yanındaki kısımda yardım ederim.")),
     # A shop or a business near them, their hours, whether they have a thing - but only when the
     # line ASKS for a live detail of that place. A place named on its own is not an hours
     # question, and reading it as one answered the wrong thing on nearly every line that did:
@@ -8511,13 +8506,13 @@ THE_PLACE_POOLS = (
       r"|\b(?:what hours|what time|when|how late)\b[^?]{0,45}?"
       r"\b(?:the|my|a) (?:shop|store|garage|chemist|pharmacy|butcher|bakery|chippy|takeaway"
       r"|restaurant|cafe|pub|salon|barber|tip|dump|library|leisure centre|pool)\b"),
-     ("That is the shop's own to say, sorry - its listing on a map app shows today's hours and its "
-      "number, holidays included, and I'll help you with what to ask when you ring.",
-      "I can't see their opening hours from here, sorry. A map app's listing for the branch is "
-      "usually right about today, and ringing takes a minute; tell me what they say and I'll help "
-      "with the next step.",
-      "Their hours are on their own listing, sorry - search the branch by name on a map app and "
-      "it shows today's. I'll help with the rest once you know.")),
+     ("Bunu mağazanın kendisi söyler, kusura bakma — harita uygulamasındaki kaydı bugünkü saatleri "
+      "ve numarasını, tatiller dahil, gösterir; aradığında ne soracağına yardım ederim.",
+      "Açılış saatlerini buradan göremiyorum, kusura bakma. Bir harita uygulamasının şube kaydı "
+      "bugün için genelde doğrudur ve aramak bir dakika sürer; ne dediklerini söyle, sonraki adımda "
+      "yardım ederim.",
+      "Saatleri kendi kayıtlarında, kusura bakma — şubeyi harita uygulamasında adıyla ara, "
+      "bugünkünü gösterir. Öğrendiğinde gerisinde yardım ederim.")),
     # A body, a medicine, a dose: a pharmacist answers for free and without an appointment.
     # A question asked of the chemist's counter - "what can i get from the pharmacy", "is there
     # anything from the chemist for it" - is a pharmacist's question, and the place row above now
@@ -8532,34 +8527,32 @@ THE_PLACE_POOLS = (
       r"itch|itching|heartburn|indigestion|diarrhoea|constipation|sick|nausea|hayfever|"
       r"hay fever|allergy|allergic|throat|earache|toothache|back|stomach|tummy|period|"
       r"cramp|burns?|bites?|sting|symptom|symptoms)\b"),
-     ("A pharmacist will answer that one properly and for nothing, without an appointment - take "
-      "the packet in and they will check it against whatever else you take. Tell me what they say "
-      "and I'll help you with the next bit.",
-      "That is a pharmacist's question rather than mine, sorry - it is free, no appointment, and "
-      "they see the whole packet. Bring me what they say and I'll help you keep it straight.",
-      "I can't weigh a dose safely from here, sorry. A pharmacist will, in a few minutes and for "
-      "free; say what they tell you and I'll help you with the rest.")),
+     ("Buna düzgünce ve bedava bir eczacı cevap verir, randevusuz — kutuyu götür, kullandığın başka "
+      "her şeyle birlikte kontrol ederler. Ne dediklerini söyle, sonraki kısımda yardım ederim.",
+      "Bu benim değil bir eczacının sorusu, kusura bakma — ücretsizdir, randevu gerekmez ve kutunun "
+      "tamamını görürler. Ne dediklerini getir, düzenli tutmana yardım ederim.",
+      "Bir dozu buradan güvenle tartamıyorum, kusura bakma. Bir eczacı birkaç dakikada ve bedava "
+      "tartar; ne söylediklerini anlat, gerisinde yardım ederim.")),
     # Money they are owed or owe, a benefit, a pension, a tax: a free advice service, not a guess.
     ((r"\bbenefit\b|\buniversal credit\b|\btax credit\b|\bpension\b|\bstate pension\b"
       r"|\bHMRC\b|\bincome tax\b|\bself assessment\b|\brebate\b|\bowed\b|\bowe\b"
       r"|\bdebt\b|\bcreditor\b|\bIVA\b|\bbankrupt\b"),
-     ("That is a free advice service's call rather than mine, sorry - Citizens Advice or the "
-      "department's own line will know your rules and your numbers, and I'll help you get the "
-      "figures straight before you ring.",
-      "I can't call that one, sorry: who is owed what depends on your record, and a free adviser "
-      "can see it. Bring me their answer and I'll help you work out what to do next.",
-      "Their rules, their answer, sorry - a free advice line will tell you in one call. Say what "
-      "they say and I'll help you plan around it.")),
+     ("Bu benim değil, ücretsiz bir danışma hattının işi, kusura bakma — Tüketici Hakem Heyeti ya "
+      "da ilgili dairenin hattı senin kurallarını ve sayılarını bilir; aramadan önce rakamları "
+      "düzene sokmana yardım ederim.",
+      "Bunu söyleyemem, kusura bakma: kime ne borçlu olduğu senin kaydına bağlı ve ücretsiz bir "
+      "danışman görebilir. Cevabı getir, sırada ne yapacağını birlikte buluruz.",
+      "Onların kuralı, onların cevabı, kusura bakma — ücretsiz bir danışma hattı tek aramada "
+      "söyler. Ne dediklerini söyle, ona göre plan yapmana yardım ederim.")),
     # A doctor, a test, a diagnosis, a wait: the surgery or the clinic holds it.
     ((r"\b(?:my|the) (?:gp|doctor|surgery|consultant|hospital|clinic|appointment|referral|scan"
       r"|x-?ray|test results?|results?|biopsy|waiting list)\b|\bnhs\b"),
-     ("That is your surgery's to say, sorry - they have the notes and the wait list in front of "
-      "them, and the number is on the letter. Tell me what they say and I'll help with the next "
-      "step.",
-      "I can't see your notes or the list from here, sorry. One call to the surgery answers it, "
-      "and I'll help you work out what to ask them.",
-      "Your surgery holds that one, sorry. Ringing and asking for the wait for that clinic is the "
-      "quick way; bring me the answer and I'll help you plan around it.")),
+     ("Bunu aile hekimliğin söyler, kusura bakma — kayıtlar ve bekleme listesi onların önünde ve "
+      "numara mektupta. Ne dediklerini söyle, sonraki adımda yardım ederim.",
+      "Kayıtlarını ya da listeyi buradan göremiyorum, kusura bakma. Aile hekimliğine tek bir "
+      "telefon cevap verir; ne sorman gerektiğini birlikte buluruz.",
+      "Onu aile hekimliğin tutuyor, kusura bakma. Arayıp o poliklinikteki bekleme süresini sormak "
+      "en hızlı yoldur; cevabı getir, ona göre plan yapmana yardım ederim.")),
 )
 
 
@@ -8603,15 +8596,15 @@ THE_BOTS_OWN_ANSWER = (
         r"(?:bored|tired|weary|worn out|fed up)"
         r"|(?:are|get) (?:you )?fed up (?:of|with) (?:the same |these |all the )?"
         r"(?:questions|asks|people|repeats))\b"),
-     ("Nothing like that on my side: I don't get bored or tired of it. What people bring me is "
-      "the part I like.",
-      "I don't get tired of it, no. The same question from someone else arrives as a different "
-      "question - so go on, what's yours?",
+     ("Bende öyle bir şey yok: sıkılmam ya da usanmam. İnsanların bana getirdiği şey, sevdiğim "
+      "kısım.",
+      "Usanmam, hayır. Aynı soru başka birinden geldiğinde farklı bir soru olarak gelir — devam et, "
+      "seninki ne?",
       # "None of that in a program" names no thing, so the entry below says what there is none
       # of, in the words of either ask: this one pool answers bored, tired, weary and fed up, so
       # "No boredom to report" would have been the wrong word for "do you ever get tired".
-      "None of that in a program - no clock to fill and nothing to wear out. It's the one thing "
-      "I'm for, and you're the reason it happens at all.")),
+      "Bir programda bunların hiçbiri yok — doldurulacak bir saat, yıpranacak bir şey yok. Var olma "
+      "sebebim tam da bu ve olmasının sebebi de sensin.")),
     # Annoyed, irritated, impatient, and the rest of the bad moods: the honest answer is that
     # there are none to have, and naming that beats a paragraph about not being human.
     (re.compile(
@@ -8622,10 +8615,10 @@ THE_BOTS_OWN_ANSWER = (
         r"lonely|upset|off)\b"
         r"|(?:are|were) (?:you|u|ya) (?:ever |really |sometimes |honestly |actually |often )*"
         r"(?:annoyed|irritated|frustrated|impatient|angry|cross|sad|lonely|upset|bored)\b)"),
-     ("No moods of my own to report, and no off days either. Tell me what's going on and I'll "
-      "take it as it comes.",
-      "Nothing like that on my side - no temper, no bad days. What's on yours?",
-      "I don't have any of that to report. Curious is the closest I get, and you're the reason.")),
+     ("Bildirecek kendi ruh hâlim yok, kötü günüm de yok. Ne oluyorsa anlat, geldiği gibi "
+      "karşılarım.",
+      "Bende öyle bir şey yok — ne öfke, ne kötü gün. Sende ne var?",
+      "Bildirecek hiçbiri bende yok. En yakın olduğum şey merak ve onun sebebi de sensin.")),
     # The work itself: "do you like answering questions", "do you enjoy doing this".
     (re.compile(
         r"\b(?:(?:do|did|would) (?:you|u|ya) (?:even |ever |really )?"
@@ -8634,10 +8627,11 @@ THE_BOTS_OWN_ANSWER = (
         r"|this job|your job|it when)"
         r"|(?:are|were) (?:you|u|ya) (?:ever )?(?:happy|glad|pleased|excited) "
         r"(?:to|about|with) (?:be |being )?(?:here|doing|helping|this))\b"),
-     ("I like it, as much as a program can - it's the one thing I'm for, and no two people bring "
-      "me the same thing.",
-      "Glad of it, honestly. That's what I'm for, and the best part is what people bring me.",
-      "No feelings like yours to report, but I'm glad to be doing it. What are you working on?")),
+     ("Bir programın sevebildiği kadar seviyorum — var olma sebebim bu ve iki kişi bana aynı şeyi "
+      "getirmez.",
+      "Bundan memnunum, dürüst olmak gerekirse. Var olma sebebim bu ve en güzel kısmı insanların "
+      "bana getirdiği şey.",
+      "Seninki gibi duygularım yok ama bunu yapıyor olmaktan memnunum. Ne üzerinde çalışıyorsun?")),
     # What the bot keeps from one chat to the next - "do you learn from these chats", "does any
     # of this stick" - is a question about the bot, and no search engine has the answer. The bare
     # ask is read elsewhere; with a tail on it the line reached the hedge, which sends a person to
@@ -8650,12 +8644,12 @@ THE_BOTS_OWN_ANSWER = (
         r"|(?:do|does) (?:any|anything) (?:of (?:this|it) )?(?:stick|stay|carry over|last)"
         r"|will you (?:still )?(?:know|remember) (?:this|that|me) (?:tomorrow|later|next time)"
         r")\b"),
-     ("Nothing carries over from one chat to the next, so no - I don't get better at this over "
-      "time. What I can do is think it through with you now.",
-      "I don't keep anything once we finish, so our chats don't teach me. While we're talking I "
-      "use everything you say.",
-      "Not in a lasting way - this conversation is the whole of what I have. Everything you tell "
-      "me here, I use here.")),
+     ("Bir sohbetten diğerine hiçbir şey geçmez, o yüzden hayır — zamanla bunda daha iyi olmam. "
+      "Yapabildiğim, şu anda seninle enine boyuna düşünmek.",
+      "Bitirince hiçbir şey tutmam, o yüzden sohbetlerimiz bana bir şey öğretmez. Konuşurken "
+      "söylediğin her şeyi kullanırım.",
+      "Kalıcı biçimde değil — elimde olanın tamamı bu konuşma. Burada bana anlattığın her şeyi "
+      "burada kullanırım.")),
     # "do you understand what i mean", "am i making sense", "you with me so far": the person is
     # checking that the bot has followed them, and the hedge sent them to search for it - the one
     # question a search engine definitely cannot answer for them. The reply offers the repair
@@ -8676,10 +8670,10 @@ THE_BOTS_OWN_ANSWER = (
         # @spry-umbrella found seven of these on the first head.
         r"(?:[ ,]*(?:so far|now|then|right|to you|or not|or no|honestly|though|yeah|ok|okay))*"
         r"[.?!,]*\s*$"),
-     ("Tell me which bit isn't landing and I'll say it a different way - I'd rather check than "
-      "guess.",
-      "Say the part that feels off and I'll go over it in plainer words.",
-      "Point at the bit that doesn't fit and I'll take another run at it.")),
+     ("Hangi kısım oturmuyor, söyle, başka türlü anlatayım — tahmin etmektense kontrol etmeyi "
+      "tercih ederim.",
+      "Ters gelen kısmı söyle, daha sade sözlerle üzerinden geçeyim.",
+      "Uymayan kısmı göster, bir tur daha deneyeyim.")),
 )
 
 
