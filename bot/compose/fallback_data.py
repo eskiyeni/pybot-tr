@@ -2488,17 +2488,17 @@ CUT_FOR = {
     "time": (
         "Öyleyse onları sahip olduğun zamana uydur: ne kadar zamanın var?",
         "O zaman kısa versiyonu. Kaç dakikan var?",
-        "Then let's fit it to the time you have. How long is that?",
+        "Öyleyse sahip olduğun zamana uyduralım. Ne kadar?",
     ),
     "effort": (
-        "Then take the easiest of those. How much are you up for?",
-        "Then nothing fiddly. How little effort do you want to put in?",
-        "Then the simplest of those. How much work is too much?",
+        "Öyleyse en kolaylarını al. Ne kadarına hazırsın?",
+        "O zaman ince iş yok. Ne kadar az uğraşmak istersin?",
+        "O zaman en basitlerini. Ne kadar iş fazla gelir?",
     ),
     "size": (
-        "Then cut those for size: how much room have you got?",
-        "Smaller, then. What are the measurements you're working with?",
-        "Then let's get the size right. What has it got to fit into?",
+        "Öyleyse boyuta göre ele: ne kadar yerin var?",
+        "O zaman daha küçük. Hangi ölçülerle çalışıyorsun?",
+        "Öyleyse boyutu doğru tutturayım. Neye sığması gerekiyor?",
     ),
 }
 
@@ -2546,9 +2546,9 @@ AXIS_MIN = {"time": 2}
 # It comes before the congratulations, because a win is the person's own ("Good for you!") and a
 # party they went to is not.
 A_GOOD_TIME = (
-    "That sounds like a good time - what was the best of it?",
-    "Lovely. What made it as good as that?",
-    "Glad it went well. Tell me the best bit.",
+    "Kulağa iyi bir zamanmış — en iyi yanı neydi?",
+    "Ne güzel. Bunu bu kadar iyi yapan ne?",
+    "İyi geçmesine sevindim. En güzel kısmını anlat.",
 )
 
 # A good day in a bad week is a different line from a good day on its own. "my mum died last
@@ -2557,14 +2557,11 @@ A_GOOD_TIME = (
 # forget the week it sits in. Both halves are in the reply, in that order, and it asks one small
 # thing so the person can keep going either way.
 A_GOOD_TIME_IN_A_CARE_THREAD = (
-    "That's good to hear, and a good day in a week like this one counts for more than it "
-    "sounds. What made it a good one?",
-    "I'm glad. After what you have been carrying, a day like that is worth having - what was the "
-    "best of it?",
-    "Good - and it does not undo the rest of it, which I have not forgotten. What made today "
-    "different?",
-    "That's something, in a week like this. Tell me what was good about it and I will keep it "
-    "with the rest.",
+    "Bunu duymak güzel; böyle bir haftada iyi bir gün, kulağa geldiğinden çok daha fazlasını ifade "
+    "eder. İyi olmasını ne sağladı?",
+    "Sevindim. Taşıdıklarının ardından böyle bir gün, olmaya değer — en iyi yanı neydi?",
+    "Güzel — ve bu gerisini ortadan kaldırmıyor, onu da unutmadım. Bugünü farklı yapan neydi?",
+    "Böyle bir haftada bu bir şey ifade ediyor. İyi olan neydi, anlat, gerisinin yanına koyayım.",
 )
 
 # Something funny said in the chat is the good half of a chat in the same way a good time is,
@@ -2574,9 +2571,9 @@ A_GOOD_TIME_IN_A_CARE_THREAD = (
 # friend laughs back and asks for the story, so the laugh gets its own three lines.
 A_LAUGH = (
     "Ha - what set it off?",
-    "Ha, good. Tell me the bit that got you.",
-    "That's the best kind of day. What happened?",
-    "Ha - that good? Tell me the best bit.",
+    "Ha, güzel. Seni yakalayan kısmı anlat.",
+    "En güzel türden bir gün. Ne oldu?",
+    "Ha — o kadar mı iyi? En güzel kısmını anlat.",
 )
 
 # "ugh", "same old", "could be worse" are the whole answer to "how are you?" when the answer is
@@ -2602,13 +2599,13 @@ FLAT_CORE = (r"(?:ugh+|urgh+|blah+|bleh+|bleurgh+|blech+|sigh|fr|ngl|pfff+"
 # the reply that fits is about the tight week: "I'm listening - say more if it helps" and "Thanks
 # for telling me" both put the work back on someone who has just said the worst bit.
 TIGHT_MONEY = (
-    "Broke till payday is its own kind of week. What's the money going on - food, or something "
-    "that can wait?",
-    "Tight month, then. What's the first thing that has to be paid?",
-    "Right before payday is the hardest bit of the month. What have you got in the cupboard?",
-    "That's a long week when the money is done. What would help most: cheap meals, or a bill to "
-    "put off?",
-    "Skint weeks take planning, not willpower. What's left and how long till the money comes?",
+    "Maaşa kadar parasız kalmak başlı başına bir haftadır. Para neye gidiyor — yemeğe mi, yoksa "
+    "bekleyebilecek bir şeye mi?",
+    "Sıkışık bir ay o zaman. Ödenmesi gereken ilk şey ne?",
+    "Maaştan hemen önceki günler ayın en zor kısmıdır. Dolabında ne var?",
+    "Parası bitince o hafta uzun olur. En çok ne yardımcı olurdu: ucuz yemekler mi, yoksa "
+    "ertelenecek bir fatura mı?",
+    "Beş parasız haftalar irade değil, plan ister. Ne kaldı ve para ne zaman geliyor?",
 )
 
 # The same week, one turn on. The pool above ends by asking what is left and how long till the
@@ -2618,27 +2615,27 @@ TIGHT_MONEY = (
 # the bot signing off in the middle of the conversation. So a continuation after the pool's own
 # line is answered inside the same subject, and it asks again for the one thing it needs.
 TIGHT_MONEY_MORE = (
-    "I'm not going anywhere. What's in there roughly, and when does the money land?",
-    "Give me the two numbers and I'll work with them: what's there, and what has to come out "
-    "before the money comes in?",
-    "Then let's keep at it. What is the next thing that has to be paid?",
-    "I can work with rough. What's roughly there, and which bill will not wait?",
+    "Hiçbir yere gitmiyorum. Orada kabaca ne var ve para ne zaman yatıyor?",
+    "Bana iki sayıyı ver, onlarla çalışayım: orada ne var ve para girmeden önce neyin çıkması "
+    "gerekiyor?",
+    "Öyleyse devam edelim. Ödenmesi gereken sıradaki şey ne?",
+    "Kaba sayıyla da çalışırım. Yaklaşık ne var ve hangi fatura bekleyemez?",
 )
 
 AGREEMENT = (
-    "You know it. What's today been like for you?",
-    "Ha - you're not wrong. What's going on with you?",
-    "Same here. Tell me how it's been.",
-    "Right? What's the worst of it today?",
-    "You're preaching to the converted. What's it been like?",
+    "Biliyorsun işte. Bugün senin için nasıldı?",
+    "Ha — yanılmıyorsun. Sende ne var ne yok?",
+    "Aynı burada da. Nasıl geçtiğini anlat.",
+    "Değil mi? Bugünün en kötü yanı ne?",
+    "Vaaz verdiğin kişi zaten inanmış. Nasıl geçti?",
 )
 
 FLAT = (
-    "Ugh. What's the day doing to you?",
-    "One of those days? What's up?",
-    "Flat one, then. What's going on?",
-    "Same as ever, then. Anything you'd like to change?",
-    "Fair enough. What would make it better?",
+    "Off. Bugün sana ne yapıyor?",
+    "O günlerden biri mi? Ne var?",
+    "Yavan bir gün o zaman. Ne oluyor?",
+    "Her zamanki gibi o zaman. Değiştirmek istediğin bir şey var mı?",
+    "Anlaşıldı. Neyin daha iyi yapar?",
 )
 
 # A line that is nothing but a reaction - "ouch", "seriously?", "yikes", "phew", "oops" - is the
@@ -2654,22 +2651,22 @@ REACTION_LEAD = r"(?:(?:oh|ah|ooh|ooh|aw|aww|aah|my|good|god|jesus|christ|jeez|w
 
 REACTION_OUCH = (
     "Ouch. What happened?",
-    "Yikes. That sounds rough - what happened?",
+    "Eyvah. Kulağa zor geliyor — ne oldu?",
     "Ouch is right. Go on.",
-    "That's rough. What happened?",
+    "Bu zor. Ne oldu?",
 )
 
 REACTION_DISBELIEF = (
     "Go on - what happened?",
-    "Really? Tell me what happened.",
-    "No kidding. What's going on?",
-    "Straight up? Tell me more.",
+    "Cidden mi? Ne olduğunu anlat.",
+    "Yok artık. Ne oluyor?",
+    "Gerçekten mi? Daha fazlasını anlat.",
 )
 
 REACTION_RELIEF = (
-    "That sounds like a relief. What was it in the end?",
-    "Phew is right. What was going on?",
-    "Thank god for that. What happened?",
+    "Kulağa rahatlama gibi geliyor. Sonunda neymiş?",
+    "Aynen öyle. Ne oluyordu?",
+    "Buna şükür. Ne oldu?",
 )
 
 REACTION_MISHAP = (
@@ -2683,48 +2680,48 @@ REACTION_MISHAP = (
 # A search hedge ("that's beyond what I know well") is the one thing it cannot be.
 REACTION_OUCH_SAID = (
     "That's rough.",
-    "Ugh. Sorry - that is a rough one.",
-    "Ouch. Sorry, that sounds rough.",
+    "Off. Üzgünüm — bu zor bir tane.",
+    "Ah. Üzgünüm, kulağa zor geliyor.",
 )
 
 REACTION_MISHAP_SAID = (
     "Ugh, what a pain.",
-    "Oh no. That is a pain when it happens.",
+    "Ah hayır. Bu olunca insanı çileden çıkarır.",
     "Annoying one, that.",
 )
 
 REACTION_RELIEF_SAID = (
     "That is a relief.",
-    "Good. Glad that one is over.",
-    "Phew. That is the end of it, then.",
+    "Güzel. Bunun bittiğine sevindim.",
+    "Oh. Artık sonu geldi o zaman.",
 )
 
 REACTION_DISBELIEF_SAID = (
-    "That is a lot. No wonder you are taken aback.",
-    "Really. That is something.",
-    "Straight up. That is a lot to take in.",
+    "Bu çok fazla. Şaşırman çok normal.",
+    "Cidden. Bu bir şeymiş.",
+    "Gerçekten. Sindirmesi çok şey.",
 )
 
 # Inside a bereavement or a crisis the reaction is heard, not asked about - and the flat pool's
 # answer ("I'm listening - say more if it helps") is the stock line STYLE.md names as a failure:
 # it would fit any message. So the reaction gets a line of its own, and it asks for nothing.
 REACTIONS_CARE = (
-    "I'm sorry. There is nothing you have to say about it here.",
-    "That is a heavy thing to be carrying. I'm here.",
-    "No words needed for it. I'm listening, for as long as you want.",
+    "Üzgünüm. Burada bunun hakkında bir şey söylemek zorunda değilsin.",
+    "Taşıması ağır bir şey bu. Buradayım.",
+    "Bunun için kelime gerekmez. İstediğin sürece dinliyorum.",
 )
 
 # "what?" as the very first thing said has no last answer to put another way, so it is the person
 # asking what the bot can do: "I'll put it another way - what bit was unclear?" answers nothing.
 REACTION_REPEAT_FIRST = (
     "What can I help with?",
-    "Sorry - what did you want to ask?",
-    "Not sure what you mean yet. Say a bit more?",
+    "Kusura bakma — ne sormak istemiştin?",
+    "Henüz ne demek istediğinden emin değilim. Biraz daha anlatır mısın?",
 )
 
 REACTION_REPEAT = (
-    "I'll put it another way - what bit was unclear?",
-    "Tell me which part and I'll say it differently.",
+    "Başka türlü söyleyeyim — hangi kısmı belirsizdi?",
+    "Hangi kısmı olduğunu söyle, farklı anlatayım.",
     "Say what you're after and I'll come at it from another side.",
 )
 
