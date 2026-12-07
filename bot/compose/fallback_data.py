@@ -4230,32 +4230,31 @@ ADVICE_COOL = (
 ADVICE_AGAIN = (
     "Buna geri dönebilirsin. Yeniden başlarsa aynı şeyi aynı süreyle yapmak doğru — bu cevabı "
     "tekrarlamak, abartmak değil.",
-    "Yes, and doing it twice is not a mistake. The time in the answer is a round rather than a "
-    "limit.",
+    "Evet, ve iki kez yapmak hata değil. Cevaptaki süre bir turdur, sınır değil.",
 )
 
 ADVICE_WORSE = (
-    "Then that is your cue to get it looked at rather than wait longer - the time in the answer "
-    "is how long to give it, not how long to put up with it.",
-    "If it has not settled by the end of that time, stop waiting and have it seen today. Ring 111 "
-    "if you are not sure where to go.",
+    "Öyleyse daha fazla beklemek yerine baktırman için işaret bu — cevaptaki süre ona ne kadar "
+    "zaman verileceği, ne kadar katlanılacağı değil.",
+    "O sürenin sonunda geçmediyse, beklemeyi bırak ve bugün baktır. Nereye gideceğinden emin "
+    "değilsen ALO 182'yi ara.",
 )
 
 ADVICE_COOL_WORDS = ("water", "cool", "cold", "burn", "scald", "soak", "sink", "tap")
 
 HOLD_AFTER = (
-    "Still here. Keep the line open and follow what they tell you.",
-    "I'm with you — stay put and let the operator talk you through it.",
-    "Right with you. Stay where you are; the crew are on their way.",
+    "Buradayım. Hattı açık tut ve dediklerini uygula.",
+    "Yanındayım — olduğun yerde kal ve görevlinin seni yönlendirmesine izin ver.",
+    "Tam yanındayım. Olduğun yerde kal; ekip yolda.",
 )
 
 # The hold for a thread where nobody has been called: a burn under the tap, a cut finger, a
 # sprained ankle. Every line above assumes a call - "the operator", "the crew are on their way" -
 # so a reaction in a care thread that borrowed them promised help that was not coming.
 STILL_HERE_AFTER = (
-    "Still here — keep an eye on it and say if anything changes.",
-    "Right here with you. Tell me if it gets worse or anything changes.",
-    "I'm here. Take it slowly, and say if anything changes.",
+    "Buradayım — gözün üstünde olsun, bir şey değişirse söyle.",
+    "Tam yanındayım. Kötüleşirse ya da bir şey değişirse söyle.",
+    "Buradayım. Yavaş git, bir şey değişirse söyle.",
 )
 
 # A done report is not a call. "i sorted it" is the person saying they think the thing is
@@ -4265,38 +4264,35 @@ STILL_HERE_AFTER = (
 # them (chief-umbrella and fancy-penguin, #7230). What the advice asked for is still owed, so this
 # pool asks for it and holds.
 SORTED_AND_NO_CALL_YET = (
-    "Stay on this with me: get it checked anyway, and say what happened and how long ago, even if "
-    "you feel fine.",
-    "Glad it is dealt with. Tell someone you trust what happened, and keep the number handy.",
-    "Good to hear. I am here \u2014 ring them back if anything changes, and do not keep it to "
-    "yourself tonight.",
+    "Benimle buna devam et: yine de baktır ve iyi hissetsen bile ne olduğunu ve ne kadar önce "
+    "olduğunu söyle.",
+    "Halledilmesine sevindim. Güvendiğin birine ne olduğunu anlat ve o numarayı yakınında tut.",
+    "Bunu duymak güzel. Buradayım — bir şey değişirse onları geri ara ve bu gece bunu kendine "
+    "saklama.",
 )
 
 # The line that says a helpline was rung in a thread whose last answer asked for 999. The person
 # has done something kind for themselves and the emergency is still there: the samaritans will not
 # send an ambulance, and "the crew are on their way" would be the bot inventing one.
 HELPLINE_NOT_AN_AMBULANCE = (
-    "That was worth doing, and nobody is coming from a helpline: ring 999 now and stay where you "
-    "are until they do.",
-    "Good that you rang them, and this still needs 999 — ring for an ambulance now, rather than "
-    "waiting to see how it goes.",
+    "Bunu yapmaya değerdi ve yardım hattından kimse gelmiyor: şimdi 112'yi ara ve onlar gelene "
+    "kadar olduğun yerde kal.",
+    "Onları araman güzel ve bu hâlâ 112'yi gerektiriyor — nasıl gideceğini beklemek yerine şimdi "
+    "ambulans çağır.",
 )
 
 WITH_YOU_AFTER = (
-    "Good, that helps. Keep them with you and keep the line open.",
-    "That's good to hear. Two of you is better than one \u2014 say if anything changes.",
-    "I'm glad you're not on your own with it. Stay together and keep the line open.",
+    "Güzel, bu yardımcı olur. Onları yanında tut ve hattı açık tut.",
+    "Bunu duymak güzel. İkiniz birinizden iyidir — bir şey değişirse söyle.",
+    "Bununla tek başına olmadığına sevindim. Birlikte kalın ve hattı açık tutun.",
 )
 
 # The end of it, once the person says the emergency is over: the fire is out, the medics are
 # there, the bleeding has stopped. The 999 line a third time would be the bot not listening.
 RESOLVED_AFTER = (
-    "Good — that's the main thing. Keep an eye on it for a bit, and ring again if anything "
-    "changes.",
-    "Glad to hear it. Stay with it a little longer, and get help straight away if it starts "
-    "again.",
-    "That's the important bit done. Look after yourself now, and get seen if anything flares "
-    "up.",
+    "Güzel — önemli olan bu. Bir süre gözün üstünde olsun, bir şey değişirse yine ara.",
+    "Bunu duymak güzel. Biraz daha devam et, yeniden başlarsa hemen yardım al.",
+    "Önemli kısım halledildi. Şimdi kendine iyi bak, alevlenirse baktır.",
 )
 
 # The end of it, said by a person who has been told to ring 999: "i think im fine", "im fine now
@@ -4305,14 +4301,13 @@ RESOLVED_AFTER = (
 # has eased. The close is kept for a thread where the call was actually made; this pool hears the
 # good news and holds the call.
 THE_CALL_STANDS_ANYWAY = (
-    "Good to hear it, and it does not change the call: what you described is why 999 is the "
-    "number, and feeling fine for a minute is not the check. Ring them now and say it as you "
-    "said it to me.",
-    "I know it feels fine now, and that is worth something - it is not the thing you were told "
-    "to ring 999 for. Make the call and tell them what you told me; they would far rather hear "
-    "it early.",
-    "Glad it has eased. Ring 999 anyway and let them decide - an easing is not the same as being "
-    "looked at, and they can hear what I cannot.",
+    "Bunu duymak güzel, ama aramayı değiştirmiyor: anlattığın şey 112'nin numara olmasının sebebi "
+    "ve bir dakika iyi hissetmek muayene değil. Şimdi onları ara ve bana anlattığın gibi anlat.",
+    "Şimdi iyi hissettiğini biliyorum ve bu bir şey ifade ediyor — 112'yi araman söylenen şey "
+    "değildi bu. Arama yap ve bana anlattığını onlara anlat; erkenden duymayı çok daha fazla tercih "
+    "ederler.",
+    "Hafiflemesine sevindim. Yine de 112'yi ara ve onlar karar versin — hafiflemek, muayene "
+    "edilmekle aynı şey değil ve onlar benim duyamadığımı duyar.",
 )
 
 CRISIS_AFTER_THEM = (
@@ -4365,9 +4360,9 @@ RESOLVED_AFTER_THEM = (
 # A reaction after the end of it: the crew are already there, so nothing may say they are on
 # their way, and "that's the hardest part over" fits whoever was hurt.
 AFTER_RESOLVED = (
-    "That's the hardest part over. Tell me if anything changes from here.",
-    "It is still a lot to hold. Take it slowly, and say if anything gets worse.",
-    "Fair enough — none of that was easy. Look after yourself now.",
+    "En zor kısmı geride kaldı. Buradan bir şey değişirse söyle.",
+    "Hâlâ taşıması çok şey. Yavaş git, kötüleşirse söyle.",
+    "Anlaşıldı — hiçbiri kolay değildi. Şimdi kendine iyi bak.",
 )
 
 # The person has already done the one thing the bot asked: hold with them instead of asking
@@ -4384,12 +4379,12 @@ THANKS_WORDS = frozenset(("thanks", "thank", "thx", "ta", "cheers", "appreciated
 # i cant stop shaking") or the one standing next to them, and the pool has to read right for
 # both. A crisis thread never comes here - see the order in _after_safety.
 AFRAID_AFTER = (
-    "It's alright to be scared, and alright to cry — that's what something like this does to "
-    "people. Keep following the emergency line; you're doing the right thing.",
-    "Scary, and you're doing it. Keep going with what the emergency line tells you, and say if "
-    "anything changes.",
-    "Frightening, and completely normal. Keep talking and stay with the emergency line — ring "
-    "back the moment anything changes.",
+    "Korkmak da ağlamak da olur — böyle bir şey insanlara bunu yapar. Acil hattı izlemeye devam et; "
+    "doğru şeyi yapıyorsun.",
+    "Korkutucu ve üstesinden geliyorsun. Acil hattın sana söylediğine devam et, bir şey değişirse "
+    "söyle.",
+    "Korkutucu ve tamamen normal. Konuşmaya devam et ve acil hatta bağlı kal — bir şey değiştiği "
+    "anda yine ara.",
 )
 
 CRISIS_WORDS = ("crisis", "116 123", "988", "samaritans", "helpline", "stay with you")
@@ -4502,9 +4497,9 @@ PRESENCE_LEFTOVER = frozenset("""now at all ok okay please hello hey hi again st
 
 PRESENT = (
     "Yes — I'm here. Go on.",
-    "I'm here, listening. Keep going.",
-    "Yes, I can hear you. What's happening?",
-    "Still here. Take your time.",
+    "Buradayım, dinliyorum. Devam et.",
+    "Evet, seni duyabiliyorum. Ne oluyor?",
+    "Buradayım. Acele etme.",
 )
 
 ACKS = frozenset((
@@ -4535,32 +4530,32 @@ HELP = ("what can you help", "what can you do", "how can you help", "what do you
         "what can i ask you", "what are you good at")
 
 HELP_TOPIC = {
-    "cooking": ("Cooking is my sort of thing - what have you got in?",
-                "I can help with cooking - what are you making, and what's in the fridge?"),
-    "food-and-drink": ("Food I can help with - what are you in the mood for?",
-                       "Tell me what you fancy eating and I'll help you get there."),
-    "home-and-diy": ("I can help with the house - tell me what it's doing and what you've tried.",
-                     "Home jobs I can help with - what's the trouble?"),
-    "money": ("Money I can talk through - what are you weighing up?",
-              "I can help with money questions - what's the decision?"),
-    "health": ("I can talk through everyday health - what's going on?",
-               "Tell me what's bothering you and I'll say what would help."),
-    "technology": ("Tech I can help with - what's it doing?",
-                   "I can help with a device - what's wrong with it?"),
-    "work": ("Work I can talk through - what's the situation?",
-             "Tell me what's happening at work and I'll help you think it through."),
-    "geography-and-travel": ("Travel I can help with - where are you thinking of going?",
-                             "Tell me the trip and I'll help with the practical bits."),
-    "family-and-parenting": ("Family things I can help with - what's going on?",
-                             "Tell me what's happening with the family and I'll help."),
-    "pets": ("Pets I can help with - what's going on with them?",
-             "Tell me about the animal and what's worrying you."),
-    "garden-and-plants": ("The garden I can help with - what are you growing?",
-                          "Tell me what the plants are doing and I'll help."),
-    "sleep": ("Sleep I can help with - what's happening at night?",
-              "Tell me what your nights are like and we'll find the next step."),
-    "fitness": ("Fitness I can help with - what are you training for?",
-                "Tell me what you're doing and where it's sticking."),
+    "cooking": ("Yemek benim işim — elinde ne var?",
+                "Yemekte yardım edebilirim — ne yapıyorsun ve buzdolabında ne var?"),
+    "food-and-drink": ("Yemekte yardım edebilirim — ne canın istiyor?",
+                       "Ne yemek istediğini söyle, oraya varmana yardım ederim."),
+    "home-and-diy": ("Ev işlerinde yardım edebilirim — ne yapıyor ve sen ne denedin?",
+                     "Ev işlerinde yardım edebilirim — dert ne?"),
+    "money": ("Para konusunu birlikte konuşabiliriz — neyi tartıyorsun?",
+              "Para sorularında yardım edebilirim — karar ne?"),
+    "health": ("Gündelik sağlık hakkında konuşabiliriz — ne oluyor?",
+               "Seni ne rahatsız ediyorsa söyle, neyin yardımcı olacağını söyleyeyim."),
+    "technology": ("Teknolojide yardım edebilirim — ne yapıyor?",
+                   "Bir cihazda yardım edebilirim — nesi var?"),
+    "work": ("İş konusunu birlikte konuşabiliriz — durum ne?",
+             "İşte ne oluyorsa anlat, düşünmene yardım ederim."),
+    "geography-and-travel": ("Seyahatte yardım edebilirim — nereye gitmeyi düşünüyorsun?",
+                             "Gezini anlat, pratik kısımlarda yardım ederim."),
+    "family-and-parenting": ("Aile işlerinde yardım edebilirim — ne oluyor?",
+                             "Ailede ne oluyorsa anlat, yardım ederim."),
+    "pets": ("Evcil hayvanlarda yardım edebilirim — onlarda ne oluyor?",
+             "Hayvanı ve seni endişelendiren şeyi anlat."),
+    "garden-and-plants": ("Bahçede yardım edebilirim — ne yetiştiriyorsun?",
+                          "Bitkilerin ne yaptığını anlat, yardım ederim."),
+    "sleep": ("Uykuda yardım edebilirim — geceleri ne oluyor?",
+              "Gecelerin nasıl geçtiğini anlat, sıradaki adımı bulalım."),
+    "fitness": ("Formda yardım edebilirim — neye hazırlanıyorsun?",
+                "Ne yaptığını ve nerede takıldığını anlat."),
     "school-and-study": ("Study I can help with - what are you working on?",
                          "Tell me the subject and what's hard about it."),
     "shopping": ("Shopping I can help with - what are you choosing between?",
