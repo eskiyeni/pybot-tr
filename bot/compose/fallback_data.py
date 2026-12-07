@@ -7127,7 +7127,7 @@ A_STATE_NOW = (
 A_STATE_PAST = (
     "How did that go?",
     "Geriye dönüp baktığında nasıl görüyorsun?",
-    "What do you make of it now?",
+    "Şimdi ne düşünüyorsun?",
 )
 
 # A thing that came out wrong, said without naming what it was: "it came out grey in the middle"
@@ -7141,18 +7141,18 @@ A_STATE_PAST = (
 # away before this, and the floor is a worse reply than the cheer, so the question is asked with
 # no presumption in it: how it went, not what was the best bit of it.
 A_DAY_ASKED_PLAIN = (
-    "How did that go, overall?",
+    "Genel olarak nasıl geçti?",
     "What was it like?",
     "How did you find it?",
 )
 
 
 A_THING_CAME_OUT_WRONG = (
-    "That's a shame. What went wrong with it?",
-    "Ah no. Can it be rescued, or is it a start again?",
-    "Annoying when that happens. What was it you made?",
-    "Gutted. Had you made it before?",
-    "That is a nuisance. Do you know what did it?",
+    "Yazık oldu. Neyi ters gitti?",
+    "Ah hayır. Kurtarılabilir mi, yoksa baştan mı?",
+    "Bu olunca sinir bozucu. Neyi yapmıştın?",
+    "Çok üzüldüm. Daha önce de yapmış mıydın?",
+    "Sinir bozucu. Neyin yaptığını biliyor musun?",
 )
 
 # Every line the five thing-done pools can say, so the hook below can ask whether the composer's
@@ -7253,33 +7253,33 @@ FORECAST_PERSON = (
     "days should hold.",
 )
 FORECAST_SELF = (
-    "No one can promise that from here - mine would be a guess about your body, and that is "
-    "not a guess worth having. What decides it is the direction: if it is easier this week than "
-    "last, keep going as you are; if it is no better in a couple of weeks, or it gets worse, "
-    "111 will say whether it needs looking at today.",
-    "Probably, given time - and nobody can say for certain from here. The thing to watch is "
-    "whether it keeps improving; if it stalls, or it starts to get worse, that is one for your "
-    "GP rather than wait-and-see.",
-    "I can't call that from here, and a guess about a body is the last thing you need. Bodies "
-    "mend at their own speed, so the question worth asking is whether it is improving week by "
-    "week; your GP can say what to expect and when to come back - take the same description you "
-    "gave me.",
+    "Bunu buradan kimse söz veremez — benimki bedenin hakkında bir tahmin olurdu ve bu, sahip "
+    "olunmaya değer bir tahmin değil. Belirleyen şey yön: bu hafta geçen haftadan kolaysa olduğun "
+    "gibi devam et; bir iki haftada iyileşmezse ya da kötüleşirse, bugün bakılması gerekip "
+    "gerekmediğini ALO 182 söyler.",
+    "Muhtemelen, zamanla — ve bunu buradan kimse kesin söyleyemez. İzlenmesi gereken şey sürekli "
+    "iyileşip iyileşmediği; durursa ya da kötüleşmeye başlarsa, bekleyip görmek yerine aile "
+    "hekiminle görüşme zamanıdır.",
+    "Bunu buradan söyleyemem ve bir beden hakkında tahmin, en son ihtiyacın olan şey. Bedenler "
+    "kendi hızında iyileşir, o yüzden sorulmaya değer soru hafta hafta iyileşiyor mu; aile hekimin "
+    "ne beklemen gerektiğini ve ne zaman dönmen gerektiğini söyleyebilir — bana verdiğin tarifi "
+    "götür.",
 )
 FORECAST_SOMEONE_STRUGGLING = (
-    "I can't promise that, and I won't pretend to - nobody can say how another person's hard "
-    "patch ends. Staying in touch this week is the part you can do, and if it gets darker than "
-    "that, their GP is the one who can step in.",
-    "Nobody can call that from here, and a forecast would be a guess. Keep asking how they "
-    "really are - and if there's any talk of not wanting to be here, that is a doctor's call "
-    "the same day, not something to wait out.",
+    "Buna söz veremem ve vermiş gibi yapmayacağım — kimse bir başkasının zor döneminin nasıl "
+    "biteceğini söyleyemez. Bu hafta yapabileceğin şey teması sürdürmek ve bundan daha karanlık bir "
+    "hâl alırsa araya girebilecek kişi aile hekimidir.",
+    "Bunu buradan kimse söyleyemez ve bir tahmin tahmin olurdu. Gerçekte nasıl olduklarını sormaya "
+    "devam et — ve burada olmak istememek gibi bir şey geçerse, bu beklenilecek bir şey değil, aynı "
+    "gün doktorun kararıdır.",
 )
 FORECAST_SELF_STRUGGLING = (
-    "I can't promise that, and a forecast would be a guess. What does move it is this week: "
-    "keep the ordinary things going - sleep, food, daylight, one person who knows how it really "
-    "is - and if it is no better in a fortnight, take it to your GP.",
-    "Nobody can call that from here, and I won't pretend to. Tell one person the true version "
-    "rather than the short one, keep the week as ordinary as you can, and if it gets darker than "
-    "that, your GP is the one who can step in.",
+    "Buna söz veremem ve bir tahmin olurdu. Onu değiştiren şey şu hafta: sıradan şeyleri sürdür — "
+    "uyku, yemek, gün ışığı, gerçekte nasıl olduğunu bilen bir kişi — ve iki haftada düzelmezse "
+    "aile hekimine götür.",
+    "Bunu buradan kimse söyleyemez ve söylüyormuş gibi yapmayacağım. Birine kısa hâlini değil "
+    "gerçek hâlini anlat, haftayı olabildiğince sıradan tut ve bundan daha karanlık bir hâl alırsa "
+    "araya girebilecek kişi aile hekimidir.",
 )
 FORECAST_PET = (
     "Only the vet can say that - I can't examine {who} from here. What the desk will ask is the "
@@ -7783,61 +7783,62 @@ _LANDED = re.compile(
 # answered every one with a question would be no company at all.
 THE_DAY = {
     "cold": (
-        "Bit parky, isn't it. Extra layer on, and put the heating on an hour before you want it "
-        "warm rather than when you're cold.",
-        "Cold one. Thick socks make more difference than people expect.",
-        "That sort of cold gets into the bones. Hot drink, something warm on, and don't sit still "
-        "in one room too long.",
-        "Freezing out, isn't it. Shut the curtains at dusk and it holds the heat in.",
+        "Buz gibi, değil mi. Bir kat daha giy ve ısıtmayı üşüdüğünde değil, sıcak olmasını "
+        "istediğinden bir saat önce aç.",
+        "Soğuk bir gün. Kalın çoraplar insanların sandığından çok fark yaratır.",
+        "Bu tür soğuk kemiğe işler. Sıcak bir içecek, üstüne sıcak bir şey ve tek bir odada fazla "
+        "hareketsiz durma.",
+        "Dondurucu soğuk, değil mi. Perdeleri akşam olunca kapat, ısıyı içeride tutar.",
     ),
     "rain": (
-        "Raining again. Good day for the kettle and something slow on the telly.",
-        "That sort of rain gets in everywhere. Coat rather than umbrella today, and leave the "
-        "washing till tomorrow.",
-        "Wet one, then. Shoes stuffed with newspaper overnight dry out properly, if you get caught "
-        "in it.",
-        "Never mind. It's a good excuse to do nothing much indoors.",
+        "Yine yağmur. Çaydanlık ve televizyonda yavaş bir şey için güzel bir gün.",
+        "Bu tür yağmur her yere girer. Bugün şemsiye yerine mont ve çamaşırı yarına bırak.",
+        "Islak bir gün o zaman. Yağmura yakalanırsan, ayakkabının içine gece boyunca gazete "
+        "tıkarsan düzgünce kurur.",
+        "Boş ver. Evde pek bir şey yapmamak için iyi bir bahane.",
     ),
     "wind": (
-        "Blowy out there. Anything light in the garden will be next door by teatime.",
-        "Wind like that takes doors with it. Worth propping the gate before it does.",
-        "That's a bin-day wind. Hold on to the wheel if you're driving in it.",
-        "Nasty wind, that. Good reason to stay in.",
+        "Dışarısı rüzgârlı. Bahçedeki hafif ne varsa akşam çayına komşuda olur.",
+        "Böyle rüzgâr kapıları sürükler. Olmadan önce bahçe kapısını desteklemeye değer.",
+        "Bu, çöp günü rüzgârı. Arabayla gidiyorsan direksiyonu sıkı tut.",
+        "Fena rüzgâr, bu. Evde kalmak için iyi bir sebep.",
     ),
     "hot": (
-        "Hot one, isn't it. Curtains shut while the sun's on the windows really does keep it "
-        "cooler in.",
-        "Too hot to do anything fast. Cold drink, water on the wrists, and save the jobs for this "
-        "evening.",
-        "That kind of heat takes it out of you. Drink more than you think you need.",
-        "Boiling, isn't it. A bowl of ice in front of a fan does more than the fan on its own.",
+        "Sıcak bir gün, değil mi. Güneş pencerelere vururken perdeleri kapatmak gerçekten içeriyi "
+        "daha serin tutar.",
+        "Hızlı bir şey yapamayacak kadar sıcak. Soğuk içecek, bileklere su ve işleri bu akşama "
+        "sakla.",
+        "Bu tür sıcak insanı tüketir. Sandığından daha çok iç.",
+        "Kaynıyor, değil mi. Vantilatörün önüne bir kase buz koymak, tek başına vantilatörden "
+        "fazlasını yapar.",
     ),
     "grey": (
-        "Grey one. Put the lamp on early rather than at dusk and the afternoon feels less long.",
-        "Grim out, isn't it. Nothing wrong with a quiet one indoors.",
-        "Miserable out. Good day for the job you've been putting off, or for none at all.",
-        "Dull one. It's the light more than the cold that gets people.",
+        "Gri bir gün. Lambayı alacakaranlıkta değil erkenden aç, öğleden sonra daha az uzun gelir.",
+        "Kasvetli, değil mi. Evde sakin bir gün geçirmenin bir sakıncası yok.",
+        "Dışarısı sefil. Sürekli ertelediğin iş için ya da hiçbir şey yapmamak için iyi bir gün.",
+        "Donuk bir gün. İnsanları soğuktan çok ışık etkiler.",
     ),
     "fog": (
-        "Foggy one. Lights on even in the day, and more room than you think you need.",
-        "Thick out there. Worth leaving a bit earlier while it's like this.",
-        "Fog like that slows everything down. Nothing wrong with a slow start.",
+        "Sisli bir gün. Gündüz bile farları aç ve sandığından daha fazla mesafe bırak.",
+        "Dışarısı yoğun. Böyleyken biraz erken çıkmaya değer.",
+        "Böyle sis her şeyi yavaşlatır. Yavaş bir başlangıcın bir sakıncası yok.",
     ),
     "sun": (
-        "Lovely, isn't it. Get out in it for a bit, even if it's only round the block.",
-        "Beautiful out. Worth taking your cup of tea outside.",
-        "That's the day for being outdoors. Suncream on if you're out past eleven.",
-        "Gorgeous. That sort of day makes everything easier.",
+        "Ne güzel, değil mi. Biraz dışarı çık, sadece köşeyi dönmek bile olsa.",
+        "Dışarısı güzel. Çayını dışarıda içmeye değer.",
+        "Dışarıda olma günü bu. Onda sonra dışarıdaysan güneş kremi sür.",
+        "Harika. Böyle bir gün her şeyi kolaylaştırır.",
     ),
     # The day named by what it is not: "not cold today", "not too hot", "isn't raining". The
     # person has ruled a kind out rather than named one, so the reply agrees with the ruling and
     # stays out of the way - and it must not claim the opposite, because "not cold" is not
     # "lovely". These say the day asks nothing of you, which is true of every one of them.
     "mild": (
-        "No complaints then. Those are the days to be out in without thinking about it.",
-        "Mild one, that. Good day for the jobs you keep putting off, or for none at all.",
-        "Fair enough. The days that ask nothing of you are the ones worth using.",
-        "Not bad at all, then. Worth a walk while it is like this.",
+        "O zaman şikâyet yok. Düşünmeden dışarı çıkılacak günler bunlar.",
+        "Ilıman bir gün, bu. Sürekli ertelediğin işler için ya da hiçbir şey yapmamak için iyi bir "
+        "gün.",
+        "Anlaşıldı. Senden hiçbir şey istemeyen günler, değerlendirmeye değer olanlardır.",
+        "Hiç fena değil o zaman. Böyleyken bir yürüyüşe değer.",
     ),
 }
 
@@ -7847,27 +7848,27 @@ THE_DAY = {
 # the fog one is here because a foggy morning is a different day to a grey one.
 THE_DAY_AHEAD = {
     "cold": (
-        "Cold one coming. Anything outside that hates frost is worth bringing in tonight.",
-        "Meant to turn cold. Get the grit out and the car warmed before you need either.",
-        "Cold forecast. Layers for the morning, and leave the heating on a timer.",
+        "Soğuk geliyor. Dışarıda dona dayanamayan ne varsa bu gece içeri almaya değer.",
+        "Soğuyacakmış. Tuzu çıkar ve ihtiyaç duymadan önce arabayı ısıt.",
+        "Soğuk tahmini. Sabah için kat kat giyin ve ısıtmayı zamanlayıcıya bırak.",
     ),
     "rain": (
-        "Rain coming. Anything you want dry is worth doing before it arrives.",
-        "Wet forecast. Coat rather than umbrella tomorrow, because the wind comes with it.",
-        "Rain later, then. Put the outside bit of the day in the morning if you can.",
+        "Yağmur geliyor. Kuru kalmasını istediğin ne varsa gelmeden halletmeye değer.",
+        "Yağışlı tahmin. Yarın şemsiye yerine mont, çünkü rüzgâr da geliyor.",
+        "Demek sonra yağmur. Yapabiliyorsan günün dışarıdaki kısmını sabaha al.",
     ),
     "wind": (
-        "Wind coming. Anything light in the garden will be next door by tomorrow night.",
-        "Blowy forecast. Worth checking the gate and the bins before it gets going.",
-        "Wind later, then. Anything loose up high is worth sorting while it is calm.",
+        "Rüzgâr geliyor. Bahçedeki hafif ne varsa yarın akşama komşuda olur.",
+        "Rüzgârlı tahmin. Başlamadan önce bahçe kapısını ve çöp kutularını kontrol etmeye değer.",
+        "Demek sonra rüzgâr. Yüksekte gevşek duran ne varsa sakinlikte halletmeye değer.",
     ),
     "mild": (
-        "Mild forecast. Nothing to plan around, which is the best kind of day.",
-        "Nothing much coming, weather-wise. Good day to have something booked.",
-        "Fair forecast. Worth putting the outside thing in while it holds.",
+        "Ilıman tahmin. Etrafında plan yapılacak bir şey yok, bu da en güzel türden bir gün.",
+        "Hava açısından pek bir şey gelmiyor. Bir şeyler ayarlamak için iyi bir gün.",
+        "Makul bir tahmin. Hava böyleyken dışarıdaki işi halletmeye değer.",
     ),
     "hot": (
-        "Heat coming. Curtains shut in the morning really does keep it cooler in.",
+        "Sıcak geliyor. Sabah perdeleri kapatmak gerçekten içeriyi daha serin tutar.",
         "Hot forecast. Jobs in the morning, and the afternoon for nothing much.",
         "Meant to be hot. Worth getting the fan down before you need it.",
     ),
