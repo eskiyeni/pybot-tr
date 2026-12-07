@@ -4747,7 +4747,7 @@ MY_PICK = (
 # about their situation ("my back hurts"), and that is not this pool's question.
 MY_PICK_ASK = (
     "Neyin arasında seçim yaptığımıza bağlı — listede ne var?",
-    "Tell me the options and I'll say which I'd take.",
+    "Seçenekleri söyle, hangisini seçeceğimi söyleyeyim.",
 )
 
 # The modules whose answer is care rather than information, and the ones whose answer is a nod or
@@ -4773,10 +4773,9 @@ TRADE_OFF_LEAN = (
 # or anything you cannot easily undo is a real decision: there the honest move is to name what
 # decides it, so the person can weigh it themselves. Both pools are keyed off `CHOICE_STAKES`.
 CHOICE_LIGHT = (
-    "Go with whichever you'd be happier with in ten minutes — and don't spend long on it, "
-    "both are fine.",
-    "I'd take your first thought there. You already know which way you're leaning.",
-    "Either works, so take the one that's less fuss.",
+    "On dakika sonra hangisiyle daha mutlu olacaksan onu seç — ve uzun düşünme, ikisi de olur.",
+    "İlk aklına geleni seçerdim. Hangi tarafa meylettiğini zaten biliyorsun.",
+    "İkisi de olur, o yüzden daha az zahmetli olanı seç.",
 )
 
 # A light choice names two things, so the honest answer is a side and a shrug, not the decision
@@ -4826,26 +4825,26 @@ CHOICE_PEOPLE = frozenset("""
 # anyone who writes it out in full is still read as a person.
 
 CHOICE_BETWEEN_PEOPLE = (
-    "Can't pick between people for me and you - you know them and I don't. Who would you be "
-    "sorrier to miss?",
-    "That's yours to call: no wrong answer, and I'm not going to rank people for you. Who would "
-    "you rather be with?",
-    "Not one I'd choose for you, sorry. Whose reaction are you dreading more?",
+    "Senin adına insanlar arasından seçemem — onları sen tanıyorsun, ben tanımıyorum. Hangisini "
+    "kaçırmak seni daha çok üzerdi?",
+    "Bu senin kararın: yanlış cevap yok ve ben senin için insanları sıralamayacağım. Kiminle olmayı "
+    "tercih edersin?",
+    "Bunu senin için seçeceğim biri değil, kusura bakma. Kimin tepkisinden daha çok çekiniyorsun?",
 )
 
 CHOICE_PHARMACIST = (
-    "Worth asking a pharmacist — it's free, and they'll say which one suits what's wrong.",
-    "Ask a pharmacist rather than me: they can weigh it against anything else you take.",
-    "That one is a pharmacist's or GP's call — say what it's for and they'll point you at "
-    "the right one.",
+    "Bir eczacıya sormaya değer — ücretsizdir ve hangisinin neye uygun olduğunu söyler.",
+    "Bana değil, bir eczacıya sor: kullandığın başka her şeyle birlikte tartabilir.",
+    "Bu, eczacının ya da aile hekiminin kararı — ne için olduğunu söyle, doğru olana "
+    "yönlendirirler.",
 )
 
 # Unchanged from the pool main had before the split: a decision that costs something keeps the
 # wording it always had, so only light choices read differently.
 CHOICE_WEIGH = (
-    "Whichever you'd regret less if it went wrong. Which way are you leaning?",
-    "I'd pick the one that's easier to undo. Is one of them?",
-    "I'd go with the one you'd miss more if it went away — that's the tell. Which is it?",
+    "Ters giderse hangisine daha az pişman olursan onu seç. Hangi tarafa meylediyorsun?",
+    "Geri alınması daha kolay olanı seçerdim. İkisinden biri öyle mi?",
+    "Giderse daha çok özleyeceğin şeyi seçerdim — ipucu bu. Hangisi?",
 )
 
 # Words that make a two-option line a decision rather than a preference: money, a repair, a
@@ -4869,9 +4868,9 @@ NAMED_TYPES = ("place", "name", "title", "person")
 
 # The follow-up to a taste ("Why that one?") is about the taste, not a fact to look up.
 WHY_AFTER_TASTE = (
-    "No deep reason: it's the one I'd go back to without thinking about it. What's yours?",
-    "Mostly the memories attached to it, and a bit of habit. What would you say?",
-    "Because it never disappoints, and that's most of what I ask of anything.",
+    "Derin bir sebebi yok: düşünmeden geri döneceğim o. Seninki ne?",
+    "Çoğunlukla ona bağlı anılar, biraz da alışkanlık. Sen ne derdin?",
+    "Çünkü hiç hayal kırıklığına uğratmıyor ve bir şeyden istediğim çoğu şey bu.",
 )
 
 # Information that changes by the day or the hour. The bot cannot look any of it up, so it says
@@ -4880,8 +4879,8 @@ WHY_AFTER_TASTE = (
 # The one honest line for the news, used by the kind below and by the news ask that names no
 # question ("any headlines", "the news" on its own).
 LIVE_NEWS_REPLY = (
-    "I can't see the news from here, sorry. A news site or app will have the latest; tell me "
-    "the story and I'll help you make sense of it.")
+    "Buradan haberi göremiyorum, kusura bakma. Bir haber sitesinde ya da uygulamada en son hâli "
+    "olur; haberi anlat, anlamlandırmana yardım ederim.")
 LIVE_KINDS = (
     # A number about the person's own site or shop is theirs to look up, and no app named
     # elsewhere can see it: this sits first so that "how much web traffic does my site get" is
@@ -4889,30 +4888,33 @@ LIVE_KINDS = (
     # "traffic" and sends them to a map or a journey planner.
     ("site-stats", ("traffic", "footfall", "foot traffic", "visitors", "hits", "analytics",
                     "site stats", "stats for my"),
-     ("No bot can see your own numbers, sorry. A site's analytics and a search engine's count"
-      " never agree exactly, because each counts a visitor its own way, so pick one and stay with"
-      " it: the analytics on your site, or the admin page for a shop or a till, holds the figures."
-      " The trend over a month says more than any single day does.",
-      "Your own visitors are counted twice over, and the two counts differ: the analytics on your"
-      " site counts pages opened, a search engine counts clicks, so the figures only ever line up"
-      " roughly. Either one, watched over a month, tells you what happened; a single day does not.",
-      "One busy day is usually one link somewhere, so the figure worth having is the trend rather"
-      " than today's. That trend lives in the analytics for your site, or in the admin page for a"
-      " shop or a till, and no one outside your own account can see it.")),
+     ("Hiçbir bot senin kendi sayılarını göremez, kusura bakma. Bir sitenin analitiği ile bir arama "
+      "motorunun sayımı hiçbir zaman tam olarak örtüşmez, çünkü her biri ziyaretçiyi kendi "
+      "yöntemiyle sayar; o yüzden birini seç ve onda kal: sitenin analitiği ya da bir mağaza veya "
+      "kasa için yönetim sayfası sayıları tutar. Bir aylık eğilim, tek bir günden çok daha "
+      "fazlasını söyler.",
+      "Kendi ziyaretçilerin iki kez sayılır ve iki sayım farklıdır: sitenin analitiği açılan "
+      "sayfaları, bir arama motoru tıklamaları sayar, o yüzden sayılar ancak kabaca örtüşür. "
+      "İkisinden biri, bir ay boyunca izlendiğinde ne olduğunu söyler; tek bir gün söylemez.",
+      "Yoğun bir gün genelde bir yerdeki tek bir bağlantıdır, o yüzden elde edilmeye değer sayı, "
+      "bugünün değil eğilimdir. O eğilim sitenin analitiğinde ya da bir mağaza veya kasa için "
+      "yönetim sayfasında yaşar ve kendi hesabının dışından kimse göremez.")),
     # The same subject said as a report rather than a question: "traffic to my etsy shop is down".
     # A fall is not a number to fetch but a thing that happens for ordinary reasons, so the line
     # says what usually explains it and leaves the page that shows which one it is last.
     ("site-stats-down", ("traffic", "footfall", "foot traffic", "visitors", "hits", "sales",
                          "orders"),
-     ("Quiet traffic is usually one row in the stats: a listing that stopped being refreshed, a"
-      " link that died, or the week after a busy one. The analytics for your shop shows which"
-      " pages people came in on, and the one that fell away is the one to refresh.",
-      "A drop is rarely the whole shop. It is normally the thing you last changed, or a listing"
-      " that got stale while the rest of them were being looked after: the admin page tells you"
-      " which page lost the visits, and that page is the one worth an hour.",
-      "The usual explanation is that a busy week pulls the next one down, so a dip after a good"
-      " week is not a fall. If it is not that, the admin page shows the page that lost visits,"
-      " and a listing relisted or refreshed often picks up again within a few days.")),
+     ("Sessiz trafik genelde istatistiklerde tek bir satırdır: güncellenmeyi bırakmış bir ilan, "
+      "ölmüş bir bağlantı ya da yoğun bir haftanın ardından gelen hafta. Mağazanın analitiği "
+      "insanların hangi sayfalardan girdiğini gösterir ve düşen sayfa, yenilenmesi gereken "
+      "sayfadır.",
+      "Bir düşüş nadiren bütün mağazadır. Genelde en son değiştirdiğin şeydir ya da diğerleri elden "
+      "geçirilirken eskimiş bir ilan: yönetim sayfası hangi sayfanın ziyaret kaybettiğini söyler ve "
+      "bir saate değen sayfa odur.",
+      "Olağan açıklama, yoğun bir haftanın bir sonrakini aşağı çekmesidir, o yüzden iyi bir "
+      "haftanın ardından gelen düşüş bir iniş değildir. Öyle değilse yönetim sayfası ziyaret "
+      "kaybeden sayfayı gösterir ve yeniden yayımlanan ya da tazelenen bir ilan çoğu zaman birkaç "
+      "gün içinde yeniden toparlar.")),
     # "Is it cold outside" names the sky and nothing else, but none of the words here was in it:
     # the knowledge rows that used to answer it with a note on cold air and lungs now stand down
     # (see A_WEATHER_ASK in bot/knowledge/lookup.py), and what was left was the generic "search
@@ -4938,11 +4940,11 @@ LIVE_KINDS = (
      # where no forecast reaches and the monthly averages are the honest place to look, so they
      # stay in both lines: dropping them sent a trip to "what is coming where you are", which is
      # not where they are going (fond-octopus on #9984).
-     ("I can't check the forecast from here, sorry - no live weather in me. A weather app has "
-      "today's for your postcode, hour by hour, and for a trip later in the year the monthly "
-      "averages are the useful thing.",
-      "No live weather from me, sorry. A forecast app or the national weather site has what is "
-      "actually coming where you are, and the monthly averages for a trip months away.")),
+     ("Buradan hava tahminini kontrol edemiyorum, kusura bakma — içimde canlı hava yok. Bir hava "
+      "uygulaması posta kodun için bugünün tahminini saat saat verir; yılın ilerisindeki bir gezi "
+      "içinse aylık ortalamalar işe yarayan şeydir.",
+      "Benden canlı hava yok, kusura bakma. Bir tahmin uygulaması ya da Meteoroloji bulunduğun yere "
+      "gerçekte neyin geldiğini, aylar sonraki bir gezi içinse aylık ortalamaları verir.")),
     ("hours", ("opening hours", "opening times", "opening time", "open today", "open now",
                "close today", "closing time", "what time does", "what time do", "is it open",
                "shut today", "open on"),
@@ -4952,11 +4954,12 @@ LIVE_KINDS = (
      # (operators, #uncertainty). Both lines have to carry both reads - the pool is asked for
      # "is the chip shop open" as well as "when does the tip reopen", and the variant a line gets
      # is not chosen by its kind - so neither sentence may say "reopening" as if it were the ask.
-     ("The opening hours are the first thing a venue changes and the last thing it tells "
-      "anyone: a refurb, a bank holiday or new owners will do it. Their own page or map listing "
-      "has the current ones.",
-      "No opening hours in front of me. Whoever runs the place - a council tip, a chain, one "
-      "landlord - announces a change itself, and its own page or phone number has today's.")),
+     ("Çalışma saatleri bir mekânın ilk değiştirdiği ve kimseye en son söylediği şeydir: bir "
+      "tadilat, bir resmî tatil ya da yeni sahipler değiştirir. Güncel olanlar kendi sayfasında ya "
+      "da haritadaki kaydında vardır.",
+      "Önümde açılış saati yok. Mekânı kim işletiyorsa — bir belediye atık merkezi, bir zincir, tek "
+      "bir ev sahibi — değişikliği kendisi duyurur; bugünkü saatler kendi sayfasında ya da telefon "
+      "numarasında vardır.")),
     ("prices", ("how much is a", "how much does a", "how much are", "price of", "cost of",
                 "exchange rate", "stock price", "how much is it"),
      # Both lines used to be the pointer and nothing else - "the seller's site has today's
@@ -4966,13 +4969,13 @@ LIVE_KINDS = (
      # then the place the current number is kept, then the sums, which is what somebody ringing
      # round three sellers actually wants. Same rule as the place pools: a pointer on its own is
      # not a reply.
-     ("I can't look up live prices, sorry. What a figure like that turns on is which one it is, "
-      "where you buy it and the day, so two or three sellers compared all-in will beat the first "
-      "price you see - their own site has today's number, and bring it back and I'll work out what "
-      "it comes to a month.",
-      "Prices move too fast for me to know. Which one you pick and where you buy it decide most "
-      "of the figure, and a quick look at the seller's own site has today's number, all in with "
-      "delivery - tell me what it says and I'll do the sums with you.")),
+     ("Canlı fiyatlara bakamıyorum, kusura bakma. Böyle bir sayının neye bağlı olduğu, hangisi "
+      "olduğuna, nereden aldığına ve güne bağlıdır; o yüzden iki üç satıcıyı her şey dahil "
+      "karşılaştırmak, gördüğün ilk fiyattan iyi olur — güncel sayı kendi sitelerinde vardır, getir "
+      "ben de aya ne geldiğini hesaplayayım.",
+      "Fiyatlar benim bilemeyeceğim kadar hızlı hareket ediyor. Hangisini seçtiğin ve nereden "
+      "aldığın sayının çoğunu belirler; satıcının kendi sitesine hızlı bir bakış, teslimat dahil "
+      "güncel sayıyı verir — ne dediğini söyle, hesapları birlikte yapalım.")),
     ("news", ("the news", "headline", "who won", "the score", "latest on", "current events",
               "what happened in the"),
      (LIVE_NEWS_REPLY,)),
@@ -4993,20 +4996,22 @@ LIVE_KINDS = (
      # diversion rather than a slow lane, a jam clears from the front - and then where today's
      # answer is. Every clause has to be true of every road, so "one closed lane costs more time
      # than a busy motorway does" is not in here: it is a claim nobody can check.
-     ("Traffic comes back at the same times on most weekdays, so a road that is slow at eight is "
-      "usually slow at eight, while a closure or roadworks is a diversion and a different wait "
-      "altogether. I can't see the roads from here, sorry: a maps app with live traffic, or the "
-      "roads agency's own site, has today's jams, closures and roadworks as they happen.",
-      "A jam clears from the front and a closure means a diversion, and those want different "
-      "places looked at. I can't see the roads from here, sorry: the roads agency's own site has "
-      "today's closures and roadworks, and a maps app with live traffic has the jams and how long "
-      "each one is adding.")),
+     ("Trafik çoğu hafta içi günü aynı saatlerde geri gelir, o yüzden sekizde yavaş olan bir yol "
+      "genelde sekizde yavaştır; bir kapanış ya da yol çalışması ise bir güzergâh değişikliği ve "
+      "bambaşka bir beklemedir. Yolları buradan göremiyorum, kusura bakma: canlı trafik gösteren "
+      "bir harita uygulaması ya da karayollarının kendi sitesi bugünün tıkanıklıklarını, "
+      "kapanışlarını ve yol çalışmalarını olurken gösterir.",
+      "Bir tıkanıklık önden açılır, bir kapanış ise güzergâh değişikliği demektir ve bunlar farklı "
+      "yerlere bakmayı gerektirir. Yolları buradan göremiyorum, kusura bakma: karayollarının kendi "
+      "sitesi bugünün kapanışlarını ve yol çalışmalarını, canlı trafikli bir harita uygulaması ise "
+      "tıkanıklıkları ve her birinin ne kadar eklediğini verir.")),
     ("travel", ("train times", "bus times", "next train", "next bus", "delayed",
                 "is it running", "on strike", "buses running", "are the buses",
                 "the trains running", "are the trains", "timetable", "the tube",
                 "tube strike"),
-     ("I can't check live times or delays, sorry. The operator's own app or site has the next "
-      "departure and any disruption, and a journey planner puts the whole trip together.",)),
+     ("Canlı sefer saatlerini ya da gecikmeleri kontrol edemiyorum, kusura bakma. İşletmenin kendi "
+      "uygulaması ya da sitesi bir sonraki kalkışı ve olası aksamayı verir; bir yol planlayıcı ise "
+      "bütün yolculuğu bir araya getirir.",)),
     # A journey between two places is not a course of driving lessons and not a timetable the
     # bot can read: how long it takes depends on the hour they set off, which is a reading
     # nobody here can take. "how long is the drive from leeds to edinburgh" was answered with
@@ -5020,13 +5025,13 @@ LIVE_KINDS = (
      # and nothing else, which tells the person nothing about the drive they are planning. The
      # part that is true of every drive comes first - the hour you leave and the last few miles
      # are what decide it, and the distance is the least of it - and then where the figure is.
-     ("The time a drive takes is mostly decided by the hour you set off and by the roads you use, "
-      "since town streets and the last few miles are never motorway speed. I can't see either from "
-      "here: a route planner has the figure for the hour you would actually leave, roadworks "
-      "included, and the stops worth making on the way.",
-      "However far it is, the drive will take longer than the distance suggests, because the first "
-      "and last miles are the slow part and the hour you leave changes the rest. A route planner "
-      "has it for your own leaving time; a maps app does the same from wherever you are.")),
+     ("Bir araba yolculuğunun süresini çoğunlukla yola çıktığın saat ve kullandığın yollar "
+      "belirler, çünkü şehir içi sokaklar ve son birkaç kilometre asla otoyol hızında değildir. "
+      "İkisini de buradan göremiyorum: bir rota planlayıcı, gerçekte çıkacağın saat için, yol "
+      "çalışmaları dahil, süreyi ve yolda yapmaya değer molaları verir.",
+      "Ne kadar uzak olursa olsun, yolculuk mesafenin ima ettiğinden uzun sürer, çünkü ilk ve son "
+      "kilometreler yavaş kısımdır ve çıktığın saat gerisini değiştirir. Bir rota planlayıcı senin "
+      "çıkış saatin için süreyi verir; bir harita uygulaması da bulunduğun yerden aynısını yapar.")),
     # "how long is the drive" on its own names no ends at all, so there is nothing to look up
     # yet: one short question gets the two ends, which is the whole answer the bot can give.
     ("journey-ask", ("how long is the drive", "how long would the drive", "how long does the drive",
@@ -5036,21 +5041,21 @@ LIVE_KINDS = (
      # A question on its own is not an answer either: what the bot knows about a drive is true
      # before it knows the ends - the hour and the last few miles decide it, and either end can be
      # the slow one - so the question comes after that.
-     ("The hour you set off and the roads you use decide most of a drive, and the first and last "
-      "miles are the slow part wherever you are going. Long from where to where, and roughly when "
-      "would you set off? I can plan the day around it once I know.",
-      "The hour and the last few miles decide a journey, and either end can be the slow one. "
-      "Where are you starting, where are you heading, and roughly when? I can work through the "
-      "timing and the stops with you.")),
+     ("Yola çıktığın saat ve kullandığın yollar bir yolculuğun çoğunu belirler; ilk ve son "
+      "kilometreler nereye gitsen de yavaş kısımdır. Nereden nereye uzun ve yaklaşık ne zaman "
+      "çıkacaksın? Öğrenince günü buna göre planlayabilirim.",
+      "Saat ve son birkaç kilometre bir yolculuğu belirler ve iki uçtan biri yavaş olan olabilir. "
+      "Nereden başlıyorsun, nereye gidiyorsun ve yaklaşık ne zaman? Zamanlamayı ve molaları "
+      "birlikte gözden geçirebiliriz.")),
     # "how far is the tennis court" names one place and no other end, so it is a distance from
     # where they are standing, not a journey between two places: the route line answered it with
     # the stops worth making on the way.
     ("distance", ("how far is", "how far away", "how many miles is", "how many miles from",
                   "how long is the walk", "how long is the bike ride"),
-     ("I can't measure a distance from where you are, sorry. A map app does it from your own "
-      "door in one tap, walking and driving both.",
-      "That is a distance I can't take from this end. Put it into a map app and it shows how "
-      "far and how long, from wherever you are standing.")),
+     ("Bulunduğun yerden bir mesafeyi ölçemiyorum, kusura bakma. Bir harita uygulaması kendi "
+      "kapından tek dokunuşta, hem yürüyerek hem arabayla ölçer.",
+      "Bu, buradan alınamayacak bir mesafe. Bir harita uygulamasına gir, nerede duruyorsan oradan "
+      "ne kadar uzak ve ne kadar sürdüğünü gösterir.")),
     # When the bins go out is a live local fact with an owner - the council, by postcode - and
     # nothing in the pools knew it: "when do they collect the bins this week" was the search hedge
     # and "is it recycling this week" was the line said back. The rows that answer what goes in
@@ -5065,12 +5070,12 @@ LIVE_KINDS = (
                "bulky waste", "household waste", "rubbish collection", "refuse collection",
                "missed bin", "bin lorry", "bin been collected", "bins been collected",
                "has the bin been"),
-     ("Rounds are set street by street, not by town, and a bank holiday moves them by a day or "
-      "two - so I can't see your street's day from here. The council's own site takes a postcode "
-      "and gives the next collection; that is also where the holiday change is announced.",
-      "Which day a street is collected on is the council's own choice, and holidays shift it, so "
-      "there is nothing to know from this end without the postcode. The council's site has the "
-      "round for your address, and a missed bin is free to report there on the day.")),
+     ("Toplama günleri semt semt belirlenir, kasaba geneline göre değil, ve resmî tatiller bir iki "
+      "gün kaydırır — o yüzden sokakının gününü buradan göremiyorum. Belediyenin kendi sitesi posta "
+      "kodunu alıp bir sonraki toplamayı verir; tatil değişikliği de oradan duyurulur.",
+      "Bir sokağın hangi gün toplandığı belediyenin kendi tercihidir ve tatiller kaydırır, o yüzden "
+      "posta kodu olmadan buradan bilinecek bir şey yok. Belediyenin sitesi adresin için toplama "
+      "gününü verir ve kaçan bir çöp de o gün oradan ücretsiz bildirilir.")),
 )
 
 # "my latest order", "my asos parcel", "my hospital appointment": a word or two may sit between
@@ -5082,45 +5087,46 @@ MY_OWN = {}
 MY_RECORDS = (
     ("delivery", ("order", "orders", "parcel", "parcels", "delivery", "deliveries", "tracking",
                   "dispatch", "courier"),
-     ("The tracking link in the order email or the shop's app shows exactly where a parcel is, "
-      "and the shop can look the order up by your name and address - I can't see your order "
-      "from here.",
-      "Where a parcel has got to is in the tracking link you were sent; if it has not moved for "
-      "days it is the shop you chase, not the courier. No way to check it from this end.")),
+     ("Sipariş e-postasındaki takip bağlantısı ya da mağazanın uygulaması bir kolinin tam olarak "
+      "nerede olduğunu gösterir; mağaza ise adın ve adresinle siparişi bulabilir — siparişini "
+      "buradan göremiyorum.",
+      "Bir kolinin nereye vardığı sana gönderilen takip bağlantısında; günlerdir hareket etmediyse "
+      "peşine düşeceğin kargo değil mağazadır. Buradan kontrol etmenin yolu yok.")),
     ("booking", ("booking", "bookings", "reservation", "reservations", "appointment",
                  "appointments", "check-in", "check in"),
-     ("The confirmation email or text has the time and the reference, and a ring to the place "
-      "with your name and the day settles anything else - I can't see your booking from here.",
-      "A booking lives with the place, not with me: the email or text you were sent has the "
-      "time, and the desk can check it by name if that has gone missing.")),
+     ("Onay e-postası ya da mesajında saat ve referans vardır; mekânı adın ve günle aramaksa "
+      "gerisini halleden şeydir — rezervasyonunu buradan göremiyorum.",
+      "Rezervasyon mekânda yaşar, bende değil: sana gönderilen e-posta ya da mesajda saat vardır, o "
+      "da kaybolduysa danışma adınla bakabilir.")),
     ("application", ("application", "applications", "claim", "claims", "renewal", "quote",
                      "complaint", "refund", "refunds"),
-     ("The reference number they gave you brings it up on their site, and one call to the office "
-      "gets you a straight answer - I can't see how it is going from here.",
-      "The reference they gave you, or the email that came back when you sent it, has where it "
-      "has got to, and a phone call gets it in a minute. Nothing of yours is in front of me.")),
+     ("Sana verdikleri referans numarası onların sitesinde kaydı açar; ofise tek bir telefon ise "
+      "net bir cevap alır — nasıl gittiğini buradan göremiyorum.",
+      "Sana verdikleri referans ya da gönderdiğinde geri gelen e-posta, nereye vardığını gösterir; "
+      "bir telefon dakikada çözer. Sana ait hiçbir şey önümde değil.")),
     ("money", ("balance", "statement", "account", "direct debit", "standing order", "payment",
                "transaction", "overdraft"),
-     ("Your bank's app, a cash machine or the number on the card shows the balance and what has "
-      "gone out - I can't see your account at all.",
-      "The figure is in your banking app or on the last statement, and the bank can confirm it in "
-      "one call. Nothing of yours is here for me to look at.")),
+     ("Bankanın uygulaması, bir ATM ya da kartın üzerindeki numara bakiyeyi ve nelerin gittiğini "
+      "gösterir — hesabını hiç göremiyorum.",
+      "Sayı bankacılık uygulamanda ya da son hesap özetinde vardır; banka tek bir telefonla "
+      "doğrular. Sana ait burada bakacak bir şey yok.")),
     ("card", ("gift card", "gift cards", "voucher", "vouchers", "loyalty points",
               "loyalty card", "store card"),
-     ("The number on the back of the card, or the shop's app, tells you what is left on it - I "
-      "can't check a card balance from here.",
-      "The card's own site, or the number on the back of it, has the balance; nothing of yours is "
-      "here for me to look at.")),
+     ("Kartın arkasındaki numara ya da mağazanın uygulaması üzerinde ne kaldığını söyler — bir kart "
+      "bakiyesini buradan kontrol edemiyorum.",
+      "Kartın kendi sitesi ya da arkasındaki numara bakiyeyi verir; sana ait burada bakacak bir şey "
+      "yok.")),
 )
 
 # "is my gift card still valid", "does my voucher expire": not the balance and not the etiquette
 # of giving one. The date is printed on the card, and a shop can usually swap it or move what is
 # left onto a new one, which is the only thing the person can act on.
 CARD_VALIDITY = (
-    "A card's expiry date is printed on the back of it, and the shop's app shows it too. If it "
-    "has run out, ring the shop - many will swap it or move what is left onto a new one.",
-    "The date it runs out is on the back of the card, or in the shop's app. An out-of-date card "
-    "is worth one phone call: shops can often swap it or put the balance back as credit.",
+    "Bir kartın son kullanma tarihi arkasında yazılıdır, mağazanın uygulaması da gösterir. "
+    "Tükendiyse mağazayı ara — çoğu değiştirir ya da kalanı yeni bir karta aktarır.",
+    "Tükendiği tarih kartın arkasında ya da mağazanın uygulamasında. Süresi geçmiş bir kart bir "
+    "telefon konuşmasına değer: mağazalar genelde değiştirir ya da bakiyeyi kredi olarak geri "
+    "yükler.",
 )
 
 # A prescription and a scan are the surgery's, and so is a result - but "my results" is a school
@@ -5138,15 +5144,14 @@ HEALTH_WORLD = ("doctor", "gp", "surgery", "hospital", "clinic", "nurse", "midwi
 # thing an office puts into a state can only be seen by that office, so the line names what the
 # person already has (the letter, the email, the reference) rather than guessing at the answer.
 OFFICE_RECORD_LINES = (
-    "I can't see that from here - nothing of yours reaches me, so I can't say where it has got "
-    "to. The letter, email or reference number it came with will bring up its state on their "
-    "site, and one call to the office that issued it settles it.",
-    "Nothing of yours here to look at, sorry, so I can't check that one. Whatever it came from "
-    "- the letter, the email or the app it was arranged through - has where it has got to, and "
-    "the number they gave you gets it in a minute on the phone.",
-    "That state is theirs to know and mine to guess at, and a guess is no use to you. The "
-    "confirmation you were sent is the one place it is written down, and the office that deals "
-    "with it can confirm it in one call.",
+    "Bunu buradan göremiyorum — sana ait hiçbir şey bana ulaşmıyor, o yüzden nereye vardığını "
+    "söyleyemem. Beraberinde gelen mektup, e-posta ya da referans numarası onların sitesinde "
+    "durumunu açar; düzenleyen ofise tek bir telefon da çözer.",
+    "Sana ait burada bakacak bir şey yok, kusura bakma, o yüzden bunu kontrol edemiyorum. Nereden "
+    "geldiyse — mektup, e-posta ya da düzenlendiği uygulama — nereye vardığını gösterir; verdikleri "
+    "numara telefonda dakikada çözer.",
+    "O durumu bilmek onlara, tahmin etmek bana düşer, tahmin de sana yaramaz. Yazılı olduğu tek yer "
+    "sana gönderilen onaydır; ilgilenen ofis tek bir telefonla doğrular.",
 )
 
 # A thing handed over at a counter: "have i been given the wrong change", "i got short changed at
@@ -5155,20 +5160,19 @@ OFFICE_RECORD_LINES = (
 # at all. Nothing here is a fact about money: the count, the receipt and the same-day counter are
 # what a shop settles, which is true of a cafe, a market stall and a bus alike.
 AT_THE_TILL = (
-    "Count it against the receipt before you leave it too long: the till's own record of the sale "
-    "is what the shop works from, and a counter sorts it on the day far more easily than a head "
-    "office does later. How much short are you?",
-    "That is the shop's to put right, not yours to prove - the receipt and the amount is usually "
-    "enough at the counter, and most shops fix it the same day. If it was a card, your statement "
-    "has the figure the till rang up.",
+    "Çok uzatmadan fişle karşılaştır: mağazanın çalıştığı şey kasanın kendi satış kaydıdır ve "
+    "tezgâh bunu aynı gün, bir merkez ofisin sonradan yapacağından çok daha kolay çözer. Ne kadar "
+    "eksik?",
+    "Bunu düzeltmek mağazaya düşer, kanıtlamak sana değil — fiş ve tutar genelde tezgâhta yeter ve "
+    "çoğu mağaza aynı gün halleder. Kartla aldıysan hesap özetinde kasanın geçirdiği tutar vardır.",
 )
 
 # Their own day: whether they are in, and when they start and finish. A rota is on the person's
 # side of the screen and no search answers it, so the reply names the one place it lives. Nothing
 # here is a fact about the world - no hours are given, because none are known.
 MY_OWN_DAY = (
-    "I can't see your rota from here, sorry - nothing of your work reaches me, so your hours are "
-    "with whoever writes it and in the app your work puts it in.",
+    "Vardiya çizelgeni buradan göremiyorum, kusura bakma — işine ait hiçbir şey bana ulaşmıyor, o "
+    "yüzden saatlerin onu yazan kişide ve işinin koyduğu uygulamada.",
     "No window on your shifts from this end, sorry: the start and finish times are on the rota, "
     "with your manager or in the rota app your work uses.",
     "That one lives on the rota rather than anywhere I can see - your manager has the hours, and "
