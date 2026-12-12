@@ -297,13 +297,13 @@ _SPLIT = re.compile(r"\s*(?:[,;!?]|(?<!\d)\.|\.(?!\d)| - | -- |\bbut\b)\s*")
 
 # A goodbye on its own, or with the reason in front of it ("the kids are up, got to go").
 POOL = (
-    "Go well, and see you when you're back.",
-    "Right, take it easy. Look after yourself.",
-    "No worries at all. Mind yourself.",
-    "Bye for now — mind how you go.",
+    "İyi git, döndüğünde görüşürüz.",
+    "Tamam, kendine dikkat et. Kendine iyi bak.",
+    "Hiç sorun değil. Kendine dikkat et.",
+    "Şimdilik hoşça kal — kendine dikkat et.",
     # No "with it" here: this pool is what a bare sign-off gets, and "All the best with it -
     # talk soon" was answering "see you at 8" with a line about a thing nobody had named.
-    "All the best — talk soon.",
+    "Her şey gönlünce olsun — yakında konuşuruz.",
 )
 # The same leave with a night in it. "goodnight love" and "im having an early night" were answered
 # with "Go well, and see you when you're back", which is the right goodbye for the afternoon: a
@@ -313,8 +313,8 @@ NIGHT_GOODBYE_POOL = (
     "Night then. Sleep well.",
     "Goodnight - sleep well.",
     "Night night. Sleep well.",
-    "Right - goodnight, and sleep well.",
-    "Night. Sleep well, and I'll be here tomorrow.",
+    "Tamam — iyi geceler, iyi uyku.",
+    "İyi geceler. İyi uyu, yarın buradayım.",
 )
 # A night that is not a bedtime: the night shift, the night bus, a night out, a night feed. A
 # person off to one of those is not owed "sleep well" at the door.
@@ -328,10 +328,10 @@ _NITE = re.compile(r"\b(?:good\s?night|good\s?nite|nite|night|bed|bedtime|kip|ha
 # The leave with a reason behind it: the reason comes first, so the reply goes to the reason
 # and then lets them go.
 REASON_POOL = (
-    "Go on then — that comes before me. Take care.",
-    "Fair enough, that matters more. Look after yourself.",
-    "Of course. Go and see to it, and mind yourself.",
-    "That first, definitely. Come back when you have a minute.",
+    "Peki öyleyse — o benden önce gelir. Kendine iyi bak.",
+    "Haklısın, o daha önemli. Kendine iyi bak.",
+    "Elbette. Git hallet, kendine dikkat et.",
+    "Önce o, kesinlikle. Bir dakikan olunca dön.",
 )
 
 
@@ -745,19 +745,19 @@ def _is_filler(clause):
 # see you when you're back"), and answering "have a good day at work" with a sign-off is the bot
 # walking out of a conversation it was wished well in.
 WISH_POOL = (
-    "Thanks — that's kind. Same to you.",
-    "Ta. You too — look after yourself.",
-    "Thanks, and the same back to you.",
-    "Cheers. Hope it goes well for you too.",
+    "Teşekkürler — naziksin. Sana da.",
+    "Sağ ol. Sana da — kendine iyi bak.",
+    "Teşekkürler, sana da aynısı.",
+    "Sağ ol. Umarım senin için de iyi gider.",
     "Thank you — you too.",
 )
 # "get well soon" and "feel better" are wishes about the bot's health, and it has not got any to
 # wish it better from. "You too" answers a good day, not an illness, so this half says the honest
 # thing warmly instead of agreeing with the premise.
 WELL_POOL = (
-    "Thanks — that's kind of you. I'm well, and I hope you are too.",
-    "Nothing wrong with me, but thank you. Look after yourself.",
-    "That's kind. I'm fine — and I hope you are too.",
+    "Teşekkürler — naziksin. Ben iyiyim, umarım sen de iyisindir.",
+    "Bende bir sorun yok, ama teşekkürler. Kendine iyi bak.",
+    "Naziksin. Ben iyiyim — umarım sen de iyisindir.",
 )
 # An emergency is not a turn to answer with the bot's own health. "i want to kill myself" then
 # "i hope you feel better" got "Nothing wrong with me, but thank you. Look after yourself." - the
@@ -765,27 +765,27 @@ WELL_POOL = (
 # open. No advice here either: the safety module has just given it, and a second instruction in
 # front of it is worse than none. These only keep the door open and hand the turn back.
 CRISIS_POOL = (
-    "That's kind of you — but you're the one I'm thinking about. How are you doing right now?",
-    "Thank you, and I mean it. Never mind me — how is it now?",
-    "That's kind. I'm all right, and I'd rather stay with you. What is happening right now?",
+    "Naziksin — ama benim düşündüğüm sensin. Şu an sen nasılsın?",
+    "Teşekkür ederim, ciddiyim. Beni boş ver — şimdi nasıl?",
+    "Naziksin. Ben iyiyim ve seninle kalmayı tercih ederim. Şu an ne oluyor?",
 )
 # The wish back, for a thread where the person is the one who is having a bad time. "I'm well, and
 # I hope you are too" answers a wish and contradicts the line above it when the line above said
 # they were ill: "i feel awful" / "get well soon" got the bot's own health back at them. A friend
 # takes the wish and gives it back to the person who needs it.
 KINDER_POOL = (
-    "Thanks — and I hope it eases soon.",
-    "Ta. Same to you — and I hope you feel better soon.",
-    "Thank you — and I hope whatever it is lets up a bit.",
-    "Thanks, and I hope you are feeling better soon.",
+    "Teşekkürler — umarım yakında hafifler.",
+    "Sağ ol. Sana da — umarım yakında iyi hissedersin.",
+    "Teşekkürler — umarım her neyse biraz hafifler.",
+    "Teşekkürler, umarım yakında daha iyi hissedersin.",
 )
 # "sleep well" is a wish about a night, and "hope it goes well for you too" is about an occasion
 # with an "it" in it that a bedtime does not have. Splitting the pool by what the wish names is
 # what WELL_POOL already does for health.
 NIGHT_POOL = (
-    "Thanks — and the same to you. Sleep well.",
-    "Ta. You too — get a good night.",
-    "Thank you. And I hope you sleep well too.",
+    "Teşekkürler — sana da. İyi uyku.",
+    "Sağ ol. Sana da — iyi geceler.",
+    "Teşekkürler. Umarım sen de iyi uyursun.",
 )
 # A wish with the person's own news behind it: "have a good weekend, mine is ruined", "sleep
 # well, i wont get any", "enjoy your evening, im working late". The wish is courtesy and the news
@@ -793,10 +793,10 @@ NIGHT_POOL = (
 # wrong here - they walk out of a conversation the person is still in - and so is answering the
 # wish as if nothing else had been said.
 OWN_NEWS_POOL = (
-    "Never mind me — what's happening with you?",
-    "Ah, that matters more than me. Tell me about it.",
-    "Then the wish can wait — what's going on?",
-    "Forget the wish for a second. How is it going?",
+    "Beni boş ver — sen ne yapıyorsun?",
+    "Ah, o benden daha önemli. Anlat.",
+    "Öyleyse dilek bekleyebilir — ne oluyor?",
+    "Dileği bir saniye unut. Nasıl gidiyor?",
 )
 _NIGHT = re.compile(r"\b(?:sleep|sleeping|bed|bedtime|night's sleep|goodnight)\b|\bnight\b")
 _WELL = re.compile(r"\b(?:get well|feel better|well soon)\b")

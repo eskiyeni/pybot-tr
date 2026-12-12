@@ -35,12 +35,12 @@ A_MOVING = re.compile(
     r"\brate of exchange\b|\bfuel prices?\b|\b(?:petrol|diesel) prices?\b|"
     r"\bprice of (?:petrol|diesel|fuel)\b|\bhow much is (?:petrol|diesel|fuel)\b", re.I)
 MOVING_LINES = (
-    "That figure is republished every day and two places rarely quote the same one, because each "
-    "adds its own margin or terms on top: compare two of them and go with the one whose small "
-    "print fits what you are actually doing, checking the date printed with the number.",
-    "Nobody keeps that number in their head - it moves daily and the version printed next to it "
-    "is the only one that counts. Read two offers rather than one, and add on the fee or the "
-    "terms before you decide which is really cheaper.",
+    "Bu rakam her gün yeniden yayımlanır ve iki yer nadiren aynısını verir, çünkü her biri üstüne "
+    "kendi marjını ya da koşullarını ekler: ikisini karşılaştır ve küçük yazısı gerçekte yaptığın "
+    "işe uyanla git; rakamın yanında basılı tarihi de kontrol et.",
+    "O rakamı kimse aklında tutmaz — her gün değişir ve yanında basılı olan sürüm geçerli olan tek "
+    "sürümdür. Bir değil iki teklif oku ve hangisinin gerçekten daha ucuz olduğuna karar vermeden "
+    "önce ücreti ya da koşulları ekle.",
 )
 # A price for a job or a thing. A job is quoted rather than priced off a list, and a model is
 # priced off a page rather than from memory, so the answer is the shape of the number and where
@@ -138,12 +138,11 @@ def a_sum_through_the_year(clean):
     return bool(times_a_year(clean)[0])
 
 PRICE_LINES = (
-    "There is no list price for that: what it comes to depends on the size of the job, the state "
-    "of the thing and when you want it, so ask two firms to price the same description in writing "
-    "and compare what each one leaves out rather than the total.",
-    "The figure comes from a quote or a listing, not from me: get the same description from two "
-    "places, in writing, and check what each one includes - the parts, the labour, the call-out "
-    "and the VAT.",
+    "Bunun liste fiyatı yok: tutar işin büyüklüğüne, eşyanın durumuna ve ne zaman istediğine bağlı, "
+    "o yüzden iki firmadan aynı tarifi yazılı olarak fiyatlandırmasını iste ve toplam yerine her "
+    "birinin neyi dışarıda bıraktığını karşılaştır.",
+    "Rakam bir tekliften ya da ilandan gelir, benden değil: aynı tarifi iki yerden yazılı olarak al "
+    "ve her birinin neyi içerdiğini kontrol et — parçalar, işçilik, çağrı ücreti ve KDV.",
 )
 
 # A published rate is not a quote: a car park, a fare, an entry price or a ticket is set by
@@ -156,13 +155,12 @@ A_RATE = re.compile(
     r"membership|toll|ferry|crossing|per night|a night|per hour|per day|day rate|hourly rate)\b",
     re.I)
 RATE_LINES = (
-    "That is a published rate rather than a quote: whoever runs the place sets it, it moves with "
-    "the day and the season, and a cap or a longer stay usually costs less per hour. Their own "
-    "page or listing has today's, so ask what the whole stretch comes to rather than the headline "
-    "figure.",
-    "The headline rate is only half of it: an evening or weekend price, a day cap, a return or a "
-    "longer booking often costs less than paying by the hour, and the operator's own page lists "
-    "them all. Check today's figure there before you pay.",
+    "Bu bir teklif değil, yayımlanmış bir tarife: onu mekânı işleten belirler, güne ve sezona göre "
+    "değişir, üst sınır ya da daha uzun konaklama genelde saat başına daha ucuza gelir. Bugünkünü "
+    "kendi sayfası ya da ilanı verir, o yüzden manşet rakam yerine bütün sürenin ne tuttuğunu sor.",
+    "Manşet tarife işin yalnızca yarısı: akşam ya da hafta sonu fiyatı, günlük üst sınır, "
+    "gidiş-dönüş ya da daha uzun kiralama çoğu zaman saat başı ödemekten daha ucuza gelir ve "
+    "işletmenin kendi sayfası hepsini listeler. Ödemeden önce bugünkü rakamı orada kontrol et.",
 )
 
 # One thing and whether it earns its price. Nothing is paired here, so the answer is about the
@@ -206,12 +204,12 @@ def not_about_one_owned_thing(clean):
     return not (A_REPAIR_OR_BUY.search(clean) or A_BROKEN_THING.search(clean))
 
 WORTH_LINES = (
-    "What decides it is the condition, what it would cost to put right and what the new one "
-    "costs: if the repair comes to more than about half of new, it usually is not worth it. Get "
-    "the repair cost in writing first, then compare that with the price of a new one.",
-    "It earns its price when what it needs doing comes to less than replacing it, and a second "
-    "one of the same age has its own faults. Ask for the repair cost in writing, and price the "
-    "new one before you decide rather than after.",
+    "Bunu belirleyen durum, düzeltmenin ne tutacağı ve yenisinin ne kadar olduğudur: tamir, yeninin "
+    "yaklaşık yarısından fazlaya geliyorsa genelde değmez. Önce tamir maliyetini yazılı al, sonra "
+    "yenisinin fiyatıyla karşılaştır.",
+    "Fiyatını hak eder, çünkü yapılması gereken onu değiştirmekten ucuza gelir ve aynı yaşta ikinci "
+    "bir tanesinin kendi kusurları olur. Tamir maliyetini yazılı iste ve karar vermeden önce "
+    "yenisini fiyatlandır, sonra değil.",
 )
 
 # A pair is named and one of them has to win.
@@ -221,13 +219,12 @@ A_CHOICE = re.compile(
     # Two options do not need the word "or": "pick between" and "choose between" are the same ask.
     r"\b(?:pick|choose|decide|select) between\b", re.I)
 CHOICE_LINES = (
-    "Both work for somebody, so it comes down to what you would miss if you had to give the other "
-    "one back, and which of them fits the week you actually have. Write down what each one is "
-    "for before you compare what they cost, and the one you have to keep justifying is usually "
-    "the answer.",
-    "The way to settle it is which one you would still be glad of in a year, and whether either "
-    "of them brings a running cost with it - so list what you would use each one for, then "
-    "compare the whole cost rather than the price on the ticket.",
+    "İkisi de birine yarıyor, o yüzden mesele diğerini geri vermek zorunda kalsan neyi özleyeceğine "
+    "ve hangisinin gerçekte yaşadığın haftaya uyduğuna kalıyor. Maliyetlerini karşılaştırmadan önce "
+    "her birinin ne için olduğunu yaz; sürekli kendini savunmak zorunda kaldığın genelde cevaptır.",
+    "Bunu çözmenin yolu, bir yıl sonra hâlâ iyi ki almışım diyeceğin hangisi ve ikisinin de bir "
+    "işletme masrafı getirip getirmediği — o yüzden her birini ne için kullanacağını listele, sonra "
+    "etiket fiyatı yerine bütün maliyeti karşılaştır.",
 )
 
 # How far it is: a road distance and a time, which bend with the route and the hour.
@@ -235,12 +232,12 @@ A_DISTANCE = re.compile(
     r"\bhow far\b|\bmiles? from\b|\bmiles? to\b|\bhow long is the (?:drive|journey|walk)\b|"
     r"\bdistance (?:from|to|between)\b", re.I)
 DISTANCE_LINES = (
-    "The straight-line miles and the road miles are two different numbers, and the time bends "
-    "with the hour you travel, so put both ends into a map app and read the route it gives: it "
-    "carries the miles, the time and the way round the slow bit.",
-    "For a journey by road that is a map app, and for one by train it is the operator's own "
-    "planner: both give the miles or the connections for the hour you would actually go, which "
-    "is the part a rough figure from anyone else gets wrong.",
+    "Kuş uçuşu mesafe ile yol mesafesi iki farklı sayıdır ve süre, yolculuk yaptığın saate göre "
+    "değişir; o yüzden iki ucu bir harita uygulamasına gir ve verdiği güzergâhı oku: mesafeyi, "
+    "süreyi ve yavaş kısmın nasıl dolaşılacağını getirir.",
+    "Karayoluyla bir yolculuk için bu bir harita uygulaması, trenle için işletmenin kendi "
+    "planlayıcısıdır: ikisi de gerçekte gideceğin saat için mesafeyi ya da aktarmaları verir — "
+    "başkasından alınan kaba bir rakamın yanlış yaptığı kısım da bu.",
 )
 
 # How long a process takes. A range from the body that runs it beats one number from anybody.
@@ -283,12 +280,12 @@ def NOT_A_QUEUE(text):
 
 
 DURATION_LINES = (
-    "How long that takes depends on the queue, how much there is to do and the time of year, so "
-    "ask the body that runs it for their current wait and whether the date they give includes "
-    "the slow part at the end - a range from them beats any single figure.",
-    "The honest answer is a range: the size of it and how busy they are move it by weeks, so ask "
-    "whoever handles it what they are running at now, and treat the earliest date they give as "
-    "the best case rather than the promise.",
+    "Bunun ne kadar süreceği sıraya, yapılacak işin miktarına ve yılın zamanına bağlı, o yüzden onu "
+    "yürüten kuruma şu anki bekleme süresini ve verdikleri tarihin sondaki yavaş kısmı içerip "
+    "içermediğini sor — onlardan alınan bir aralık, herhangi bir tek rakamdan iyidir.",
+    "Dürüst cevap bir aralık: büyüklüğü ve ne kadar yoğun oldukları haftalarla oynatır, o yüzden "
+    "bununla ilgilenen kimseye şu an hangi hızda çalıştıklarını sor ve verdikleri en erken tarihi "
+    "vaat değil en iyi durum olarak al.",
 )
 
 # Whether a socket will carry two things is a sum, not a lookup: the watts are on both labels.
@@ -306,13 +303,12 @@ A_LOAD = re.compile(
     r"\b(?:off|from|on|into)\s+(?:one|the same|a single)\s+(?:socket|plug|circuit|extension)\b",
     re.I)
 LOAD_LINES = (
-    "The labels settle it: the watts are printed on the base of each thing, and a 13-amp socket "
-    "gives about 3,000 watts in total, so the sum is what counts rather than the number of "
-    "plugs. Add up the labels and keep the total under that - a kettle or a heater on its own "
-    "takes most of it.",
-    "Add up the watts on the labels of everything that would be on at once and keep the total "
-    "under about 3,000 for a 13-amp socket, because a heater or a kettle alone takes most of the "
-    "headroom. The rating is usually moulded into the plug or the base, not on the box.",
+    "Etiketler belirler: watt değerleri her şeyin altında basılıdır ve 13 amperlik bir priz "
+    "toplamda yaklaşık 3.000 watt verir, o yüzden sayılan fiş sayısı değil toplamdır. Etiketleri "
+    "topla ve toplamı bunun altında tut — su ısıtıcısı ya da ısıtıcı tek başına büyük kısmını alır.",
+    "Aynı anda açık olacak her şeyin etiketindeki wattları topla ve 13 amperlik bir priz için "
+    "toplamı yaklaşık 3.000'in altında tut, çünkü bir ısıtıcı ya da su ısıtıcısı tek başına payın "
+    "çoğunu alır. Değer genelde kutuda değil, fişe ya da alt kısma gömülüdür.",
 )
 
 # Whether a thing will fit or work with another thing: the size and the model on the label decide
@@ -324,12 +320,12 @@ A_FIT = re.compile(
     r"\bwhich\s+(?:size|model|part|one)\b[^?!]{0,20}\bdo i need\b|\bwhat size\b|"
     r"\bis (?:it|this|that) compatible\b", re.I)
 FIT_LINES = (
-    "The size and the model on the label decide it rather than the picture: the model number is "
-    "usually on a plate underneath, in the manual or on the maker's page for it. Read that "
-    "before anything is ordered, because the same name comes in more than one size.",
-    "It is the measurements and the model number that settle it, and both are on the thing "
-    "itself, so note them down and match them against the spec on the maker's own page for the "
-    "part - that is where the fit is stated rather than guessed at.",
+    "Bunu resim değil, etiketteki ölçü ve model belirler: model numarası genelde altındaki bir "
+    "plakada, kılavuzda ya da üreticinin o ürüne ait sayfasında olur. Sipariş vermeden önce onu "
+    "oku, çünkü aynı isim birden fazla ölçüde gelir.",
+    "Bunu ölçüler ve model numarası belirler ve ikisi de şeyin kendisinde var, o yüzden not al ve "
+    "parçanın üreticinin kendi sayfasındaki teknik özelliklerle eşleştir — uygunluğun tahmin "
+    "edildiği değil, yazıldığı yer orası.",
 )
 
 # Whether it is allowed: the current rules and the person's own case decide it, never a general
@@ -375,13 +371,13 @@ def not_a_rule(clean):
     """Both guards for the rule kind: the board game, and the bare procedure."""
     return bool(NOT_A_RULE.search(clean)) or not_a_bare_procedure(clean)
 RULE_LINES = (
-    "Whether that is allowed turns on the rules as they stand this year and on your own case, so "
-    "the current wording decides it rather than what anyone has heard. GOV.UK has the national "
-    "version and your council's site the local one, and the office that runs it will put the "
-    "conditions for your situation in writing - keep that letter.",
-    "It depends on what your own agreement says and on the version of the rules in force, and "
-    "the gap between those two is usually the whole answer. The issuing office's own page has "
-    "the current wording, and one call to them settles the case the page does not cover.",
+    "Bunun izinli olup olmadığı, bu yıl yürürlükte olan kurallara ve senin durumuna bağlı, o yüzden "
+    "yürürlükteki ifade belirler, kimsenin duyduğu değil. e-Devlet'te ulusal sürüm, belediyenin "
+    "sitesinde yerel sürüm var ve onu yürüten daire senin durumun için koşulları yazılı verir — o "
+    "mektubu sakla.",
+    "Senin sözleşmenin ne dediğine ve yürürlükteki kuralların hangi sürümde olduğuna bağlı; bu "
+    "ikisi arasındaki fark genelde cevabın tamamıdır. Düzenleyen dairenin kendi sayfasında "
+    "yürürlükteki ifade var ve sayfanın kapsamadığı durumu onlara bir telefon kesinleştirir.",
 )
 
 # A published figure about a named place or group: the year and the boundary change the answer.
@@ -390,13 +386,12 @@ A_STAT = re.compile(
     r"\bwhat percentage\b|\bwhat proportion\b|"
     r"\bwhat(?:'s|s| is)?\s*(?:is\s+)?the population\b|\bpopulation of\b", re.I)
 STAT_LINES = (
-    "Figures like that come from whoever counts them, and the year and the boundary change the "
-    "answer: \"the town\" and \"the wider area\" are two different numbers. The official "
-    "statistics page or the council's own figures have the current one, with the year it is for "
-    "printed beside it.",
-    "That number moves every year and it depends where the line is drawn, so the body that "
-    "publishes it is the one to quote: the national statistics site has it with the year, and "
-    "the local council publishes its own for the area it covers.",
+    "Böyle rakamlar onları sayandan gelir ve yıl ile sınır cevabı değiştirir: \"kasaba\" ile \"daha "
+    "geniş alan\" iki farklı sayıdır. Resmî istatistik sayfasında ya da belediyenin kendi "
+    "rakamlarında güncel olanı, yanında hangi yıla ait olduğu basılı olarak var.",
+    "O sayı her yıl değişir ve çizginin nereye çekildiğine bağlı, o yüzden onu yayımlayan kurum "
+    "alıntılanacak olandır: ulusal istatistik sitesinde yılıyla birlikte var, yerel belediye de "
+    "kapsadığı alan için kendi rakamlarını yayımlar.",
 )
 
 # How to do a thing nobody has a card for. The bot cannot see the person's kitchen or their
@@ -444,13 +439,12 @@ def NOT_A_HOW_TO(text):
 
 
 HOWTO_LINES = (
-    "The first steps are the same for most of these: work out what is actually causing it before "
-    "you treat what you can see, change one thing at a time, and give each change a day before "
-    "the next so you know which one worked. Write down what you tried and when.",
-    "Do it in the order that costs least first: what you already have in the cupboard or the "
-    "shed, then the cheap part or product, then the trade. Before you buy anything, check the "
-    "manual or the maker's page for the exact model, because it says what is safe on that one "
-    "and what is not.",
+    "İlk adımlar bunların çoğunda aynı: görebildiğini tedavi etmeden önce gerçekte neyin sebep "
+    "olduğunu bul, her seferinde tek bir şeyi değiştir ve her değişikliğe bir gün ver, sonra "
+    "diğerine geç — böylece hangisinin işe yaradığını bilirsin. Neyi ne zaman denediğini yaz.",
+    "En az maliyetli olandan başlayarak yap: önce dolapta ya da kulübede zaten olan, sonra ucuz "
+    "parça ya da ürün, sonra usta. Bir şey almadan önce tam model için kılavuzu ya da üreticinin "
+    "sayfasını kontrol et, çünkü onda hangisinin güvenli hangisinin olmadığı yazar.",
 )
 
 # A record: a deposit, a deed, a warranty, a policy, a receipt, a booking. Nobody can answer one
@@ -518,17 +512,15 @@ def _not_a_record(said):
         return False
     return bool(A_LOOSE_KIND_WORD.search(said))
 RECORD_LINES = (
-    "What settles that is the entry itself rather than the general rule - the date on it, the "
-    "terms that were in force then, and the name it is in. The office or firm that holds it can "
-    "read it back to you, so ask for it in writing and quote the reference on it: the answer that "
-    "counts is the one on paper, not the one given over the phone.",
-    "That turns on the wording of the document, not on what is usually done: what it says, what "
-    "date it came into force and whose name is on it. Whoever issued it keeps the record, and the "
-    "one thing worth doing first is asking them to confirm in writing what their copy says.",
-    "Nobody can answer that from the description of it, because the answer is in the paperwork - "
-    "the date, the terms and the name on it. Ask the body holding it for the entry in writing with "
-    "the reference on it, and keep what they send: a written answer is the one that can be relied "
-    "on later.",
+    "Bunu genel kural değil, kaydın kendisi belirler — üzerindeki tarih, o zaman yürürlükte olan "
+    "koşullar ve hangi adına olduğu. Onu elinde tutan daire ya da firma sana okuyabilir, o yüzden "
+    "yazılı iste ve üzerindeki referansı belirt: geçerli olan cevap telefondaki değil, kâğıttaki.",
+    "Bu, belgenin ifadesine bağlı, genelde yapılana değil: ne dediği, hangi tarihte yürürlüğe "
+    "girdiği ve kimin adına olduğu. Onu düzenleyen kaydı tutar ve ilk yapmaya değer şey, kendi "
+    "kopyalarının ne dediğini yazılı olarak doğrulamalarını istemektir.",
+    "Bunu kimse tarifinden cevaplayamaz, çünkü cevap evrakta — tarih, koşullar ve üzerindeki isim. "
+    "Onu elinde tutan kurumdan kaydı referansıyla yazılı iste ve gönderdiklerini sakla: sonradan "
+    "güvenilebilecek cevap yazılı olandır.",
 )
 
 # Anything in here has an owner further up the composer, and "what decides it" is the wrong thing
@@ -656,13 +648,13 @@ def pool(clean, memory=None):
 # the thing is for yet, and that is the whole of the answer, so ask for it.
 A_NEED_TO = re.compile(r"\bdo (?:i|we) need (?:to |a |an )\b", re.I)
 NEED_TO_LINES = (
-    "Depends what it is for. Say the thing you are doing and I will tell you what it takes - and "
-    "where a rule rather than common sense decides it, who to ask.",
-    "It turns on the thing itself and on what it is for - a trip, a form, a job and a pan of "
-    "something all want different things. Tell me which it is and I will give you the short "
-    "version, rather than the general one that fits none of them.",
-    "That depends on the thing itself and what you are doing with it. Say which and I will tell "
-    "you, rather than guess at it.",
+    "Ne için olduğuna bağlı. Yaptığın şeyi söyle, ne gerektirdiğini söyleyeyim — ve ortak akıl "
+    "değil bir kuralın belirlediği yerde kime soracağını.",
+    "Şeyin kendisine ve ne için olduğuna bağlı — bir yolculuk, bir form, bir iş ve bir tencere "
+    "yemek farklı şeyler ister. Hangisi olduğunu söyle, sana genel değil kısa versiyonu vereyim — "
+    "hiçbirine uymayan genel olanı değil.",
+    "Şeyin kendisine ve onunla ne yaptığına bağlı. Hangisi olduğunu söyle, tahmin etmek yerine "
+    "söyleyeyim.",
 )
 PROCEDURE_SHAPES = (("needto", A_NEED_TO, NEED_TO_LINES, None),)
 
@@ -676,9 +668,9 @@ A_WORRY_ASK = re.compile(
     r"\bdo (?:i|we) (?:need|have) to\b[^.?!]{0,24}\b(?:worry|panick?\w*|stress\w*|be anxious|"
     r"be scared|be (?:worried|afraid)|fret)\b", re.I)
 WORRY_LINES = (
-    "Worry about what? Tell me what is coming up and I will say whether there is anything to do "
-    "about it, because most of what people brace for turns out to be somebody else's rule.",
-    "Say what it is and I will tell you straight whether there is anything to do about it. If "
-    "there is, it is usually one form or one call, and if there is not, you can stop carrying it.",
+    "Neyden endişe? Ne geliyor, söyle; hakkında yapılacak bir şey olup olmadığını söyleyeyim, çünkü "
+    "insanların korkuyla beklediği şeylerin çoğu başkasının kuralı çıkar.",
+    "Ne olduğunu söyle, hakkında yapılacak bir şey olup olmadığını açıkça söyleyeyim. Varsa genelde "
+    "bir form ya da bir telefon, yoksa taşımayı bırakabilirsin.",
 )
 WORRY_SHAPES = (("worried", A_WORRY_ASK, WORRY_LINES, None),)
