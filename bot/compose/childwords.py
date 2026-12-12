@@ -90,15 +90,12 @@ def _the_tail_is_about_the_death(tail):
 # of. The person is "their name": a wife, a grandmother and a dog are the same line, and the bot
 # does not know the family's word for any of them.
 THE_WORDS_FOR_A_CHILD = (
-    "Keep it to a sentence or two, with their name and the plain word: they died, and they are "
-    "not coming back. Then answer whatever the child asks, in the same words, and if they ask "
-    "again next week - they will - say the same thing again.",
-    "Say it plainly and soon: their name, and that they died. Not asleep, not gone away, and not "
-    "\"lost\" - a child takes those words literally, and then waits for them to wake up. What "
-    "follows can come from their questions.",
-    "The words are the ones you would use to an adult, just shorter: their name, that they died, "
-    "and that they will not be coming back. It is all right for the child to see you cry - that "
-    "is how they learn it is all right to be sad.",
+    "Bir iki cümleyle sınırla, adını ve düz kelimeyi kullan: öldü ve geri gelmeyecek. Sonra çocuk "
+    "ne sorarsa aynı kelimelerle cevapla ve haftaya yine sorarsa — sorar — aynı şeyi tekrar söyle.",
+    "Açık ve yakın zamanda söyle: adını ve öldüğünü. Uyudu, gitti ya da \"kayboldu\" deme — çocuk "
+    "bu kelimeleri harfiyen alır ve sonra uyanmasını bekler. Gerisi sorularından gelebilir.",
+    "Kelimeler yetişkine söyleyeceğin kelimeler, sadece daha kısa: adı, öldüğü ve geri gelmeyeceği. "
+    "Çocuğun seni ağlarken görmesi sorun değil — üzülmenin sorun olmadığını böyle öğrenir.",
 )
 
 

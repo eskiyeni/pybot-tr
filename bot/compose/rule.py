@@ -86,36 +86,35 @@ A_FOLLOW_UP = re.compile(
 # A rule, honestly: the council's wording is the council's, the court's office knows its own
 # dates, and the law in general is published before it is guessed at.
 UNKNOWN_THE_LAW = (
-    "There is an answer in law to that, and it turns on the exact situation rather than the "
-    "general idea - which is the part I would get wrong. gov.uk has the wording in plain English, "
-    "and Citizens Advice will read it against your own case for free.",
-    "The general rule is written down, but where it lands depends on your side of it, and that is "
-    "exactly the bit I would only be guessing at. gov.uk has the wording, and Citizens Advice is "
-    "free and will apply it to your situation.",
-    "I can tell you where this one is kept rather than what it says: law like this is published in "
-    "full, and a summary from me could be wrong on a detail that matters. It is on gov.uk in plain "
-    "words, and Citizens Advice will answer the same question about your own case free of charge.",
+    "Bunun hukukta bir cevabı var ve genel fikre değil tam duruma bağlı — yanlış yapacağım kısım da "
+    "o. e-Devlet'te ifade sade Türkçeyle yazılı ve tüketici dernekleri senin durumuna göre ücretsiz "
+    "okur.",
+    "Genel kural yazılı, ama nereye oturduğu senin tarafına bağlı ve tam o kısımda ben ancak tahmin "
+    "edebilirim. İfade e-Devlet'te var, tüketici dernekleri de ücretsiz ve durumuna uygular.",
+    "Bu konuda ne dediğini değil nerede tutulduğunu söyleyebilirim: böyle hukuk tam olarak "
+    "yayımlanır ve benim özetim önemli bir ayrıntıda yanlış olabilir. e-Devlet'te sade kelimelerle "
+    "var ve tüketici dernekleri aynı soruyu senin durumun için ücretsiz cevaplar.",
 )
 UNKNOWN_A_LOCAL_RULE = (
-    "Rules like this are set by your council rather than nationally, so two roads can answer "
-    "differently - which is why I would only be guessing at yours. Their own site has the exact "
-    "wording and any charge, and their phone line settles it in a minute.",
-    "This one is your council's to set and enforce, and it changes from place to place. Their "
-    "site has it in writing, and Citizens Advice is free if the page is a maze, which it often is.",
-    "The council writes this one, so theirs is the only wording that counts - and it varies by "
-    "street, so a general answer would be no use to you. It is on their site with the details; "
-    "ringing them is quicker than reading, and the number is on the page.",
+    "Böyle kuralları ulusal değil belediyen yazar, o yüzden iki sokak farklı cevap verebilir — "
+    "seninkini ancak tahmin edebilmemin sebebi de bu. Kendi sitelerinde tam ifade ve varsa ücret "
+    "var, telefon hatları bir dakikada netleştirir.",
+    "Bunu belirleyen ve uygulayan belediyen ve yerden yere değişir. Sitelerinde yazılı olarak var; "
+    "sayfa labirent gibiyse — ki çoğu zaman öyledir — tüketici dernekleri ücretsiz.",
+    "Bunu belediye yazar, o yüzden geçerli olan tek ifade onlarınki — ve sokaktan sokağa değişir, "
+    "genel bir cevap sana yaramaz. Ayrıntılarıyla sitelerinde var; aramak okumaktan hızlıdır ve "
+    "numara sayfada.",
 )
 UNKNOWN_A_COURT_THING = (
-    "The letter is the thing that matters here: it names the date and the office that can answer "
-    "for it, and that office is quicker than the paperwork looks. Ring it with the reference to "
-    "hand, sooner rather than later - and Citizens Advice will read the letter with you first, free.",
-    "Whoever sent it knows what happens next and by when, and nothing I say changes a date that is "
-    "already set. Ring the office named on the letter with the reference to hand; Citizens Advice "
-    "will go through the wording with you first at no cost.",
-    "A court's next step is on the paperwork rather than in a general answer, and the office that "
-    "sent it can tell you where you stand. The reference on the letter is what gets you through - "
-    "and Citizens Advice will read it with you for free if the wording is unclear.",
+    "Burada önemli olan mektup: tarihi ve ona cevap verebilecek daireyi yazar ve o daire evrak "
+    "göründüğünden hızlıdır. Referans elinde olarak ara, geç değil er olsun — tüketici dernekleri "
+    "de önce mektubu ücretsiz seninle okur.",
+    "Onu gönderen sonra ne olacağını ve ne zamana kadar olduğunu bilir ve benim söylediğim hiçbir "
+    "şey zaten belirlenmiş bir tarihi değiştirmez. Mektupta adı geçen daireyi referans elinde "
+    "olarak ara; tüketici dernekleri önce ifadeyi ücretsiz gözden geçirir.",
+    "Bir mahkemenin sonraki adımı genel bir cevapta değil evrakta yazılıdır ve onu gönderen daire "
+    "nerede olduğunu söyleyebilir. Mektuptaki referans seni doğru muhataba götürür — ifade "
+    "belirsizse tüketici dernekleri ücretsiz okur.",
 )
 
 

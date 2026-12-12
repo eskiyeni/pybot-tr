@@ -1308,12 +1308,12 @@ ASKS_FOR_A_FIGURE = (
 # holding a quote in either, and telling them what they were quoted invents one. So the ask is for
 # a figure they may have, and only a doubt whose answer really named money gets ASKS_FOR_A_PRICE.
 NO_PRICE_SAID = (
-    "I didn't give you a price there, so I can't call it cheap or dear yet. Tell me the figure you "
-    "have in mind and what it is for, and I'll say whether it is fair.",
-    "There was no price in what I said, so there is nothing to weigh up yet. Give me the number "
-    "and what it is for.",
-    "None of that was money, so I can't tell you expensive or not yet. Give me the figure and what "
-    "it is for, and I'll say whether it is fair.",
+    "Orada sana bir fiyat vermedim, o yüzden henüz ucuz ya da pahalı diyemem. Aklındaki rakamı ve "
+    "ne için olduğunu söyle, adil mi söyleyeyim.",
+    "Söylediklerimde fiyat yoktu, o yüzden henüz tartılacak bir şey yok. Rakamı ve ne için olduğunu "
+    "ver.",
+    "Bunların hiçbiri parayla ilgili değildi, o yüzden henüz pahalı mı değil mi diyemem. Rakamı ve "
+    "ne için olduğunu ver, adil mi söyleyeyim.",
 )
 # The answer named one price rather than a range: "A car MOT costs up to £54.85 in England...".
 # "Is that expensive" then has nothing to hold it against, and the answer did name a price, so the

@@ -73,9 +73,9 @@ TOLD = re.compile(
     r"suggested|recommended|sent me|referred|booked|making me|making me go|insisted)\b", re.I)
 
 CARE_LINES = (
-    "Yes - worth getting seen rather than waiting on.",
-    "Yes, get it seen. Asking is not fussing.",
-    "Yes - that is a call worth making, not an overreaction.",
+    "Evet — beklemektense birine göstermeye değer.",
+    "Evet, birine göster. Sormak evham değil.",
+    "Evet — bu, abartı değil, edilmeye değer bir telefon.",
 )
 
 # The modules whose last line is never read back.

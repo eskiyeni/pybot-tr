@@ -36,9 +36,9 @@ from . import pick
 # are distinct and all of them look forward: a question about how they feel, a question about
 # getting something ready, and nothing at all about how it went.
 TAILS = (
-    "How are you feeling about it?",
-    "Is there anything you need before it?",
-    "What do you want to have ready for it?",
+    "Bununla ilgili ne hissediyorsun?",
+    "Ondan önce ihtiyacın olan bir şey var mı?",
+    "Onun için hazır olmasını istediğin ne var?",
 )
 
 # A plan that already runs this long is the whole line: another clause after it is a return

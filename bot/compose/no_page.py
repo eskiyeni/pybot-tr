@@ -130,20 +130,19 @@ PROSE = {
         "Advice are the two places to look.",
     ),
     "whole": (
-        "That is too big to answer as one thing, so start with the load: write down everything "
-        "that's on you, then mark the two that make the rest worse - for most people that is "
-        "money and sleep. Fix one of those this week with the smallest real step, a budget you "
-        "can see or a bedtime you keep. If it is money, housing or a benefit, Citizens Advice "
-        "will go through your actual numbers free.",
-        "Nobody can hand you the whole of that, but the order is the same for most people: "
-        "sleep, money, then the thing you keep putting off. Pick the loudest one, take the "
-        "smallest real step this week, and tell one person what you're doing - that is what "
-        "keeps it moving. Your GP is the right next stop if it is your mood as much as the "
-        "practical side.",
-        "The honest version is that there is no plan for all of it at once, but there is an "
-        "order: sleep, money, then one thing you can finish. Write the list, cross off what is "
-        "not actually yours to do, and pick one item small enough to do this week. Your GP or "
-        "Citizens Advice are where the parts that need a professional go.",
+        "Bu tek parça olarak cevaplanamayacak kadar büyük, o yüzden yükle başla: üstündeki her şeyi "
+        "yaz, sonra gerisini kötüleştiren ikisini işaretle — çoğu insan için bunlar para ve uyku. "
+        "Bu hafta bunlardan birini en küçük gerçek adımla düzelt: görebileceğin bir bütçe ya da "
+        "uyduğun bir yatma saati. Para, barınma ya da bir yardım ise tüketici dernekleri gerçek "
+        "rakamlarını ücretsiz gözden geçirir.",
+        "Bunun tamamını kimse eline veremez, ama sıra çoğu insan için aynı: uyku, para, sonra "
+        "sürekli ertelediğin şey. En çok bağıranı seç, bu hafta en küçük gerçek adımı at ve ne "
+        "yaptığını birine söyle — onu hareket ettiren budur. İşin pratik tarafı kadar ruh hâlin de "
+        "söz konusuysa sıradaki doğru durak aile hekimin.",
+        "Dürüst hâli, hepsi için birden plan olmadığı, ama bir sıra olduğu: uyku, para, sonra "
+        "bitirebileceğin bir şey. Listeyi yaz, gerçekte senin işin olmayanı çiz, bu hafta "
+        "yapılabilecek kadar küçük bir madde seç. Uzman gerektiren kısımların yeri aile hekimin ya "
+        "da tüketici dernekleri.",
     ),
 }
 

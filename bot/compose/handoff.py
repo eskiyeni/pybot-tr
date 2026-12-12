@@ -108,9 +108,9 @@ _NAMES_A_QUESTION = re.compile(r"\b(?:question|questions|q|qs|ask|asks|query|que
 
 ASK_AWAY = (
     "Ask away.",
-    "Sure — what is it you want to know?",
+    "Tabii — ne bilmek istiyorsun?",
     "Go on, I'm listening.",
-    "Yes, ask away — I'm here.",
+    "Evet, sor — buradayım.",
 )
 
 GO_ON = (

@@ -278,10 +278,9 @@ REPORTS_ON_SOMEONE = re.compile(r"^\s*(?:he|she|they)\b|\b(?:keeps?|kept)\s+(?:a
                                r"telling|ringing|texting|changing|forgetting|moaning)\b")
 # What the bot says back when the offer is still open and the line was not the message.
 NOT_YET = (
-    "That's the mood rather than the words - give me the one line you want the message to say "
-    "and I'll write it.",
-    "Nearly: tell me what the message should actually say, and I'll put it in order.",
-    "Got the feeling. Now the words: what do you want them to read?",
+    "Bu kelimeler değil ruh hâli — mesajın söylemesini istediğin tek cümleyi ver, yazayım.",
+    "Neredeyse: mesajın gerçekte ne söylemesi gerektiğini söyle, sıraya koyayım.",
+    "His anlaşıldı. Şimdi kelimeler: okumalarını istediğin ne?",
 )
 
 # The reply the composer gives is the draft itself in quotes after one of these, so a person can
@@ -701,7 +700,7 @@ def drafter(memory, line, words=None):
         # the front, so an apology that names no doing is left to the shape answer.
         if APOLOGY_ACT.search(body.lower()) is None or APOLOGY_SELF.search(body.lower()):
             return None
-        body = body + ". I shouldn't have done that"
+        body = body + ". Bunu yapmamalıydım"
     elif SORRY.search(body.lower()):
         # The apology opens the message, so the sentence after it starts in lower case - unless
         # it starts with "I", which is a capital whatever comes before it.
@@ -733,7 +732,7 @@ def drafter(memory, line, words=None):
 SUBJECT_EXAMPLES = (
     (re.compile(r"\b(?:plumber|electrician|boiler|leak|radiator|roofer|builder|joiner|"
                 r"damp|drain|washing machine|fridge|oven|heating|handyman)\b", re.I),
-     "Leak under the kitchen sink - when can you come?"),
+     "Mutfak tezgâhının altında sızıntı var - ne zaman gelebilirsiniz?"),
     (re.compile(r"\b(?:teacher|school|headteacher|head|nursery|childminder|tutor|"
                 r"college|university|lecturer|professor|year \d+|form|class)\b", re.I),
      "Year 6 trip - a question about the form"),

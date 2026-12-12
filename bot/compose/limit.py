@@ -307,9 +307,9 @@ A_LIMIT_SHAPE = re.compile(
 # What is said when the thing taken out cannot be named back: what the person has just narrowed
 # is on the screen, so the way forward is the one they picked it down to, not a guess about it.
 MISSED_LIMIT = (
-    "Leave that out, then - which of those was nearest, and I'll find another in the same vein.",
-    "Fair enough, that one's out. Tell me which of those you'd keep and I'll follow the thread.",
-    "Then it's out. Which of them came closest, and what would you change about it?",
+    "Onu bırak öyleyse — hangisi en yakındı, aynı çizgide bir başkasını bulayım.",
+    "Tamam, o çıktı. Hangilerini tutacağını söyle, izini takip edeyim.",
+    "Öyleyse o çıktı. Hangisi en yakındı ve onda neyi değiştirirdin?",
 )
 
 
