@@ -27,14 +27,13 @@ from . import pick
 
 # The reply for a question about opening hours, and a line with nothing of its own.
 HOURS = (
-    "Opening hours are set by each branch rather than by the chain, and they shift at bank "
-    "holidays and at short notice. The branch's own page or its map listing has today's - that's "
-    "the bit that catches people out.",
-    "A branch keeps its own hours and they move for holidays, a delivery day or a refit, so "
-    "nothing said from here would be right today. A map app's listing for that branch is the "
-    "quickest check, and a phone call settles it.",
-    "Hours like that are local and they change: bank holidays, stock takes, a summer timetable. "
-    "Ring the place or look at its map listing - both are updated when the hours move.",
+    "Açılış saatlerini zincir değil her şube belirler ve resmî tatillerde ve kısa sürede değişir. "
+    "Şubenin kendi sayfasında ya da harita kaydında bugünkü var — insanları yanıltan kısım da bu.",
+    "Şube kendi saatlerini tutar ve tatillerde, teslimat gününde ya da tadilatta değişir, o yüzden "
+    "buradan söylenecek hiçbir şey bugün doğru olmaz. O şube için bir harita uygulaması kaydı en "
+    "hızlı kontrol, bir telefon ise kesin sonuç.",
+    "Böyle saatler yereldir ve değişir: resmî tatiller, sayımlar, yaz tarifesi. Mekânı ara ya da "
+    "harita kaydına bak — saatler değiştiğinde ikisi de güncellenir.",
 )
 # A place whose hours can be asked about. Long enough to cover the everyday ones, and a
 # place named some other way simply misses the kind and keeps the composer's reply.
@@ -110,11 +109,12 @@ STATUS_PHRASES = ("engineering works", "called off", "on time", "bus replacement
 # A road named by its number - "the m6", "the a38" - is live information as much as a bus is.
 ROAD = re.compile(r"(?<![a-z0-9])[am]\s?\d{1,3}(?![a-z0-9])")
 TRAVEL_LINES = (
-    "Disruption can clear or spread within the hour, so only today's version is worth acting "
-    "on: the operator's app or a journey planner has the next service, and for a road the "
-    "traffic service names the stretch.",
-    "Whether it is running today is on the operator's own system, and delays move. Their app or "
-    "a journey planner shows the next one and any disruption - check it just before you set off.",
+    "Aksaklık bir saat içinde geçebilir ya da yayılabilir, o yüzden yalnızca bugünkü sürüme göre "
+    "hareket etmeye değer: işletmenin uygulamasında ya da bir ulaşım planlayıcısında sıradaki sefer "
+    "var, karayolu için trafik servisi hangi kesim olduğunu söyler.",
+    "Bugün çalışıp çalışmadığı işletmenin kendi sisteminde ve gecikmeler değişir. Uygulamaları ya "
+    "da bir ulaşım planlayıcısı sıradakini ve olası aksaklığı gösterir — yola çıkmadan hemen önce "
+    "kontrol et.",
 )
 # What's on, and when it starts: listings change weekly and a kick-off moves for television.
 ON_WORDS = frozenset("""
@@ -145,17 +145,17 @@ WHAT_IS_GOOD = re.compile(
     r"|\bwhat\s+(?:film|films|movie|movies|play|plays)\s+(?:is|are)\s+(?:on|showing|worth)\b"
     r"|\bwhats?\s+worth\s+(?:seeing|watching)\b")
 WHATS_ON_LINES = (
-    "Listings turn over every week and seats sell out quietly, so the venue's own page or a "
-    "listings app is the only schedule that is right today: times, prices and what is left.",
-    "That is this week's timetable, and it changes more often than a general answer could keep "
-    "up with. The venue's own page or a listings app has the times, plus the number if you want "
-    "to check seats.",
+    "İlanlar her hafta yenilenir ve koltuklar sessizce tükenir, o yüzden bugün doğru olan tek "
+    "program mekânın kendi sayfası ya da bir etkinlik uygulamasıdır: saatler, fiyatlar ve kalanlar.",
+    "Bu haftanın programı ve genel bir cevabın yetişemeyeceği kadar sık değişiyor. Mekânın kendi "
+    "sayfasında ya da bir etkinlik uygulamasında saatler, koltuk kontrol etmek istersen numara da "
+    "var.",
 )
 KICK_OFF_LINES = (
-    "Kick-off moves for television and it can move twice, so the club's own page or a sports app "
-    "is the one to trust - anything said from here could be a week out of date.",
-    "The fixture list is the club's own, and televised games get moved late. Their page or a "
-    "sports app has the time and says if it has been moved.",
+    "Maç saati televizyon için değişir ve iki kez değişebilir, o yüzden güvenilecek olan kulübün "
+    "kendi sayfası ya da bir spor uygulaması — buradan söylenecek her şey bir hafta eski olabilir.",
+    "Fikstür listesi kulübün kendisine ait ve televizyonda yayımlanan maçlar geç değişir. Sayfaları "
+    "ya da bir spor uygulaması saati verir ve değişip değişmediğini söyler.",
 )
 
 # How busy it is: the queue at the tip, the wait at the surgery. Live in the same way, and only
@@ -212,40 +212,39 @@ BUSY_ASKS = re.compile(
 # came for - the pointer on its own ("their own page has a live wait") says nothing about the
 # hour they asked about.
 BUSY_LINES = (
-    "A queue changes hour to hour: the weekend and school pick-up are the busy half of the week "
-    "and a weekday morning the quiet one, and a wet Saturday pushes everybody indoors at once. "
-    "Nobody publishes it everywhere, so one call settles today faster than anything I could "
-    "guess, and their own page has a live wait if they keep one.",
-    "It will be worse at the weekend and around school pick-up, and better first thing, but "
-    "today's wait is only on their system. Ring them before you set off - the place itself is the "
-    "only one that knows.",
-    "The busy hours are much the same everywhere - late morning to mid afternoon at the weekend, "
-    "and the hour after school lets out - and the weather moves the whole thing. Today's version "
-    "is at the place: their own page keeps a live count where it keeps one, and one call settles "
-    "the rest.",
+    "Sıra saatten saate değişir: hafta sonu ve okul çıkışı haftanın yoğun yarısı, hafta içi sabah "
+    "ise sakin olanıdır; yağmurlu bir cumartesi herkesi birden içeri iter. Kimse bunu her yerde "
+    "yayımlamaz, o yüzden bugün için bir telefon benim tahmin edebileceğim her şeyden hızlıdır ve "
+    "canlı bekleme tutuyorlarsa kendi sayfalarında vardır.",
+    "Hafta sonu ve okul çıkışı civarında daha kötü, günün ilk saatlerinde daha iyi olur, ama "
+    "bugünkü bekleme yalnızca onların sisteminde. Yola çıkmadan önce ara — bilen tek yer mekânın "
+    "kendisidir.",
+    "Yoğun saatler her yerde aşağı yukarı aynı — hafta sonu öğleye doğru ile ikindi arası ve okul "
+    "çıkışından sonraki saat — hava da bütün tabloyu oynatır. Bugünkü sürüm mekânda: tuttukları "
+    "yerde kendi sayfaları canlı sayı tutar, gerisini bir telefon netleştirir.",
 )
 # A wait with no place in the line at all - "whats the waiting time", "how long is the wait" - has
 # nothing to be right about, so the reply says what it knows, says where the number lives, and asks
 # the one thing that would make an answer possible. Asking is the last move, not the first: the
 # hour half is said either way.
 BUSY_NO_PLACE = (
-    "A wait is live and local, so the only figure that is right is the one at that place today: "
-    "their own page keeps it where they keep one, and one call settles the rest. Waits are usually "
-    "shortest first thing and longest from mid morning on. Which place is it?",
-    "That changes hour to hour and place to place, so I can't put a number on it - their own page "
-    "or phone has today's, and a map app's popular times shows the busy hours if you are picking "
-    "when to go. First thing is usually the quiet end. Which place did you have in mind?",
+    "Bekleme canlı ve yereldir, o yüzden doğru olan tek rakam bugün o mekândaki: tuttukları yerde "
+    "kendi sayfalarında var, gerisini bir telefon netleştirir. Beklemeler genelde günün ilk "
+    "saatlerinde en kısa, sabahtan itibaren en uzundur. Hangi mekân?",
+    "O saatten saate ve yerden yere değişir, o yüzden bir rakam veremem — kendi sayfalarında ya da "
+    "telefonlarında bugünküsü var; ne zaman gideceğini seçiyorsan bir harita uygulamasının yoğun "
+    "saatleri gösterir. Günün ilk saatleri genelde sakin uçtur. Hangi mekânı düşünüyordun?",
 )
 # The same where the chat has already said a few things: the question about which place would be
 # asking for something the thread may already hold, and a friend would not ask it twice, so the
 # hour half and where the number lives are said on their own.
 BUSY_NO_PLACE_AND_CONTEXT = (
-    "A wait is live and local, so today's figure is only at the place itself: their own page keeps "
-    "it where they keep one, one call settles the rest, and first thing is usually the quiet end of "
-    "the day.",
-    "That one moves hour to hour and place to place, so I can't put a number on it: their own page "
-    "or phone has today's, and a map app's popular times shows the busy hours if you are choosing "
-    "when to go.",
+    "Bekleme canlı ve yereldir, o yüzden bugünkü rakam yalnızca mekânın kendisindedir: tuttukları "
+    "yerde kendi sayfalarında var, gerisini bir telefon netleştirir ve günün ilk saatleri genelde "
+    "günün sakin ucu.",
+    "O saatten saate ve yerden yere değişir, o yüzden bir rakam veremem: kendi sayfalarında ya da "
+    "telefonlarında bugünküsü var; ne zaman gideceğini seçiyorsan bir harita uygulamasının yoğun "
+    "saatleri gösterir.",
 )
 # A place named in a line, in the words people use for the places they queue at. This is the loose
 # reading the thread needs: "the beach is heaving" then "how long is the wait" is one question with
@@ -282,11 +281,10 @@ PRICE_THING = frozenset("""
     delivery postage post fee fees fare fares hire rental charge
 """.split())
 PRICE_LINES = (
-    "Rates like that are set by whoever runs the place and they change with the season: their "
-    "own site or one quick call has the figure they actually charge, and a map listing carries "
-    "the number if there is no site.",
-    "Admission and parking prices are set locally and move with the season, so the current one "
-    "is on their website or through one call, and a map listing has the number.",
+    "Böyle ücretleri mekânı işleten belirler ve sezonla değişir: kendi sitelerinde ya da tek bir "
+    "telefonla gerçekte aldıkları rakamı öğrenirsin, site yoksa harita kaydında numara vardır.",
+    "Giriş ve otopark fiyatlarını yerel olarak belirler ve sezonla değişir, o yüzden güncel olanı "
+    "web sitelerinde ya da tek bir telefonla öğrenirsin, harita kaydında da numara var.",
 )
 
 # Whether there is anything left: a sell-out, a table, a pitch, a place at the last minute. It is
@@ -300,11 +298,11 @@ AVAIL = re.compile(
     r"|\bcan\s+(?:i|we)\s+(?:still\s+)?(?:get|book)\s+(?:a|any)\s+(?:table|seat|ticket|room"
     r"|space|pitch|slot)\b")
 AVAIL_LINES = (
-    "What is left is on their booking system rather than anywhere I can see, and it changes by "
-    "the hour. Their booking page shows what is still free, and the box office settles a "
-    "sell-out in a second.",
-    "Anything still free is in their own system, sorry - it moves too fast for a general answer. "
-    "Their booking page shows it, and ringing is quicker if you are on your way.",
+    "Kalanlar benim görebildiğim bir yerde değil onların rezervasyon sisteminde ve saatte bir "
+    "değişir. Rezervasyon sayfaları hâlâ boş olanı gösterir, gişe ise tükendi mi bir saniyede "
+    "netleştirir.",
+    "Hâlâ boş olan her şey onların kendi sisteminde, kusura bakma — genel bir cevaba yetişemeyecek "
+    "kadar hızlı değişiyor. Rezervasyon sayfaları gösterir, yoldaysan aramak daha hızlıdır.",
 )
 
 # A figure or a date about the person's own area: the council holds it, and a map app does not.
@@ -314,22 +312,21 @@ LOCAL_AREA = re.compile(
 LOCAL_ASK = re.compile(r"\bhow\s+many\b|\bpopulation\b|\bwho\s+is\b|\bwhich\s+band\b|"
                        r"\bhow\s+do\s+i\s+find\b|\bwhat\s+is\s+the\s+population\b")
 LOCAL_LINES = (
-    "Figures about your own patch come from your council, and they publish them: their site has "
-    "it - the box at the top takes your postcode - and one call to the main number works if the "
-    "site buries it.",
-    "Your council holds that and keeps it up to date. Their site has it, or one call to the main "
-    "number answers it - the postcode does most of the work.",
+    "Kendi bölgenle ilgili rakamlar belediyenden gelir ve onu yayımlarlar: sitelerinde var — "
+    "üstteki kutu posta kodunu alır — site onu gömüyorsa ana numarayı bir aramak da işe yarar.",
+    "Onu belediyen tutar ve güncel tutar. Sitelerinde var ya da ana numarayı bir aramak cevaplar — "
+    "işin çoğunu posta kodu yapar.",
 )
 # School term dates are the school's calendar rather than a fact about the world: the school's own
 # site has the inset days, which are the part a general answer always gets wrong.
 TERM_DATES = re.compile(r"\bterm\s+dates?\b|\binset\s+days?\b|\bacademic\s+year\b|\bwhen\s+do\s+"
                         r"(?:the\s+)?schools?\s+(?:break|finish|start)\b")
 TERM_LINES = (
-    "Term dates are the school's own calendar, and the inset days are the bit a general answer "
-    "always gets wrong. The school's site has both, and the council lists every school's in one "
-    "place if you need to compare.",
-    "The school sets its own term dates and its own inset days. Their page has both, and the "
-    "council's site collects them all if you are looking at more than one school.",
+    "Dönem tarihleri okulun kendi takvimidir ve öğretmen seminer günleri genel bir cevabın hep "
+    "yanlış yaptığı kısımdır. Okulun sitesinde ikisi de var; birden fazla okulu karşılaştıracaksan "
+    "belediye hepsini tek yerde listeler.",
+    "Okul kendi dönem tarihlerini ve kendi seminer günlerini belirler. Sayfalarında ikisi de var; "
+    "birden fazla okula bakıyorsan belediyenin sitesi hepsini toplar.",
 )
 
 # Something near the person rather than in the world: only a map knows what is on their street.
@@ -355,16 +352,16 @@ NEARBY_SERVICE = frozenset("""
 DELIVER = re.compile(r"\bdeliver(?:y|s|ed)?\s+(?:to|in)\b|\bdeliver\s+to\s+my\b|"
                      r"\bdo\s+(?:they|you)\s+deliver\b")
 DELIVER_LINES = (
-    "Delivery depends on the postcode and the day, and only the shop's own checker knows it: put "
-    "your postcode in on their site and it says yes or no in a second, with the earliest slot.",
-    "That depends on the postcode, which their own delivery checker holds - it takes ten seconds "
-    "with your postcode in, and it shows the earliest date too.",
+    "Teslimat posta koduna ve güne bağlı ve bunu yalnızca mağazanın kendi kontrol aracı bilir: "
+    "sitelerine posta kodunu gir, bir saniyede evet ya da hayır der, en erken dilimle birlikte.",
+    "Bu posta koduna bağlı ve onu kendi teslimat kontrol aracı tutuyor — posta kodunu girmekle on "
+    "saniye sürer, en erken tarihi de gösterir.",
 )
 NEARBY_LINES = (
-    "What is near you depends on your postcode, so a map app is the one that knows: it lists the "
-    "closest in order of distance, with today's hours and a phone number for each one.",
-    "A map app puts them in order of distance and carries the phone number, which is faster than "
-    "any list I could give you from here.",
+    "Yakınında ne olduğu posta koduna bağlı, o yüzden bilen bir harita uygulamasıdır: en yakınları "
+    "mesafeye göre sıralar, her biri için bugünkü saatler ve telefon numarasıyla.",
+    "Bir harita uygulaması onları mesafeye göre sıralar ve telefon numarasını taşır; buradan "
+    "verebileceğim her listeden hızlıdır.",
 )
 
 # A method question ("how do i get a refund from a cancelled flight") is about the world and
@@ -396,23 +393,22 @@ ASK_STOP = frozenset("""
     there be this that rule rules law legal allowed illegal regulations regulation about
 """.split())
 OFFICIAL_LINES = (
-    "Anything with a form behind it is set by the office that issues it, and the fee and the "
-    "paperwork change with the year. Their official page - GOV.UK for the national ones, your "
-    "council for anything local - names what to send, what it costs and how long it takes.",
-    "The form, the fee and the waiting time all come from the office that issues it, and they "
-    "change. Their own page is the one to act on, and it says who to ring if your case does not "
-    "fit the standard one.",
-    "The rules differ by council and by country, so the version that counts is on the issuing "
-    "office's own page: GOV.UK has the national forms, and the page names who to ring about the "
-    "rest.",
+    "Arkasında bir form olan her şeyi onu düzenleyen daire belirler ve ücret ile evrak yıldan yıla "
+    "değişir. Resmî sayfaları — ulusal olanlar için e-Devlet, yerel her şey için belediyen — ne "
+    "göndereceğini, ne tuttuğunu ve ne kadar süreceğini yazar.",
+    "Form, ücret ve bekleme süresi hep onu düzenleyen daireden gelir ve değişir. Hareket edilecek "
+    "olan onların kendi sayfasıdır ve durumun standart olana uymuyorsa kimi arayacağını da söyler.",
+    "Kurallar belediyeye ve ülkeye göre değişir, o yüzden geçerli olan sürüm düzenleyen dairenin "
+    "kendi sayfasındadır: e-Devlet'te ulusal formlar var, sayfa gerisi için kimi arayacağını da "
+    "söyler.",
 )
 # The rules themselves, rather than a form to fill in: the local version is the one that counts.
 RULES_LINES = (
-    "Rules like that are set locally and the byelaws differ from one council to the next: your "
-    "council's site has them, plus the permit if one is needed, and their phone line answers the "
-    "odd case.",
-    "The rules differ by council and by country, so the local version is the only one worth "
-    "acting on: the council's site has it, and GOV.UK has the national half.",
+    "Böyle kuralları yerel olarak belirler ve yerel düzenlemeler belediyeden belediyeye değişir: "
+    "belediyenin sitesinde bunlar, gerekiyorsa izni de var, telefon hatları ise sıra dışı durumu "
+    "cevaplar.",
+    "Kurallar belediyeye ve ülkeye göre değişir, o yüzden hareket etmeye değer tek sürüm yerel "
+    "olandır: belediyenin sitesinde var, ulusal yarısı da e-Devlet'te.",
 )
 
 
@@ -969,9 +965,8 @@ CARRIERS = {
         "The way out is written in the terms you were given: the notice period, whether it has to "
         "be in writing, and the date it renews on - and a written notice sent to the address on "
         "that paperwork is what they have to answer",
-        "It comes down to the wording you signed: how much notice it wants, whether it renews "
-        "itself, and who the notice has to go to. Notice in writing, sent to the address on the "
-        "paperwork, is the version that gets an answer",
+        "Mesele imzaladığın ifadeye kalıyor: ne kadar ihbar istiyor, kendini yeniliyor mu ve ihbar "
+        "kime gitmeli. Evraktaki adrese gönderilen yazılı ihbar, cevap alan sürümdür",
     ),
     ("exact", "appliance"): (
         "The plate on it - inside the door or on the back - gives the model and the part number, "
@@ -1042,15 +1037,15 @@ OPENER_TERMS = (
 )
 # And the question that narrows it, which is about their own copy rather than about the world.
 QUESTION = {
-    "tools": ("What does your sheet list?", "What came in the box with it?"),
-    "how_long": ("What does it say on the sheet?", "Does the sheet give a time for the job?"),
-    "size": ("What have you got to fit it in?", "What do the dimensions say on yours?"),
-    "be_in": ("What does the tracking say?", "Did they give you a time slot?"),
-    "covered": ("What does the paperwork say it covers?", "Do you have the reference to hand?"),
-    "send_back": ("What does it ask you to send?", "Have you got the reference on it?"),
-    "get_out": ("How much notice does it ask for?", "Do you still have the terms it came with?"),
-    "exact": ("What is the model number on it?", "Can you read the plate on it?"),
-    "first_step": ("What does the plate say on yours?", "Have you got the sheet that came with it?"),
+    "tools": ("Formunda ne yazıyor?", "Onunla birlikte kutuda ne vardı?"),
+    "how_long": ("Formda ne yazıyor?", "Form iş için bir süre veriyor mu?"),
+    "size": ("Onu takmak için elinde ne var?", "Seninkinde ölçüler ne diyor?"),
+    "be_in": ("Takip ne diyor?", "Sana bir zaman dilimi verdiler mi?"),
+    "covered": ("Evrak neyi kapsadığını yazıyor mu?", "Referans elinde mi?"),
+    "send_back": ("Ne göndermeni istiyor?", "Üzerindeki referans elinde mi?"),
+    "get_out": ("Ne kadar ihbar istiyor?", "Yanında gelen koşullar hâlâ sende mi?"),
+    "exact": ("Üzerindeki model numarası ne?", "Üzerindeki plakayı okuyabiliyor musun?"),
+    "first_step": ("Seninkinde plaka ne diyor?", "Yanında gelen form sende mi?"),
 }
 
 
@@ -1058,14 +1053,14 @@ QUESTION = {
 # Only the pairs that would otherwise be asked about a plate that is not there, or a box that
 # nothing came in.
 QUESTION_KIND = {
-    ("first_step", "kit"): ("Have you got the sheet that came with it?",
-                            "Is the sheet it came with still about?"),
-    ("tools", "appliance"): ("What does the plate say your model is?",
-                             "Do the fixings come with it or are they extra?"),
-    ("first_step", "fixture"): ("Do you know the make of it?",
-                                 "Can you see the make on it?"),
-    ("tools", "fixture"): ("Do you know the make of it?",
-                            "Is the make on it anywhere?"),
+    ("first_step", "kit"): ("Yanında gelen form sende mi?",
+                            "Yanında gelen form hâlâ ortada mı?"),
+    ("tools", "appliance"): ("Plakada model ne diyor?",
+                             "Bağlantı parçaları dahil mi, yoksa ekstra mı?"),
+    ("first_step", "fixture"): ("Markasını biliyor musun?",
+                                 "Üzerinde markasını görebiliyor musun?"),
+    ("tools", "fixture"): ("Markasını biliyor musun?",
+                            "Markası üzerinde bir yerde yazıyor mu?"),
 }
 
 
