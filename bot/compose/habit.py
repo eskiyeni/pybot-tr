@@ -259,78 +259,77 @@ GOOD_WORDS = frozenset((
 
 
 ASKED = (
-    "Decide your line before the next ask rather than in the moment, and make it one sentence: "
-    "what you can do and what you can't. 'I can do Saturday, but not every Saturday' is a thing "
-    "somebody can plan around, and you don't owe a reason.",
-    "Say it once, calmly, and make it about the thing rather than the person: 'I'd rather you "
-    "asked me first.' One clear line lands where a hint does not, and it is kinder than going "
-    "quiet about it.",
-    "Give them an answer they can work with: what you can do, and what you can't. 'I can help "
-    "with the school run, but I can't lend money again' is a line somebody can plan around.",
+    "Sınırını anında değil bir sonraki istekten önce belirle ve tek cümle yap: neyi yapabildiğin ve "
+    "neyi yapamadığın. 'Cumartesi yapabilirim, ama her cumartesi değil' insanın plan yapabileceği "
+    "bir şeydir ve bir gerekçe borçlu değilsin.",
+    "Bir kez, sakince söyle ve kişiyle değil konuyla ilgili yap: 'Önce bana sormanı tercih ederim.' "
+    "Net tek bir cümle imanın işe yaramadığı yere oturur ve susmaktan daha naziktir.",
+    "Onlarla çalışabilecekleri bir cevap ver: neyi yapabildiğin ve neyi yapamadığın. 'Okula "
+    "bırakmada yardım edebilirim, ama bir daha borç veremem' insanın plan yapabileceği bir "
+    "cümledir.",
 )
 TAKEN = (
-    "Make it one rule rather than one row, said once and warmly the next time they ask: 'of "
-    "course, if it's back by Sunday.' A rule they agree to is easier to hold than a complaint "
-    "about the last time.",
-    "Ask before the next time rather than after: 'can we agree I'm asked first, even if the "
-    "answer is going to be yes?' It costs nothing when they would have asked anyway.",
-    "Keep the two or three things you actually mind out of reach and let the rest go. Then the "
-    "one sentence - 'anything of mine, just ask' - covers the lot without a list of every time.",
+    "Onu bir satır değil bir kural yap, bir kez söyle ve bir daha sorduklarında sıcaklıkla "
+    "tekrarla: 'tabii, pazar gününe kadar gelirse.' Üzerinde anlaştıkları bir kural, geçen seferden "
+    "yakınmaktan daha kolay tutulur.",
+    "Bir sonraki seferden sonra değil önce sor: 'cevap evet olacak olsa bile önce bana "
+    "sorulacağında anlaşabilir miyiz?' Zaten soracaklarsa hiçbir şeye mal olmaz.",
+    "Gerçekten önemsediğin iki üç şeyi ulaşamayacakları yerde tut, gerisini bırak. Sonra tek cümle "
+    "— 'benim bir şeyim olursa, sadece sor' — her seferin listesine gerek kalmadan hepsini kapsar.",
 )
 MESSY = (
-    "Give the thing one place to go rather than asking for tidiness in general: 'the shoes live "
-    "in the cupboard by the door.' A named place is something a person can do; 'clear up after "
-    "yourself' is not.",
-    "Ask for the one job, once, at a calm moment - 'can the dishes go in the dishwasher before "
-    "bed?' - rather than for a change in character. One job named is one job done.",
-    "Say it as the house rule rather than as a complaint about them: 'in this house the boots "
-    "come off at the door.' A rule is easier to hear than a list of the times they didn't.",
+    "Her şey için genel bir düzenlilik istemek yerine o şeye bir yer ver: 'ayakkabılar kapının "
+    "yanındaki dolapta durur.' Adı konmuş bir yer insanın yapabileceği bir şeydir; 'arkandan topla' "
+    "değildir.",
+    "Karakter değişikliği yerine tek bir işi, sakin bir anda, bir kez iste — 'bulaşıklar yatmadan "
+    "makineye girebilir mi?' Adı konan tek iş, yapılan tek iştir.",
+    "Onlardan yakınma olarak değil ev kuralı olarak söyle: 'bu evde botlar kapıda çıkar.' Bir "
+    "kural, yapmadıkları seferlerin listesinden daha kolay duyulur.",
 )
 LEFT_OUT = (
-    "Say it once, plainly, as a wish rather than an accusation: 'I'd love to be asked next time, "
-    "even at short notice.' People often don't know they've left somebody out, and one sentence "
-    "is usually enough.",
-    "Ask for the next one rather than for the reason: 'can I come to the next one?' A straight "
-    "yes or no tells you more than any hint will, and it is easy for them to say yes to.",
-    "Worth saying out loud once - 'I've noticed I don't get asked any more, and it does get to "
-    "me' - and then letting them answer. The answer is the useful part, whatever it is.",
+    "Suçlama değil dilek olarak, bir kez, açıkça söyle: 'bir dahaki sefere, kısa süre önce olsa da, "
+    "sorulmak isterdim.' İnsanlar çoğu zaman birini dışarıda bıraktıklarını bilmez ve bir cümle "
+    "genelde yeter.",
+    "Nedeni yerine bir sonrakini iste: 'bir sonrakine gelebilir miyim?' Düz bir evet ya da hayır "
+    "sana herhangi bir imadan fazlasını söyler ve onların evet demesi kolaydır.",
+    "Bir kez yüksek sesle söylemeye değer — 'artık sorulmadığımı fark ettim ve bu beni gerçekten "
+    "etkiliyor' — sonra cevaplamalarına izin ver. Ne olursa olsun işe yarayan kısım cevaptır.",
 )
 TAKEN_FOR_GRANTED = (
-    "Say what you would like noticed rather than what they didn't do: 'a thanks when I've done "
-    "the shopping would go a long way.' People often don't know which bit you want acknowledged, "
-    "and a thing named is something they can do.",
-    "Ask for it once, plainly and without a score kept: 'it would help if you said when it's "
-    "good.' Then notice it when it comes, because the thanks you asked for is the one they are "
-    "learning to give.",
-    "Worth saying what the effect is, once: 'I do a lot round here and it goes unnoticed, and "
-    "that is what wears me down.' It is easier to hear than 'you never thank me'.",
+    "Yapmadıkları şey yerine fark edilmesini istediğini söyle: 'alışverişi yaptığımda bir teşekkür "
+    "çok iş görür.' İnsanlar çoğu zaman hangi kısmın takdir edilmesini istediğini bilmez ve adı "
+    "konan şey yapılabilir bir şeydir.",
+    "Bir kez, açıkça ve puan tutmadan iste: 'iyi olduğunda söylesen çok yardım ederdi.' Sonra "
+    "geldiğinde fark et, çünkü istediğin teşekkür, onların vermeyi öğrendiği teşekkürdür.",
+    "Etkisini bir kez söylemeye değer: 'buralarda çok şey yapıyorum ve fark edilmiyor, beni yoran "
+    "da bu.' 'Bana hiç teşekkür etmiyorsun'dan daha kolay duyulur.",
 )
 CRITICISED_LINES = (
-    "Say it once, about one thing, in the moment: 'please don't comment on that - it isn't "
-    "helping.' You don't have to justify it, and not liking it is reason enough.",
-    "Name the thing and the effect in one sentence - 'when you say that, I stop wanting to tell "
-    "you things' - and leave it there. It is a statement, not an argument to win.",
-    "Answer flatly and warmly the first time, then give the same short answer every time after: "
-    "'I heard you, and I'm not changing it.' Repetition is what ends it, not a better argument.",
+    "Bir kez, tek bir şey hakkında, o anda söyle: 'lütfen bunu yorumlama — işe yaramıyor.' Gerekçe "
+    "göstermek zorunda değilsin ve hoşuna gitmemesi yeterli bir sebeptir.",
+    "Şeyi ve etkisini tek cümlede adlandır — 'bunu söylediğinde sana bir şey anlatma isteğim "
+    "kaçıyor' — ve orada bırak. Bu bir tartışma değil, bir ifadedir.",
+    "İlk seferinde düz ve sıcak bir şekilde cevapla, sonra her seferinde aynı kısa cevabı ver: "
+    "'duydum ve değiştirmiyorum.' Bunu bitiren daha iyi bir tartışma değil, tekrardır.",
 )
 WORK_LINES = (
-    "Get it in writing and ask what moved: 'just to confirm, it's Tuesday now - what changed?' "
-    "A written thread is what you can point at the next time it shifts, and it costs one email.",
-    "Ask what moved and what comes off instead of why it moved: 'if this is the new priority, "
-    "what drops?' That hands the choice to the person who can actually make it.",
-    "Raise it once, at the end of a meeting, in plain words: 'when the plan changes twice a week "
-    "I lose time on the rest.' Say what it costs you, not that it is annoying.",
+    "Yazılı al ve neyin değiştiğini sor: 'teyit için, artık salı, değil mi — ne değişti?' Yazılı "
+    "bir zincir, bir sonra kaydığında işaret edebileceğin şeydir ve tek bir e-postaya mal olur.",
+    "Neden kaydığını değil, neyin değiştiğini ve neyin çıktığını sor: 'bu yeni öncelikse, ne "
+    "çıkıyor?' Bu, seçimi gerçekten yapabilecek kişiye verir.",
+    "Bir kez, bir toplantının sonunda, sade açık sözlerle gündeme getir: 'plan haftada iki kez "
+    "değişince gerisine ayıracak zamanım kalmıyor.' Seni neyin yorduğunu söyle, sinir bozucu "
+    "olduğunu değil.",
 )
 CREDIT_LINES = (
-    "Say what you did, in one sentence, in the room where it comes up: 'I did the analysis behind "
-    "that.' Credit follows a clear claim, and the quiet hope that somebody notices is what leaves "
-    "it with them.",
-    "Ask for the part you want named rather than the whole thing: 'can the write-up say who did "
-    "what?' It is a small, reasonable request, and it is much easier to say yes to than a row "
-    "about taking credit.",
-    "Keep a short note of what you did and when - not to send to anyone, but so you can say it "
-    "plainly the next time it matters. Then say it once, warmly and without the charge: 'that was "
-    "mine, and I'd like that known.'",
+    "Ne yaptığını, tek cümlede, konunun açıldığı odada söyle: 'arkasındaki analizi ben yaptım.' "
+    "İtibar net bir sahiplenmeden gelir; birinin fark etmesini sessizce ummak ise onu onlarda "
+    "bırakandır.",
+    "Tamamı yerine adlandırılmasını istediğin kısmı iste: 'yazı kimin ne yaptığını söyleyebilir "
+    "mi?' Küçük, makul bir ricadır ve itibar kapma kavgasından çok daha kolay evet denir.",
+    "Ne yaptığının ve ne zaman yaptığının kısa bir notunu tut — kimseye göndermek için değil, "
+    "önemli olduğu bir sonraki sefer açıkça söyleyebilmek için. Sonra bir kez, sıcaklıkla ve yük "
+    "olmadan söyle: 'o benimdi ve bunun bilinmesini isterim.'",
 )
 # The affirmative of KEEPS_THE_ARRANGEMENT: a habit that is good news. "my friend keeps inviting
 # me round", "my mum always thanks me", "my sister keeps inviting me to things". The inclusion and
@@ -343,24 +342,23 @@ CREDIT_LINES = (
 # both - "you always think to ask me" is the wrong thing to say to somebody who says thank you -
 # so the pool is picked from the verb in the line.
 GOOD_HABIT_APPRECIATED = (
-    "That is rarer than people think, and worth saying out loud once: 'I noticed you always say "
-    "thank you, and it makes a difference.' People hear the complaint version far more often than "
-    "the good one.",
-    "It is worth naming to their face rather than just enjoying: 'you always notice, and I "
-    "appreciate it.' A thank-you that goes unmentioned tends to stop, because nobody can tell it "
-    "landed.",
-    "Say it back in the same plain way, in the moment: 'I appreciate that you always think to say "
-    "it.' One sentence is the whole of what it takes.",
+    "Bu insanların sandığından daha nadir ve bir kez yüksek sesle söylemeye değer: 'hep teşekkür "
+    "ettiğini fark ettim ve bu fark yaratıyor.' İnsanlar yakınma versiyonunu iyi versiyonundan çok "
+    "daha sık duyar.",
+    "Sadece tadını çıkarmak yerine yüzüne söylemeye değer: 'hep fark ediyorsun ve bunu takdir "
+    "ediyorum.' Dile getirilmeyen bir teşekkür genelde durur, çünkü kimse yerine ulaştığını "
+    "anlayamaz.",
+    "Aynı sade şekilde, o anda karşılık ver: 'hep söylemeyi düşünmene değer veriyorum.' Gereken tek "
+    "şey bir cümle.",
 )
 GOOD_HABIT_INCLUDED = (
-    "That is a good habit to be on the receiving end of, and worth naming to their face: 'I "
-    "noticed you always think to ask me.' People rarely hear the good version of a habit, and it "
-    "is usually never said.",
-    "Say yes, and say why once: 'I like that you always think to include me.' The person who keeps "
-    "asking is usually the one who never gets told that it lands.",
-    "Enjoy it and say so in the moment rather than leaving it as a thing you only notice - 'I "
-    "noticed, and I'm glad of it.' It costs nothing and it usually lands better than people "
-    "expect.",
+    "Bu, alıcı tarafında olmak için güzel bir alışkanlık ve yüzüne söylemeye değer: 'hep bana "
+    "sormayı düşündüğünü fark ettim.' İnsanlar bir alışkanlığın iyi versiyonunu nadiren duyar ve "
+    "genelde hiç söylenmez.",
+    "Evet de ve bir kez nedenini söyle: 'beni hep dahil etmeyi düşünmeni seviyorum.' Sürekli soran "
+    "kişi genelde yerine ulaştığının söylenmediği kişidir.",
+    "Tadını çıkar ve sadece fark ettiğin bir şey olarak bırakmak yerine o anda söyle — 'fark ettim "
+    "ve memnun oldum.' Hiçbir şeye mal olmaz ve genelde insanların beklediğinden iyi oturur.",
 )
 GOOD_HABIT = GOOD_HABIT_APPRECIATED + GOOD_HABIT_INCLUDED
 # A courtesy that carries no meaning: "my sister thanks me but never means it", "he thanks me
@@ -369,53 +367,53 @@ GOOD_HABIT = GOOD_HABIT_APPRECIATED + GOOD_HABIT_INCLUDED
 # is what the affirmative reading would do with the same verb. The reply weighs what they do
 # against what they say, and asks for the doing instead of the words.
 WORDS_NOT_MEANT = (
-    "Weigh what they do against what they say, because a thank-you nobody means is the cheapest "
-    "thing there is to give. If nothing else in it matches the words, stop going out of your way "
-    "for a while and see what they notice.",
-    "Say the plain version once, without heat: 'I'd rather you said nothing than said it out of "
-    "habit.' Either answer tells you more than the words did.",
-    "Ask for the thing rather than the words: 'it would mean more if you helped with it than if "
-    "you thanked me for it.' Somebody who won't do the thing has told you what the words are "
-    "worth.",
+    "Yaptıklarını söyledikleriyle tart, çünkü kimsenin kastetmediği bir teşekkür verilebilecek en "
+    "ucuz şeydir. İçinde sözlere uyan başka bir şey yoksa bir süre kendini zorlamayı bırak ve neyi "
+    "fark ettiklerini gör.",
+    "Düz versiyonu bir kez, hararetsiz söyle: 'alışkanlıktan söyleyeceğine hiç söylememeni tercih "
+    "ederim.' Her iki cevap da sana sözlerin söylediğinden fazlasını söyler.",
+    "Sözler yerine şeyi iste: 'bunun için bana teşekkür etmenden çok yardım etsen daha anlamlı "
+    "olurdu.' O şeyi yapmayacak biri, sözlerin ne kadar değerli olduğunu sana söylemiş olur.",
 )
 
 RAISE = (
-    "Say it once, at a calm time, about the pattern rather than today: 'this keeps happening and "
-    "it's starting to get to me - can we sort it?' Name the thing they do and the one change you "
-    "want; a list of every time turns it into a row.",
-    "Raise it early rather than on the tenth time, and ask for the one change you actually want. "
-    "'I'd rather you asked first' is something a person can act on; 'stop it' is not.",
-    "Worth one plain sentence to them, said warmly and once. People can act on a request - 'can "
-    "we agree the boots go by the door?' - not on a sigh.",
+    "Bir kez, sakin bir anda, bugün değil genel gidişat hakkında söyle: 'bu sürekli oluyor ve beni "
+    "etkilemeye başladı — çözebilir miyiz?' Yaptıkları şeyi ve istediğin tek değişikliği adlandır; "
+    "her seferin listesi onu kavgaya çevirir.",
+    "Onuncu seferde değil erken gündeme getir ve gerçekten istediğin tek değişikliği iste. 'Önce "
+    "bana sormanı tercih ederim' insanın harekete geçebileceği bir şeydir; 'kes şunu' değil.",
+    "Onlara bir kez, sıcaklıkla ve sade bir cümle söylemeye değer. İnsanlar bir rica üzerine "
+    "hareket edebilir — 'botlar kapının yanında dursun diye anlaşabilir miyiz?' — bir iç çekme "
+    "üzerine değil.",
 )
 BAILING = (
-    "Say it plainly once, and name the pattern rather than the last time: 'you've cancelled three "
-    "times now and it leaves me stuck - can we agree a week's notice?' Then say what you will do "
-    "if it happens again, and do that.",
-    "Put a fallback in place before the next time, so the cost lands on them rather than on you: a "
-    "backup for the childcare, somebody else who can drive, a plan that does not need them to turn "
-    "up. Nothing about this changes until cancelling costs them something.",
-    "It is fair to ask why, once: 'is something making it hard at the moment?' If there is a "
-    "reason you can both work with, say what would help; if there is not, it is worth saying the "
-    "arrangement no longer works for you.",
+    "Bir kez açıkça söyle ve son sefer yerine gidişatı adlandır: 'üç kez iptal ettin ve beni zor "
+    "durumda bırakıyor — bir hafta önceden haber vermede anlaşabilir miyiz?' Sonra bir daha olursa "
+    "ne yapacağını söyle ve onu yap.",
+    "Bir sonraki seferden önce bir yedek plan kur, böylece bedeli sana değil onlara düşsün: çocuk "
+    "bakımı için bir yedek, araba sürebilecek başka biri, onların gelmesini gerektirmeyen bir plan. "
+    "İptal etmek onlara bir şeye mal olana kadar hiçbir şey değişmez.",
+    "Nedenini bir kez sormak adil: 'şu an bunu zorlaştıran bir şey mi var?' İkinizin de "
+    "çalışabileceği bir sebep varsa neyin yardım edeceğini söyle; yoksa düzenin artık sana "
+    "uymadığını söylemeye değer.",
 )
 LATE_LINES = (
-    "Agree the time out loud, then say what happens if it slips: 'if you're not here by seven I'll "
-    "start without you.' A consequence you actually keep is what changes a habit; being annoyed "
-    "on the night does not.",
-    "Say it once, without the sarcasm, in the calmest voice you have: 'when you're late it means I "
-    "am waiting, and I'd rather we set a time we both mean.' Then stop being the person who waits "
-    "quietly.",
-    "Ask for a message rather than for punctuality, because it is the waiting that costs you: 'if "
-    "you'll be more than ten minutes, text me.' That is easy to say yes to, and it gets you the "
-    "thing you actually wanted.",
+    "Saati yüksek sesle kararlaştır, sonra sarkarsa ne olacağını söyle: 'yediye kadar gelmezsen "
+    "sensiz başlarım.' Gerçekten uyguladığın bir sonuç alışkanlığı değiştirir; o gece sinirlenmek "
+    "değiştirmez.",
+    "Bir kez, alay olmadan, en sakin sesinle söyle: 'geç kaldığında ben bekliyorum demektir ve "
+    "ikimizin de kastettiği bir saat belirlemeyi tercih ederim.' Sonra sessizce bekleyen kişi "
+    "olmayı bırak.",
+    "Dakiklik yerine bir mesaj iste, çünkü sana pahalıya patlayan beklemektir: 'on dakikadan fazla "
+    "gecikeceksen bana yaz.' Buna evet demek kolaydır ve gerçekte istediğin şeyi elde edersin.",
 )
 SUBJECT_AGAIN = (
-    "Ask what they want from the conversation: 'when you bring it up, is there something you want "
-    "me to say?' Somebody who goes over the same ground is usually after an answer they have not "
-    "had yet, and naming that ends it quicker than changing the subject.",
-    "Say where the line is once, in a warm voice: 'I've said all I can about that one - I'd rather "
-    "talk about something else tonight.' Then steer, gently, to something you both enjoy.",
+    "Konuşmadan ne istediklerini sor: 'bunu açtığında söylememi istediğin bir şey mi var?' Aynı "
+    "zemini tekrar tekrar geçen biri genelde henüz almadığı bir cevabın peşindedir ve bunu "
+    "adlandırmak konuyu değiştirmekten hızlı bitirir.",
+    "Sınırın nerede olduğunu bir kez, sıcak bir sesle söyle: 'o konuda söyleyeceğim her şeyi "
+    "söyledim — bu akşam başka bir şey konuşmayı tercih ederim.' Sonra yavaşça ikinizin de "
+    "hoşlandığı bir şeye yönlendir.",
 )
 
 
@@ -452,56 +450,55 @@ SELF_DOUBT = (
 # is the wrong answer here - they are the one being criticised - so this shape gets its own
 # words: hear the grain of truth, ask for one example, say what you would like instead.
 ABOUT_ME = (
-    "Ask for one example with a time and a place - 'when was the last time?' - instead of "
-    "arguing about all of you. A real instance tells you what to change; a verdict does not.",
-    "Take the grain of truth and say what you would like instead: 'you're right that I've been "
-    "on my phone at dinner - I'll put it down.' That ends it faster than a defence does, and it "
-    "does not mean agreeing with all of it.",
-    "Ask what they would like more of rather than whether they are right: 'what would a good "
-    "evening look like for you?' That is a question with an answer, and a verdict is not.",
-    "Say it back before you answer, so you both know what is being said: 'so you feel like I'm "
-    "not really here - is that it?' A fair amount of these turn out to be about one bad week.",
-    "Give it a hearing without signing up to all of it: 'some of that lands and some of it "
-    "doesn't - can we talk about the bit that matters most?' Then do that one thing.",
+    "Hepiniz hakkında tartışmak yerine zaman ve yer içeren bir örnek iste — 'en son ne zamandı?' "
+    "Gerçek bir örnek sana neyi değiştireceğini söyler; bir hüküm söylemez.",
+    "Doğruluk payını al ve yerine ne istediğini söyle: 'akşam yemeğinde telefonumla oyalandığımda "
+    "haklısın — bırakacağım.' Bu savunmadan hızlı bitirir ve tamamına katılmak anlamına gelmez.",
+    "Haklı olup olmadıklarını değil daha fazla ne istediklerini sor: 'senin için iyi bir akşam "
+    "nasıl olurdu?' Bu cevabı olan bir sorudur; bir hüküm değil.",
+    "Cevaplamadan önce tekrarla, böylece ikiniz de ne söylendiğini bilirsiniz: 'yani gerçekten "
+    "orada olmadığımı hissediyorsun — öyle mi?' Bunların epey bir kısmı tek bir kötü haftayla "
+    "ilgili çıkar.",
+    "Tamamına imza atmadan dinle: 'bunun bir kısmı oturuyor, bir kısmı oturmuyor — en çok önemli "
+    "olan kısmı konuşabilir miyiz?' Sonra o tek şeyi yap.",
 )
 SAID_IT_POOL = (
-    "Then you have said it, which is the hard half. Say the same sentence again next time, in "
-    "the same words - a line that comes back identical is what makes it a rule rather than a "
-    "mood, and it is the explaining that gives them something to argue with.",
-    "The first time is usually the one that gets argued with, so say it once more the same way "
-    "and then let it sit. Nothing changes in the moment; what changes is that they now know "
-    "what you will say.",
-    "A quiet reply to that is normal, and it is not the answer yet. Hold the line exactly as "
-    "you put it - 'I can't do that' - and leave the door open for the next time: 'ask me again "
-    "about Saturday and I'll say yes'.",
+    "Söyledin işte, zor yarısı bu. Bir dahaki sefere aynı cümleyi aynı kelimelerle tekrar söyle — "
+    "birebir geri gelen bir cümle onu ruh hâli değil kural yapan şeydir; tartışacak bir şey veren "
+    "ise açıklamadır.",
+    "İlk sefer genelde tartışılan olur, o yüzden bir kez daha aynı şekilde söyle ve bırak. O anda "
+    "hiçbir şey değişmez; değişen, artık ne söyleyeceğini bilmeleridir.",
+    "Buna sessiz bir cevap normaldir ve henüz cevap değildir. Sınırı koyduğun gibi tut — 'bunu "
+    "yapamam' — ve bir sonraki sefer için kapıyı açık bırak: 'cumartesi için tekrar sor, evet "
+    "derim'.",
 )
 EVERY_TIME_POOL = (
-    "Then it is a pattern rather than a bad week, and worth naming as one: 'this happens most "
-    "days' lands differently from 'you did it again'. Ask for the smallest version of it - one "
-    "thing, one place - because a whole list is easy to refuse and one thing is not.",
-    "Each time it happens, say the same short line and nothing else. It feels repetitive to you "
-    "because you are the one saying it; being boring about it is exactly what makes it stick.",
+    "Öyleyse kötü bir hafta değil bir gidişat ve onu öyle adlandırmaya değer: 'bu neredeyse her gün "
+    "oluyor' ile 'yine yaptın' farklı oturur. Onun en küçük versiyonunu iste — bir şey, bir yer — "
+    "çünkü bütün bir listeyi reddetmek kolaydır, tek şeyi değil.",
+    "Her olduğunda aynı kısa cümleyi söyle, başka bir şey söyleme. Sana tekrarlı gelir çünkü "
+    "söyleyen sensin; bu konuda sıkıcı olmak tam da onu kalıcı yapan şeydir.",
 )
 DOUBT_POOL = (
-    "It is not you being sensitive: a small thing that happens every day is a different thing "
-    "from a small thing that happens once. Being worn down by the repetition is the honest "
-    "response to it, and it is worth saying as its own sentence.",
-    "You are not asking for much - you are asking for the same small thing twice - so it is "
-    "worth one clear go before you decide anything. If nothing changes after you have said it "
-    "plainly, that is information about them rather than about you.",
-    "A thing can be small and still wear you down when it lands every day. Say the one sentence "
-    "you would say to a friend in the same spot, and take your own side in it.",
+    "Bu senin hassasiyetin değil: her gün olan küçük bir şey, bir kez olan küçük bir şeyden "
+    "farklıdır. Tekrardan yorulmak buna dürüst tepkidir ve bunu ayrı bir cümle olarak söylemeye "
+    "değer.",
+    "Çok şey istemiyorsun — aynı küçük şeyi iki kez istiyorsun — o yüzden bir karar vermeden önce "
+    "bir kez netçe denemeye değer. Açıkça söyledikten sonra hiçbir şey değişmiyorsa bu seninle "
+    "değil onlarla ilgili bir bilgidir.",
+    "Bir şey küçük olup her gün geldiğinde yine de seni yorabilir. Aynı durumdaki bir arkadaşına "
+    "söyleyeceğin tek cümleyi söyle ve onda kendi tarafını tut.",
 )
 # A short line that names the person only as "she" or "they" after the bot has given the words
 # ("she never asks if its ok") still got the neutral nod, though the thread is plainly the same
 # one. The advice does not need the shape again: it is the holding of the line that is left.
 HOLD_THE_LINE = (
-    "The line stays the same, and it is worth saying it once more the same way: what you can do, "
-    "and what you can't. You don't have to give a reason twice.",
-    "Then it is still the one plain sentence, said warmly and once: 'I can't do that.' After that "
-    "the answer is no, and it does not need explaining again.",
-    "Worth naming it once, plainly, rather than hinting: 'this is happening a lot and I'd like it "
-    "to change.' Then leave the next move with them, which is where it belongs.",
+    "Cümle aynı kalıyor ve bir kez daha aynı şekilde söylemeye değer: neyi yapabildiğin ve neyi "
+    "yapamadığın. Gerekçeyi iki kez vermek zorunda değilsin.",
+    "Öyleyse hâlâ tek sade cümle, sıcaklıkla ve bir kez: 'bunu yapamam.' Ondan sonra cevap hayır ve "
+    "bir daha açıklama gerektirmez.",
+    "İma etmek yerine bir kez açıkça adlandırmaya değer: 'bu çok oluyor ve değişmesini istiyorum.' "
+    "Sonra sıradaki hamleyi onlara bırak, yeri orası.",
 )
 MY_POOLS = (ASKED, TAKEN, MESSY, LEFT_OUT, TAKEN_FOR_GRANTED, CRITICISED_LINES, WORK_LINES,
             BAILING, LATE_LINES, SUBJECT_AGAIN, RAISE, ABOUT_ME, GOOD_HABIT, WORDS_NOT_MEANT)
