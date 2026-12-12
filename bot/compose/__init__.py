@@ -59,12 +59,12 @@ def says_it_has_lingered(clean, illness=False):
 # "take it easy today" comfort line is not in here: a cough that will not go away is not a day
 # off, it is a thing to have looked at, which is the whole reason this pool exists.
 LINGERED_LINE = (
-    "Anything that has hung on is worth getting looked at — a pharmacist will see you quicker "
-    "than a GP, and they'll tell you if it needs one.",
-    "That is long enough to be worth a proper look rather than another stretch of waiting: a "
-    "pharmacist today, and a GP if it is still there after that.",
-    "Sorry it is still going. Note when it is worst and what eases it, then take that to a "
-    "pharmacist — a thing that has lasted this long is worth putting a name to.",
+    "Uzun süredir geçmeyen her şeye bir baktırmaya değer — eczacı seni aile hekiminden daha çabuk "
+    "görür ve gerek olup olmadığını o söyler.",
+    "Bu, bir süre daha beklemektense ciddi bir bakışa değecek kadar uzun: bugün bir eczacı, hâlâ "
+    "geçmediyse ondan sonra aile hekimi.",
+    "Hâlâ sürdüğü için üzgünüm. En kötü olduğu zamanı ve neyin hafiflettiğini not et, sonra bunları "
+    "bir eczacıya götür — bu kadar süren bir şeye bir isim koymaya değer.",
 )
 # The words a bare "t" follows when a line lost its apostrophe: "can t keep anything down".
 AUX = frozenset(("can", "could", "do", "does", "did", "is", "was", "were", "are", "would",
@@ -430,16 +430,15 @@ def with_name(reply, memory):
 # step of a bad day, and the hedge ("a quick search online will get you a solid answer") is the
 # one reply that must never come back to it.
 STEP_WHEN_LOW = (
-    "Start with the smallest thing that would help: something to eat, a shower, ten minutes "
-    "outside. One of those, and that is today's job.",
-    "Write down the three things on your mind, then do the smallest one. The other two can wait "
-    "an hour.",
-    "Tell one person today \u2014 a friend, family, whoever is easiest \u2014 that it is a rough one. "
-    "It weighs less once somebody else knows.",
-    "If it has been like this for weeks rather than days, the GP is the practical step: that is "
-    "what they are there for, and you do not have to explain it well.",
-    "Do the small thing in front of you \u2014 the dishes, a walk, a shower. The push to do the next "
-    "one comes after the first, not before.",
+    "En küçük yardım edecek şeyle başla: yiyecek bir şey, bir duş, dışarıda on dakika. Bunlardan "
+    "biri, bugünün işi bu.",
+    "Aklındaki üç şeyi yaz, sonra en küçüğünü yap. Diğer ikisi bir saat bekleyebilir.",
+    "Bugün birine söyle — bir arkadaş, aile, kim kolayına geliyorsa — zor bir gün olduğunu. Başkası "
+    "bilince ağırlığı azalıyor.",
+    "Günler değil haftalardır böyleyse, pratik adım aile hekimidir: onlar tam bunun için var ve iyi "
+    "anlatman gerekmiyor.",
+    "Önündeki küçük şeyi yap — bulaşıklar, bir yürüyüş, bir duş. Sıradakini yapma isteği ilkinden "
+    "sonra gelir, önce değil.",
 )
 # A step ask with nothing after it: "what should i do", "what now", "where do i start", "so
 # what should i do". One that names a thing of its own ("what should i do with the mince") is a
