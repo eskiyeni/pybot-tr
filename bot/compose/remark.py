@@ -152,15 +152,15 @@ BARRIER = (
 )
 # The two of the four that do not presume the person has hit something.
 PLAN_REPLIES_PLAIN = (
-    "Good. What's the first step you're unsure about?",
-    "Sounds like a good plan. What's the bit you're least sure about?",
+    "Güzel. Emin olmadığın ilk adım hangisi?",
+    "İyi bir plan gibi. En az emin olduğun kısım hangisi?",
 )
 
 PLAN_REPLIES = (
-    "Good. What's the first step you're unsure about?",
-    "Nice — worth doing properly. What would you want sorted out first?",
-    "Worth deciding what the first step is, and what you'd count as done.",
-    "Sounds like a good plan. What's the bit you're least sure about?",
+    "Güzel. Emin olmadığın ilk adım hangisi?",
+    "Güzel — düzgün yapmaya değer. Önce neyin halledilmesini istersin?",
+    "İlk adımın ne olduğuna ve neyi bitmiş sayacağına karar vermeye değer.",
+    "İyi bir plan gibi. En az emin olduğun kısım hangisi?",
 )
 
 
@@ -225,12 +225,12 @@ A_CONDOLENCE = re.compile(
     re.I)
 
 DEPENDANT_WANT_REPLIES = (
-    "Then start with what it would really take - the price, and what the rules allow - before "
-    "anyone says yes or no. What has been looked at so far?",
-    "The asking is the easy half. Price it and check the rules first, because those two decide it "
-    "more often than the wanting does.",
-    "Ask what it is really for first - the thing itself and what it gets them are different "
-    "problems. What has been said so far?",
+    "O zaman kimse evet ya da hayır demeden önce gerçekte ne gerektiğiyle başla — fiyat ve "
+    "kuralların neye izin verdiği. Şimdiye kadar neye bakıldı?",
+    "Sormak işin kolay yarısı. Önce fiyatlandır ve kuralları kontrol et, çünkü bunlar istemekten "
+    "daha sık belirler.",
+    "Önce gerçekte ne için olduğunu sor — şeyin kendisi ile onlara ne kazandırdığı farklı "
+    "problemlerdir. Şimdiye kadar ne söylendi?",
 )
 
 
@@ -559,15 +559,14 @@ LOSS_FOLLOW = re.compile(
     r"\bbag\b|\bbike\b|\bpassport\b|\binsurance\b|\binsurer\b|\bclaim\b|\bpolice\b|"
     r"\bblock|\bfreez|\bcancel|\bbank\b|\blaptop\b|\bcar\b|\bvan\b|\btools?\b")
 LOSS_FOLLOW_REPLIES = (
-    "Then stop the cards before anything else - most banking apps freeze them in one tap, and it "
-    "is quicker than the phone queue. Ring 101 for a crime reference number and keep it, because "
-    "the bank and the insurer both ask for it by name.",
-    "Money and cards are the urgent part: freeze them in the app now, then ring the bank and say "
-    "taken, not lost. A stolen card is handled differently from one left on a bus, and the "
-    "difference is the crime reference.",
-    "Insurance next, while it is fresh. The insurer wants the crime reference, a list of what "
-    "went, and whatever receipts or photos you can find - and anything else damaged wants "
-    "photographing before it is tidied up.",
+    "O zaman her şeyden önce kartları durdur — çoğu bankacılık uygulaması tek dokunuşla dondurur ve "
+    "telefondaki sıradan hızlıdır. Suç kayıt numarası için 155'i ara ve sakla, çünkü hem banka hem "
+    "sigortacı onu adıyla ister.",
+    "Para ve kartlar acil kısım: şimdi uygulamadan dondur, sonra bankayı arayıp çalındı de, kayıp "
+    "değil. Çalınan kart, otobüste bırakılandan farklı ele alınır ve fark suç kayıt numarasıdır.",
+    "Sırada, tazeyken sigorta var. Sigortacı suç kayıt numarasını, gidenlerin listesini ve "
+    "bulabildiğin makbuz ya da fotoğrafları ister — hasar gören başka ne varsa, toparlanmadan önce "
+    "fotoğrafını çekmek gerekir.",
 )
 
 
@@ -603,25 +602,25 @@ SETBACK_REPLIES = (
 AGAIN_REPLIES = (
     "Again? That's a pain.",
     "Again - that's annoying.",
-    "Again. That's a nuisance.",
-    "That keeps happening, then. Do you know why?",
-    "Again? Has it been like that a while?",
+    "Yine. Bu can sıkıcı.",
+    "Demek sürekli oluyor. Nedenini biliyor musun?",
+    "Yine mi? Bir süredir mi böyle?",
 )
 # Something new has started: how it is going is the question a friend asks, and it is the one
 # question this line can answer without the bot knowing anything about the job.
 STARTED_REPLIES = (
-    "Nice. How's it going so far?",
-    "Good. How were the first days?",
-    "Nice one. How's it treating you?",
-    "Good luck with it - how has the first week been?",
+    "Güzel. Şimdiye kadar nasıl gidiyor?",
+    "İyi. İlk günler nasıldı?",
+    "Güzel. Sana nasıl geliyor?",
+    "Bol şans — ilk hafta nasıl geçti?",
 )
 # ...and to the same news when the day has not come yet: what is ahead, not what has been.
 STARTED_AHEAD_REPLIES = (
-    "Good luck with it - how are you feeling about it?",
-    "Nice. What are you looking forward to?",
-    "Good luck on the day. Anything you want sorted before then?",
-    "A fresh start, then. What is the first thing you will do?",
-    "Nice one. Are you looking forward to it, or dreading it a bit?",
+    "Bol şans — bununla ilgili ne hissediyorsun?",
+    "Güzel. Neyi iple çekiyorsun?",
+    "O gün bol şans. Ondan önce halledilmesini istediğin bir şey var mı?",
+    "Yeni bir başlangıç, öyleyse. Yapacağın ilk şey ne?",
+    "Güzel. İple çekiyor musun, yoksa biraz korkuyor musun?",
 )
 # A break-in is not a nuisance and the response to one is not a shrug: what a person needs in the
 # first minute is the order of the two phone calls. The knowledge base answers this when the line
@@ -630,42 +629,42 @@ STARTED_AHEAD_REPLIES = (
 # and we had been burgled" - which main answered with "Ugh, that's annoying" or "Nice one. How did
 # the rest of it go?". The two steps here are the card's own two steps, said in one breath.
 BURGLED_REPLIES = (
-    "That's a horrible thing to come back to. Ring the police first and get a crime reference "
-    "number - the insurer asks for it - and tell the insurer before you clear anything up.",
-    "I'm sorry. Report it and get a crime reference number, then ring the insurer: they want to "
-    "know before anything is tidied away, and they ask for that number first.",
-    "Awful. The order that matters is the police for a crime reference number, then the insurer, "
-    "before you touch anything.",
+    "Döndüğünde karşılaşmak için berbat bir şey. Önce polisi arayıp suç kayıt numarası al — "
+    "sigortacı onu ister — ve bir şeyi toparlamadan önce sigortacıya haber ver.",
+    "Üzgünüm. Bildir ve suç kayıt numarası al, sonra sigortacıyı ara: bir şey toparlanmadan önce "
+    "bilmek isterler ve önce o numarayı isterler.",
+    "Berbat. Önemli olan sıra: suç kayıt numarası için polis, sonra sigortacı, bir şeye dokunmadan "
+    "önce.",
 )
 # ...and to the same thing happening to somebody they know ("my mum was burgled", "the neighbours
 # were burgled"): the person is shaken for them, so the reply is about them and not about the
 # paperwork the two of them will have to do.
 BURGLED_FOR_SOMEONE_REPLIES = (
-    "That's a horrible thing to happen to them. Are they all right, and is someone with them?",
-    "Awful for them. Do they have somebody there with them tonight?",
-    "That's a nasty thing to go through. How are they holding up?",
+    "Onların başına gelmesi berbat bir şey. İyiler mi ve yanlarında biri var mı?",
+    "Onlar için berbat. Bu gece yanlarında biri var mı?",
+    "Yaşanması kötü bir şey. Nasıl dayanıyorlar?",
 )
 # A deadline or an appointment that was missed is the person's own slip, so the reply is about
 # what is left rather than about luck.
 SLIP_REPLIES = (
-    "Deadlines do that. How much time is left?",
-    "It happens. What can you still get in?",
-    "Easy to lose track of one. What is left to do?",
+    "Son teslim tarihleri böyle yapar. Ne kadar zaman kaldı?",
+    "Olur böyle. Hâlâ neyi yetiştirebilirsin?",
+    "Birini takip etmek kolay kaybedilir. Yapılacak ne kaldı?",
 )
 # ...and to the same news with the verdict already in it: a reaction, and no second question.
 STARTED_FINE_REPLIES = (
-    "Good - glad it's going all right.",
-    "Nice one. Sounds like a good start.",
+    "Güzel — iyi gittiğine sevindim.",
+    "Güzel. İyi bir başlangıç gibi görünüyor.",
     "Good to hear it.",
 )
 # ...and to a start that has already hit something: "teething problems with the new job",
 # "my new job is going badly". There is nothing to congratulate, so the reply says the thing
 # is a rough start and asks what is wrong with it - the question a friend asks.
 STARTED_BADLY_REPLIES = (
-    "That's a rough start. What's going wrong with it?",
-    "Sorry it's been like that. What's the worst of it?",
-    "Ah, that's a shame this early on. What's not working?",
-    "A rough first stretch. What would make it easier?",
+    "Sert bir başlangıç. Nesi ters gidiyor?",
+    "Böyle geçtiği için üzgünüm. En kötüsü ne?",
+    "Ah, bu kadar erken olması yazık. Ne işe yaramıyor?",
+    "Sert bir ilk dönem. Neyin kolaylaştıracağını düşünüyorsun?",
 )
 
 
@@ -843,20 +842,20 @@ NO_REGRET = frozenset((
     "diagnosis", "chemo", "miscarriage", "stillbirth",
 ))
 REGRET_LINES = (
-    "That's the thing about hindsight - it always turns up after. What would you do differently?",
-    "Regret is worth listening to. If you could undo it, what would you do instead?",
-    "That sounds like it has been sitting with you. What happened?",
-    "A decision can turn out wrong without you being wrong to make it. What would you change?",
-    "That is a fair thing to feel. What is the part you keep going back to?",
-    "Easy to see it now. Would you do it differently next time?",
+    "Sonradan akıl böyledir — hep sonra gelir. Farklı ne yapardın?",
+    "Pişmanlık dinlenmeye değer. Geri alabilseydin yerine ne yapardın?",
+    "Bu sende uzun süredir oturuyor gibi. Ne oldu?",
+    "Bir karar, sen yanlış yaptığın için değil, yanlış çıkabilir. Neyi değiştirirdin?",
+    "Bunu hissetmek makul. Sürekli geri döndüğün kısım ne?",
+    "Şimdi görmek kolay. Bir dahaki sefere farklı yapar mıydın?",
 )
 # The same reading with no question on the end, for when the bot has just asked one: two in a row
 # is an interrogation, and a regret is not the turn to ask.
 REGRET_LINES_PLAIN = (
-    "Hindsight is always clearer than the decision was.",
-    "That is a lot to carry without it being a mistake.",
-    "Regret usually means the thing mattered to you.",
-    "You can tell me the part that keeps coming back.",
+    "Sonradan akıl, karar verildiği andan hep daha nettir.",
+    "Hata olmadan da taşınması çok olan bir şey bu.",
+    "Pişmanlık genelde o şeyin senin için önemli olduğu anlamına gelir.",
+    "Sürekli geri gelen kısmı anlatabilirsin.",
 )
 
 
@@ -1294,9 +1293,9 @@ THEIR_MOOD_WITH_YOU = re.compile(
     r"|\bgave\s+me\s+the\s+cold\s+shoulder\b", re.I)
 THEIR_MOOD_WITH_YOU_LINES = (
     "Being funny with you and not saying why is unsettling. Do you know what set {them} off?",
-    "That is an odd way to be with you. Is it a one-off, or has it been like this a while?",
+    "Bu sana karşı tuhaf bir tavır. Tek seferlik mi, yoksa bir süredir mi böyle?",
     "You are left guessing when {they} {do} that. Did {they} say anything at all?",
-    "Being got at without knowing why wears you down. What happened just before it?",
+    "Nedenini bilmeden üstüne gelinmesi insanı yorar. Hemen öncesinde ne oldu?",
 )
 
 
@@ -1877,15 +1876,15 @@ OWN_ELECTRIC_CAR = ("{A} {thing} is cheapest on the short trips that wear a petr
 # with a space and whether a piece of kit gets used are the same two questions.
 OWN_ASKS = (
     "What do you use it for?",
-    "What have you done with it so far?",
-    "Is it doing the job you wanted?",
-    "What would you change about it?",
+    "Şimdiye kadar onunla ne yaptın?",
+    "İstediğin işi görüyor mu?",
+    "Onda neyi değiştirirdin?",
 )
 OWN_KIT_ASKS = (
     "Does it get much use?",
-    "How long have you had it?",
-    "Is it what you hoped for?",
-    "Has it been worth what it cost?",
+    "Ne zamandır sende?",
+    "Umduğun gibi mi?",
+    "Ödediğine değdi mi?",
 )
 # "a good one", "a lot of", a person, or a fault - each is another reader's line, and a fault in
 # particular is not a thing to ask what it is for.
@@ -2071,9 +2070,9 @@ THE_QUIET_LINES = (
     "That is hard going. What happened the last time {pair} tried to talk?",
 )
 THE_ROWS_LINES = (
-    "That wears a person down. What do the rows tend to be about?",
+    "Bu insanı yorar. Kavgalar genelde ne hakkında?",
     "That is exhausting. Is there one thing that sets it off with {who}?",
-    "Nothing I can fix from here, but I can listen. What was the last row about?",
+    "Buradan düzeltebileceğim bir şey yok, ama dinleyebilirim. Son kavga ne hakkındaydı?",
 )
 THE_RELATION_LINES = (
     "That is a hard place to be. What has changed with {who}?",
@@ -2292,12 +2291,12 @@ WENT_WRONG = re.compile(
 TURNED = re.compile(r"\b(?:but|though|although|except|only)\b|\band\s+(?:now|then)\b")
 
 BOOKED_REPLIES = (
-    "Good - that's one off the list. When is it?",
-    "Nice one. Is it soon, or have you got a while yet?",
-    "Sorted. Is there anything left to sort before it?",
+    "Güzel — listeden bir şey daha çıktı. Ne zaman?",
+    "Güzel. Yakın mı, yoksa daha vaktin var mı?",
+    "Halledildi. Ondan önce halledilecek bir şey kaldı mı?",
     # Not every reply ends on a question: a person who says this twice should not be asked
     # something twice, and "that's one off the list" is enough for a booking.
-    "Good - that's one off the list.",
+    "Güzel — listeden bir şey daha çıktı.",
 )
 # The replies that ask when it is, and the ones the same booking gets when it has already said:
 # the question is the only part that is wrong, and the swap keeps the rest of the pool in place.
@@ -2312,8 +2311,9 @@ BOOKED_REPLIES = (
 # be something the person can answer, so the dated reply keeps a question and only loses the one
 # the line already answered.
 ALREADY_DATED = {
-    "Good - that's one off the list. When is it?": "Good - that's one off the list.",
-    "Nice one. Is it soon, or have you got a while yet?": "Nice one. Anything left to sort before then?",
+    "Güzel — listeden bir şey daha çıktı. Ne zaman?": "Güzel — listeden bir şey daha çıktı.",
+    "Güzel. Yakın mı, yoksa daha vaktin var mı?": "Güzel. Ondan önce halledilecek bir şey "
+                                                  "kaldı mı?",
 }
 
 
