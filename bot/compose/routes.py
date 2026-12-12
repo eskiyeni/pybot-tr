@@ -187,22 +187,21 @@ CONTRACT_WORDS = re.compile(
 # A licence, a permit, a visa: the body that grants it is the only place the conditions are
 # written, and it is also the only place that can say whether this person's own case needs one.
 ISSUER = (
-    "A licence, a permit or a visa is granted on conditions the issuing body writes, and most "
-    "publish them as a short list: what you need, what it costs, how long it takes. The council "
-    "grants licences and permits, and the government's site has passports, visas and driving "
-    "licences. Their page first, their phone line if your own case is unusual.",
-    "Conditions come from whoever grants the permission, and they are on its own site rather than "
-    "in the form. The same body can tell you whether your own case needs one at all, and a phone "
-    "call about that is usually quicker than filling anything in.",
+    "Ehliyet, izin ya da vize, düzenleyen kurumun yazdığı koşullarla verilir ve çoğu bunları kısa "
+    "bir liste olarak yayımlar: ne gerekiyor, ne tutuyor, ne kadar sürüyor. Ehliyet ve izinleri "
+    "belediye verir; pasaport, vize ve sürücü belgesi için hükümetin sitesi var. Önce onların "
+    "sayfası, durumun sıra dışıysa telefon hatları.",
+    "Koşullar izni verenden gelir ve formda değil kendi sitesinde yazar. Aynı kurum, senin durumun "
+    "için buna hiç gerek olup olmadığını da söyleyebilir; bu konuda bir telefon genelde bir şey "
+    "doldurmaktan hızlıdır.",
 )
 
 LOCAL = (
-    "Council rules are written for a street or a postcode, which is exactly why nobody else can "
-    "answer them for you: a parking permit, the bin day, what the tip takes and planning are all on "
-    "your own council's site. Their phone line gets you a straight answer about your address.",
-    "Parking, bins, a permit, a hedge, planning: the council writes those rules and enforces them, "
-    "and they are on its site under those headings. A ring with your address sorts out which one "
-    "applies to you.",
+    "Belediye kuralları bir sokak ya da posta kodu için yazılır, bu yüzden başka kimse senin adına "
+    "cevaplayamaz: otopark izni, çöp günü, toplama alanının ne aldığı ve imar işleri hep kendi "
+    "belediyenin sitesinde. Telefon hatları adresin hakkında net cevap verir.",
+    "Otopark, çöpler, izin, çit, imar: bu kuralları belediye yazar ve uygular, kendi sitesinde bu "
+    "başlıklar altındadır. Adresinle bir telefon, hangisinin sana uygulandığını netleştirir.",
 )
 
 # A line has to be asking. The understanding engine reads some questions as statements ("is my
@@ -331,17 +330,15 @@ COVERED_IN = re.compile(r"\bcovered\s+(?:in|with)\b")
 # written answer, or the free adviser who reads it beside you. A pointer on its own is not an
 # answer, so no line opens with what the bot cannot do.
 TERMS = (
-    "Cover sits in a section headed what is included and what is excluded, and the exclusions "
-    "are often the longer list. That section is the one that counts; if the page is vague, the "
-    "letter or email they sent you repeats the same words, and asking them in writing leaves you "
-    "with an answer you can point to.",
-    "This turns on one clause: what the policy calls the thing, and whether your loss is on its "
-    "list of exclusions. Find that section before you rely on it, and ask them to confirm it in "
-    "writing, because a written answer is the one you can hold them to.",
-    "What applies is what the wording says, and it is written in the same three places: the "
-    "section on what is included, the exclusions, and the letter they sent when you took it out. "
-    "A call to whoever sold it you settles the last doubt, and their answer in writing settles it "
-    "for good.",
+    "Teminat, nelerin dahil nelerin hariç olduğu başlıklı bir bölümde yer alır ve hariç tutulanlar "
+    "çoğu zaman daha uzun listedir. Sayılan o bölümdür; sayfa belirsizse gönderdikleri mektup ya da "
+    "e-posta aynı ifadeleri tekrarlar ve yazılı sormak sana işaret edebileceğin bir cevap bırakır.",
+    "Bu tek bir maddeye bağlı: poliçe şeyi nasıl adlandırıyor ve kaybın hariç tutulanlar listesinde "
+    "mi. Güvenmeden önce o bölümü bul ve yazılı teyit iste, çünkü yazılı cevap onları "
+    "bağlayabileceğin cevaptır.",
+    "Geçerli olan, ifadenin ne dediğidir ve aynı üç yerde yazılıdır: nelerin dahil olduğu bölümü, "
+    "hariç tutulanlar ve poliçeyi alırken gönderdikleri mektup. Satana bir telefon son şüpheyi "
+    "giderir, cevaplarının yazılı olması ise kesin çözer.",
 )
 
 # What a price covers is a different page from what a policy covers. "Is wifi included", "is
@@ -350,16 +347,16 @@ TERMS = (
 # list of what is included is written where the thing is sold, and the extras are charged on the
 # day - so the reply names the booking page, the desk, and the total in writing.
 INCLUDED = (
-    "What a price covers is written where it is sold: the booking page lists what comes with it, "
-    "and anything it does not list is charged on top, often at the desk rather than before. Ask "
-    "for the total in writing before you pay, and keep that email for the day itself.",
-    "Included and not included are two lists, and the second is the one that costs you: it is on "
-    "the page you book on, then at the desk, where the extras get added. Read the first list "
-    "before you book and ask for the total by email, because that is the version they have to "
-    "honour.",
-    "A room, a package or a rate names what comes with it in its own terms, and whatever it does "
-    "not name is charged separately - parking, breakfast and the wifi are the usual three. Check "
-    "that list before you book, and ring to confirm what applies to your own booking.",
+    "Bir fiyatın neyi kapsadığı satıldığı yerde yazılıdır: rezervasyon sayfası nelerin dahil "
+    "olduğunu listeler, listelemediği her şey üstüne ücretlendirilir, çoğu zaman önceden değil "
+    "resepsiyonda. Ödemeden önce toplamı yazılı iste ve o e-postayı o gün için sakla.",
+    "Dahil olan ve olmayan iki listedir ve sana pahalıya patlayan ikincisidir: rezervasyon yaptığın "
+    "sayfada, sonra ekstraların eklendiği resepsiyonda. Rezervasyondan önce ilk listeyi oku ve "
+    "toplamı e-postayla iste, çünkü uymak zorunda oldukları sürüm odur.",
+    "Bir oda, bir paket ya da bir tarife, nelerin dahil olduğunu kendi koşullarında adlandırır ve "
+    "adlandırmadığı her şey ayrıca ücretlendirilir — otopark, kahvaltı ve wifi genelde üçüdür. "
+    "Rezervasyondan önce o listeyi kontrol et ve senin rezervasyonuna neyin uygulandığını telefonla "
+    "teyit et.",
 )
 
 # The local authority's own services, in the voice of the pools above: what is true of all of them
@@ -368,19 +365,18 @@ INCLUDED = (
 # postcode on their site, or their phone line with the address. The last line names what the bot
 # cannot do in a few words, because "I cannot see your street" is the part a person needs to hear.
 LOCAL_SERVICE = (
-    "Bins, the tip, permits, a street light, a complaint about noise: each one is your local "
-    "authority's own service, decided for a whole street at a time and published by the council or "
-    "town hall that runs it. Their site takes your postcode and gives the page for your address, "
-    "and their phone line with the address answers faster than a search will. Tell me what they "
-    "say and I'll help with the next step.",
-    "That one is settled per address rather than in general, so I can't see your street from here: "
-    "the council or town hall for your address decides it for its own postcodes, and publishes "
-    "what it wants from you - the address, the date, and usually one photo. Their page first, then "
-    "their phone line if your case does not fit it. What is it you are trying to get done?",
-    "Your council or town hall runs that service and writes the rule for it street by street, so "
-    "its site with your postcode in it is the only place that is right for your address. Ring them "
-    "if the page does not cover your case - they answer for one address faster than a search will. "
-    "What have you got so far?",
+    "Çöpler, toplama alanı, izinler, bir sokak lambası, gürültü şikâyeti: her biri yerel "
+    "yönetiminin kendi hizmetidir, bir sokak için bütün olarak kararlaştırılır ve onu yürüten "
+    "belediye ya da belediye binası tarafından yayımlanır. Siteleri posta kodunu alır ve adresin "
+    "için sayfayı verir; telefon hatları adresle birlikte aramadan daha hızlı cevap verir. Ne "
+    "dediklerini söyle, sonraki adımda yardım edeyim.",
+    "Bu genel değil adres başına çözülür, o yüzden buradan sokağını göremem: adresin için belediye "
+    "ya da belediye binası kendi posta kodları için karar verir ve senden ne istediğini yayımlar — "
+    "adres, tarih ve genelde bir fotoğraf. Önce sayfaları, durumun uymuyorsa sonra telefon hatları. "
+    "Neyi halletmeye çalışıyorsun?",
+    "O hizmeti belediyen ya da belediye binası yürütür ve kuralı sokak sokak yazar, o yüzden posta "
+    "kodunla açılan kendi siteleri adresin için doğru olan tek yerdir. Sayfa durumunu kapsamıyorsa "
+    "ara — bir adres için aramadan daha hızlı cevap verirler. Şimdiye kadar elinde ne var?",
 )
 
 # The same question about a ticket, a pass or a fare: what it is good on is written by the
@@ -391,70 +387,70 @@ TICKET_WORD = re.compile(
     r"boarding pass|day pass|bus pass|fare|fares|rover|interrail)\b")
 
 OPERATOR = (
-    "A ticket usually names on its face the route, the operator and the times it is good for, and "
-    "the full conditions live on the operator's page rather than at the station. Check the ticket, "
-    "then their page on what the fare covers; the guard on board checks the one you have.",
-    "What a pass is good on is set by the operator whose buses or trains it is for, and their page "
-    "on what is included lists it by name: the routes, the times and the extras. A call to them "
-    "settles your own ticket in a few minutes.",
-    "Fares and passes come with conditions written by the company that runs the service, and they "
-    "are published with the timetable rather than with the ticket. Their page on what the fare "
-    "covers is the one that counts, and the guard on the day has the last word.",
+    "Bir bilet genelde yüzünde güzergâhı, işletmeyi ve geçerli olduğu saatleri yazar; tam koşullar "
+    "ise istasyonda değil işletmenin sayfasında. Bileti kontrol et, sonra tarifenin neyi "
+    "kapsadığına dair sayfalarını; araçtaki görevli elindekini kontrol eder.",
+    "Bir kartın nelerde geçerli olduğunu, otobüsleri ya da trenleri kime aitse o işletme belirler "
+    "ve nelerin dahil olduğu sayfası bunu adıyla listeler: güzergâhlar, saatler ve ekstralar. "
+    "Onlara bir telefon kendi biletini birkaç dakikada netleştirir.",
+    "Ücretler ve kartlar, hizmeti işleten şirketin yazdığı koşullarla gelir ve biletle değil "
+    "tarifeyle birlikte yayımlanır. Tarifenin neyi kapsadığına dair sayfaları geçerli olandır, o "
+    "gün araçtaki görevli ise son sözü söyler.",
 )
 
 # The same question, where the thing is an insurer's: the reply can name the insurer, which is a
 # better address than "they" for somebody holding a policy.
 INSURER = (
-    "A policy is decided by its own wording and its list of exclusions, not by the kind of claim "
-    "it sounds like. Read the exclusions first, then ring the insurer to confirm your own case "
-    "before you claim or pay for anything: they have to tell you, and that answer is the one that "
-    "counts.",
-    "Insurers decide this from the wording in your schedule, which is written when the policy is "
-    "taken out and does not change with the claim. Their claims line will tell you straight away, "
-    "and it is worth asking for it by email so you have it in writing.",
-    "Whether a claim is met is the policy's own test: what is included, then what is excluded, "
-    "then the excess. The insurer is the only one who can apply that to your case, and asking "
-    "before you spend anything is the cheap way round.",
+    "Bir poliçe, kulağa hangi tür talebe benziyorsa ona göre değil, kendi ifadesi ve hariç "
+    "tutulanlar listesiyle kararlaştırılır. Önce hariç tutulanları oku, sonra talep etmeden ya da "
+    "bir şey ödemeden önce sigortacıyı arayıp kendi durumunu teyit et: söylemek zorundalar ve "
+    "geçerli olan cevap odur.",
+    "Sigortacılar bunu poliçe çıkarılırken yazılan ve talebe göre değişmeyen, senin poliçe "
+    "özetindeki ifadeye göre kararlaştırır. Hasar hattı hemen söyler ve yazılı olarak da istemeye "
+    "değer.",
+    "Bir talebin karşılanıp karşılanmadığı poliçenin kendi testidir: önce neler dahil, sonra neler "
+    "hariç, sonra muafiyet. Bunu senin durumuna uygulayabilecek tek kişi sigortacıdır ve harcamadan "
+    "önce sormak ucuz yoldur.",
 )
 
 ALLOWED = (
-    "Places and companies write these rules down, usually under a heading like what you can bring "
-    "or what is not allowed, and the person on the door has the last word on the day. Find that "
-    "page, then ask them by email so you have the answer to show.",
-    "This is somebody else's rule to make, and they are the only ones who can apply it to your "
-    "case. An email asking whether it is allowed is worth more than a phone call, because you can "
-    "point to it later.",
-    "Rules like this are set by whoever runs the thing rather than by the law or by me, and they "
-    "are written where you book. If the page is vague, ring before you set off: being turned away "
-    "at the door is the expensive way to find out.",
+    "Yerler ve şirketler bu kuralları yazar, genelde \"yanında ne getirebilirsin\" ya da \"neye "
+    "izin verilmez\" gibi bir başlık altında; kapıdaki kişi ise o gün son sözü söyler. O sayfayı "
+    "bul, sonra gösterebileceğin cevap olsun diye e-postayla sor.",
+    "Bu başkasının koyacağı bir kural ve senin durumuna uygulayabilecek tek kişi onlar. İzinli mi "
+    "diye soran bir e-posta telefon görüşmesinden değerlidir, çünkü sonra ona işaret edebilirsin.",
+    "Böyle kuralları kanun ya da ben değil, o şeyi işleten koyar ve rezervasyon yaptığın yerde "
+    "yazılıdır. Sayfa belirsizse yola çıkmadan önce ara: kapıdan geri çevrilmek bunu öğrenmenin "
+    "pahalı yoludur.",
 )
 
 # The same question about a place you would be taking something into: the rules are the
 # operator's, and they are written for travellers rather than for lawyers.
 VENUE = (
-    "A ferry, an arena, a campsite: whoever runs the place writes what you can bring on, and it is "
-    "on their own page about what is allowed in, not in the booking email. Worth a call before you "
-    "travel if the page is vague.",
-    "What you can bring on with you is decided by whoever runs the place, and it is written for "
-    "travellers rather than for lawyers - on their page about what is allowed in. A quick call "
-    "settles it before you pack.",
-    "Their rule, written where you book: most places publish what is allowed in and what has to go "
-    "in the hold or be left at the door. The page first, then a ring to confirm your own case.",
+    "Bir feribot, bir arena, bir kamp alanı: mekânı işleten, yanına ne getirebileceğini yazar ve bu "
+    "rezervasyon e-postasında değil, kendi \"neye izin var\" sayfasında olur. Sayfa belirsizse yola "
+    "çıkmadan bir telefon etmeye değer.",
+    "Yanına ne getirebileceğini mekânı işleten belirler ve bu avukatlar için değil yolcular için "
+    "yazılmıştır — \"neye izin var\" sayfalarında. Bavulu toplamadan önce hızlı bir telefon "
+    "netleştirir.",
+    "Onların kuralı, rezervasyon yaptığın yerde yazılı: çoğu yer neye izin olduğunu ve neyin bagaja "
+    "girmesi ya da kapıda bırakılması gerektiğini yayımlar. Önce sayfa, sonra kendi durumunu teyit "
+    "için bir telefon.",
 )
 
 # A landlord, an employer, a shop that will not refund: the terms are in writing, and there is a
 # free service whose whole job is reading them beside you. That is a better answer than a page
 # the person may not be able to find.
 CONTRACT = (
-    "That is set by what you agreed to: the section on notice and fees says what it costs to end "
-    "it early, and it is usually a fixed sum or the rest of the term. If it is a tenancy or a job, "
-    "Citizens Advice, or ACAS for work, will read it beside you for free.",
-    "The notice and the fee are on the paper you signed, or in the account page if you joined "
-    "online, and it is usually one short section headed ending the agreement. Ask them for the "
-    "figure in writing, because that is the one you can hold them to.",
-    "Leaving early usually costs a fixed sum or the rest of the term, and the section that says "
-    "which is in the terms you agreed. If the wording is not clear, Citizens Advice will go "
-    "through a tenancy or an employment contract with you for free.",
+    "Bu, kabul ettiğin şeye göre belirlenir: ihbar ve ücretler bölümü erken bitirmenin ne tuttuğunu "
+    "söyler ve genelde sabit bir tutar ya da kalan dönemdir. Kira sözleşmesiyse ya da işse, "
+    "tüketici dernekleri, iş içinse iş hukuku danışmanlığı ücretsiz yanında okur.",
+    "İhbar ve ücret, imzaladığın kâğıtta ya da çevrimiçi katıldıysan hesap sayfanda olur ve genelde "
+    "\"sözleşmeyi bitirme\" başlıklı kısa bir bölümdür. Tutarı yazılı iste, çünkü onları "
+    "bağlayabileceğin odur.",
+    "Erken ayrılmak genelde sabit bir tutar ya da kalan dönem tutarıdır ve hangisi olduğunu "
+    "söyleyen bölüm kabul ettiğin koşullardadır. İfade net değilse tüketici dernekleri bir kira ya "
+    "da iş sözleşmesini ücretsiz seninle gözden geçirir.",
 )
 
 # ---- what a place has, and what happens to the old one ---------------------------------------
@@ -518,30 +514,29 @@ NOT_THE_OLD_ONE = re.compile(
     r"cat|dog|horse|rabbit|hamster|fish)\b")
 
 A_PLACE_HAS = (
-    "Whether a place has a thing is decided by that place and not by its name: the same chain "
-    "differs from one branch to the next, and a station, an office and a hotel each answer for "
-    "themselves. Its own site or the page you book on lists what comes as standard and what costs "
-    "extra, and one call to the place confirms what the page leaves out - ask for it in writing if "
-    "it matters on the day.",
-    "Facilities belong to whoever runs the place, so the current list is on their own page rather "
-    "than anywhere general, and anything charged for usually sits on a line of its own, so look for "
-    "both before you decide. If the page is silent, the place itself is the one that knows.",
-    "That turns on the building rather than the name above the door, and the people there know it "
-    "exactly. Ring or email the place itself and ask them to confirm it for the day you are going, "
-    "so you have it in writing if it turns out not to be there.",
+    "Bir yerde bir şeyin olup olmadığı adına göre değil o yerin kendisine göre belirlenir: aynı "
+    "zincir şubeden şubeye değişir ve bir istasyon, bir ofis, bir otel her biri kendi adına cevap "
+    "verir. Kendi sitesi ya da rezervasyon sayfası nelerin standart, nelerin ekstra ücretli "
+    "olduğunu listeler ve yere bir telefon sayfanın atladığını teyit eder — o gün önemliyse yazılı "
+    "iste.",
+    "Olanaklar mekânı işletene aittir, o yüzden güncel liste genel bir yerde değil kendi "
+    "sayfasındadır ve ücretli olan her şey genelde kendi satırındadır; karar vermeden önce ikisine "
+    "de bak. Sayfa sessizse bilen mekânın kendisidir.",
+    "Bu, kapının üstündeki isimden çok binaya bağlıdır ve oradaki insanlar bunu tam bilir. "
+    "Gideceğin gün için mekânın kendisini arayıp ya da e-postayla teyit iste, olmadığı ortaya "
+    "çıkarsa yazılı olsun.",
 )
 
 THE_OLD_ONE_POOL = (
-    "The old one is usually the fitter's to take: whoever installs the new one carries the old "
-    "away for a small fee if you ask when the job is quoted, and a shop that only delivers will "
-    "not touch it. Ask about it with the quote and it is one less thing on the day.",
-    "Whether you can keep it turns on who owns it now: bought outright it is yours, and rented or "
-    "on finance it is not - that is in the agreement, not on any page. If it is yours and nobody "
-    "wants it, the council's own site lists the bulky collection, what they take and what it "
-    "costs.",
-    "Two things settle it: who owns it after the swap, and who will move it. The installer "
-    "answers the first when they quote, and a scrap merchant or the council's bulky waste service "
-    "answers the second - both are worth asking before the day rather than on it.",
+    "Eskisini genelde usta götürür: yenisini takan, iş teklif edilirken sorarsan küçük bir ücretle "
+    "eskisini götürür; sadece teslimat yapan bir dükkân ise dokunmaz. Teklifle birlikte sor, o gün "
+    "bir dert eksilir.",
+    "Onu tutup tutamayacağın artık kime ait olduğuna bağlı: peşin alınmışsa senin, kiralık ya da "
+    "krediyleyse değil — bu bir sayfada değil sözleşmede yazar. Seninse ve kimse istemiyorsa "
+    "belediyenin kendi sitesi büyük eşya toplamayı, neyi aldıklarını ve ne tuttuğunu listeler.",
+    "İki şey belirler: değişimden sonra kime ait olduğu ve onu kimin taşıyacağı. İlki için teklif "
+    "verilirken takan usta cevap verir, ikincisi için hurdacı ya da belediyenin büyük eşya hizmeti "
+    "— ikisini de o gün değil önceden sormaya değer.",
 )
 
 def options(clean):
