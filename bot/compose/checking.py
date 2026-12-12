@@ -289,20 +289,20 @@ AN_ON_ASK = re.compile(
     r"\bwhat(?:'s|s|\s+s|\s+is|\s+else\s+is)?\s+(?:on|happening|going\s+on)\b"
     r"|\banything\s+(?:on|happening)\b", re.I)
 MEAL_TIME_POOL = (
-    "Meals are the part worth pinning down: decide the one thing you are eating and keep the rest "
-    "plain, and the time sorts itself out. What have you got in the fridge?",
-    "At that time of day the trap is deciding it late. Pick the food first - something you can do "
-    "with one pan is plenty - and let the rest of it be whatever it is. What do you fancy?",
-    "One thing cooked and one thing cold is a meal, and it takes about twenty minutes. Tell me "
-    "what is in the house and I will say which of them to use.",
+    "Yemekler sabitlenecek kısım: ne yiyeceğine karar ver, gerisini sade tut, saat kendiliğinden "
+    "oturur. Buzdolabında ne var?",
+    "Günün o saatinde tuzak, kararı geç vermektir. Önce yemeği seç — tek tavada yapılacak bir şey "
+    "fazlasıyla yeter — gerisi ne olursa olsun. Canın ne çekiyor?",
+    "Bir pişmiş bir soğuk, bir öğün eder ve yaklaşık yirmi dakika sürer. Evde ne olduğunu söyle, "
+    "hangisini kullanacağını söyleyeyim.",
 )
 PART_OF_DAY_POOL = (
-    "The part of the day that works has one thing in it you actually want to do, and nothing else "
-    "booked round it. What would that one thing be?",
-    "Fill it from the other end: what would you be sorry to have missed by bedtime? That is the "
-    "one thing, and the rest of the time can look after itself. What sounds good?",
-    "Days like that are easier when the shape is set rather than the plan: one thing out of the "
-    "house, one meal, and the rest left loose. What kind of thing do you enjoy doing?",
+    "İşe yarayan günün içinde gerçekten yapmak istediğin bir şey vardır ve etrafına başka bir şey "
+    "konmaz. O tek şey ne olurdu?",
+    "Öbür ucundan doldur: yatana kadar kaçırdığına üzüleceğin ne olurdu? O tek şey odur, gerisi "
+    "kendi hâline bırakılabilir. Ne iyi geliyor?",
+    "Böyle günler plan yerine bir çerçeveyle daha kolay geçer: evden çıkılan bir şey, bir öğün, "
+    "gerisi serbest. Ne yapmaktan hoşlanıyorsun?",
 )
 
 
@@ -335,15 +335,15 @@ def _a_time_of_day(said):
 
 
 THINGS_TO_DO_POOL = (
-    "A day that works most places is one big thing in the morning and nothing booked after "
-    "it, though I don't know this place well enough to name the things: one worth the journey "
-    "out, one long lunch, the rest loose. What do you usually enjoy doing?",
-    "Naming places I have not been to would be guessing, so here is the shape of a day "
-    "instead: one big thing in the morning, one long lunch, and nothing booked after it. Are "
-    "you after coast and walking, or food and towns?",
-    "Pick the one thing you would be sorry to miss and plan the day round that, though I "
-    "can't recommend places I have not been to: it decides where you stay, when you eat and "
-    "what you drop. What sort of thing do you like doing?",
+    "Çoğu yerde işleyen bir gün, sabah tek büyük bir şey ve sonrasında hiçbir şey ayarlanmamış "
+    "olmasıdır; ama burayı, şeyleri adlandıracak kadar iyi bilmiyorum: gitmeye değer bir yer, uzun "
+    "bir öğle yemeği, gerisi serbest. Genelde ne yapmaktan hoşlanırsın?",
+    "Gitmediğim yerleri saymak tahmin olur, o yüzden onun yerine bir günün çerçevesi: sabah tek "
+    "büyük bir şey, uzun bir öğle yemeği ve sonrasında hiçbir şey ayarlanmamış. Deniz ve yürüyüş "
+    "mü, yemek ve kasabalar mı?",
+    "Kaçırmaya üzüleceğin tek şeyi seç ve günü onun etrafına kur — ama gitmediğim yerleri öneremem: "
+    "nerede kalacağını, ne zaman yiyeceğini ve neyi bırakacağını o belirler. Ne tür şeyler yapmayı "
+    "seversin?",
 )
 # A day out asked about the place the conversation is already in: "what should i do there",
 # "anything good to do while we are there", "what should we see in rome". The line names the
@@ -596,12 +596,12 @@ def _a_place_name(run):
     return " ".join(words)
 
 ROUTE_POOL = (
-    "No timetables from me, sorry: they are re-cut every few months and the day's works "
-    "change them, so I can't see today's - a journey planner has the options door to door: "
-    "where from, and when do you need to be there?",
-    "No timetables from me, sorry - they are re-cut every few months, so the planner is the "
-    "one that knows the real times between two places, and I can't: tell me the two ends and "
-    "the day and I'll help you pick.",
+    "Benden tarife yok, kusura bakma: birkaç ayda bir yeniden düzenleniyor ve günün koşulları "
+    "onları değiştiriyor, o yüzden bugünkünü göremem — bir ulaşım planlayıcı kapıdan kapıya "
+    "seçenekleri verir: nereden ve ne zaman orada olman gerekiyor?",
+    "Benden tarife yok, kusura bakma — birkaç ayda bir yeniden düzenleniyor, o yüzden iki yer "
+    "arasındaki gerçek saatleri bilen planlayıcıdır, ben bilemem: iki ucu ve günü söyle, seçmene "
+    "yardım edeyim.",
 )
 PICK_POOL = (
     "Reviews beat a guess from me on the {thing} near you, which I have never been to: a map "
@@ -620,23 +620,23 @@ SHOP_POOL = (
     "you before you pay.",
 )
 ABROAD_POOL = (
-    "What paperwork you need depends on your passport and what you would be doing there, so I "
-    "can't tell you which one applies: gov.uk's living abroad guidance and the country's own "
-    "government site are the two that count.",
-    "It depends on your nationality and your plans, so the official pages are the ones to "
-    "read: gov.uk's living abroad guidance, then the destination's own government site.",
+    "Hangi evrakın gerektiği pasaportuna ve orada ne yapacağına bağlı, o yüzden hangisinin geçerli "
+    "olduğunu söyleyemem: e-Devlet'in yurt dışında yaşam rehberi ve gidilen ülkenin kendi hükümet "
+    "sitesi, sayılacak iki kaynak.",
+    "Vatandaşlığına ve planlarına bağlı, o yüzden okunacak yer resmî sayfalar: e-Devlet'in yurt "
+    "dışında yaşam rehberi, sonra gidilen ülkenin kendi hükümet sitesi.",
 )
 # The sky is the one reading here that is not a place at all: the forecast is live information
 # about where the person is standing, and the bot has no window on it. A forecast app or a
 # national weather site does, and it is worked out for their own postcode, which is the part a
 # general answer cannot give. The pool says only that: no invented weather, no guess at the week.
 WEATHER_POOL = (
-    "A forecast is worked out for a postcode and re-run through the day, so I can't hold "
-    "today's: a weather app has it for yours, hour by hour, and the week ahead when you are "
-    "planning.",
-    "A forecast is re-run for a postcode through the day, so there is no live weather from "
-    "me: a forecast app or the national weather site has what is actually coming where you "
-    "are.",
+    "Hava tahmini bir posta kodu için hesaplanır ve gün içinde yeniden çalıştırılır, o yüzden "
+    "bugünkünü tutamam: bir hava uygulaması seninki için saat saat verir, plan yaparken de "
+    "önümüzdeki haftayı.",
+    "Tahmin bir posta kodu için gün içinde yeniden çalıştırılır, o yüzden benden canlı hava durumu "
+    "yok: bir tahmin uygulaması ya da ulusal hava sitesi, bulunduğun yere gerçekte neyin geldiğini "
+    "bilir.",
 )
 # The sky as the subject of an ask: "will it rain", "is it going to be icy", "is it foggy",
 # "will it be frosty on monday", "is there a frost tonight". The article is refused after "it"
@@ -670,11 +670,10 @@ A_SETTING = re.compile(
     r"machine|tumble dryer|dishwasher|iron|shower|bath|sauna|engine|car|van|room|bedroom|"
     r"house|flat|dough|batter|sourdough)\b", re.I)
 COUNCIL_POOL = (
-    "The rules differ from one council to the next and change with the year, so I would not "
-    "guess at yours: its own site has the rule and the form, and the phone line will tell you "
-    "which applies to you.",
-    "It depends on where you live and no two councils do it the same, so I can't see your "
-    "council's rules from here: its own site is the one that decides it, and it has the form.",
+    "Kurallar belediyeden belediyeye ve yıldan yıla değişir, o yüzden seninkini tahmin etmem: kendi "
+    "sitesinde kural ve form var, telefon hattı da hangisinin sana uygulandığını söyler.",
+    "Nerede yaşadığına bağlı ve iki belediye aynı şeyi aynı yapmaz, o yüzden buradan belediyenin "
+    "kurallarını göremem: onu kendi sitesi belirler ve formu da orada.",
 )
 
 # The other half of STYLE.md's "Not knowing, honestly": a limit is worth nothing on its own.
@@ -685,38 +684,37 @@ COUNCIL_POOL = (
 # every question of that shape - what decides it and the usual first step - and then ask for the
 # one thing only the person knows.
 CHOICE_POOL = (
-    "Decide it on the one thing it must do well for you and compare only on that; the rest of "
-    "the difference rarely matters. What must it do well?",
-    "What settles these is fit rather than quality, so name the job it has to do and the limit you "
-    "cannot go past - money, space or time. Which of those is tighter?",
-    "When two are close, what separates them is how they are in use rather than on paper. What "
-    "will you use it for most?",
+    "Senin için iyi yapması gereken tek şeye göre karar ver ve yalnızca ona göre karşılaştır; "
+    "gerisi nadiren önemli. İyi yapması gereken ne?",
+    "Bunları belirleyen kalite değil, uygunluktur; o yüzden yapması gereken işi ve geçemeyeceğin "
+    "sınırı söyle — para, yer ya da zaman. Hangisi daha dar?",
+    "İkisi yakınsa ayıran şey, kâğıt üzerinde değil kullanımda nasıl olduklarıdır. En çok ne için "
+    "kullanacaksın?",
 )
 SHORTLIST_POOL = (
-    "A shortlist needs the thing you are starting from: what you are choosing between, and the one "
-    "limit you cannot go past. Give me those two and I will put three or four in order.",
-    "I can narrow it once I know what is on the table and what would make one of them useless to "
-    "you. What is on the table?",
-    "The useful part is what rules one out - money, timing, effort, or a line you will not cross. "
-    "Tell me that and what you are choosing from.",
+    "Kısa liste için başlangıç noktası gerek: neyin arasında seçiyorsun ve geçemeyeceğin tek sınır "
+    "ne. Bu ikisini ver, üç dördünü sıraya koyayım.",
+    "Masada ne olduğunu ve neyin birini senin için işe yaramaz yapacağını bilince daraltabilirim. "
+    "Masada ne var?",
+    "İşe yarayan kısım, birini eleyen şeydir — para, zamanlama, çaba ya da geçmeyeceğin bir çizgi. "
+    "Bunu ve neyin arasından seçtiğini söyle.",
 )
 
 # A form is not a thing a shop near you sells: it comes from the organisation that wants it, and
 # that is the part the bot does know about paperwork even when it cannot see which office it is.
 # Getting one and sending one back have different answers, so they are read apart.
 FORM_FROM_POOL = (
-    "The form comes from the organisation that wants it, and their own site has it under the name "
-    "of the thing you are applying for. Their contact page will post one if it is not there. "
-    "Which organisation is it?",
-    "Start from the letter or page that asked you: it names the office, and that office's site has "
-    "the form to download or to fill in online. Their number can post one out. Do you still have "
-    "it?",
+    "Formu isteyen kurumdan gelir ve kendi sitesinde, başvurduğun şeyin adı altında bulunur. Orada "
+    "değilse iletişim sayfası bir tane postalayabilir. Hangi kurum?",
+    "Senden isteyen mektup ya da sayfadan başla: daireyi orada yazıyor ve o dairenin sitesinde "
+    "indirilecek ya da çevrimiçi doldurulacak form var. Numaraları da postayla gönderebilir. Hâlâ "
+    "sende mi?",
 )
 FORM_TO_POOL = (
-    "It goes to the address printed on the form itself - not to a general office - and a photo of "
-    "it before it goes is what settles a dispute later. Which one is it?",
-    "The letter that came with it names the office and the address to return it to; if it is "
-    "missing, their contact page has one and a ring will confirm which. Do you have the letter?",
+    "Formun kendisinde yazan adrese gider — genel bir daireye değil — ve gitmeden önce bir "
+    "fotoğrafını çekmek, sonradan çıkacak bir anlaşmazlığı çözer. Hangisi?",
+    "Yanında gelen mektup daireyi ve iade edilecek adresi yazar; yoksa iletişim sayfasında bir tane "
+    "vardır ve telefonla hangisi olduğu kesinleşir. Mektup sende mi?",
 )
 
 def _said(text):

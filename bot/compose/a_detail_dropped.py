@@ -150,14 +150,14 @@ A_QUOTED_PRICE = re.compile(
     r"\b(?:quid|pounds|bucks|for the|for a|to do|to fit|to fix)\b")
 
 THE_OWED = (
-    "Is that what is overdue, or the bill itself?",
-    "Is that the whole of it, or the first of it?",
-    "What happens if it waits until next month?",
+    "Gecikmiş olan o mu, yoksa faturanın kendisi mi?",
+    "Hepsi bu mu, yoksa daha ilki mi?",
+    "Bir sonraki aya kalırsa ne olur?",
 )
 THE_QUOTED_PRICE = (
-    "Is that in writing, and does it include the parts?",
-    "Would a second quote be easy to get?",
-    "Is that a firm quote or a guess they could add to?",
+    "Bu yazılı mı ve parçalar dahil mi?",
+    "İkinci bir teklif almak kolay olur mu?",
+    "Bu kesin bir teklif mi, yoksa üzerine ekleyebilecekleri bir tahmin mi?",
 )
 
 # Somebody else said or did something, and the person is telling the bot about it. What helps is
@@ -174,9 +174,9 @@ A_PERSON_DID = re.compile(
 # shifts off the rota again" says what it was about, so the question reads as though nobody had
 # listened. These three fit any line about what somebody did.
 THE_PERSON_DID = (
-    "And how did that leave you?",
+    "Peki bu seni nasıl bıraktı?",
     "What did you say back?",
-    "Has it been like this a while, or is it new?",
+    "Bir süredir mi böyle, yoksa yeni mi?",
 )
 
 # Two things weighed against each other out loud: "the flat i saw is smaller but it is closer to
@@ -187,9 +187,9 @@ A_COMPARISON = re.compile(
     r"[^.?!]{0,40}?\b(?:but|though|although|whereas)\b")
 
 THE_COMPARISON = (
-    "Which of the two would you notice more in a year?",
-    "So which way are you leaning?",
-    "What would make it an easy choice?",
+    "Bir yıl sonra hangisini daha çok fark edersin?",
+    "Peki hangi tarafa yatıyorsun?",
+    "Onu kolay bir seçim yapacak ne olurdu?",
 )
 
 # A day greeted with a sigh: "monday again". Not a question about the calendar, so nothing to look
@@ -201,85 +201,85 @@ A_DAY_SIGHED = re.compile(
     r"weekend is over|back to reality)\b")
 
 THE_DAY_SIGHED = (
-    "What is on today that you are not looking forward to?",
-    "Is it the day, or what is waiting on the other side of it?",
-    "What would make today easier?",
+    "Bugün olup da iple çekmediğin ne var?",
+    "Gün mü, yoksa onun öbür tarafında seni bekleyen şey mi?",
+    "Bugünü kolaylaştıracak ne olurdu?",
 )
 THE_LOAD = (
-    "What is the bit of it that is taking the time?",
-    "Which of it could come off the list?",
-    "What is the one thing you would drop if you could?",
+    "Zamanını alan kısmı ne?",
+    "Hangisi listeden çıkabilir?",
+    "İmkânın olsa bırakacağın tek şey ne?",
 )
 # A hedged read of a person is not a hedged read of a thing. "i think my ex wants to leave me alone"
 # wants to know what has been said or done; "i think its the pump" is somebody telling you their
 # diagnosis, and "what has actually been said or done so far?" asks them about a conversation that
 # never happened. The person-shaped question is kept for the person-shaped lines only.
 THE_HEDGED_READ = (
-    "What has made you think that?",
-    "What would you do about it if you were sure?",
+    "Sana bunu düşündüren ne oldu?",
+    "Emin olsan ne yapardın?",
 )
 THE_HEDGED_READ_OF_A_PERSON = THE_HEDGED_READ + (
-    "And what has actually been said or done so far?",
+    "Peki şu ana kadar gerçekte ne söylendi ya da ne yapıldı?",
 )
 THE_WORK_STUCK = (
-    "Is it the work itself, the people, or what it pays?",
-    "What would have to change for it to be bearable?",
-    "How long has it been like this?",
+    "İşin kendisi mi, insanlar mı, yoksa ödediği para mı?",
+    "Katlanılır olması için neyin değişmesi gerekir?",
+    "Ne zamandır böyle?",
 )
 
 THE_FIGURE_ALONE = (
-    "I've got that figure. Is it what you have to spend, or what it is going to cost?",
-    "Noted - and is that on its own, or is there more going out on top of it?",
-    "Got that down. What is it for: the thing itself, or everything around it?",
+    "Rakamı aldım. Harcayacağın tutar mı, yoksa mal olacağı tutar mı?",
+    "Not ettim — bu tek başına mı, yoksa üstüne çıkan başka masraflar da var mı?",
+    "Yazdım. Ne için: şeyin kendisi mi, yoksa etrafındaki her şey mi?",
 )
 THE_FIGURE_THEIRS = {
     "rent": (
-        "Is that with the bills in it, or on top of them?",
-        "And is that the whole of it, or is there service charge and council tax as well?",
+        "Faturalar bunun içinde mi, yoksa üstüne mi?",
+        "Hepsi bu mu, yoksa aidat ve emlak vergisi de var mı?",
     ),
     "mortgage": (
-        "Is that the fixed rate, and how long is left on it?",
-        "Is that on its own, or with the insurance and the rest?",
+        "Sabit oran bu mu ve üzerinde ne kadar kaldı?",
+        "Tek başına mı, sigorta ve gerisiyle birlikte mi?",
     ),
     "pay": (
-        "Is that before tax or what lands in your account?",
-        "And is that for the hours you want, or more than you want?",
+        "Vergiden önce mi, yoksa hesabına geçen mi?",
+        "İstediğin saatler için mi, yoksa istediğinden fazla mı?",
     ),
     "budget": (
-        "What does that have to cover?",
-        "What is the one thing in it you would not cut?",
+        "Bunun nelere yetmesi gerekiyor?",
+        "İçinden kesmeyeceğin tek şey ne?",
     ),
     "savings": (
-        "Is that everything you have put by, or is there more elsewhere?",
-        "What are you keeping it for?",
+        "Biriktirdiğin her şey bu mu, yoksa başka yerde de var mı?",
+        "Ne için tutuyorsun?",
     ),
     "bills": (
-        "Which of them is the one that has gone up?",
-        "Is that every month, or is it a bill that landed all at once?",
+        "Hangisi artan?",
+        "Her ay mı, yoksa tek seferde gelen bir fatura mı?",
     ),
     "loan": (
-        "How long is left on it, and is the rate fixed?",
-        "Is that the payment or what is still owed?",
+        "Üzerinde ne kadar kaldı ve oran sabit mi?",
+        "Ödeme mi, yoksa hâlâ borçlu olunan mı?",
     ),
 }
 THE_FIGURE_THEIRS_DEFAULT = (
-    "Is that on its own, or does it cover the rest as well?",
-    "And does that go up at any point, or is it fixed?",
+    "Tek başına mı, yoksa gerisini de kapsıyor mu?",
+    "Bir noktada artıyor mu, yoksa sabit mi?",
 )
 THE_BODY = (
-    "How long has it been like that, and what makes it worse?",
-    "Does anything ease it - rest, heat, or a painkiller?",
-    "And is it there all the time, or does it come and go?",
+    "Ne zamandır böyle ve ne kötüleştiriyor?",
+    "Bir şey iyi geliyor mu — dinlenme, sıcak, ağrı kesici?",
+    "Hep mi var, yoksa gelip gidiyor mu?",
 )
 THE_THING_FAILING = (
-    "What have you tried on it so far?",
-    "How long has it been doing that?",
-    "Is it doing it all the time, or only now and then?",
+    "Şimdiye kadar ne denedin?",
+    "Ne zamandır bunu yapıyor?",
+    "Her zaman mı yapıyor, yoksa ara sıra mı?",
 )
 THE_DAY_WITH_SOMETHING_ON = (
     "How many are you having?",
-    "What has to be ready before then?",
-    "What is the part you are least sure about?",
+    "Ondan önce neyin hazır olması gerekiyor?",
+    "En az emin olduğun kısım ne?",
 )
 # A pair the line itself named - "torn between", "the two", "either", "one or the other" - can be
 # asked about as a pair. A line that names no options at all cannot: "i dont know where to go" was
@@ -289,13 +289,13 @@ A_PAIR_NAMED = re.compile(
     r"\b(?:torn\s+between|between|the\s+two|both|either|one\s+or\s+the\s+other|"
     r"which\s+one|this\s+or\s+that)\b")
 THE_DECISION_PAIR = (
-    "What are the two you are weighing up, and what does each one cost you?",
-    "Which of the two would you pick if nobody else had an opinion?",
+    "Tarttığın iki şey ne ve her biri sana neye mal oluyor?",
+    "Kimsenin fikri olmasa hangisini seçerdin?",
 )
 THE_DECISION_STUCK = (
-    "What is the thing that makes it hard to choose?",
-    "Which way would you go if nobody else had an opinion?",
-    "What would you need to know first, to pick one?",
+    "Seçmeyi zorlaştıran şey ne?",
+    "Kimsenin fikri olmasa hangi yolu tutardın?",
+    "Birini seçmek için önce neyi bilmen gerekir?",
 )
 
 
