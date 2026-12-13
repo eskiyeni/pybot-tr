@@ -813,27 +813,32 @@ Türkçe dönüyor ("Dinliyorum — işe yarıyorsa daha fazlasını anlat.").
 | `compose/fallback_pools.py` | 0 (düzyazı yok) | — |
 
 **Sıradaki adım (tek komutla başlanır):**
-`python listbatch.py bot/modules/chat.py 0 60` → `chat.py` kalanı
-(~280 dize; fıkra havuzu hariç). Sonra `bot/memory/`, sonra
-`bot/knowledge/` büyük dosyaları.
+`python listbatch.py bot/memory/store_replies.py 0 40` → kalan
+`store_replies.py`, sonra `store_lines.py`, `tried.py`,
+`passing_the_time.py`; ardından `bot/knowledge/` büyük dosyaları.
 
-### Durum (2026-12-13 akşamı, `progress.py`)
+### Durum (2026-12-13 gece, `progress.py`)
 
 | Dizin | Dize | Türkçe | % |
 |---|---:|---:|---:|
 | `bot/knowledge` | 15.093 | 1.177 | 7,8% |
 | `bot/compose` | 3.937 | 3.222 | **81,8%** |
-| `bot/modules` | 1.634 | 991 | **60,6%** |
-| `bot/memory` | 1.269 | 7 | 0,6% |
-| **TOPLAM** | **21.939** | **5.399** | **24,6%** |
+| `bot/modules` | 1.633 | 1.271 | **77,8%** |
+| `bot/memory` | 1.253 | 158 | 12,6% |
+| **TOPLAM** | **21.922** | **5.830** | **26,6%** |
 
 **`bot/compose/` bitti** — dizinde çevrilecek düzyazı kalmadı.
 
-**`bot/modules/` kalanı:** `chat.py` (~280), `grief.py` bitti,
-`carers_turn.py` bitti, `dreams.py` bitti, `answers.py` bitti.
-Kalan küçük dosyalar: `favourites.py` (3 dize, ertelendi — cümle
-`"Your favourite " + asked` biçiminde ve `asked` İngilizce isim taşıyor),
-`memory_store.py` (3 dize, aynı gerekçe).
+**`bot/modules/` neredeyse bitti:** `chat.py` tamamen çevrildi
+(fıkra havuzu Türkçe özgün şakalarla değişti). Kalan yalnızca ertelenen
+`favourites.py` (3 dize — cümle `"Your favourite " + asked` biçiminde ve
+`asked` İngilizce isim taşıyor) ve `memory_store.py` (aynı gerekçe).
+
+**`bot/memory/` başladı:** `ack.py` (tamam), `warmth.py` (tamam),
+`store_replies.py` (büyük kısmı), `store_lines.py` (`RETRACT_SAY` ve
+ilgili cümleler). Kalanlar: `store_replies.py` (~95), `store_lines.py`
+(~89), `tried.py` (42), `passing_the_time.py` (41), `stuck.py` (37),
+`trips.py` (30) ve küçük dosyalar.
 
 **Çözüldü (2026-12-13):** `chat.py` fıkra havuzu (`JOKES`, `SHORT_JOKES`,
 ~22 dize) İngilizce kelime oyunlarından arındırıldı. Yerine tamamen Türkçe,
