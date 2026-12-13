@@ -3567,7 +3567,7 @@ def _detail_they_left_out(memory, low):
     if _the_answer_already_gives(detail, memory):
         return None
     if detail == "money" and re.search(r"\bcost\b", line):
-        return "You didn't say what it cost - how much was it?"
+        return "Ne kadara mal olduğunu söylemedin — kaça aldın?"
     ask = _turned(line)
     if not ask:
         return None
@@ -4667,13 +4667,13 @@ def _respond(text, memory):
             # off, then" reads as a machine reading a note aloud. The two are told apart by shape,
             # not length: a sentence starts with who is doing it.
             if SAID_AS_A_SENTENCE.match(gone):
-                return pick(["That plan is off, then \u2014 where are you going?",
-                             "Right, that one is off the record \u2014 where are you headed?",
-                             "Scratch that trip, then \u2014 where is it now?"], memory)
+                return pick(["O plan iptal, öyleyse — peki nereye gidiyorsun?",
+                             "Peki, o kayıttan çıktı — nereye gidiyorsun?",
+                             "O gezmeyi silelim, öyleyse — şimdi nerede?"], memory)
             shown = gone[:1].upper() + gone[1:]
-            return pick([shown + " is off, then \u2014 where are you going?",
-                         "Not " + shown + ", then. Where are you headed?",
-                         "Right, " + shown + " is dropped \u2014 where is it now?"], memory)
+            return pick([shown + " iptal, öyleyse — peki nereye gidiyorsun?",
+                         "Peki, " + shown + " değil. Nereye gidiyorsun?",
+                         "Tamam, " + shown + " gitti — şimdi nerede?"], memory)
         return None
     # "when am I moving?", "when is she due?" name a thing and not the date: the date is in the
     # line that stated it, so it comes back on its own. The helper refuses every ask it cannot
@@ -4884,12 +4884,12 @@ def _respond(text, memory):
     # "what have i got in the diary" is the ask about what is coming up and keeps its answer.
     place = _their_place(low)
     if place:
-        return pick(["I can\u2019t see inside your " + place + ", so tell me what\u2019s in there and "
-                     "I\u2019ll tell you what it will make",
-                     "I\u2019ve no way of knowing what\u2019s in your " + place + ": say what\u2019s in "
-                     "it and I\u2019ll find you something to cook",
-                     "Nothing in your " + place + " I can see from here. Tell me what\u2019s in it and "
-                     "I\u2019ll work something out"], memory).rstrip(".") + "."
+        return pick(["Senin " + place + " — içinde ne olduğunu buradan göremem, ne varsa söyle, "
+                     "sana ne yapacağını söyleyeyim",
+                     "Senin " + place + " — içinde ne olduğunu bilmemin yolu yok: ne varsa söyle, "
+                     "sana yapacak bir şey bulayım",
+                     "Senin " + place + " — buradan görebildiğim bir şey yok. İçinde ne varsa söyle, "
+                     "bir çaresine bakarım"], memory).rstrip(".") + "."
     # "whats my sisters name" is the same kind of ask as "how old is my son": the name was given
     # with the person, so the store answers it, and without this it fell to the search hedge.
     counted = _kids_reply(memory, low)
@@ -5034,8 +5034,7 @@ def _respond(text, memory):
         # A person the chat knows is answered above, by their own age.
         theirs = re.search(r"\b(?:she|her)\b|\b(?:he|him)\b", low)
         if theirs and not _person_from_pronoun(low, memory):
-            return ("You haven't told me how old she is." if re.search(r"\b(?:she|her)\b", low)
-                    else "You haven't told me how old he is.")
+            return "Bana onun kaç yaşında olduğunu söylemedin."
         return _age_reply(memory)
     # A part of an animal they have already described, asked about with a pronoun or the word
     # for it: "how old is he", "what did i say his age was", "what breed is he". The chat holds
@@ -5447,7 +5446,7 @@ def _name_reply(memory, low=""):
         # whatever the wording of the line happens to look like: every "I don't know it" line is
         # the same shape, and the age ask must not open the door for a name.
         memory["asked_for"] = "name"
-        return pick(["You haven't told me your name yet.", "I don't know it yet — you haven't said."],
+        return pick(["Bana henüz adını söylemedin.", "Henüz bilmiyorum — söylemedin."],
                     memory)
     return pick(["You're " + who + ".", who + " — you told me.", "Your name's " + who + "."], memory)
 
@@ -5876,6 +5875,10 @@ def _plans_reply(memory, low):
 
 THEIR_PLACES = frozenset("fridge freezer cupboard cupboards pantry larder".split())
 
+# Konuşulan yer adı Türkçe söylenir; anahtar İngilizce kalır (girdi İngilizce çözümleniyor).
+_PLACE_SAY = {"fridge": "buzdolabı", "freezer": "dondurucu", "cupboard": "dolap",
+              "cupboards": "dolaplar", "pantry": "kiler", "larder": "kiler"}
+
 IN_A_PLACE = re.compile(r"\bwhat (?:have|has) (?:i|we) got (?:in|on) (?:the|my|our)\s+(\w+)")
 
 IN_MY_PLACE = re.compile(r"\bwhat(?:'s| is|s)?\s+(?:in|on) (?:the|my|our)\s+(\w+)")
@@ -5888,9 +5891,9 @@ def _their_place(low):
     for pattern in (IN_A_PLACE, IN_MY_PLACE):
         found = pattern.search(low)
         if found and found.group(1) in THEIR_PLACES:
-            return found.group(1)
+            return _PLACE_SAY.get(found.group(1), found.group(1))
     if FOR_A_MEAL.search(low):
-        return "fridge"  # what to have for dinner is answered from what is in it
+        return "buzdolabı"  # what to have for dinner is answered from what is in it
     return None
 
 def _naming_words(text):
@@ -6156,8 +6159,8 @@ def _job_reply(memory, where=False):
         # kept was answered "You said you live in Leeds", which answers a different question.
         # The honest line below says the store has no job, which is what was asked.
         return "You said you live in " + city + "."
-    return _deny(memory, "job", pick(["You haven't told me what you do yet.",
-                                      "I don't know your job — you haven't said."], memory))
+    return _deny(memory, "job", pick(["Bana henüz ne iş yaptığını söylemedin.",
+                                      "İşini bilmiyorum — söylemedin."], memory))
 
 def _yours(value):
     """The value said back with their own words turned round: "for myself" -> "for yourself"."""
@@ -6280,11 +6283,11 @@ def _places_reply(memory, low):
                         memory)
         origin = known.get("from")
         if isinstance(origin, str) and origin:
-            return pick(["You haven't told me where you were born — you're from " + origin + ".",
-                         "I don't know where you were born. You told me you're from " + origin + "."],
-                        memory)
-        return pick(["You haven't told me where you were born.",
-                     "I don't know that one — you haven't said where you were born."], memory)
+            return pick(["Nerede doğduğunu söylemedin — yalnızca şunu biliyorum: " + origin + ".",
+                         "Nerede doğduğunu bilmiyorum. Bildiğim tek şey, " + origin
+                         + " taraflarından geldiğin."], memory)
+        return pick(["Nerede doğduğunu söylemedin.",
+                     "Onu bilmiyorum — nerede doğduğunu söylemedin."], memory)
     if re.search(r"\bhometown\b", low):
         return _from_reply(memory)
     if GROWN_UP_ASK.search(low):
@@ -6313,20 +6316,19 @@ def _places_reply(memory, low):
         if cities:
             places = cities
     if not places:
-        return _deny(memory, "place", "You haven't mentioned a place yet.")
+        return _deny(memory, "place", "Henüz bir yerden bahsetmedin.")
     if re.search(r"\bwhere (?:do|does) (?:i|we) live\b|\bwhere am i (?:living|based)\b", low):
         # They asked where they live and never said: the place they named is not an answer.
         # A place they are from is the one thing worth naming here, and saying it keeps the
         # two questions apart: "im from cork" does not answer "where do i live?".
-        origin = known.get("from")
         if isinstance(origin, str) and origin:
-            return pick(["You haven't told me where you live — I know you're from " + origin + ".",
-                         "I don't know where you live. You're from " + origin + ", that I do know."],
+            return pick(["Nerede yaşadığını söylemedin — yalnızca şunu biliyorum: " + origin + ".",
+                         "Nerede yaşadığını bilmiyorum. Ama şunu biliyorum: " + origin + "."],
                         memory)
-        return ("You haven't told me where you live. You mentioned " + places[0] + "."
+        return ("Nerede yaşadığını söylemedin. Şundan bahsetmiştin: " + places[0] + "."
                 if len(places) == 1 else
-                "You haven't told me where you live. You mentioned " + places[0] + ", then "
-                + ", ".join(places[1:]) + ".")
+                "Nerede yaşadığını söylemedin. Önce " + places[0] + ", sonra da "
+                + ", ".join(places[1:]) + " dedin.")
     first = places[0]
     rest = [p for p in places[1:] if p != first]
     if rest:
@@ -6341,10 +6343,11 @@ def _grown_up_reply(memory):
         return pick(["You grew up in " + origin + ".",
                      origin + " — that's where you grew up."], memory)
     if isinstance(city, str) and city:
-        return pick(["You haven't said where you grew up — I know you live in " + city + ".",
-                     "Not sure where you grew up. You mentioned " + city + " though."], memory)
-    return pick(["You haven't said where you grew up yet.",
-                 "I don't know that one — you haven't told me where you grew up."], memory)
+        return pick(["Nerede büyüdüğünü söylemedin — yaşadığın yeri biliyorum: " + city + ".",
+                     "Nerede büyüdüğünden emin değilim. Ama " + city + " dediğini hatırlıyorum."],
+                    memory)
+    return pick(["Nerede büyüdüğünü henüz söylemedin.",
+                 "Onu bilmiyorum — nerede büyüdüğünü söylemedin."], memory)
 
 def _from_reply(memory):
     """Where they are from, which is a different question from where they live now."""
@@ -6358,10 +6361,11 @@ def _from_reply(memory):
         return pick(["You're from " + origin + ".", origin + " — you told me you're from there."],
                     memory)
     if city:
-        return pick(["You haven't said where you're from — I know you live in " + city + ".",
-                     "Not sure where you're from. You mentioned " + city + " though."], memory)
-    return pick(["You haven't said where you're from yet.",
-                 "I don't know that one — you haven't said."], memory)
+        return pick(["Nereden geldiğini söylemedin — yaşadığın yeri biliyorum: " + city + ".",
+                     "Nereden geldiğinden emin değilim. Ama " + city + " dediğini hatırlıyorum."],
+                    memory)
+    return pick(["Nereden geldiğini henüz söylemedin.",
+                 "Onu bilmiyorum — söylemedin."], memory)
 
 def _is_are(who):
     return " are " if _plural_person(who) else " is "
@@ -6423,8 +6427,10 @@ def _no_diet(who):
     """
     if str(who or "").strip().lower() == "baby":
         return None
-    return ("You haven't told me what " + (("your " + who) if who else "they") + _eats(who)
-            + " \u2014 tell me and I'll plan the meals round it.")
+    subject = "" if not who else ("onların" if _plural_person(who) else _their_own(who))
+    dative = "sana" if not who else ("onlara" if _plural_person(who) else "ona")
+    return ("Bana " + subject + " ne yediğini söylemedin"
+            + " — söyle, yemekleri " + dative + " göre planlayayım.")
 
 def _a_condition_rules_out(condition):
     """Whether a condition rules a food out, by the bot's own table: coeliac is gluten.
@@ -6686,7 +6692,7 @@ def _a_take_back_said_back(line, gone):
         rest = re.sub(r"^(?:i|we)(?:'ve|ve|\s+have|\s+had)?\s+", "", said, flags=re.I)
         return "You told me you " + " ".join(rest.split()) + "."
     if str(gone).strip().lower() in ("diet", "dieting", "on a diet"):
-        return "You told me you're not on a diet any more."
+        return "Sana artık diyette olmadığını söylemiştin."
     if NEGATED_SAID.search(said):
         # "im not vegetarian" is a fact about now, not a take-back of one they had: restating the
         # negative is true, and "you stopped being vegetarian" says they once were.
@@ -6899,9 +6905,9 @@ def _diet_reply(memory, low=""):
             # saying "You told me you're allergic to nuts" to "what do i eat" answers nothing.
             left_out, said_so = _what_a_dinner_has_to_leave_out(memory)
             if left_out:
-                return ("Nothing with " + _say_a_list(left_out) + " in it — " +
-                        " and ".join(said_so) + ". Tell me what is in the fridge and I'll pick "
-                        "a dinner around it.")
+                return ("İçinde " + _say_a_list(left_out) + " olan bir şey yok — " +
+                        " ve ".join(said_so) + ". Buzdolabında ne varsa söyle, ona göre bir "
+                        "akşam yemeği seçeyim.")
         kept = _food_facts(memory)
         if kept:
             # The store holds what they cannot eat, so a denial would be false whatever the
@@ -6930,7 +6936,7 @@ def _diet_reply(memory, low=""):
             # because the take-back emptied it, and the honest answer is their own take-back
             # said back rather than denying the whole thing.
             return _a_take_back_said_back(take_back, gone)
-        return _deny(memory, "diet", "You haven't told me about your diet.",
+        return _deny(memory, "diet", "Bana diyetinden bahsetmedin.",
                      own=_their_own_diet)
     diet = str(diet)
     if MEAL_WANTED.search(str(low or "")) and not DIET_FACT_ASK.search(str(low or "")):
@@ -6939,9 +6945,9 @@ def _diet_reply(memory, low=""):
         # question nobody asked, in the words they used to ask it.
         left_out, said_so = _what_a_dinner_has_to_leave_out(memory)
         if left_out:
-            return ("Nothing with " + _say_a_list(left_out) + " in it \u2014 " +
-                    " and ".join(said_so) + ". Tell me what is in the fridge and I'll pick a "
-                    "dinner around it.")
+            return ("İçinde " + _say_a_list(left_out) + " olan bir şey yok — " +
+                    " ve ".join(said_so) + ". Buzdolabında ne varsa söyle, ona göre bir "
+                    "akşam yemeği seçeyim.")
         return None
     if diet.startswith("no "):
         return "You told me you don't " + _diet_how(diet) + " " + diet[3:] + "."
@@ -7339,8 +7345,8 @@ def _limit_reply(memory, low=""):
         # denies the turn before. The honest line is only for a chat that said nothing at all.
         if _said_a_limit(memory):
             return None
-        return ("You haven't told me anything you can't have. Say what to keep out of your food "
-                "and I'll stick to it.")
+        return ("Bana neyi yiyemeyeceğini söylemedin. Yemeğinden neyi uzak tutacağımı "
+                "söyle, ona uyarım.")
     # Every limit the store keeps is about food, so it is said as the food it rules out: "what
     # can't i have" and "what should i avoid" are the same ask as "what can't i eat".
     clauses = []
@@ -7838,9 +7844,9 @@ def _kids_reply(memory, low):
     if isinstance(held, int) and held == 0 and not isinstance(held, bool):
         # A person who said they have none has answered the question: "i dont have any kids" then
         # "how many kids do i have" was told "You haven't told me how many kids you have yet".
-        return _vary(["You told me you don't have any kids.",
-                      "None \u2014 you said you don't have any.",
-                      "You said you haven't got any kids."], memory)
+        return _vary(["Bana çocuğun olmadığını söylemiştin.",
+                      "Yok — hiç olmadığını söylemiştin.",
+                      "Çocuğun olmadığını söyledin."], memory)
     if held is None:
         # A child named without an age ("my son is four" said in words) is in `people` and not in
         # `others`, and it is still a child they have told us about.
@@ -7852,24 +7858,22 @@ def _kids_reply(memory, low):
                      if str(who).lower() in CHILD_RELATIONS]
         if named:
             who = str(named[0].get("who") or "child").lower()
-            return _vary(["You've mentioned your " + who
-                          + " \u2014 how many have you got altogether?",
-                          "I know about your " + who + ", but not a number. How many have you "
-                          "got in all?"], memory)
+            own = "çocuklarından" if _plural_person(who) else _their_own(who)
+            return _vary(["Bana " + own + " bahsetmiştin — toplam kaç çocuğun var?",
+                          "Kaç çocuğun olduğunu bilmiyorum; " + own + " bahsetmiştin ama "
+                          "sayı vermedin."], memory)
         # Their own children, not something to look up: the honest answer is that they have not
         # said, rather than a hedge about searching online for their own life.
-        return _vary(["You haven't told me how many kids you have yet.",
-                      "I don't have a number from you \u2014 how many have you got?",
-                      "You haven't said how many children you've got."], memory)
+        return _vary(["Bana kaç çocuğun olduğunu henüz söylemedin.",
+                      "Senden bir sayı almadım — kaç tane var?",
+                      "Kaç çocuğun olduğunu söylemedin."], memory)
     count = int(held)
     if count == 1:
-        return _vary(["You've got one kid.", "One kid, as you told me.",
-                      "You said you've got one kid."], memory)
-    word = NUMBER_WORDS.get(count, str(count))
-    kids = "children" if count == 2 else "kids"
-    return _vary(["You've got " + word + " " + kids + ".",
-                  word.capitalize() + " " + kids + " \u2014 that's what you told me.",
-                  "You said you've got " + word + " " + kids + "."], memory)
+        return _vary(["Bir çocuğun var.", "Bir çocuk, söylediğin gibi.",
+                      "Bir çocuğun olduğunu söylemiştin."], memory)
+    return _vary([str(count) + " çocuğun var.",
+                  "Söylediğin gibi: " + str(count) + " çocuk.",
+                  str(count) + " çocuğun olduğunu söylemiştin."], memory)
 
 def _and_list(words):
     """The words as one phrase: "nuts", "mum and dad", "Meg, Dan and Sam"."""
@@ -8304,10 +8308,11 @@ def _about_a_person_reply(memory, low, text=""):
         # The person is known to the chat only by name ("my sister is coming on friday"), or
         # not at all: there is nothing to say back, so the store says so instead of hedging. The
         # second ask in a row is answered as a second ask, not with the same line in other words.
+        own = "onlardan" if _plural_person(who) else _their_own(who)
         if ABOUT_PERSON_MORE.search(str(text or "")):
-            return "You haven't told me anything about your " + who + " yet."
-        return _vary(["You haven't told me anything about your " + who + " yet.",
-                      "Nothing on your " + who + " so far \u2014 tell me and I'll keep it."],
+            return "Bana " + own + " hakkında henüz bir şey söylemedin."
+        return _vary(["Bana " + own + " hakkında henüz bir şey söylemedin.",
+                      "Bende " + own + " dair bir şey yok — söyle, tutayım."],
                      memory)
     subject = "Your " + who + ((" " + named) if named and clauses else "")
     facts = ""
@@ -8522,10 +8527,10 @@ def _a_pregnancy_of_their_own(text, memory, low):
         return _vary([line.format(weeks=weeks) for line in PREGNANT_OWN_SAY], memory)
     # A length nobody said is not one to invent: the pregnancy is said back without it, and the
     # ask about how far along answers honestly that it was never given.
-    return _vary(["Good to know — I'll keep the drink out of anything I suggest, and the weeks "
-                  "are worth telling me if you want a meal plan that fits them.",
-                  "Noted, and congratulations. Nothing alcoholic in anything I suggest; say if "
-                  "you want a hand with what to cook."], memory)
+    return _vary(["Bunu bilmek iyi oldu — önerdiğim hiçbir şeyde içki olmayacak; yemek "
+                  "planı haftalara uysun istiyorsan kaç haftalık olduğunu söylemeye değer.",
+                  "Not aldım, tebrikler. Önerdiğim hiçbir şeyde alkol yok; ne pişireceğine "
+                  "yardım istersen söyle."], memory)
 
 def _a_state_told(text, memory, low):
     """A state of another person, said back: "Noted - your wife is pregnant..."
@@ -8941,13 +8946,13 @@ def _this_too(who, kind, value):
 
 def _isnt_this_too(who, kind, value):
     if kind == "allergies":
-        said = "allergic to " + _and_list(value)
+        said = _and_list(value) + " alerjisi"
     elif isinstance(value, list):
         said = str(value[0])
     else:
         said = str(value)
-    negative = " aren't " if _plural_person(who) else " isn't "
-    return ("Your " + who + negative + said + ", then - good to know. It's just you I'll plan for.")
+    return ("Senin " + _their_own(who) + " " + said + " değil, öyleyse — iyi oldu bilmek. "
+            "Yemekleri yalnızca sana göre planlarım.")
 
 WHAT_ABOUT_A_FOOD = re.compile(
     r"^\W*(?:and\s+|what\s+about\s+|how\s+about\s+|ok\s+with\s+)?([a-z][a-z' -]{2,30})\s*\??$",
@@ -9211,14 +9216,13 @@ def _nothing_kept_about_them(low):
     """
     pronoun = _the_pronoun_in(low)
     if OTHER_FACT.search(str(low or "")):
-        theirs = {"she": "hers", "he": "his"}.get(pronoun, "theirs")
-        return ("You haven't told me about an allergy of " + theirs
-                + " yet \u2014 what is it? I'll keep it out of anything I suggest.")
+        return ("Onun bir alerjisi olduğunu söylemedin — ne olduğunu söyle, önerdiğim "
+                "hiçbir şeyde bulundurmayayım.")
     if pronoun in ("she", "he"):
-        return ("You haven't told me how " + pronoun + " eats yet \u2014 what does " + pronoun
-                + " avoid? I'll plan the meals round it.")
-    return ("You haven't told me how they eat yet \u2014 what do they avoid? I'll plan the meals "
-            "round it.")
+        return ("Onun nasıl yediğini söylemedin — nelerden kaçınıyor? Yemekleri ona göre "
+                "planlayayım.")
+    return ("Onların nasıl yediğini söylemedin — nelerden kaçınıyorlar? Yemekleri onlara "
+            "göre planlayayım.")
 
 
 def _did_you_mean_the_person(memory, low):
@@ -9476,7 +9480,7 @@ def _weight_reply(memory):
     known = user(memory)
     weight = known.get("weight")
     if not weight:
-        return "You haven't told me what you weigh."
+        return "Bana kaç kilo olduğunu söylemedin."
     plain = "You weigh " + weight + "."
     if plain in {turn.get("bot") for turn in memory.get("turns") or []}:
         return _vary(["Still " + weight + ".", "You said " + weight + ".",
@@ -9519,7 +9523,7 @@ def _height_reply(memory):
     known = user(memory)
     height = str(known.get("height") or "").strip()
     if not height:
-        return "You haven't told me how tall you are."
+        return "Bana boyunu söylemedin."
     plain = "You're " + height + "."
     if plain in {turn.get("bot") for turn in memory.get("turns") or []}:
         return _vary(["Still " + height + ".", "You said " + height + ".",
@@ -9564,11 +9568,11 @@ def _fact_reply(memory, low, key=None):
         if theirs:
             return ("You haven't mentioned one for yourself \u2014 the allergy to "
                     + ", ".join(theirs) + " you mentioned was someone else's.")
-        return _deny(memory, "allergy", "You haven't mentioned an allergy to me.")
+        return _deny(memory, "allergy", "Bana alerjin olduğunu söylemedin.")
     if key == "budget" or "budget" in low:
         budget = known.get("budget")
         if not budget:
-            return _deny(memory, "budget", "You haven't told me a budget.")
+            return _deny(memory, "budget", "Bana bütçeni söylemedin.")
         # The first answer is the plain sentence; asked again, a different phrasing, because
         # the same sentence twice in a row reads like a machine.
         plain = "Your budget is " + budget + "."
@@ -9588,8 +9592,8 @@ def _fact_reply(memory, low, key=None):
         car = known.get("car")
         if car:
             return car_line(car)
-        return pick(["You haven't told me what you drive.",
-                     "I don't know your car \u2014 you haven't said."], memory)
+        return pick(["Bana ne kullandığını söylemedin.",
+                     "Arabanı bilmiyorum — söylemedin."], memory)
     pets = known.get("pets") or []
     gone = [p for p in (known.get("pets_gone") or []) if isinstance(p, dict)]
     asked = None
@@ -9694,7 +9698,7 @@ def _fact_reply(memory, low, key=None):
         if theirs:
             return ("I don't have " + _a(asked) + " from you \u2014 " + " and ".join(theirs)
                     + " is what I have.")
-    return "You haven't told me about a pet yet."
+    return "Bana henüz bir evcil hayvandan bahsetmedin."
 
 def _was_called(named):
     """The name of a pet that is gone: "Your cat was called Milly."."""
@@ -9902,8 +9906,8 @@ def _repeat_reply(memory, text=""):
                     if not named_thing.takes_back(turn.get("user"))]
         said = answered or said
     if not said:
-        return _vary(["I haven't said anything yet — you go first.",
-                      "Nothing from me so far. What would you like to talk about?"], memory)
+        return _vary(["Ben henüz bir şey söylemedim — önce sen başla.",
+                      "Benden bir şey çıkmadı. Ne hakkında konuşmak istersin?"], memory)
     line = str((memory.get("understood") or {}).get("text") or "")
     about = _hearing_again(said, line)
     if whole and (about is None or about.get("module") not in ANSWER_MODULES):
@@ -9916,15 +9920,15 @@ def _repeat_reply(memory, text=""):
     if about is None:
         # Nothing behind the ask: no answer and nothing that carried content, only a hello or a
         # nod. "Sure - Fair enough." is the bot promising the answer again and handing back a nod.
-        return _vary(["Nothing from me on that yet. What were you asking about?",
-                      "I haven't given you an answer on that yet. What is it you want to know?",
-                      "Nothing of mine to give back there yet - what was the question?"], memory)
+        return _vary(["Benden o konuda henüz bir şey yok. Neyi soruyordun?",
+                      "Sana o konuda henüz bir cevap vermedim. Neyi bilmek istiyorsun?",
+                      "Bende geri verecek bir şey yok henüz — soru neydi?"], memory)
     if (FIGURE_REPEAT.search(str(text or "")) and not re.search(r"\d", str(about.get("bot") or ""))
             and about.get("module") not in ANSWER_MODULES):
         # "im in a good mood" / "how long did you say": the ask names a length and the line it
         # would hand back has no length in it, so there is nothing to say again.
-        return _vary(["I haven't said a length yet - what are you timing?",
-                      "Nothing with a time in it from me so far. What are you looking at?"], memory)
+        return _vary(["Henüz bir süre söylemedim — neyin süresini tutuyorsun?",
+                      "Benden henüz içinde zaman olan bir şey çıkmadı. Neye bakıyorsun?"], memory)
     last = str(about.get("bot") or "")
     # Said back as it was, with only a short lead-in: a reply that already has quotes in it
     # ("Your first line was: ...") must not end up quoted twice, and asking twice must not
@@ -10072,13 +10076,13 @@ def _first_reply(memory):
     """The first line the person sent, the way a friend would recall how the chat began."""
     lines = _turn_lines(memory)
     if not lines or not lines[0][0]:
-        return _vary(["You haven't said anything yet, so this is the start.",
-                      "We're just beginning — you go first."], memory)
+        return _vary(["Henüz bir şey söylemedin, yani başlangıç burası.",
+                      "Daha yeni başlıyoruz — önce sen başla."], memory)
     said = [line for line, _ in lines if _worth_reporting(line)]
     if not said:
-        return _vary(["We've only just started — nothing of yours to look back on yet.",
-                      "Only hellos so far: your first proper line is still to come.",
-                      "Nothing of yours to report back yet — you've only said hello."], memory)
+        return _vary(["Daha yeni başladık — geriye bakacak bir şeyin yok henüz.",
+                      "Şimdiye kadar yalnızca selamlar: ilk ciddi satırın henüz gelmedi.",
+                      "Senden geri getirecek bir şey yok henüz — yalnızca merhaba dedin."], memory)
     first = said[0]
     options = ["You started with: \"" + _trim(first) + "\"",
                "Your first line was: \"" + _trim(first) + "\"",
@@ -10133,9 +10137,9 @@ def _what_i_said_about(memory, thing):
         # Nothing in the chat was about it. Saying so, and naming it, is the answer - the shrug
         # about not knowing enough told them nothing and asked nothing back.
         name = " ".join((thing or "").split())
-        return pick(["I don't think we've been over " + name + " yet - what do you want to know?",
-                     "We haven't got to " + name + " yet. Ask me and I'll say what I know.",
-                     name[:1].upper() + name[1:] + " hasn't come up yet - ask away."], memory)
+        return pick(["Sanırım " + name + " konusuna henüz girmedik — ne bilmek istiyorsun?",
+                     name + " konusuna henüz gelmedik. Sor, bildiğimi söyleyeyim.",
+                     name[:1].upper() + name[1:] + " henüz konu olmadı — sor bakalım."], memory)
     return None
 
 def _adds_something(said, asked):
@@ -10153,7 +10157,7 @@ def _first_bot_reply(memory):
     """The first thing the bot said, for "what was the first thing you said?"."""
     first = _first_sentence(history.first_bot_line(memory))
     if not first:
-        return "I haven't said anything yet — you go first."
+        return "Ben henüz bir şey söylemedim — önce sen başla."
     return _vary(["I opened with: \"" + first + "\"",
                   "My first line was: \"" + first + "\"",
                   "I started with: \"" + first + "\""], memory)
@@ -10178,7 +10182,7 @@ def _said_reply(memory):
     """The person's own last line, for "what did I just say?"."""
     last = last_user(memory)
     if not last:
-        return "That was your first line — there's nothing before it."
+        return "Bu senin ilk satırındı — ondan önce bir şey yok."
     # A recall said after a recall is about the thing the chat is on, not about the question just
     # asked: "my wife is a nurse" / "what did i just say about herpes" / "what did i tell you"
     # hands back the fact, and reading the previous question out instead ("you said: what did i
@@ -10240,9 +10244,9 @@ def _said_reply(memory):
         # handed back on its own it says nothing: "You said: \"no, june\"" leaves them to work
         # out what was corrected. What they said is the line with the correction in it.
         said = fixed_words.rstrip(" .!?")
-        return _vary(["You said " + said + " — you put me right on it.",
-                      "You said " + said + ", and that is the version I am going with.",
-                      "\"" + said + "\" — your first line, put right a moment later."], memory)
+        return _vary(["Sen " + said + " dedin — beni düzelttin.",
+                      "Sen " + said + " dedin, ben de bunu esas alıyorum.",
+                      "\"" + said + "\" — ilk satırın, bir an sonra düzeltilmiş hâli."], memory)
     return _vary(["You said: \"" + _trim(last) + "\"",
                   "Your last line was: \"" + _trim(last) + "\"",
                   "That was: \"" + _trim(last) + "\""], memory)
@@ -10390,8 +10394,8 @@ def _recall_reply(memory, low, text="", spoken=False):
         record = current(memory)
         if record and record.get("text") and not _about_this_chat(record["text"]):
             return _recall_quote(record["text"], memory, asked=_asks(record["text"]))
-        return pick(["You haven't told me anything about that yet.",
-                     "Nothing comes to mind \u2014 you haven't said."], memory)
+        return pick(["Bana bunun hakkında henüz bir şey söylemedin.",
+                     "Aklıma bir şey gelmiyor — söylemedin."], memory)
     # A line about the telling is not the thing told: "i told you about the damp" carries the
     # word and says nothing about the damp, so quoted back it answered "what did i say about the
     # damp" with the complaint that they had said it. It is kept apart rather than dropped: in a
@@ -10479,8 +10483,8 @@ def _recall_reply(memory, low, text="", spoken=False):
         return None
     # The thing is named back in the second person: a friend says "your mum", not "my mum".
     said = re.sub(r"^my\b", "your", shown).strip()
-    return pick(["You haven't said anything to me about " + said + " yet.",
-                 "You haven't mentioned " + said + " \u2014 say it and I'll keep it."], memory)
+    return pick(["Bana " + said + " hakkında henüz bir şey söylemedin.",
+                 "Söylemedin — " + said + " hakkında bir şey söylersen tutarım."], memory)
 
 JUDGING = frozenset((
     "wrong", "bad", "good", "best", "worst", "right", "nice", "like", "dislike", "much", "many",
@@ -10841,7 +10845,7 @@ def _age_reply(memory):
     # 6 is not an age anyone has ("i am 6 foot 2" is a height), so a number outside the range a
     # person can be is no answer at all, whatever an earlier line stored.
     if not age or not 1 <= age <= 120:
-        return pick(["You haven't told me your age yet.", "I don't know it — you haven't said."],
+        return pick(["Bana henüz yaşını söylemedin.", "Bilmiyorum — söylemedin."],
                     memory)
     return pick(["You told me you're " + str(age) + ".", str(age) + " — you said."], memory)
 
@@ -11089,8 +11093,9 @@ def _topic_reply(memory, low, again=False):
     if said_again and len(said_again.split()) < 2:
         said_again = None  # "and again" is not a thing the chat was on
     if "yesterday" in low:
-        said = (" In this one, you last said " + said_again + "." if said_again else "")
-        return "I don't keep yesterday's chat, sorry — each conversation starts fresh for me." + said
+        said = (" Bu sohbette en son şunu söylemiştin: " + said_again + "." if said_again else "")
+        return ("Dünkü sohbeti saklamıyorum, kusura bakma — her sohbet benim için sıfırdan "
+                "başlar." + said)
     if _names_its_thing(low):
         # "what was i saying about pasta earlier": the thing is named, so the chat can have moved
         # on since and the last turn is not the answer to it; the line that names the thing is.
@@ -11114,9 +11119,8 @@ def _topic_reply(memory, low, again=False):
     if carried:
         said_plan = _recap(carried) or ("You said: \"" + _trim(carried) + "\"")
         said_plan = said_plan.rstrip(".") + "."
-        return _vary([said_plan + " Want to carry on with it?",
-                      said_plan + " Where did you get to with it?",
-                      said_plan], memory)
+        return _vary([said_plan + " Devam etmek ister misin?",
+                      said_plan + " Nerede kalmıştın?", said_plan], memory)
     thing = thread.about(memory, _about_this_chat)
     if not _a_thing(thing):
         thing = None
@@ -11159,12 +11163,12 @@ def _topic_reply(memory, low, again=False):
             return "We were on " + plain + "."
     asked_of_me = _the_last_ask_about_the_bot(memory)
     if asked_of_me:
-        return _vary(["You asked " + asked_of_me + " - that is all we have been into so far. "
-                      "What else is on your mind?",
-                      "So far you have asked " + asked_of_me + ". Tell me something of your own "
-                      "and I will keep it.",
-                      "You asked " + asked_of_me + ". That is about all so far - what else are "
-                      "you wondering about?"], memory)
+        return _vary(["Sen " + asked_of_me + " diye sormuştun — şimdiye kadar konuştuğumuz "
+                      "tek şey bu. Aklında başka ne var?",
+                      "Şimdiye kadar sen " + asked_of_me + " diye sordun. Kendinden bir şey "
+                      "anlat, ben de tutayım.",
+                      "Sen " + asked_of_me + " diye sordun. Şimdiye kadar bundan ibaret — "
+                      "başka neyi merak ediyorsun?"], memory)
     # Nothing but "hi", "ok", "lol" so far: there is no subject yet, and naming one would be
     # a lie. `last` is deliberately not used here — a thin line is not something to carry on.
     return _vary(NOTHING_STARTED, memory)
@@ -11199,8 +11203,8 @@ def _asked_reply(memory):
     # question about the bot is said back in their own words, which is what the chat has covered.
     asked_of_me = _the_last_ask_about_the_bot(memory)
     if asked_of_me:
-        return "You asked " + asked_of_me + "."
-    return "You haven't asked me anything yet."
+        return "Sen " + asked_of_me + " diye sormuştun."
+    return "Bana henüz bir şey sormadın."
 
 SMALL_TALK_ONLY = frozenset("""hi hello hey morning afternoon evening night thanks thank cheers
 bye goodbye ok okay cool nice great good fine yeah yes no nah lol haha hmm well anyway
@@ -12157,12 +12161,12 @@ def _summary_reply(memory):
             # haven't told me about yourself" one turn after "im a bad mum" is the store telling
             # them it did not hear them, which is the one thing a chat that remembers cannot say:
             # the line is held, it is just not a fact to quote back.
-            return pick(["I've got that you're being hard on yourself, and no facts about you yet. "
-                         "What should I know?",
-                         "I have that you're being hard on yourself - and nothing about your life "
-                         "yet that I can say back.",
-                         "You've told me how you're feeling about yourself, and nothing about your "
-                         "life yet. What should I know?"], memory)
+            return pick(["Kendine çok yüklendiğini anladım, ama seninle ilgili henüz bir "
+                         "bilgim yok. Neyi bilmeliyim?",
+                         "Kendine yüklendiğini biliyorum — ama hayatına dair geri "
+                         "söyleyebileceğim bir şey yok henüz.",
+                         "Kendin hakkında nasıl hissettiğini söyledin, hayatına dair bir şey "
+                         "söylemedin. Neyi bilmeliyim?"], memory)
         # Nothing to quote is not the same as having heard nothing. "how do i clean the oven" /
         # "and the grill" / "what do you know about me" denied the whole chat ("you haven't told
         # me about yourself") when what it holds is the two questions, so the reply names the
@@ -12175,7 +12179,7 @@ def _summary_reply(memory):
                 "know?",
                 "No notes about you so far — you've had me on " + about + ". What should I know?"],
                 memory)
-        return "Not much yet — you haven't told me about yourself. What should I know?"
+        return "Henüz pek bir şey yok — bana kendinden bahsetmedin. Neyi bilmeliyim?"
     body = "; ".join(parts)
     # The same summary twice in a row reads like a machine: the lead-in moves instead.
     return pick(["So far I know " + body + ".",
@@ -12215,18 +12219,18 @@ def _topics_reply(memory):
     if not lines:
         return pick(NOTHING_STARTED, memory)
     if not light:
-        return pick(["We've been on something heavy, and I won't read it back to you. It is "
-                     "still here if you want to talk about it.",
-                     "What we've been on is heavy, so I'd rather not put it in quotation marks. "
-                     "Say more about it whenever you want."], memory)
+        return pick(["Ağır bir konudaydık ve onu sana geri okumayacağım. Konuşmak istersen "
+                     "hâlâ burada.",
+                     "Konuştuklarımız ağır, o yüzden tırnak içine almayı tercih etmem. Ne zaman "
+                     "istersen devam et."], memory)
     said = "; ".join(_quote(line, 60) for line in light)
     if len(light) < len(lines):
-        return pick(["We've been on " + said + ", and on something heavy I won't read back.",
-                     "Mostly " + said + ". There was something heavier too, and I have not "
-                     "forgotten it."], memory)
-    return pick(["We've been on " + said + ".",
-                 "Mostly " + said + ".",
-                 "Covered so far: " + said + "."], memory)
+        return pick(["Konuştuklarımız: " + said + "; okumayacağım daha ağır bir şey de vardı.",
+                     "Çoğunlukla " + said + ". Daha ağır bir şey de vardı ve onu unutmadım."],
+                    memory)
+    return pick(["Konuştuklarımız: " + said + ".",
+                 "Çoğunlukla " + said + ".",
+                 "Şimdiye kadar: " + said + "."], memory)
 
 def _first_sentence(text, limit=70):
     """The first sentence of `text`, cut to `limit`: what the bot opened with, not the whole
