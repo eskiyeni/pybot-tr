@@ -835,10 +835,11 @@ Kalan küçük dosyalar: `favourites.py` (3 dize, ertelendi — cümle
 `"Your favourite " + asked` biçiminde ve `asked` İngilizce isim taşıyor),
 `memory_store.py` (3 dize, aynı gerekçe).
 
-**Bilinçli ertelenen:** `chat.py` fıkra havuzu (1063-1084, ~22 dize).
-İngilizce kelime oyunları (nacho cheese, impasta, two-tired) birebir
-çevrilemiyor; Türkçe karşılık yazmak içerik uydurmak olur. Karar
-bekliyor: fıkralar atılsın mı, yoksa Türkçe muadilleriyle mi değişsin?
+**Çözüldü (2026-12-13):** `chat.py` fıkra havuzu (`JOKES`, `SHORT_JOKES`,
+~22 dize) İngilizce kelime oyunlarından arındırıldı. Yerine tamamen Türkçe,
+özgün ve telifsiz şakalar yazıldı; anahtar adlar (konu eşlemesi) korundu.
+Konu bulunamadığında dönen İngilizce kalıp da Türkçeleştirildi.
+İlgili commit: fıkra havuzu değişimi.
 
 **Araç notu:** `apply_generic.py` çok satırlı birleşik dizeleri
 (implicit concatenation) bozuyor — o durumda dosya elle düzenlenir.
