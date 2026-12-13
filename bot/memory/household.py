@@ -110,13 +110,13 @@ WITH_SOMEONE = (
     "Just you and {who}, the way you told me.",
 )
 ALONE = (
-    "On your own, you told me.",
-    "Just you, then \u2014 I'm glad of the company.",
-    "You live on your own, as far as I know.",
+    "Kendi başına yaşadığını söylemiştin.",
+    "Demek yalnız sen — sohbete sevindim.",
+    "Bildiğim kadarıyla kendi başına yaşıyorsun.",
 )
 NOT_SAID = (
-    "You haven't said who lives with you \u2014 who's there?",
-    "I don't know that yet. Who do you live with?",
+    "Seninle kimin yaşadığını söylemedin — evde kim var?",
+    "Onu henüz bilmiyorum. Kiminle yaşıyorsun?",
 )
 
 # The line that says who is at home, said back. It is worth one thing of its own, because the
@@ -155,25 +155,26 @@ THEIRS_NOT_SAID_WHO = (
 
 # A "should i ... more" after the fact about that person: little and often, said concretely.
 SHOULD_MORE = (
-    "Little and often beats long and rare: a short call on the same day each week is easier to "
-    "keep than a long one whenever there is time, and it is the one that gets counted on.",
-    "Yes \u2014 the regular short one does more than the long catch-up. Put it in the diary for the "
-    "same day each week and let it be dull; dull is what makes it last.",
+    "Az ve sık, uzun ve seyrekten iyidir: her hafta aynı gün yapılan kısa bir telefon, vakit "
+    "oldukça yapılan uzun bir telefondan daha kolay sürdürülür ve güvenilen de odur.",
+    "Evet — düzenli kısa olan, uzun hasret gidermeden daha çok iş yapar. Her hafta aynı güne "
+    "ajandana yaz ve sıkıcı olmasına izin ver; sürmesini sağlayan sıkıcılıktır.",
 )
 
 # The answer to the question, said back: a yes is somebody on their own a lot, a no is company.
 THEN_ALONE = (
-    "Then a standing time to ring {who} is worth more than a long catch-up now and then \u2014 "
-    "the same day each week, ten minutes, and it becomes a fixture rather than a good intention.",
-    "That is the hard part, the ordinary week on their own. A short call at the same time each "
-    "week does more than a long one whenever it can be fitted in.",
+    "Öyleyse {who} için düzenli bir arama saati, ara sıra yapılan uzun bir aramadan daha "
+    "değerlidir — her hafta aynı gün, on dakika; böylece iyi bir niyet değil, yerleşik bir şey "
+    "olur.",
+    "İşin zor kısmı o, kendi başına geçen sıradan hafta. Her hafta aynı saatte kısa bir telefon, "
+    "ne zaman denk gelirse yapılan uzun bir telefondan daha çok iş yapar.",
 )
 
 THEN_NOT_ALONE = (
-    "That is good \u2014 then it is the ordinary days that want the visits rather than the "
-    "occasions, and a standing one is the easiest kind to keep.",
-    "Good. Then what helps most is turning up on a dull Tuesday rather than a birthday \u2014 "
-    "the ordinary days are the ones that get long.",
+    "Bu iyi — öyleyse istenen ziyaretler özel günler değil sıradan günler; düzenli olanı da en "
+    "kolay sürdürülen tür.",
+    "Güzel. Öyleyse en çok işe yarayan şey doğum gününde değil sıkıcı bir salı günü kapıyı "
+    "çalmaktır — uzayan günler sıradan günlerdir.",
 )
 
 # The same ask, answered from what the chat was told. It is the second time the fact has been
