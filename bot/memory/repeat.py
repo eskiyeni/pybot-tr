@@ -1889,16 +1889,16 @@ ALREADY_SHORT = (
 # Asked for a short version of a short answer they have already had in pieces: there is nothing
 # left to hand back, and reading the answer out again is the one thing a shorter answer is not.
 NO_SHORTER_STILL = (
-    "That is the short version - there is nothing left in it to take out.",
-    "Nothing left to cut: every part of that answer you have now had on its own.",
+    "Kısa hâli bu — içinden çıkarılacak bir şey kalmadı.",
+    "Kesilecek bir şey yok: o cevabın her parçasını artık tek tek aldın.",
 )
 
 # A request for less on the first turn of a chat names nothing to cut down. The search hedge is
 # the wrong answer to it: there is nothing to look up, and "I don't know enough to answer that"
 # reads as a refusal to a person who only asked for a shorter one.
 NOTHING_TO_CUT = (
-    "Nothing to cut down yet - ask me something and I'll keep it short.",
-    "Nothing in hand to shorten - ask away and I'll keep it brief.",
+    "Henüz kısaltacak bir şey yok — bir şey sor, kısa tutayım.",
+    "Elimde kısaltacak bir şey yok — sor, kısa tutarım.",
 )
 
 # Asked twice, the lead is not shorter than the answer any more, so the line is the one sentence
@@ -4808,15 +4808,15 @@ def what_it_knows(text, memory):
             # sentence about the front-clip harness that the whole card has), and a card that
             # names it answers the line properly. The gap is only said once every card in reach
             # has been asked.
-            gap = ("On " + whether + ", " + look + " will know more than I can - nothing I have"
-                   " covers it.")
+            gap = (whether + " konusunda " + look + " benden çok bilir — elimde bunu kapsayan"
+                   " bir şey yok.")
             continue
         head = part[:1].upper() + part[1:] + ("" if part[-1:] in ".!?\"" else ".")
         if lead:
             head = lead[:1].upper() + lead[1:] + " " + head
         if len(clean) % 2:
-            return head + " On " + whether + ", " + look + " will know more than I can."
-        return head + " That is what I can tell you; on " + whether + ", " + look + " will say."
+            return head + " " + whether + " konusunda " + look + " benden çok bilir."
+        return head + (" Sana söyleyebileceğim bu; " + whether + " konusunda " + look + " söyler.")
     return gap or None
 
 

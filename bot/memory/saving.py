@@ -1941,11 +1941,11 @@ def _a_rate_against_the_goal(goal, rate, memory):
 # times, which is the answer coming back with a fresh figure sewn onto it, so the closer is chosen
 # from a pool and the one just used is skipped.
 SAVING_CLOSERS = (
-    "A standing order the day after payday does it without you deciding again, and any interest or "
-    "pay rise only shortens it.",
-    "Set it up as a standing order for the day after payday, so the month cannot quietly spend what "
-    "the plan needs.",
-    "The day after payday is the day to move it, before the rest of the month gets a look at it.",
+    "Ödeme gününden bir gün sonrasına otomatik talimat kur; sen bir daha karar vermeden iş "
+    "görür, faiz ya da maaş zammı sadece süreyi kısaltır.",
+    "Ödeme gününün ertesi günü için otomatik talimat olarak kur, ay planın ihtiyacı olanı "
+    "sessizce harcayamasın.",
+    "Parayı taşıyacak gün ödeme gününün ertesidir — ayın geri kalanı ona bakmadan.",
 )
 
 
@@ -2183,11 +2183,11 @@ def a_length_with_no_price(text, memory):
     thing = ""
     if named and named.group(1).lower() not in NOT_A_THING:
         thing = " " + named.group(1).lower()
-    asked = ("What's the%s going for?" % thing) if thing else "What's the price on it?"
+    asked = ((thing + " ne kadar?") if thing else "Fiyatı ne kadar?")
     if _already_asked_for_the_price(memory):
         # Asked once already: the figures again with no question is better than the same question
         # twice, and the person can do the rest with them.
-        return said + " Tell me the price and I'll do the weeks."
+        return said + " Fiyatı söyle, haftaları ben hesaplarım."
     return said + " " + asked
 
 
