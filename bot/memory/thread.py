@@ -1587,9 +1587,9 @@ NO_FACT_SAID = re.compile(
     r"that's beyond what i know|not something i know)", re.I)
 # The frames a checked fact is said in, moving on from the one used last time so a second check is
 # answered rather than parroted.
-FACT_FRAMES = ("That's right.", "Yes — that's the usual guidance.",
-               "That is the answer I have, yes.", "That's how I understand it too.",
-               "Yes — that's the standard advice.", "That's right, as far as I know.")
+FACT_FRAMES = ("Doğru.", "Evet \u2014 genelde önerilen budur.",
+               "Elimdeki cevap bu, evet.", "Ben de öyle anlıyorum.",
+               "Evet \u2014 standart tavsiye bu.", "Bildiğim kadarıyla doğru.")
 # What the bot says when it is holding a thing, noting it, or nodding: none of it is a fact the
 # person could be checking, so "is that right" after one of them keeps the reply it had.
 NOT_A_FACT = re.compile(
@@ -1779,16 +1779,16 @@ WENT_FRAMES = ("So how did the {thing} go? You'd know before I would.",
                "You tell me \u2014 how did the {thing} go?",
                "Go on then: how did the {thing} go?",
                "How did the {thing} go? I only know what you tell me.")
-WENT_FRAMES_NO_THING = ("Then you'll have to tell me \u2014 how did it go?",
-                        "Go on then, how did it go?",
-                        "I can't see your day from here. How did it go?")
+WENT_FRAMES_NO_THING = ("Öyleyse sen söyleyeceksin \u2014 nasıl gitti?",
+                        "Hadi anlat, nasıl gitti?",
+                        "Buradan gününü göremiyorum. Nasıl gitti?")
 # The same ask a second time: the bot has already said it cannot see the person's day, so the reply
 # says it plainly rather than asking again - and rather than falling through to advice about the
 # thing they have already done ("how did it go" twice was answered with how to prepare for an
 # interview).
-WENT_AGAIN = ("I've no way of seeing it from here \u2014 you'll have to tell me.",
-              "Still yours to tell me: how did it go?",
-              "I can't see it from where I am, so tell me how it went.")
+WENT_AGAIN = ("Buradan görmemin imkânı yok \u2014 sen söyleyeceksin.",
+              "Söylemek yine sana düşüyor: nasıl gitti?",
+              "Bulunduğum yerden göremiyorum, o yüzden nasıl geçtiğini anlat.")
 # The report already said how it went ("i had a scan yesterday and it was fine"). Asking again is
 # the bot not listening, so the verdict is answered instead of the question being put back.
 A_VERDICT = re.compile(
@@ -1802,7 +1802,7 @@ WENT_TOLD_WELL = ("Good \u2014 you told me it was {v}. That's the main thing.",
                   "So it went {v}. Nothing for me to ask there.")
 WENT_TOLD_BAD = ("Sorry it went {v}. What happened?",
                  "{V} \u2014 that's rough. Tell me the worst bit, if you want to.",
-                 "That's a rotten one to have had. What went wrong?")
+                 "Berbat bir şey yaşamışsın. Nerede ters gitti?")
 
 
 def _the_verdict_they_gave(line):
