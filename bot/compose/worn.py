@@ -117,25 +117,25 @@ ROLE = frozenset(("work", "job", "jobs", "office", "employer", "boss", "school",
                   "apprenticeship", "phd", "thesis"))
 
 PILE_REPLIES = (
-    "Then it's a sorting job before it's a doing job: what has to happen today, and what can "
-    "wait until next week?",
-    "Start with the smallest one and finish it before you look at the rest of the pile.",
-    "Piles like that shrink the moment you start. Which one is actually due first?",
-    "Ugh. Pick the one that would be a relief to have done, and give it twenty minutes.",
+    "Öyleyse bu bir yapma işi olmadan önce bir ayıklama işi: bugün ne olması gerekiyor ve ne "
+    "gelecek haftaya kadar bekleyebilir?",
+    "En küçüğünden başla ve yığının gerisine bakmadan bitir.",
+    "Böyle yığınlar başladığın anda küçülür. Gerçekte önce hangisinin zamanı geldi?",
+    "Off. Bitmiş olması rahatlama olacak olanı seç ve ona yirmi dakika ver.",
 )
 
 JOB_REPLIES = (
-    "That one's a slog. What's it fighting you on?",
-    "It's usually the fiddly part that eats the time. Which bit is the worst?",
-    "Ugh, the kind of job that takes longer than anyone says. Where are you up to with it?",
-    "Fair enough - that sort of thing gets into your head. What's the bit you keep putting off?",
+    "Bu bir ağır iş. Seninle ne konuda boğuşuyor?",
+    "Zamanı yiyen genelde uğraştırıcı kısımdır. En kötü kısmı hangisi?",
+    "Off, herkesin söylediğinden uzun süren türden bir iş. Neredesin?",
+    "Peki — böyle şeyler kafaya takılır. Sürekli ertelediğin kısım ne?",
 )
 
 ROLE_REPLIES = (
-    "Then something has to give. Is it the hours, the people, or the work itself?",
-    "That wears you down. What's the worst part of it at the moment?",
-    "Fair enough - a job like that takes it out of you. What's the bit that does it?",
-    "That's worth taking seriously: what would make the week easier?",
+    "Öyleyse bir şeyden vazgeçmek gerekiyor. Saatler mi, insanlar mı, yoksa işin kendisi mi?",
+    "Bu seni yorar. Şu an en kötü kısmı ne?",
+    "Haklısın — böyle bir iş insanı tüketir. Bunu yapan kısım ne?",
+    "Bu ciddiye alınmaya değer: haftayı ne kolaylaştırırdı?",
 )
 
 CONTENT = re.compile(r"[a-z0-9']+")

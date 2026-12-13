@@ -523,11 +523,11 @@ DURATION = re.compile(r"""
 """, re.X)
 
 BROKEN = (
-    "That's a pain. What's it doing exactly, and when did it start?",
-    "Annoying. Is it every time, or only now and then?",
-    "Right. What have you tried so far?",
-    "That would bother me too. Tell me what it does and I'll work out the next step with you.",
-    "Ugh, those are fiddly. How long has it been like that?",
+    "Bu bir dert. Tam olarak ne yapıyor ve ne zaman başladı?",
+    "Sinir bozucu. Her seferinde mi, yoksa ara sıra mı?",
+    "Tamam. Şimdiye kadar ne denedin?",
+    "Bu beni de rahatsız ederdi. Ne yaptığını söyle, sonraki adımı seninle çıkarayım.",
+    "Off, bunlar uğraştırıcı. Ne zamandır böyle?",
 )
 
 # The same pool for a line that already said how long.
@@ -549,10 +549,10 @@ A_DECLINE = re.compile(r"""\b(?:
 )\b""", re.X)
 
 DECLINE = (
-    "That's a pain. What's it doing exactly, and when did it start?",
-    "Annoying. What's it doing when it goes wrong?",
-    "That would bother me too. Tell me what it does and I'll work out the next step with you.",
-    "Right. What is it doing that makes you think it is on the way out?",
+    "Bu bir dert. Tam olarak ne yapıyor ve ne zaman başladı?",
+    "Sinir bozucu. Ters gittiğinde ne yapıyor?",
+    "Bu beni de rahatsız ederdi. Ne yaptığını söyle, sonraki adımı seninle çıkarayım.",
+    "Tamam. Bitmek üzere olduğunu sana ne düşündürüyor?",
 )
 # "on the way out", "on its last legs", "clapped out" and "seen better days" are a thing still
 # going, so "what makes you think it is on the way out?" is the question that fits them. "the
@@ -563,9 +563,9 @@ STILL_FAILING = re.compile(r"\b(?:on\s+its\s+way\s+out"
                           r"|on\s+(?:its|his|her|their)\s+last\s+legs"
                           r"|clapped\s+out|seen\s+better\s+days)\b")
 DECLINE_TIME = (
-    "Annoying. What's it doing when it goes wrong?",
-    "That would bother me too. Tell me what it does and I'll work out the next step with you.",
-    "Right. What is it doing that makes you think it is on the way out?",
+    "Sinir bozucu. Ters gittiğinde ne yapıyor?",
+    "Bu beni de rahatsız ederdi. Ne yaptığını söyle, sonraki adımı seninle çıkarayım.",
+    "Tamam. Bitmek üzere olduğunu sana ne düşündürüyor?",
 )
 
 
@@ -587,13 +587,13 @@ def _only_the_decline(text):
                 or FLAT.search(rest))
 
 SORE = (
-    "That sounds wearing. Is it getting better, worse, or about the same?",
-    "Does it come and go, or is it there all the time?",
-    "Right. What have you tried for it so far?",
-    "That's a nuisance to be carrying round. How long has it been like that?",
+    "Bu yorucu geliyor. Daha iyiye mi, daha kötüye mi gidiyor, yoksa aynı mı?",
+    "Gelip gidiyor mu, yoksa hep mi var?",
+    "Tamam. Bunun için şimdiye kadar ne denedin?",
+    "Bu, üstünde taşınası bir dert. Ne zamandır böyle?",
 )
 
-SORE_TIME = ("That's a nuisance to be carrying round. What's it like at its worst?",) \
+SORE_TIME = ("Bu, üstünde taşınası bir dert. En kötü hâli nasıl?",) \
     + tuple(line for line in SORE if "How long" not in line)
 
 # A part of their life that has stopped going well - "my career is stuck", "my marriage is
@@ -604,11 +604,11 @@ SORE_TIME = ("That's a nuisance to be carrying round. What's it like at its wors
 STRAIN = (
     # Not "what has gone wrong with it": a marriage is not a machine that broke, and for a mind
     # or a mood the "it" is the person. "What's gone wrong, do you think?" fits every one.
-    "That sounds wearing. What's gone wrong, do you think?",
-    "Right, that is a lot to carry. What is it like at the moment?",
-    "That would weigh on me too. What has changed?",
-    "Ugh, that is a hard one. How long has it been like that?",
-    "Right. What would make the most difference, if it changed?",
+    "Bu yorucu geliyor. Sence nesi ters gitti?",
+    "Tamam, bu taşınası çok. Şu an nasıl?",
+    "Bu bana da ağır gelirdi. Ne değişti?",
+    "Off, bu zor bir şey. Ne zamandır böyle?",
+    "Tamam. Değişse en çok farkı ne yaratırdı?",
 )
 STRAIN_TIME = tuple(line for line in STRAIN if "How long" not in line)
 
@@ -617,21 +617,21 @@ STRAIN_TIME = tuple(line for line in STRAIN if "How long" not in line)
 # when i sit down" after "how long has it been like that?") is carrying the same complaint on, so
 # the reply is the next thing worth knowing about it, not the question they have just answered.
 SORE_NEXT = (
-    "And what makes it worse - moving about, sitting still, or nothing in particular?",
-    "Is it the same all day, or worse at certain times?",
-    "Has anything helped - a warm bath, a painkiller, or just resting it?",
+    "Ve ne kötüleştiriyor — hareket etmek, hareketsiz oturmak, yoksa belirli bir şey mi?",
+    "Gün boyu aynı mı, yoksa belirli saatlerde daha kötü mü?",
+    "Bir şey iyi geldi mi — sıcak bir banyo, ağrı kesici ya da sadece dinlendirmek?",
 )
 BROKEN_NEXT = (
-    "Does it do it every time, or only now and then?",
-    "Has anything you tried made a difference?",
-    "What's it doing when it goes wrong?",
+    "Her seferinde mi yapıyor, yoksa ara sıra mı?",
+    "Denediklerinden bir şey fark yarattı mı?",
+    "Ters gittiğinde ne yapıyor?",
 )
 # The same for a part of their life: there is nothing it does and nothing to try, so the next
 # question is what it looks like to them and what would count as better.
 STRAIN_NEXT = (
-    "Is it one part of it, or the whole thing?",
-    "Has anything helped, even a little?",
-    "What would better look like, if it came?",
+    "Bir kısmı mı, yoksa tamamı mı?",
+    "Bir şey yardım etti mi, azıcık bile?",
+    "Daha iyi gelse nasıl görünürdü?",
 )
 
 # A detail added to a complaint already on the table. The symptom or the trigger, not the owner:

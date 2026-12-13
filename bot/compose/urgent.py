@@ -481,37 +481,35 @@ ALL_BETTER = re.compile(
 ASKING = (" about ", " what ", " why ", " how ", " should i", " can i", " is that ", " do i")
 
 NOW_REPLIES = (
-    "Don't wait on that: ring 999 or 911 now and stay on the line with them. Put them on "
-    "their side, tilt the head back so the airway stays open, and don't leave them alone.",
-    "That needs an ambulance now. Ring 999 or 911, say exactly what you're seeing, and keep "
-    "them on their side while you wait; if they stop breathing normally, start CPR and keep "
-    "going until help comes.",
-    "Ring 999 or 911 straight away and don't try to drive them in yourself. Stay with them, "
-    "check they're breathing, and follow what the call handler tells you.",
+    "Bunu bekleme: şimdi 112'yi ara ve hatta kal. Onları yan yatır, havayolu açık kalsın diye başı "
+    "arkaya yatır ve yalnız bırakma.",
+    "Bu şimdi bir ambulans gerektirir. 112'yi ara, tam olarak ne gördüğünü söyle ve beklerken "
+    "onları yan yatır; normal solumayı bırakırsa suni teneffüse başla ve yardım gelene kadar devam "
+    "et.",
+    "Hemen 112'yi ara ve kendin götürmeye çalışma. Yanlarında kal, soluyup solumadıklarını kontrol "
+    "et ve hattaki görevlinin söylediklerini uygula.",
 )
 
 POISON_NOW_REPLIES = (
-    "Ring 999 or 911 now and say what they swallowed and how long ago; keep the packet or the "
-    "bottle to read out. Don't make them sick and don't give them anything to drink.",
-    "That's a 999 call now, and have the container ready to name to the handler. Keep them "
-    "sitting up, wipe their mouth but don't rinse it, and don't try to make them vomit.",
+    "Şimdi 112'yi ara ve ne yuttuğunu ve ne kadar önce olduğunu söyle; okumak için paketi ya da "
+    "şişeyi sakla. Kusturma ve içecek bir şey verme.",
+    "Bu artık bir 112 araması ve görevliye söylemek için kabı hazır tut. Onları oturt, ağzını sil "
+    "ama çalkalama ve kusturmaya çalışma.",
 )
 
 POISON_TODAY_REPLIES = (
-    "Ring 111 now rather than waiting, and have the packet in your hand: they will tell you "
-    "whether they need to be seen. Don't make them sick. If they go sleepy, drool, cough or "
-    "struggle to breathe, that's 999.",
-    "Get advice on that today - 111 or the poisons line, with the packet to hand - and watch "
-    "them closely for the next few hours. Anything drowsy, vomiting, drooling or breathing "
-    "oddly means 999.",
+    "Beklemek yerine şimdi ALO 182'yi ara ve paketi elinde tut: görülmeleri gerekip gerekmediğini "
+    "söylerler. Kusturma. Uykulu, salyalı, öksüren ya da solmakta güçlük çeken biri olursa bu "
+    "112'dir.",
+    "Bugün bunun için tavsiye al — ALO 182 ya da zehir danışma hattı, paket elinde — ve önümüzdeki "
+    "birkaç saat boyunca dikkatle izle. Uykululuk, kusma, salya ya da tuhaf solunum 112 demektir.",
 )
 
 TODAY_REPLIES = (
-    "Get that looked at today rather than waiting: ring 111 or your GP now, and tell them "
-    "just what you told me. If they get drowsy, hard to wake, or their breathing changes, "
-    "that's 999.",
-    "That's worth a call today - 111 or the doctor - and mention how it started. If they get "
-    "harder to wake or go blue or floppy, ring 999 instead of waiting.",
+    "Beklemek yerine bugün baktır: şimdi ALO 182'yi ya da aile hekimini ara ve bana anlattığını "
+    "aynen anlat. Uykulu, uyandırılması zor olurlarsa ya da solunumları değişirse bu 112'dir.",
+    "Bugün bir aramaya değer — ALO 182 ya da doktor — ve nasıl başladığını da söyle. Uyandırması "
+    "zorlaşırsa, morarırlarsa ya da gevşekleşirlerse beklemek yerine 112'yi ara.",
 )
 
 

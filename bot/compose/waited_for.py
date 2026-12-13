@@ -85,87 +85,84 @@ THE_ASK = ("how long do i have to wait", "how long will it be", "how long does i
 # moves, and one short chase that asks for a day rather than "soon". That is a first step, not a
 # pointer - the question at the end is what turns it into this person's own wait.
 NOTHING_HELD = (
-    "A date like that is nearly always written down somewhere - a confirmation, an order page, a "
-    "letter, an email - and that is where to look first: it carries a reference, the date they "
-    "gave you, and what they promised. Then one short chase, quoting the reference and asking for "
-    "a day rather than \"soon\", is what moves it. What is it you are waiting to hear about?",
-    "Whichever date it is, three things settle it: find the paper or page with the reference on "
-    "it, read what it actually promises, and ask the one who gave it to you for a day in writing. "
-    "A date in writing is what you can hold them to if it slips. Tell me which wait this is and I "
-    "will take it apart with you.",
+    "Böyle bir tarih neredeyse her zaman bir yerde yazılıdır — bir onay, bir sipariş sayfası, bir "
+    "mektup, bir e-posta — ve ilk bakılacak yer orasıdır: bir referans, sana verdikleri tarih ve ne "
+    "vaat ettiklerini taşır. Sonra kısa bir takip, referansı belirtip \"yakında\" yerine bir gün "
+    "istemek onu ilerletir. Ne zaman haber bekliyorsun?",
+    "Hangi tarih olursa olsun üç şey çözer: referansı olan kâğıdı ya da sayfayı bul, gerçekte neyi "
+    "vaat ettiğini oku ve sana verene yazılı bir gün isteyin. Yazılı bir tarih, sarkarsa onları "
+    "bağlayabileceğin şeydir. Bu hangi bekleme, söyle, seninle parçalayayım.",
 )
 
 WAITING_FOR_AN_ORDER = (
-    "When it lands is the shop's to say, mine to help you plan around. The date they gave you is "
-    "on the confirmation email or the order page, and it moves when they dispatch it; the quickest "
-    "settling of it is a message to them with the order number, asking whether the date still "
-    "holds and what happens if it slips.",
-    "Delivery dates are the shop's, not mine - and they are usually on the confirmation email, "
-    "which also carries a tracking link once it ships. Ring or message them with the order number "
-    "and ask them to confirm the day in writing; that gives you something to point at if it moves.",
-    "The shop holds that date, and the tracking link is the closest thing to it you have: it "
-    "usually says what is happening today and when they expect to deliver. Ask them with the "
-    "order number for a day rather than a window - a day you can plan a morning around.",
+    "Ne zaman geleceğini söylemek mağazanın, ona göre plan yapmana yardım etmek benim işim. Sana "
+    "verdikleri tarih onay e-postasında ya da sipariş sayfasında ve gönderdiklerinde değişir; en "
+    "hızlı çözüm, sipariş numarasıyla onlara mesaj atıp tarihin hâlâ geçerli olup olmadığını ve "
+    "sarkarsa ne olacağını sormak.",
+    "Teslim tarihleri benim değil mağazanın — ve genelde onay e-postasındadır, kargoya verilince "
+    "bir takip bağlantısı da taşır. Sipariş numarasıyla ara ya da mesaj at ve günü yazılı teyit "
+    "etmelerini iste; kayarsa işaret edebileceğin bir şey olur.",
+    "O tarihi mağaza tutar ve takip bağlantısı sana en yakın şeydir: genelde bugün ne olduğunu ve "
+    "ne zaman teslim etmeyi beklediklerini söyler. Sipariş numarasıyla onlardan bir zaman aralığı "
+    "değil bir gün iste — sabahını ona göre planlayabileceğin bir gün.",
 )
 
 WAITING_FOR_A_REPAIR = (
-    "Whether it is done by then is the repairer's call, not mine - what you can pin down is the "
-    "part that decides it: whether they have the part, and whether they can give you a slot "
-    "rather than a day. Ring them with the job reference and ask for both, and ask what happens "
-    "to the price if the part is late.",
-    "That date belongs to whoever is doing the work, and what decides it is usually a part or a "
-    "second visit. Ask them straight: is the part in, is the job booked in, and what would make "
-    "it slip - then you know whether to plan around it or chase it.",
-    "Nobody can promise you the day from here, and a repairer can: they know the part and the "
-    "diary. Ask them for the date in writing and what happens if the part is late, and keep the "
-    "quote handy - a repair that slips is the moment a quote gets re-quoted.",
+    "O zamana kadar biter mi kararı tamircinin, benim değil — sabitleyebileceğin şey belirleyen "
+    "kısım: parça ellerinde mi ve bir gün değil bir zaman dilimi verebilirler mi. İş referansıyla "
+    "ara ve ikisini de sor, parça geç gelirse fiyata ne olacağını da sor.",
+    "O tarih işi yapanındır ve genelde belirleyen bir parça ya da ikinci bir ziyarettir. Doğrudan "
+    "sor: parça geldi mi, iş randevuya alındı mı ve neyin sarkıtacağını — sonra ona göre plan mı "
+    "yapacaksın takip mi edeceksin bilirsin.",
+    "Buradan kimse sana günü vaat edemez, bir tamirci edebilir: parçayı ve ajandayı bilir. Ondan "
+    "tarihi yazılı iste ve parça geç gelirse ne olacağını sor, teklifi el altında tut — sarkan bir "
+    "tamir, teklifin yeniden fiyatlandığı andır.",
 )
 
 WAITING_FOR_A_REPLY = (
-    "When they come back to you is theirs to decide, and what you can do is make it easy to say "
-    "yes: one short chase, naming the date you applied and asking when they expect to decide. If "
-    "there is a date in their own advert or letter, that is the one to hold them to.",
-    "Nobody can promise you their answer, and the polite version of chasing is the thing that "
-    "moves it: ring or email once, say what you sent and when, and ask for a date rather than an "
-    "answer. A week to ten days is the usual ask; after that a second note is reasonable.",
-    "That one is theirs to give, not mine - and it is worth asking them what their timeline is "
-    "rather than whether they have decided. One chase, with the date you applied and the "
-    "reference, is enough; if a decision date was written down anywhere, that is what to quote.",
+    "Sana ne zaman dönecekleri onların kararı ve senin yapabileceğin evet demeyi kolaylaştırmak: "
+    "başvurduğun tarihi belirten kısa bir takip ve ne zaman karar vermeyi beklediklerini sormak. "
+    "Kendi ilanlarında ya da mektuplarında bir tarih varsa onları bağlayacağın tarih odur.",
+    "Kimse sana cevaplarını vaat edemez ve takibin kibar hâli onu ilerleten şeydir: bir kez ara ya "
+    "da e-posta at, neyi ne zaman gönderdiğini söyle ve cevap değil bir tarih iste. Olağan istek "
+    "bir hafta ile on gün; ondan sonra ikinci bir not makuldür.",
+    "Onu verecek olan onlar, ben değil — ve karar verdiler mi diye sormak yerine zaman "
+    "çizelgelerinin ne olduğunu sormaya değer. Başvuru tarihin ve referansla bir takip yeter; "
+    "herhangi bir yerde bir karar tarihi yazılıysa alıntılanacak olan odur.",
 )
 
 WAITING_FOR_A_BOOKING = (
-    "The place holds that date, and their own booking is the record of it: the time on the "
-    "confirmation text or email is what they will go by. Ring them with the booking name and ask "
-    "how long the slot really takes - the appointment time is usually the start of it, not the "
-    "whole of it.",
-    "How long it takes is theirs to say, and it varies with what they find on the day. The "
-    "confirmation will have the start time; ring and ask how long to allow and whether you should "
-    "bring anything, and you will not be guessing on the morning.",
+    "O tarihi mekân tutar ve kendi rezervasyonu onun kaydıdır: onay mesajındaki ya da e-postadaki "
+    "saat onların uyacağıdır. Rezervasyon adıyla ara ve zaman diliminin gerçekte ne kadar sürdüğünü "
+    "sor — randevu saati genelde başlangıcıdır, tamamı değil.",
+    "Ne kadar süreceğini söylemek onların işi ve o gün ne bulduklarına göre değişir. Onayda "
+    "başlangıç saati olur; ara ve ne kadar zaman ayırman gerektiğini ve bir şey getirmen gerekip "
+    "gerekmediğini sor, sabah tahmin etmezsin.",
 )
 
 WAITING_FOR_AN_OFFER = (
-    "Whether it is still on offer next week is the shop's call - nobody outside it knows when a "
-    "sale ends, and the date is usually on the page under the price or the small print. If it is "
-    "a thing you want, ask them before the day: a shop can often hold a price for a day or tell "
-    "you the day it ends.",
-    "Sale dates are the shop's, and the page usually says when it finishes - look under the price "
-    "for an end date, and ring the branch if it does not. Nobody can promise stock either: a "
-    "popular size goes before the sale ends, so the thing worth asking is whether they will hold "
-    "one, not whether the discount lasts.",
-    "That one is the shop's to answer: the price page normally carries the end date, and a phone "
-    "call to the branch settles the rest - whether it is in stock in your size and whether they "
-    "will put one by. A discount you cannot get in your size is no discount at all.",
+    "Gelecek hafta hâlâ indirimde olup olmayacağı mağazanın kararı — dışarıdan kimse bir indirimin "
+    "ne zaman bittiğini bilmez ve tarih genelde sayfada fiyatın ya da ufak yazının altındadır. "
+    "İstediğin bir şeyse o günden önce sor: bir mağaza çoğu zaman bir fiyatı bir gün tutabilir ya "
+    "da bittiği günü söyler.",
+    "İndirim tarihleri mağazanın ve sayfa genelde ne zaman bittiğini söyler — fiyatın altında bir "
+    "bitiş tarihi ara, yoksa şubeyi ara. Stok için de kimse söz veremez: popüler bir beden indirim "
+    "bitmeden tükenir, o yüzden sormaya değer şey indirimin sürüp sürmeyeceği değil, bir tane "
+    "ayırıp ayırmayacakları.",
+    "Bunun cevabı mağazanın: fiyat sayfası normalde bitiş tarihini taşır, şubeyi bir aramak "
+    "gerisini netleştirir — bedeninde stokta mı ve bir tane ayırırlar mı. Bedeninde bulamadığın bir "
+    "indirim indirim değildir.",
 )
 
 WAITING_A_DECISION = (
-    "Waiting is a real choice here, and the trade is easy to say: sales come round on set dates "
-    "and prices do drop, but the thing you want can go out of stock first, and a wait on something "
-    "you need now costs more than the discount saves. The shop's page carries the date a sale "
-    "ends; what only you can answer is how much the wait is worth to you.",
-    "That is your call, and the parts of it are knowable: when sales usually land, whether the "
-    "thing is likely to be in stock at the end of one, and what it costs you to go without in the "
-    "meantime. If it is something you need this week, the wait has already lost; if it is a treat, "
-    "a month is cheap. The shop's own page will tell you the date, and I can help you weigh it.",
+    "Beklemek burada gerçek bir seçim ve dengi de kolay söylenir: indirimler belirli tarihlerde "
+    "gelir ve fiyatlar gerçekten düşer, ama istediğin şey önce tükenebilir ve şu an ihtiyacın olan "
+    "bir şeyde beklemek, indirimin tasarrufundan fazlaya mal olur. Mağazanın sayfası indirimin "
+    "bittiği tarihi taşır; yalnızca senin cevaplayabileceğin, beklemenin sana neye değdiği.",
+    "Bu senin kararın ve parçaları bilinebilir: indirimler genelde ne zaman gelir, şey bir "
+    "indirimin sonunda stokta olma ihtimali var mı ve bu arada onsuz kalman sana neye mal olur. Bu "
+    "hafta ihtiyacın olan bir şeyse bekleme çoktan kaybetmiştir; bir ödülse bir ay ucuzdur. "
+    "Mağazanın kendi sayfası tarihi söyler ve tartmanı ben yardım edebilirim.",
 )
 
 

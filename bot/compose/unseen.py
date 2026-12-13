@@ -162,14 +162,13 @@ NAMED = re.compile(
     r"did not|will not)\s+(?:\w+\s+){{0,2}}{regard}\s+(?:me|us)\b".format(
         people=NAMED_PEOPLE, regard=NAMED_REGARD))
 LINES = (
-    "That is a lonely place to be, and being surrounded by people does not fix it. Who is one "
-    "person who does see you?",
-    "I hear you. Talking and getting nothing back wears a person down. How long has it felt "
-    "like this?",
-    "Not being noticed by the people near you is its own kind of hard. Where does it bite most "
-    "- home, work, or with friends?",
-    "That would get to anyone, and it is not about being easy to overlook. Is there one person "
-    "you could say this to?",
+    "Bu yalnız bir yer ve insanlarla çevrili olmak bunu düzeltmez. Seni gerçekten gören bir kişi "
+    "kim?",
+    "Seni anlıyorum. Konuşup karşılık alamamak insanı yorar. Ne zamandır böyle hissediyorsun?",
+    "Yakınındaki insanlar tarafından fark edilmemek kendi başına zor. En çok nerede acıtıyor — "
+    "evde, işte, yoksa arkadaşlarla mı?",
+    "Bu herkese dokunur ve kolay göz ardı edilir olmakla ilgili değil. Bunu söyleyebileceğin bir "
+    "kişi var mı?",
 )
 
 

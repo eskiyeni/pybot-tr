@@ -124,52 +124,51 @@ KINDS = (
 # place a person can open or ring in one step, and each one is true of every thing in its kind.
 WHERE_IT_LIVES = {
     "animal": (
-        "The vet or the practice's own page has it for the breed and the age, and the rehoming "
-        "charity that matches the breed prints a figure too."),
+        "Irk ve yaş için bunu veterinerde ya da kliniğin kendi sayfasında var, ırkı eşleştiren "
+        "sahiplendirme derneği de bir rakam basar."),
     "plant": (
-        "The label that came with that one has it, and the grower's or the RHS page keeps one by "
-        "plant name and the time of year."),
+        "Onunla gelen etikette var, üreticinin ya da ziraat kurumunun sayfası bitki adına ve yılın "
+        "zamanına göre bir tane tutar."),
     "appliance": (
-        "The maker's own page has it for the model number on the rating plate, and the manual "
-        "says it in the specification pages."),
+        "Üreticinin kendi sayfasında değer plakasındaki model numarası için var, kılavuz da teknik "
+        "özellikler sayfalarında söyler."),
     "device": (
-        "The maker's support page has it for the model, and the settings screen on the thing "
-        "itself shows what it is set to now."),
+        "Üreticinin destek sayfasında model için var, cihazın kendi ayarlar ekranı da şu an neye "
+        "ayarlı olduğunu gösterir."),
     "paper": (
-        "The paperwork has it: the figure, the date and the reference are printed on the "
-        "document itself, and the number to ring is on the back."),
+        "Evrakta var: rakam, tarih ve referans belgenin kendisinde basılıdır, aranacak numara da "
+        "arkadadır."),
     "place": (
-        "The venue's own page or its map listing has it, and it changes with the day, so today's "
-        "is the one that counts."),
+        "Mekânın kendi sayfasında ya da harita kaydında var ve güne göre değişir, o yüzden geçerli "
+        "olan bugünküsüdür."),
     "eyewear": (
-        "The optician who fitted them has it, and the practice's own page says what to expect and "
-        "when to go back."),
+        "Onları takan gözlükçüde var ve kliniğin kendi sayfası ne bekleyeceğini ve ne zaman dönmen "
+        "gerektiğini söyler."),
     "service": (
-        "The organisation's own page has it, and the number on your last letter from them reaches "
-        "the desk that decides."),
+        "Kurumun kendi sayfasında var ve onlardan gelen son mektubundaki numara karar veren masaya "
+        "ulaşır."),
     # A part is fitted rather than set: the manual for the whole machine is where the step is
     # written, and the old part is what the shop matches the new one against.
     "part": (
-        "The manual or the fitting sheet for the thing it belongs to has the step for that part, "
-        "and the maker's page has it for the model number, which is on the rating plate or the "
-        "paperwork that came with it."),
+        "Ait olduğu şeyin kılavuzunda ya da montaj föyünde o parça için adım var, üreticinin "
+        "sayfasında da değer plakasındaki ya da yanında gelen evraktaki model numarası için var."),
     # The thing was bought or it arrived, so the shop and the maker are the two places that hold
     # whatever it is: a model number, a running cost, a way to reset it. This row is the one that
     # takes the things no list here has ever heard of - a humidifier, a bread maker, a punch bag -
     # and it is only used when the person's own line says they got it.
     "bought": (
-        "The label or the paperwork that came with it is where its own numbers are, and the shop "
-        "that sold it will tell you over the phone what it is and what it wants."),
+        "Onun kendi rakamlarının olduğu yer yanında gelen etiket ya da evraktır, satan mağaza da "
+        "telefonda ne olduğunu ve ne istediğini söyler."),
     # Nothing was made here that keeps a calendar: the season sets it, and the people who keep
     # them know their own area's weather.
     "living": (
-        "The people who keep them have it rather than a maker: the local association, the supplier "
-        "you got them from, or a keeper a few years in will tell you the calendar for your area."),
+        "Onları tutanlarda var, bir üreticide değil: yerel dernek, onları aldığın tedarikçi ya da "
+        "birkaç yıllık bir yetiştirici bölgenin takvimini söyler."),
     # Set by a person rather than a maker: the one who prescribed or fitted it wrote the plan
     # down, and the number to ring is on their letter.
     "clinical": (
-        "Whoever prescribed or fitted it has it: the plan is written on the sheet they gave you, "
-        "and the clinic or the pharmacist on that sheet answers a question about it."),
+        "Onu yazan ya da takan kişide var: plan sana verdikleri föyde yazılıdır ve o föydeki klinik "
+        "ya da eczacı bununla ilgili bir soruyu cevaplar."),
 }
 
 # The parts each kind of keeper can honestly hold. A mattress has a maker's page with a figure on
@@ -339,20 +338,20 @@ BY_KIND = {
 # stand. Nothing here asks for a fact the bot could have looked up itself.
 TAIL = {
     "frequency": (
-        "Say how it has been going so far and I will tell you what the usual is.",
-        "Tell me what you have been doing with it and I will say whether that is enough.",),
+        "Şimdiye kadar nasıl gittiğini söyle, olağanın ne olduğunu söyleyeyim.",
+        "Onunla ne yaptığını söyle, yeterli olup olmadığını söyleyeyim.",),
     "figure": (
-        "Tell me the number you are working from and I will do the arithmetic with you.",
-        "Say what you are comparing it with and I will help you weigh it."),
+        "Hangi rakamdan çalıştığını söyle, aritmetiği seninle yapayım.",
+        "Onu neyle karşılaştırdığını söyle, tartmana yardım edeyim."),
     "time": (
-        "Tell me when you need it by and I will work the timing back from that.",
-        "Say what you are working around and I will lay out the order to do things in."),
+        "Ne zamana kadar gerektiğini söyle, zamanlamayı ondan geriye çıkarayım.",
+        "Etrafında ne olduğunu söyle, yapılacakların sırasını döşeyeyim."),
     "place": (
-        "Tell me which one you have in mind and I will say what to ask them.",),
+        "Hangisini düşündüğünü söyle, onlara ne sorman gerektiğini söyleyeyim.",),
     "method": (
-        "Tell me what you have already tried and I will go through the next step with you.",),
+        "Şimdiye kadar ne denediğini söyle, sonraki adımı seninle geçerim.",),
     "reason": (
-        "Tell me what you have noticed and I will say what usually causes it.",),
+        "Ne fark ettiğini söyle, genelde neyin sebep olduğunu söyleyeyim.",),
 }
 
 # A person, not a thing: nothing about them is kept on any page, so those lines are the reading in

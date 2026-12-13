@@ -232,19 +232,20 @@ HEDGED = re.compile(
 # because that is what narrows a symptom. Anything else gets the neutral form of the same
 # honesty: the reason cannot be seen from here, so say which part they want it for.
 WHY_ANSWERED = (
-    "I'd be guessing at the reason - the cause is not something I can see from here. Which part "
-    "of that do you want the why for?",
-    "I don't know why, and I'd rather say so than invent one. What happens just before it goes "
-    "wrong?",
-    "Honestly the why is the bit I can't tell from this side. Tell me which part you mean and I "
-    "will help you work it out.",
+    "Sebep konusunda tahmin etmiş olurdum — nedeni buradan göremediğim bir şey. Bunun hangi "
+    "kısmının nedenini istiyorsun?",
+    "Nedenini bilmiyorum ve uydurmak yerine söylemeyi tercih ederim. Ters gitmeden hemen önce ne "
+    "oluyor?",
+    "Dürüst olmak gerekirse neden, bu taraftan söyleyemediğim kısım. Hangi kısmı kastettiğini "
+    "söyle, çıkarmana yardım edeyim.",
 )
 
 WHY_BODY = (
-    "Honestly, I can't tell you why from here - I'd be guessing. What sets it off?",
-    "I don't know the reason, and I'd rather say so than invent one. When did you first notice it?",
-    "The why is the part I can't see from what you've told me. What is it like at its worst?",
-    "No idea why, honestly. Does it happen at a particular time, or after anything in particular?",
+    "Dürüstçe, buradan neden olduğunu söyleyemem — tahmin etmiş olurdum. Neyin tetiklediğini "
+    "düşünüyorsun?",
+    "Nedenini bilmiyorum ve uydurmak yerine söylemeyi tercih ederim. İlk ne zaman fark ettin?",
+    "Neden, bana anlattıklarından göremediğim kısım. En kötü hâli nasıl?",
+    "Dürüstçe hiçbir fikrim yok. Belirli bir zamanda mı, yoksa belirli bir şeyden sonra mı oluyor?",
 )
 
 # Half the answers that deserve a "why" already said it: "hundreds of different viruses cause
@@ -517,52 +518,49 @@ def is_a_reason_line(text):
 # thread away for a second time. The same honesty in a shorter form, and the one thing that would
 # let the bot see it.
 WHY_AGAIN = (
-    "Because all I have is what you've told me, and the cause isn't in it - one more detail and I "
-    "might see it.",
-    "I still can't see the cause from here: it isn't in what you've told me. What does it do just "
-    "before it goes wrong?",
-    "The reason is still the part I can't reach from this side. When it goes wrong, what has just "
-    "happened?",
+    "Çünkü elimde yalnızca bana anlattıkların var ve neden onun içinde değil — bir ayrıntı daha "
+    "olsa görebilirdim.",
+    "Nedeni hâlâ buradan göremiyorum: bana anlattıklarında yok. Ters gitmeden hemen önce ne "
+    "yapıyor?",
+    "Sebep hâlâ bu taraftan ulaşamadığım kısım. Ters gittiğinde hemen öncesinde ne olmuş?",
 )
 
 WRONG_ANSWERED = (
-    "I can't see what is going wrong from here, and I'd rather say so than invent a cause. Does "
-    "it go wrong the same way every time?",
-    "Nothing you've told me points at the cause, so I'd be guessing. Which part goes wrong - the "
-    "start, the middle, or the end?",
-    "I can't see what is wrong from here, and guessing would not help you. Talk me through what "
-    "happens and I'll tell you what I can see in it.",
+    "Neyin ters gittiğini buradan göremiyorum ve bir neden uydurmak yerine bunu söylemeyi tercih "
+    "ederim. Her seferinde aynı şekilde mi ters gidiyor?",
+    "Bana anlattıklarının hiçbiri nedene işaret etmiyor, o yüzden tahmin etmiş olurdum. Hangi kısım "
+    "ters gidiyor — başlangıç, orta, yoksa son?",
+    "Neyin ters gittiğini buradan göremiyorum ve tahmin sana yardım etmez. Neler olduğunu baştan "
+    "anlat, onda ne görebildiğimi söyleyeyim.",
 )
 
 # A whole-answer ask about something that is not a process: no thirds to offer, just the honest
 # "I would be inventing it" and one question that could let the bot see it.
 WRONG_NOT_A_FAULT = (
-    "I can't see a reason in what you've told me, and I'd rather say that than invent one. What "
-    "happened just before it?",
-    "Nothing you've told me points at a cause, and I won't guess at one. Talk me through what "
-    "happened and I'll tell you what I can see in it.",
-    "I don't know why, honestly. Tell me a bit more about how it came about and I'll say what I "
-    "can see.",
+    "Bana anlattıklarında bir sebep göremiyorum ve uydurmak yerine bunu söylemeyi tercih ederim. "
+    "Hemen öncesinde ne oldu?",
+    "Bana anlattıklarının hiçbiri bir nedene işaret etmiyor ve tahmin etmeyeceğim. Neler olduğunu "
+    "baştan anlat, onda ne görebildiğimi söyleyeyim.",
+    "Dürüstçe nedenini bilmiyorum. Nasıl ortaya çıktığı hakkında biraz daha anlat, ne görebildiğimi "
+    "söyleyeyim.",
 )
 
 WHY_NOT_ANSWERED = (
-    "I can't speak for anyone else's reasons - only for what you can do about it. What was said "
-    "when you raised it?",
-    "Fair question, and I have no way of knowing what is behind it. What is their side of it?",
-    "I can't tell why not from here. What is stopping it, as far as you can see?",
+    "Başkasının sebepleri adına konuşamam — yalnızca senin ne yapabileceğin adına. Gündeme "
+    "getirdiğinde ne dendi?",
+    "Haklı soru ve arkasında ne olduğunu bilmemin yolu yok. Onların tarafı ne?",
+    "Neden olmadığını buradan söyleyemem. Görebildiğin kadarıyla onu ne durduruyor?",
 )
 
 # "why not" about the bot's own advice: no third party, no invented motives. The reason is the
 # one behind the suggestion - it is the version that works for most people - and the honest next
 # thing is what would suit them instead.
 WHY_NOT_ITS_OWN = (
-    "No reason it has to be that way - it is the version that works for most people, not a rule. "
-    "What is it about it that does not sit right?",
-    "Only because it tends to be the one that works. If it does not suit you, say so and we will "
-    "find another way.",
-    "There is nothing wrong with the other way if it suits you. What are you weighing up?",
-    "Mostly because it works for most people, not because it is the only way. What would you "
-    "rather do?",
+    "Öyle olması gerektiği için bir sebep yok — çoğu insana uyan versiyon, bir kural değil. Nesine "
+    "içine sinmiyor?",
+    "Sadece genelde işe yarayan o olduğu için. Sana uymuyorsa söyle, başka bir yol bulalım.",
+    "Sana uyuyorsa diğer yolun hiçbir kusuru yok. Neyi tartıyorsun?",
+    "Çoğunlukla tek yol olduğu için değil, çoğu insana uyduğu için. Sen ne yapmayı tercih edersin?",
 )
 
 
@@ -681,12 +679,12 @@ FIRST_SENTENCES = 2
 # of bread and a tray of potatoes (spry-ring, #3685). The reply says which half it can stand
 # behind, so the person knows the steps are not being withdrawn and what to tell the bot next.
 WHY_METHOD = (
-    "Those steps are the how-to; the reason under them is the part I'd be guessing at. Tell me "
-    "what happens and I'll say what I can see.",
-    "Everything I gave you there is what to do, not why it happens - that half isn't in what I "
-    "have. What is it doing when it goes wrong?",
-    "The method is what I can stand behind. The cause is the bit I can't see from here, so tell me "
-    "what it does and I'll work it back from that.",
+    "O adımlar nasıl yapılacağıdır; altlarındaki sebep tahmin edeceğim kısımdır. Ne olduğunu söyle, "
+    "ne görebildiğimi söyleyeyim.",
+    "Orada verdiğim her şey ne yapılacağı, neden olduğu değil — o yarısı elimdekinde yok. Ters "
+    "gittiğinde ne yapıyor?",
+    "Yöntem arkasında durabileceğim şey. Neden, buradan göremediğim kısım, o yüzden ne yaptığını "
+    "söyle, ondan geriye çıkarayım.",
 )
 
 
@@ -2006,18 +2004,17 @@ CARE_ANSWER = re.compile(
     r"here if you want|nothing you have to say|how are you (?:holding up|doing))\b",
     re.IGNORECASE)
 WHY_CARE = (
-    "Nothing behind it: you told me something hard, and I meant it.",
-    "No reason beyond what you said - I'm sorry, and I still mean it.",
-    "There's nothing to work out in it: you said something hard, and that was enough for me to "
-    "be sorry about it.",
+    "Arkasında bir şey yok: bana zor bir şey söyledin ve ciddiydim.",
+    "Söylediğinin ötesinde bir sebep yok — üzgünüm ve hâlâ ciddiyim.",
+    "Bunda çözülecek bir şey yok: zor bir şey söyledin ve bu benim üzülmem için yeterliydi.",
 )
 WHY_THE_BOT = (
-    "Because there is nothing in here to feel it with: I'm rules someone wrote for ordinary "
-    "questions, and the words come from those rather than from anything I have lived.",
-    "Because that is all I am made of - written rules. Nothing in me feels something first and "
-    "reports it after, so there is no inner reason behind the line.",
-    "Because there is no machinery for it in here, which is the whole of the answer: I pick the "
-    "words from what is written into me and from what you have told me here.",
+    "Çünkü burada onunla hissedecek bir şey yok: ben sıradan sorular için birinin yazdığı "
+    "kurallarım ve kelimeler yaşadığım bir şeyden değil o kurallardan geliyor.",
+    "Çünkü yapıldığım şey bu — yazılı kurallar. İçimde hiçbir şey önce bir şey hissetmez sonra onu "
+    "bildirmez, o yüzden cümlenin arkasında bir iç sebep yok.",
+    "Çünkü burada bunun için bir düzenek yok ve cevabın tamamı bu: kelimeleri bana yazılanlardan ve "
+    "burada bana söylediklerinden seçiyorum.",
 )
 ABOUT_THE_BOT_LINE = re.compile(
     r"^\W*(?:(?:so|ok|okay|and|but|well|right|hey|hi)\s+)*"
