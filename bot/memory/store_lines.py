@@ -81,11 +81,11 @@ CORRECTED_SAY = {"allergies": "{Thing}, not {old} \u2014 got it.",
                  "condition": "Right, {thing} now, not {old} \u2014 got it."}
 
 # What the store has to call a fact when it says one back after a retraction.
-RETRACT_SAY = {"allergies": "the allergy note", "condition": "the health note",
-               "diet": "the diet note", "budget": "the budget", "job": "the job",
-               "city": "the place you live", "from": "where you\u2019re from",
-               "born": "where you were born", "age": "your age", "height": "your height",
-               "name": "your name", "places": "that place"}
+RETRACT_SAY = {"allergies": "alerji notu", "condition": "sa\u011fl\u0131k notu",
+               "diet": "diyet notu", "budget": "b\u00fct\u00e7e", "job": "i\u015f",
+               "city": "ya\u015fad\u0131\u011f\u0131n yer", "from": "nereden geldi\u011fin",
+               "born": "do\u011fdu\u011fun yer", "age": "ya\u015f\u0131n", "height": "boyun",
+               "name": "ad\u0131n", "places": "o yer"}
 
 # A retraction takes back what the line before it said. `people` is not that: it is the set of
 # people the chat has mentioned, written by every line that names one, and dropping it on "take

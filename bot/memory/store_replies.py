@@ -668,71 +668,91 @@ def _the_limit_they_share(text, memory):
     remember_other(memory, dict(about_me, who=who), text)
     return _said_of_a_shared_limit(about_me, who, memory)
 
-def _is_or_are(words):
-    """"dairy is off your plate", but "nuts are off your plate" and "nuts and dairy are too"."""
-    if len([word for word in words if str(word).strip()]) > 1:
-        return "are"  # two things said together are plural however each of them is spelt
-    last = str(words[-1]).split()[-1] if words else ""
-    return "are" if last.endswith("s") and not last.endswith("ss") else "is"
-
 def _the_things(words):
-    """The things named, as a person says them: "nuts", "nuts and dairy", "nuts, dairy and soya"."""
+    """Adı geçen şeyler, bir kişinin söyleyeceği gibi: "fıstık", "fıstık ve süt", "fıstık, süt ve soya"."""
     said = [str(word).strip() for word in words if str(word).strip()]
     if not said:
         return ""
     if len(said) == 1:
         return said[0]
-    return ", ".join(said[:-1]) + " and " + said[-1]
+    return ", ".join(said[:-1]) + " ve " + said[-1]
+
 
 def _said_of_a_shared_limit(limits, who, memory):
-    """The reply to a line that shares the limit: what it is, and whose it is now."""
+    """Sınırı paylaşan bir satıra yanıt: ne olduğu ve artık kimin olduğu."""
     things = list(limits.get("allergies") or [])
     if things:
         named = _the_things(things)
         if who:
-            return pick(("Then " + named + " " + _is_or_are(things) + " off " + _their_own(who)
-                         + "'s plate too — I'll keep both of you in mind.",
-                         "Right, " + named + " out for " + _their_own(who) + " as well, then.",
-                         "So " + named + " " + _is_or_are(things) + " off the table for "
-                         + _their_own(who) + " too. Both of you, then."), memory, ())
-        return pick(("Then " + named + " " + _is_or_are(things) + " off your plate too — I'll "
-                     "answer for both of you.",
-                     "Right, " + named + " out for you as well, then.",
-                     "So " + named + " " + _is_or_are(things) + " off the table for you too."),
+            return pick(("O zaman " + named + " " + _their_own(who) + " için de yasak — "
+                         "ikinizi de aklımda tutarım.",
+                         "Peki, " + _their_own(who) + " için de " + named + " yok, öyleyse.",
+                         "Yani " + named + " " + _their_own(who) + " için de gündemden "
+                         "çıktı. İkiniz için de."), memory, ())
+        return pick(("O zaman " + named + " senin için de yasak — ikinizi de hesaba "
+                     "katarım.",
+                     "Peki, senin için de " + named + " yok, öyleyse.",
+                     "Yani " + named + " senin için de gündemden çıktı."),
                     memory, ())
     diet = limits.get("diet")
     if diet:
         if who:
-            return ("Then " + str(diet) + " for " + _their_own(who) + " as well — I'll plan around "
-                    "the two of you.")
-        return pick(("Then " + str(diet) + " for you as well — I'll plan around the two of you.",
-                     "Same for you, then: " + str(diet) + ". I'll keep that straight."),
+            return ("O zaman " + str(diet) + " " + _their_own(who) + " için de — ikinizi "
+                    "birlikte planlarım.")
+        return pick(("O zaman " + str(diet) + " senin için de — ikinizi birlikte "
+                     "planlarım.",
+                     "Senin için de aynısı, öyleyse: " + str(diet) + ". Bunu aklımda "
+                     "tutarım."),
                     memory, ())
     condition = limits.get("condition")
     if condition:
         named = _the_things(condition if isinstance(condition, (list, tuple)) else [condition])
         if who:
-            # Said the way it is said: the condition is what the person is, so it goes after them
-            # with "is", not held off with "has the same thing". "Then your mum is diabetic too"
-            # reads as a friend would say it; the other wordings are for the second time.
-            return pick(("Then " + _their_own(who) + " " + _is_or_are([named]) + " " + named
-                         + " too — I'll keep it in mind for both of you.",
-                         "Right, " + named + " for " + _their_own(who) + " as well, then. Both of "
-                         "you.",
-                         "So " + _their_own(who) + " has that too. I'll keep the two of you in "
-                         "mind."), memory, ())
-        return pick(("Then you have the same thing, " + named + " — I'll keep that in mind.",
-                     "Same condition for you too, then: " + named + "."), memory, ())
+            # Söylendiği gibi: durum kişinin ne olduğudur, o yüzden ondan sonra gelir; "aynı şey
+            # var" diye ayrı tutulmaz. "O zaman annen de diyabetik" bir arkadaşın söyleyeceği gibi
+            # okunur; diğer kalıplar ikinci kez içindir.
+            return pick(("O zaman " + _their_own(who) + " da " + named + " — ikinizi de "
+                         "aklımda tutarım.",
+                         "Peki, " + _their_own(who) + " için de " + named + ", öyleyse. "
+                         "İkiniz için de.",
+                         "Yani " + _their_own(who) + " da aynı şeye sahip. İkinizi de "
+                         "aklımda tutarım."), memory, ())
+        return pick(("O zaman sende de aynı şey var, " + named + " — bunu aklımda "
+                     "tutarım.",
+                     "Demek sende de aynı durum, öyleyse: " + named + "."), memory, ())
     return None
 
-def _their_own(who):
-    """"your son", "your daughter": the reply names the person the limit is now on.
 
-    Not `_theirs`, which is the composer's somewhere else: a reply that reads "off Son plate" is
-    the person addressed as the relation they gave rather than as somebody in their family.
+# İngilizcede "is"/"are" uyumu gerekiyordu; Türkçede böyle bir uyum yok, o yüzden cümleler doğrudan
+# kuruludur. Kişi adları İngilizce çözümlediği için iyelik biçimi burada eşlenir.
+_RELATION_OWN = {
+    "mum": "annen", "mother": "annen", "dad": "baban", "father": "baban",
+    "son": "oğlun", "daughter": "kızın", "child": "çocuğun",
+    "kid": "çocuğun", "baby": "bebeğin", "wife": "eşin",
+    "husband": "eşin", "partner": "eşin", "boyfriend": "erkek arkadaşın",
+    "girlfriend": "kız arkadaşın", "brother": "kardeşin",
+    "sister": "kardeşin", "friend": "arkadaşın",
+    "flatmate": "ev arkadaşın", "housemate": "ev arkadaşın",
+    "roommate": "ev arkadaşın", "colleague": "iş arkadaşın",
+    "boss": "patronun", "neighbour": "komşun", "neighbor": "komşun",
+    "grandma": "büyükannen", "granny": "büyükannen", "nan": "büyükannen",
+    "grandad": "büyükbaban", "grandpa": "büyükbaban",
+    "aunt": "teyzen", "uncle": "amcan", "cousin": "kuzenin",
+    "niece": "yeğenin", "nephew": "yeğenin",
+    "stepson": "üvey oğlun", "stepdaughter": "üvey kızın",
+}
+
+
+def _their_own(who):
+    """Yakınlık adı, kişinin kendisi gibi: "oğlun", "kızın" — sınırın artık kimde olduğunu söyler.
+
+    `_theirs` değil, o besteci tarafında başka bir yerdedir: "off Son plate" gibi okuyan bir
+    yanıt, kişiyi ailesinden biri olarak değil, verdiği akrabalık olarak hitap eder.
     """
     word = str(who or "").strip().lower()
-    return "your " + word if word and word not in ("i", "me") else "your"
+    if not word or word in ("i", "me"):
+        return "senin"
+    return _RELATION_OWN.get(word, "yakının")
 
 MEATLESS_DIET = re.compile(r"vegetarian|vegan|veggie|plant|pescatarian|flexitarian", re.I)
 
@@ -1141,20 +1161,20 @@ def _retraction_this_turn(text, memory):
     shown = [item for item in (gone.get("shown") or []) if item]
     if "pets" in keys and shown:
         thing = " and ".join(shown[:2])
-        return pick(["Right \u2014 " + thing + " is off the record, then.",
-                     "Taken back \u2014 no " + thing + " on my list any more."], memory)
+        return pick(["Peki \u2014 " + thing + " art\u0131k kay\u0131tta de\u011fil, \u00f6yleyse.",
+                     "Geri ald\u0131m \u2014 listemde art\u0131k " + thing + " yok."], memory)
     if "plans" in keys and not [key for key in keys if key != "plans"]:
-        return pick(["Right \u2014 that plan is off the record, then.",
-                     "Taken back: I\u2019ve nothing about that trip from you now.",
-                     "Scratch that, then \u2014 the plan is out."], memory)
+        return pick(["Peki \u2014 o plan art\u0131k kay\u0131tta de\u011fil, \u00f6yleyse.",
+                     "Geri ald\u0131m: art\u0131k senden o yolculukla ilgili bir \u015fey yok.",
+                     "O zaman o i\u015fi silelim \u2014 plan kay\u0131ttan \u00e7\u0131kt\u0131."], memory)
     phrase = RETRACT_SAY.get(keys[0]) if keys else None
     if phrase:
-        return pick(["Right \u2014 " + phrase + " is off the record, then.",
-                     "Dropped. " + phrase[:1].upper() + phrase[1:] + " is gone.",
-                     "Taken back \u2014 I\u2019ve nothing from you on record about it now."],
+        return pick(["Peki \u2014 " + phrase + " art\u0131k kay\u0131tta de\u011fil, \u00f6yleyse.",
+                     "Sildim. " + phrase[:1].upper() + phrase[1:] + " art\u0131k kay\u0131ttan \u00e7\u0131kt\u0131.",
+                     "Geri ald\u0131m \u2014 art\u0131k senden bununla ilgili kay\u0131tl\u0131 bir \u015fey yok."],
                     memory)
-    return pick(["Right, that\u2019s off the record then.",
-                 "Taken back \u2014 I\u2019ve nothing on record about it now."], memory)
+    return pick(["Peki, o zaman kay\u0131ttan \u00e7\u0131kt\u0131.",
+                 "Geri ald\u0131m \u2014 art\u0131k kay\u0131tl\u0131 bir \u015fey yok."], memory)
 
 THEIR_NAMES = re.compile(
     r"\b(?:they|them|their|the\s+(?:two|three|four))\b[^.?]{0,20}?"
@@ -1335,8 +1355,8 @@ def _how_far_along(memory, low):
         if own.get("pregnant"):
             # The pregnancy is on file and the length never was, so the honest answer is the one
             # thing missing rather than a search hedge about a fact they told the bot themselves.
-            return ("You didn't say how many weeks — tell me and I'll keep it, so the meal plans "
-                    "fit where you are.")
+            return ("Kaç haftalık olduğunu söylemedin — söyle, tutayım; yemek planları olduğun "
+                    "yere uysun.")
     if not holding:
         return None
     if len(holding) > 1:
@@ -1434,9 +1454,9 @@ def _the_pick_asked_again(text, memory):
         if not name or name.lower() not in said:
             return None
     return _vary((
-        _called(name) + " \u2014 that is the one you picked for your " + animal + ".",
-        "You went for " + _called(name) + ". I have it written down.",
-        _called(name) + ". That is your " + animal + "'s name.",
+        _called(name) + " \u2014 " + animal + " i\u00e7in se\u00e7ti\u011fin isim bu.",
+        _called(name) + " dedin. Bunu not ald\u0131m.",
+        "Senin " + animal + " i\u00e7in se\u00e7ti\u011fin ad " + _called(name) + ".",
     ), memory)
 
 def _what_the_pet_is_called(text, memory):
@@ -1466,9 +1486,9 @@ def _what_the_pet_is_called(text, memory):
     name = _called(str(pet.get("name")))
     animal = str(pet.get("animal") or "pet")
     return _vary((
-        name + " \u2014 that is what you settled on for your " + animal + ".",
-        "Your " + animal + " is called " + name + ".",
-        name + ". I have that one written down.",
+        name + " \u2014 " + animal + " i\u00e7in karar k\u0131ld\u0131\u011f\u0131n bu.",
+        "Senin " + animal + " ad\u0131 " + name + ".",
+        name + ". Onu da not ald\u0131m.",
     ), memory)
 
 def _the_name_they_picked(text, memory):
@@ -1498,9 +1518,9 @@ def _the_name_they_picked(text, memory):
     name = _called(str(pet.get("name") or said))
     animal = str(pet.get("animal") or "pet")
     return _vary((
-        name + " it is. I'll remember that for your " + animal + ".",
-        name + " \u2014 good choice, and easy to shout across a park.",
-        "Right, " + name + ". That is the one from here on.",
+        name + " olsun. Senin " + animal + " i\u00e7in bunu hat\u0131rlayaca\u011f\u0131m.",
+        name + " \u2014 g\u00fczel se\u00e7im, parkta ba\u011f\u0131rmas\u0131 da kolay.",
+        "Peki, " + name + ". Bundan sonra bu.",
     ), memory)
 
 def _offered_here(memory):
@@ -3029,34 +3049,29 @@ def _a_feeling_about_what_they_said(memory, low):
     said = said[0].upper() + said[1:]
     feeling = match.group(1).lower()
     if feeling in ("worried", "anxious"):
-        bodies = ["That is a fair thing to have on your mind, and most of it is the not-knowing.",
-                  "Worrying about it makes sense. Is there one thing you could check that would "
-                  "settle it?",
-                  "That kind of worry is tiring to carry, and saying the worst version out loud "
-                  "usually shrinks it.",
-                  "Worry about something coming up is the mind rehearsing it. Is there one thing "
-                  "you could check that would settle it?"]
+        bodies = ["Aklında olması yerinde bir şey ve çoğu bilmemekten kaynaklanıyor.",
+                  "Bunun için endişelenmen mantıklı. İçini rahatlatacak, kontrol edebileceğin bir "
+                  "şey var mı?",
+                  "Bu tür bir kaygıyı taşımak yorucudur ve en kötü hâlini yüksek sesle söylemek "
+                  "genelde onu küçültür.",
+                  "Yaklaşan bir şey için endişelenmek, zihnin onu prova etmesidir. İçini "
+                  "rahatlatacak, kontrol edebileceğin bir şey var mı?"]
     elif A_DAY.search(previous):
-        bodies = ["Nerves before something like that are normal, and it is usually worse in the "
-                  "days before than on the day.",
-                  "Of course you are - most of it is the not-knowing. What is the first thing that "
-                  "happens?",
-                  "That is a fair thing to be nervous about. Tell me the part of it that keeps "
-                  "coming back.",
-                  "That is a nervous-making thing to have coming, and it says nothing bad about "
-                  "how ready you are.",
-                  "Nerves are usually worse in the days before than on the day. What is the first "
-                  "thing that happens?"]
+        bodies = ["Böyle bir şeyden önce heyecan normaldir ve genelde günden çok önceki günlerde "
+                  "daha kötüdür.",
+                  "Elbette öylesin — çoğu bilmemekten. Olacak ilk şey ne?",
+                  "Heyecanlanmakta haklısın. Aklına hep geri gelen kısmı anlat.",
+                  "Yaklaşan bir şeyin insanı heyecanlandırması doğal ve bu, ne kadar hazır olduğun "
+                  "hakkında kötü bir şey söylemez.",
+                  "Heyecan genelde günden çok önceki günlerde daha kötüdür. Olacak ilk şey ne?"]
     else:
-        bodies = ["That is a fair thing to be nervous about, and it is all right to say so.",
-                  "Nerves about it make sense, and naming the worst version out loud usually "
-                  "shrinks it.",
-                  "That is a lot to be carrying around. Is there one part of it you could start "
-                  "on?",
-                  "Saying the thing you dread out loud is usually the worst part of it, and the "
-                  "rest is smaller than it looks.",
-                  "Most of the nerves is the not-knowing. What is the part that keeps coming "
-                  "back?"]
+        bodies = ["Heyecanlanmakta haklısın ve bunu söylemen de normal.",
+                  "Bunun için heyecanlanman mantıklı ve en kötü hâlini yüksek sesle söylemek genelde "
+                  "onu küçültür.",
+                  "Taşımak için çok şey. Başlayabileceğin bir kısmı var mı?",
+                  "Korktuğun şeyi yüksek sesle söylemek genelde en kötü kısmıdır ve gerisi "
+                  "göründüğünden küçüktür.",
+                  "Heyecanın çoğu bilmemekten. Aklına hep geri gelen kısım ne?"]
     # The bot may have just said the thing itself ("Noted: you are going to spain in june"), and
     # reading their own news back to them twice is the machine talking. The body carries the
     # reply on its own; the sentence is only there when it is new.
@@ -3175,9 +3190,9 @@ def _the_store_reply(text, memory):
         # A name for the bot is theirs to give, and the store keeps it (facts.bot_name files it as
         # `bot_name`), so the next "whats your name" agrees with this line instead of saying it has
         # no name at all. The confirmation is the turn's news; nothing else in the line to answer.
-        return pick([given + " it is \u2014 I'll answer to that.",
-                     given + " \u2014 noted, I'll answer to it.",
-                     "I'll be " + given + " then."], memory)
+        return pick([given + " olsun \u2014 ona cevap veririm.",
+                     given + " \u2014 not ald\u0131m, ona cevap veririm.",
+                     "O zaman ben " + given + " olay\u0131m."], memory)
     settled = choose.the_decision(text, memory)
     if settled:
         # "what did i decide to get" names nothing, so nothing could answer it: the thing is in
