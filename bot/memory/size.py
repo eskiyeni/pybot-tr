@@ -56,20 +56,22 @@ SMALLER = ("Same rule, just a smaller sum: {rule}", "The rule works at any size:
 # The rule itself has just been said, and saying it a second time word for word is the bot
 # repeating itself (loyal-wheel, #7649: "what about a bigger one" then "and a bigger one again").
 # What is left to say is that the rule covers the bigger one too, without the rule again.
-SAID_BIGGER = ("That rule is the whole of it - the size goes into it and the time comes out.",
-               "Same rule, still: nothing changes with a bigger one except the figure you put "
-               "into it.",
-               "It does not change with the size - put your figure into that rule and it holds.")
-SAID_SMALLER = ("That rule is the whole of it - the size goes into it and the time comes out.",
-                "Same rule, still: nothing changes with a smaller one except the figure you put "
-                "into it.",
-                "It does not change with the size - put your figure into that rule and it holds.")
-MORE = ("A bigger one wants a few minutes more than that - same method, just check it later.",
-        "Give a bigger one longer than those times: a few minutes more, and check it.",
-        "Those times are for a normal one, so a bigger one takes a few minutes longer.")
-LESS = ("A smaller one wants a few minutes less than that - same method, just check it earlier.",
-        "Give a smaller one less time than that: a few minutes fewer, then check it.",
-        "Those times are for a normal one, so a smaller one takes a few minutes less.")
+SAID_BIGGER = ("Kuralın tamamı bu \u2014 boyut içine girer, süre dışarı çıkar.",
+               "Aynı kural, hâlâ: büyüğünde içine koyduğun rakam dışında hiçbir şey "
+               "değişmez.",
+               "Boyutla değişmez \u2014 rakamını o kurala koy, kural geçerli kalır.")
+SAID_SMALLER = ("Kuralın tamamı bu \u2014 boyut içine girer, süre dışarı çıkar.",
+                "Aynı kural, hâlâ: küçüğünde içine koyduğun rakam dışında hiçbir şey "
+                "değişmez.",
+                "Boyutla değişmez \u2014 rakamını o kurala koy, kural geçerli kalır.")
+MORE = ("Büyüğü bundan birkaç dakika fazla ister \u2014 aynı yöntem, sadece sonra "
+        "kontrol et.",
+        "Büyüğüne o sürelerden daha uzun ver: birkaç dakika fazla, sonra kontrol et.",
+        "O süreler normal boy için; büyüğü birkaç dakika daha uzun sürer.")
+LESS = ("Küçüğü bundan birkaç dakika az ister \u2014 aynı yöntem, sadece daha erken "
+        "kontrol et.",
+        "Küçüğüne o süreden daha az ver: birkaç dakika eksik, sonra kontrol et.",
+        "O süreler normal boy için; küçüğü birkaç dakika daha kısa sürer.")
 
 
 def _flat(text):
