@@ -1060,28 +1060,28 @@ ASKS_ALOUD = re.compile(
     r"\b(?:tell|say|give|got|hear|make me laugh|cheer me up|another|one more)\b")
 
 JOKES = {
-    "cheese": "What do you call cheese that isn't yours? Nacho cheese.",
-    "fish": "Why don't fish play tennis? They're scared of the net.",
-    "dog": "Why did the dog sit in the shade? He didn't want to be a hot dog.",
-    "cat": "What do you call a cat that swallowed a lemon? A sourpuss.",
-    "computer": "Why do programmers prefer dark mode? Because light attracts bugs.",
-    "book": "I'm reading a book about anti-gravity. It's impossible to put down.",
-    "music": "Why did the musician get arrested? For drumming up business.",
-    "work": "I told my boss I needed a break. He said I'd only been there five minutes. I said yes, but it felt like hours.",
-    "egg": "Why don't eggs tell jokes? They'd crack each other up.",
-    "food": "What do you call a fake noodle? An impasta.",
-    "car": "Why did the bicycle fall over? It was two-tired.",
-    "animal": "How does a penguin build its house? Igloos it together.",
+    "cheese": "Peynir, ekmeğe dönüp 'Bugün biraz yavan kalmışsın' demiş. Ekmek gülmüş: 'Sen gelince her şey tuzuyla yerinde oluyor.'",
+    "fish": "Balık, akvaryumdaki arkadaşına 'Bugün kendimi denizde gibi hissediyorum' demiş. Arkadaşı bakmış: 'O zaman neden hâlâ aynı köşeyi dönüp duruyorsun?'",
+    "dog": "Köpek, her sabah kapıyı aynı sevinçle karşılıyormuş. Sahibi sormuş: 'Neden her seferinde bu kadar seviniyorsun?' Köpek kuyruğunu sallamış: 'Çünkü sen her geldiğinde yeni bir gün başlıyor.'",
+    "cat": "Kedi koltuğa kurulmuş. Sahibi 'Kalkar mısın?' diye sormuş. Kedi gözlerini kısmış: 'Ben kalkmadım, koltuk bana geldi.'",
+    "computer": "İki bilgisayar karşılaşmış. Biri 'Nasılsın?' diye sormuş. Diğeri iç çekmiş: 'Güncelleme geldi; artık her şeyi iki kez düşünüyorum.'",
+    "book": "Kitap rafa sormuş: 'Beni neden hep en üste koyuyorsun?' Raf gülmüş: 'Çünkü seni okuyan çok, ama kimse eğilmek istemiyor.'",
+    "music": "Şarkı, sessizliğe 'Seni hiç sevmiyorum' demiş. Sessizlik gülümsemiş: 'Ben olmasam, senin kıymetini kim bilirdi?'",
+    "work": "Patron çalışana 'Bugün erken çıkabilirsin' demiş. Çalışan sevinmiş. Patron eklemiş: 'Yarın iki kat erken gelirsin.'",
+    "egg": "Yumurta, tavaya bakıp 'Bugün biraz kırılganım' demiş.",
+    "food": "Makarna, kaşığa sormuş: 'Beni neden bu kadar yavaş yiyorsun?' Kaşık gülmüş: 'Çünkü her lokmanda biraz daha güzelleşiyorsun.'",
+    "car": "Bisiklet, yokuşta 'Bugün biraz zorlanıyorum' demiş. Sürücü gülmüş: 'Merak etme, inişte ikimiz de rahatlarız.'",
+    "animal": "Zürafa, filin yanına gelip 'Bugün hava nasıl?' diye sormuş. Fil başını kaldırmış: 'Sen benden yukarıdasın, sen söyle.'",
 }
 SHORT_JOKES = (
-    "Why don't scientists trust atoms? They make up everything.",
-    "I used to be a banker, but I lost interest.",
-    "Why did the scarecrow win an award? He was outstanding in his field.",
-    "I only know 25 letters of the alphabet. I don't know y.",
-    "What's orange and sounds like a parrot? A carrot.",
-    "I'd tell you a construction joke, but I'm still working on it.",
-    "What do you call a sleeping bull? A bulldozer.",
-    "Why did the golfer wear two pairs of trousers? In case he got a hole in one.",
+    "Öğretmen sınıfta sormuş: 'Dünyanın en hızlı şeyi nedir?' Bir öğrenci elini kaldırmış: 'Teneffüs zili, öğretmenim.'",
+    "Berber, müşterisine 'Saçınızı nasıl keseyim?' diye sormuş. Müşteri 'Sessizce' demiş.",
+    "Adam arkadaşına 'Dün gece rüyamda seni gördüm' demiş. Arkadaşı 'Ne yapıyordum?' diye sormuş. Adam gülmüş: 'Bana borcunu ödüyordun.'",
+    "Küçük çocuk annesine sormuş: 'Anne, sen büyüyünce ne olacaksın?'",
+    "Kütüphaneciye sormuşlar: 'Sessiz olmazsak ne olur?' Kütüphaneci gülümsemiş: 'O zaman kitap yerine birbirimizi dinleriz.'",
+    "Adam otobüste yer vermiş. Karşısındaki teşekkür etmiş. Adam gülümsemiş: 'Rica ederim, zaten bir durak sonra iniyorum.'",
+    "Doktor hastasına sormuş: 'Günde kaç saat uyuyorsunuz?' Hasta 'Sekiz' demiş. Doktor 'Peki neden hâlâ yorgunsunuz?' Hasta gülmüş: 'Çünkü rüyamda da çalışıyorum.'",
+    "Küçük çocuk babasına 'Baba, büyüyünce sen olacağım' demiş. Babası 'Neden?' diye sormuş. Çocuk 'Çünkü sen hep en güzel yemekleri yiyorsun' demiş.",
 )
 
 # Words that follow "i'm a" and are not a role to chat about. "nobody", "nothing" and "failure"
@@ -13309,7 +13309,7 @@ def _joke(clean, tokens, memory):
         if re.search(r"\b" + key + r"s?\b", clean):
             return joke
     if subject:
-        return f"I don't know a good {subject} one, sorry. " + pick(SHORT_JOKES, memory)
+        return f"İyi bir {subject} şakası bilmiyorum, kusura bakma. " + pick(SHORT_JOKES, memory)
     return pick(SHORT_JOKES, memory)
 
 
