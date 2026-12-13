@@ -116,42 +116,42 @@ _BIRTHDAY = re.compile(
     r"october|november|december)\b", re.I)
 
 OLD_LINES = (
-    "It is mostly the body sending invoices. What is it that made you feel it today?",
-    "That is usually one bad night or one bad morning rather than an age. What set it off?",
-    "Some days the body reports in and everything creaks. What is yours doing at the moment?",
-    "Old is a number that only feels heavy on some days. What brought it on today?",
-    "I would not take one bad day as a verdict. What has been hard work lately?",
-    "Everything hurts and nothing is where you left it. What is the worst of it just now?",
+    "Çoğu, bedenin fatura göndermesidir. Bunu bugün sana ne hissettirdi?",
+    "Bu genelde yaş değil, bir kötü gece ya da kötü bir sabah. Neyin tetiklediğini düşünüyorsun?",
+    "Bazı günler beden rapor verir ve her yer gıcırdar. Şu an seninki ne yapıyor?",
+    "Yaşlılık, yalnızca bazı günler ağır gelen bir sayı. Bugün neyin bunu getirdi?",
+    "Tek kötü bir günü hüküm saymam. Son zamanlarda neyi zor buldun?",
+    "Her yer ağrıyor ve hiçbir şey yerinde değil. Şu an en kötü yeri neresi?",
 )
 PAST_IT_LINES = (
-    "Past it at what, though? Say the thing you have decided you cannot do and we will look at it.",
-    "I would want to know which thing has gone past you. What is it?",
-    "That is a hard thing to decide about yourself. What is it that has started to feel beyond you?",
-    "Give me the thing it is about - a job, a walk, a hobby - and we can see if it really has.",
+    "Neyi geçmiş olabilir ki? Yapamayacağına karar verdiğin şeyi söyle, bakalım.",
+    "Hangi şeyin seni geçtiğini bilmek isterim. O ne?",
+    "Kendin hakkında karar vermek zor bir şey. Neyin artık gücünü aştığını hissetmeye başladın?",
+    "Konunun ne olduğunu söyle \u2014 bir iş, bir yürüyüş, bir hobi \u2014 gerçekten geçip geçmediğine bakalım.",
 )
 TOO_OLD_LINES = (
-    "Too old for it, or just tired of it? What is the thing that has got too much?",
-    "There is a difference between too old and had enough. Which is it?",
-    "Then do it your own way or not at all. What is it that has gone past the point of being fun?",
+    "Onun için çok mu yaşlısın, yoksa sadece bıktın mı? Çok gelen şey ne?",
+    "Çok yaşlı olmakla yeteri kadar yaşamış olmak farklıdır. Hangisi?",
+    "Öyleyse kendi bildiğin gibi yap ya da hiç yapma. Eğlenceli olmayı ne zaman geçti?",
 )
 MY_AGE_LINES = (
-    "Some days the body reports in and the rest of us just listen. What is doing the reporting?",
-    "A day that feels its age usually had something in it. What has yours had?",
-    "Then today is a slower one. What is on it?",
+    "Bazı günler beden rapor verir, geri kalanımız sadece dinler. Raporu kim veriyor?",
+    "Yaşını hisseden bir günün genelde içinde bir şey vardır. Seninki ne yaşadı?",
+    "Öyleyse bugün daha yavaş bir gün. Üzerinde ne var?",
 )
 BIRTHDAY_LINES = (
     "{turn} - a birthday makes everybody take stock, and that is all this usually is. "
     "What are you dreading about it?",
-    "The birthday is the loud part; the feeling is usually something else. What is behind it?",
+    "Doğum günü gürültülü kısım; asıl his genelde başka bir şey. Ardında ne var?",
     "Nothing changes overnight at {turn}. What have you started noticing?",
-    "Everybody does this around a birthday. What would you want the next year to look like?",
+    "Herkes doğum günü civarında böyle hisseder. Gelecek yılın nasıl görünmesini isterdin?",
 )
 # Noticing how young everyone else is: the feeling is a comparison rather than an ache, and the
 # reply says so.
 COMPARISON_LINES = (
-    "That is other people getting younger rather than you getting old. Who were you looking at?",
-    "The world does look younger from here. What was it that made you notice?",
-    "Everybody under thirty starts to look like a child at some point. What brought it on?",
+    "Bu senin yaşlanman değil, başkalarının gençleşmesi. Kime bakıyordun?",
+    "Dünya buradan gerçekten genç görünüyor. Bunu fark etmeni sağlayan neydi?",
+    "Otuzun altındaki herkes bir noktada çocuk gibi görünmeye başlar. Bunu ne getirdi?",
 )
 
 
