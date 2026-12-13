@@ -147,79 +147,76 @@ NUMBER_WORDS = {"a": 1, "an": 1, "one": 1, "two": 2, "three": 3, "four": 4, "fiv
 # cause does most of the work, because a person who says when it started wants it understood, not
 # another list.
 MOVED_REPLIES = (
-    "Moving is one of the biggest upheavals there is - new room, new noises, a head full of boxes - "
-    "so this is the usual bill for it. Hold on to your normal routine as far as you can and give "
-    "it a few weeks.",
-    "A house move unsettles people for a while: everything that used to be familiar is not. That "
-    "is worth knowing, because it means this is a reaction to a change rather than something "
-    "wrong with you.",
-    "Nobody sleeps properly in the first weeks of a move - the room, the noises and the unpacking "
-    "all keep the night shallow. It settles as the place becomes yours.",
+    "Taşınmak, var olan en büyük sarsıntılardan biridir \u2014 yeni oda, yeni sesler, kafada bir "
+    "sürü koli \u2014 yani bu, onun olağan faturası. Normal düzenini mümkün olduğunca koru ve "
+    "kendine birkaç hafta ver.",
+    "Ev taşımak insanı bir süre allak bullak eder: eskiden tanıdık olan hiçbir şey artık öyle "
+    "değildir. Bunu bilmek işe yarar, çünkü demek ki bu, bir değişime tepkidir, sende bir "
+    "bozukluk değil.",
+    "Taşınmanın ilk haftalarında kimse düzgün uyumaz \u2014 oda, sesler ve koli açma geceyi hep "
+    "sığ tutar. Mekân senin oldukça yerine oturur.",
 )
 JOB_REPLIES = (
-    "Losing a job is exactly the kind of worry that keeps people awake and on edge, and that is "
-    "the situation rather than anything wrong with you. Give the routine a few weeks; if it is "
-    "still bad after a month, take it to a GP.",
-    "A job going is a shock to the routine as much as the money, and it takes weeks for the days "
-    "to settle again. Keep the wake-up time where it was - it is the part that holds the rest.",
-    "That is a blow, and it lands on sleep and mood first. Being kind about the basics - food, "
-    "daylight, someone to talk to - does more in the first weeks than trying to fix it all.",
+    "İş kaybetmek, insanı uyanık ve gergin tutan tam da o tür bir kaygıdır; bu, sende bir "
+    "bozukluk değil, durumun kendisidir. Düzene birkaç hafta ver; bir ay sonra hâlâ kötüyse "
+    "aile hekimine git.",
+    "İşin gitmesi, para kadar düzene de bir şoktur ve günlerin yeniden yerine oturması haftalar "
+    "alır. Uyanma saatini olduğu yerde tut \u2014 gerisini tutan kısım odur.",
+    "Bu bir darbe ve ilk önce uykuya ve ruh hâline çarpar. Temel şeylere \u2014 yemek, gün "
+    "ışığı, konuşacak biri \u2014 iyi davranmak, ilk haftalarda her şeyi düzeltmeye çalışmaktan "
+    "daha çok iş yapar.",
 )
 BABY_REPLIES = (
-    "A baby rewrites your nights, and that is the baby rather than a fault in you. Sleep when you "
-    "can rather than when it is bedtime, and take any offer of help with the nights while it is "
-    "offered.",
-    "The first months with a baby are broken nights by design, so this is the shape of it rather "
-    "than something to fix. If it is still this bad once they sleep through, then it is worth "
-    "looking at yours.",
+    "Bebek gecelerini yeniden yazar; bu bebektir, sende bir kusur değil. Yatma vakti geldiğinde "
+    "değil, uyuyabildiğinde uyu ve geceler için sunulan her yardımı teklif edildiği sürece kabul et.",
+    "Bebekle ilk aylar, tasarımı gereği bölük pörçük gecelerdir; yani bu, düzeltilecek bir şey "
+    "değil, işin şekli. Bebek deliksiz uyumaya başladıktan sonra hâlâ bu kadar kötüyse o zaman "
+    "kendi uykuna bakmaya değer.",
 )
 DIED_REPLIES = (
-    "Losing someone close changes sleep and mood for months, and that is grief doing its work "
-    "rather than a fault in you. Be gentle with the basics, and tell your GP if it is not "
-    "shifting - they can help without turning it into a diagnosis.",
-    "That kind of loss sits in the body as well as the head, so broken sleep and a low week are "
-    "the usual shape of it. Company and daylight help more than anything clever, and a GP is "
-    "there if it stays bad.",
+    "Yakın birini kaybetmek uykuyu ve ruh hâlini aylarca değiştirir; bu, sende bir kusur değil, "
+    "yasın işini yapmasıdır. Temel şeylere yumuşak davran ve yerinden kımıldamıyorsa aile "
+    "hekimine söyle \u2014 bunu bir tanıya çevirmeden yardım edebilir.",
+    "Böyle bir kayıp kafada olduğu kadar bedende de oturur; bölük uyku ve düşük bir hafta onun "
+    "olağan şeklidir. Arkadaşlık ve gün ışığı, akıllıca her şeyden çok işe yarar; kötü sürerse "
+    "aile hekimi orada.",
 )
 SPLIT_REPLIES = (
-    "A break-up turns everything over, and sleep and mood are the first things to go with it. It "
-    "eases as the new shape of the days settles - which it does, though not in a straight line.",
-    "That is the sort of upheaval that keeps people awake and swinging between angry and low. Keep "
-    "the routine steady where you can; the rest catches up.",
+    "Ayrılık her şeyi altüst eder; uyku ve ruh hâli ilk gidenlerdir. Günlerin yeni şekli "
+    "oturdukça hafifler \u2014 ki oturur, düz bir çizgide olmasa da.",
+    "Bu, insanı uyanık tutan ve öfkeyle düşüklük arasında sallayan türden bir altüst oluştur. "
+    "Düzeni mümkün olduğunca sabit tut; gerisi yetişir.",
 )
 MONEY_REPLIES = (
-    "Money worry is the kind that keeps people awake at 3am, and it is the worry rather than the "
-    "sum that does it. Getting the numbers written down in one place usually makes the night "
-    "quieter, and the free debt advice services are there for exactly this.",
-    "That is a real weight, and it sits on sleep before it sits on anything else. One thing at a "
-    "time - the smallest bill or the first call - is worth more than a plan you cannot start.",
+    "Para kaygısı, insanı gece üçte uyanık tutan türdendir ve bunu yapan miktar değil, kaygının "
+    "kendisidir. Rakamları tek bir yere yazmak genelde geceyi sakinleştirir; ücretsiz borç "
+    "danışma servisleri tam da bunun için vardır.",
+    "Bu gerçek bir yük ve her şeyden önce uykuya oturur. Her seferinde bir şey \u2014 en küçük "
+    "fatura ya da ilk telefon \u2014 başlayamayacağın bir plandan daha değerlidir.",
 )
 OTHER_REPLIES = (
-    "That is the sort of thing that would do it - a change like that unsettles sleep and mood for "
-    "a few weeks before it settles.",
-    "That would unsettle anyone for a while, and it is the change rather than you. Give it a few "
-    "weeks and keep the routine as steady as you can.",
+    "Bu, bunu yapacak türden bir şey \u2014 böyle bir değişiklik, yerine oturmadan önce uykuyu "
+    "ve ruh hâlini birkaç hafta altüst eder.",
+    "Bu herkesi bir süre allak bullak eder; senden değil, değişiklikten. Birkaç hafta ver ve "
+    "düzeni mümkün olduğunca sabit tut.",
 )
 
 # ...and the same statement after a complaint about a body: a move that put someone's back out is a
 # strain, and the answer is about the strain rather than about the upheaval.
 BODY_REPLIES = (
-    "That is the usual way to do it - a day of lifting, twisting and carrying is harder on a joint "
-    "than it looks. Keep moving gently rather than resting it, and it usually eases over a couple "
-    "of weeks.",
-    "Strains like that come from exactly this kind of day, and the muscle settles faster if you "
-    "keep gently active than if you sit still. Warmth and a painkiller are fine while it does.",
+    "Bu, bunu yapmanın olağan yolu \u2014 kaldırma, bükülme ve taşımayla geçen bir gün, bir "
+    "eklem için göründüğünden zordur. Dinlendirmek yerine nazikçe hareket etmeyi sürdür; genelde "
+    "birkaç haftada hafifler.",
+    "Böyle zorlanmalar tam da bu tür bir günden gelir; kas, hareketsiz oturduğunda değil nazikçe "
+    "hareket ettikçe daha çabuk yerine oturur. Bu sürerken sıcak ve bir ağrı kesici sorun değil.",
 )
 
 # A length with no cause: the honest answer is about the length.
 LENGTH_REPLIES = (
-    # The length is not the line's to name: the pool answers a fortnight and a year alike, and
-    # "A month is long enough" was wrong for the person who said "it started two weeks ago".
-    "This long is long enough that waiting for it to pass is not a plan: if it has not eased by "
-    "now, that is worth taking to a GP, and saying when it started is the useful bit.",
-    "Since it has been going on this long, it is worth asking someone rather than sitting with "
-    "it - a GP can check the ordinary causes, and being able to say how long it has been going "
-    "on helps.",
+    "Bu kadar sürmüşse, geçmesini beklemek bir plan değildir: hâlâ hafiflemediyse aile hekimine "
+    "gitmeye değer ve ne zaman başladığını söyleyebilmek işe yarayan kısımdır.",
+    "Bu kadar süredir sürdüğüne göre, onunla oturmak yerine birine sormaya değer \u2014 aile "
+    "hekimi olağan nedenlere bakabilir ve ne kadar süredir sürdüğünü söyleyebilmek yardımcı olur.",
 )
 
 BY_CAUSE = {"move": MOVED_REPLIES, "split": SPLIT_REPLIES, "money": MONEY_REPLIES}
