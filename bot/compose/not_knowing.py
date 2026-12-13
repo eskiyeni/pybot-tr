@@ -62,16 +62,16 @@ GET_READY_FOR = re.compile(
     r"|how\s+long\s+(?:before|until)\s+(?:i|we)\s+(?:need|should|have)\s+to\s+"
     r"(?:train|be\s+ready|get\s+ready|start))(?!['a-z])")
 GET_READY_LEADS = (
-    "The number comes from two things: where you can get to now, and how many days a week you can "
-    "give it. A build-up that climbs and then eases off beats a heroic first week every time.",
-    "It depends on your starting point and on the time you can actually give it, not on a rule - "
-    "and the shape is the same for most things: steady most days, one hard session, and rest.",
+    "Bu rakam iki şeyden gelir: şu an nereye kadar gidebildiğin ve haftada kaç gün ayırabildiğin. "
+    "Tırmanıp sonra hafifleyen bir artış, kahramanca bir ilk haftayı her zaman yener.",
+    "Bu, başlangıç noktana ve gerçekte ayırabildiğin zamana bağlı, bir kurala değil — ve şekli çoğu "
+    "şeyde aynı: çoğu gün düzenli, bir zorlu seans ve dinlenme.",
 )
 GET_READY_ROUTES = (
-    "Tell me what you can do now and how many days a week you have, and I will say what I would "
-    "aim at; the training app or the course's own plan has the standard build-up for your dates.",
-    "Give me those two and I will say where I would start; whoever runs the event or the exam "
-    "publishes the usual build-up, and that is worth comparing with.",
+    "Şu an ne yapabildiğini ve haftada kaç günün olduğunu söyle, neyi hedefleyeceğimi söyleyeyim; "
+    "antrenman uygulaması ya da kursun kendi planında tarihlerine göre standart artış var.",
+    "Bu ikisini ver, nereden başlayacağımı söyleyeyim; etkinliği ya da sınavı düzenleyen olağan "
+    "artışı yayımlar ve onunla karşılaştırmaya değer.",
 )
 # A word that names a rule, not a word that names a thing a rule may be about: "deposit" and
 # "refund" were in this list, so "what happens to the deposit" (a landlord and a council) was
@@ -87,16 +87,16 @@ HOW_MUCH_TO_PUT_IN = re.compile(
     r"how much (?:should|shall|do|can|would) i (?:be )?(?:put|putting|pay|paying|save|saving|"
     r"contribute|contributing|invest|investing|stick|stick in|set aside)\b")
 PUT_IN_LEADS = (
-    "Start at whatever the other side adds to: below the employer's match you are leaving their "
-    "money on the table, and that is the one part with no argument against it.",
-    "The order is the same for most people: the matched amount first, then whatever you can leave "
-    "alone until you retire, and only then anything else.",
+    "Diğer tarafın eklediği kadar başla: işverenin katkısının altında kalırsan onların parasını "
+    "masada bırakıyorsun ve buna karşı çıkılacak tek kısım o.",
+    "Sıra çoğu insan için aynı: önce eşleşen tutar, sonra emekli olana kadar dokunmayabileceğin "
+    "kısım, ancak ondan sonra gerisi.",
 )
 PUT_IN_ROUTES = (
-    "The figure that suits you comes from what the scheme pays in and what you can do without "
-    "now, and their calculator or the free guidance service will work it through with you.",
-    "Take the percentage your scheme's own page shows for the match, then look at what your "
-    "payslip leaves - that pair gives you the number.",
+    "Sana uygun rakam, planın ne kadar yatırdığına ve şu an neysiz yapabildiğine bağlı; onların "
+    "hesaplayıcısı ya da ücretsiz danışma hizmeti bunu seninle birlikte çalışır.",
+    "Planının kendi sayfasında eşleşme için gösterilen yüzdeyi al, sonra maaş bordronun geriye ne "
+    "bıraktığına bak — bu ikisi sana rakamı verir.",
 )
 A_PRICE_THEY_WILL_PAY = re.compile(
     r"(?<![a-z])(?:how much (?:is|does|do|would|will|are|should)|what does .{1,30} cost|"
@@ -109,15 +109,15 @@ WHAT_TO_TAKE = re.compile(
     r"what should i put in my (?:bag|case|rucksack|pack)|what do i need to (?:take|bring|pack)|"
     r"what else (?:do|should) i (?:need to )?(?:take|bring|pack))(?![a-z])")
 WHAT_TO_TAKE_LEADS = (
-    "Take less than you think, and the three things most people forget: a charger, a bag for "
-    "anything wet, and your own water.",
-    "The list that works is short: anything you would not want to buy twice, a layer for the cold "
-    "end of the day, and the paperwork if there is any.",
+    "Sandığından az al ve çoğu insanın unuttuğu üç şey: bir şarj aleti, ıslanacak şeyler için bir "
+    "torba ve kendi suyun.",
+    "İşe yarayan liste kısa: iki kez almak istemeyeceğin bir şey, günün soğuk kısmı için bir kat ve "
+    "varsa evrak.",
 )
 WHAT_TO_TAKE_ROUTES = (
-    "The operator's or the venue's page says what is not allowed in through the door, and that is "
-    "the only part worth checking before you go.",
-    "Tell me where you are going and for how long, and I will cut that list down to what you need.",
+    "İşletmenin ya da mekânın sayfası kapıdan neyin sokulmasına izin verilmediğini söyler ve "
+    "gitmeden önce kontrol etmeye değer tek kısım odur.",
+    "Nereye ve ne kadar süreliğine gittiğini söyle, o listeyi ihtiyacın olana indireyim.",
 )
 
 # Teaching somebody something has a shape that does not depend on the skill: the smallest piece
@@ -126,15 +126,15 @@ HOW_TO_TEACH = re.compile(
     r"(?<![a-z])(?:how (?:do|can|should) i (?:teach|help|show|explain)|"
     r"how do i get (?:them|him|her|my \w+) to|how can i help (?:out|at home|them|him|her))(?![a-z])")
 HOW_TO_TEACH_LEADS = (
-    "Break it into the smallest piece they can already do and add one step: ten minutes that "
-    "ends while it is still going well is worth more than an hour that ends badly.",
-    "Show it once, let them do it badly without being corrected, then give them one thing to "
-    "change next time. That order is what makes it stay.",
+    "Onu zaten yapabildikleri en küçük parçaya böl ve bir adım ekle: iyi giderken biten on dakika, "
+    "kötü biten bir saatten daha değerlidir.",
+    "Bir kez göster, düzeltmeden kötü yapmalarına izin ver, sonra bir dahaki sefere "
+    "değiştirecekleri tek bir şey ver. Kalan şeyi sağlayan bu sıradır.",
 )
 HOW_TO_TEACH_ROUTES = (
-    "Tell me what they can already do and where it goes wrong, and I will say what the next step "
-    "is.",
-    "Say how old they are and what they can already manage, and I will make it concrete.",
+    "Zaten ne yapabildiklerini ve nerede ters gittiğini söyle, sıradaki adımın ne olduğunu "
+    "söyleyeyim.",
+    "Kaç yaşında olduklarını ve şu an neyi başarabildiklerini söyle, somutlaştırayım.",
 )
 
 # "Is it ok to ..." is not a rule to look up: it turns on the conditions where they are and on the
@@ -148,44 +148,44 @@ LEAVING_SOMEONE = re.compile(
     r"is it fine to (?:leave|take|send|let) (?:him|her|them)|can i (?:leave|let) (?:him|her|them)|"
     r"should i let (?:him|her|them))(?![a-z])")
 LEAVING_SOMEONE_LEADS = (
-    "That turns on three things: how old they are, how long it would be, and whether they could "
-    "reach you - and what they would do if they could not.",
-    "There is no general yes or no to that: it comes down to how old they are, how long for, and "
-    "who they could get hold of.",
+    "Bu üç şeye bağlı: kaç yaşında oldukları, ne kadar süreceği ve sana ulaşıp ulaşamayacakları — "
+    "ve ulaşamazlarsa ne yapacakları.",
+    "Buna genel bir evet ya da hayır yok: kaç yaşında olduklarına, ne kadar süreliğine olduğuna ve "
+    "kime ulaşabildiklerine kalıyor.",
 )
 LEAVING_SOMEONE_ROUTES = (
-    "Tell me the three and I will say how it looks rather than what the rule is.",
-    "Give me those and I will tell you what I would check before deciding.",
+    "Bu üçünü söyle, kuralın ne olduğunu değil nasıl göründüğünü söyleyeyim.",
+    "Bunları ver, karar vermeden önce neyi kontrol edeceğimi söyleyeyim.",
 )
 
 IS_IT_OK = re.compile(
     r"(?<![a-z])(?:is it ok(?:ay)? to|is it alright to|is it fine to|would it be ok(?:ay)? to|"
     r"am i ok to|are we ok to|is it safe to)(?![a-z])")
 IS_IT_OK_LEADS = (
-    "There is no general yes or no to that: it hangs on the details in front of you - how long it "
-    "has been, how warm it is, and who it affects - and none of those reach me from here.",
-    "Whether that is fine turns on the specifics rather than on a rule: how long it has been, what "
-    "the conditions are, and who else it touches.",
+    "Buna genel bir evet ya da hayır yok: önündeki ayrıntılara bağlı — ne kadar süredir olduğu, ne "
+    "kadar sıcak olduğu ve kimi etkilediği — ve bunların hiçbiri buradan bana ulaşmıyor.",
+    "Bunun uygun olup olmadığı bir kurala değil ayrıntılara bağlı: ne kadar süredir olduğu, "
+    "koşulların ne olduğu ve başka kimi etkilediği.",
 )
 # The same ask with no food and no body in it - "is it ok to park here" - where "how long it has
 # been, how warm it is" is a sentence about nothing.
 IS_IT_OK_PLAIN_LEADS = (
-    "There is no rule of thumb that answers that one: it turns on your own circumstances more than "
-    "on the question, and I cannot see yours from here.",
-    "That one is decided case by case rather than by a general rule, and the part that decides it "
-    "is the part only you can see.",
+    "Buna cevap veren bir pratik kural yok: sorudan çok kendi koşullarına bağlı ve seninkini "
+    "buradan göremem.",
+    "Bu, genel bir kurala değil duruma göre kararlaştırılır ve belirleyen kısım yalnızca senin "
+    "görebildiğin kısımdır.",
 )
 IS_IT_OK_ROUTES = (
-    "Tell me those three and I will say how it looks; where a body is involved, a pharmacist or "
-    "111 is quicker than me.",
-    "Give me the details and I will tell you which of them decides it.",
+    "Bu üçünü söyle, nasıl göründüğünü söyleyeyim; işin içinde bir beden varsa bir eczacı ya da ALO "
+    "182 benden hızlıdır.",
+    "Ayrıntıları ver, hangisinin belirlediğini söyleyeyim.",
 )
 # The same answer where no body is involved: "is it safe to eat the rest of them" (tomatoes with
 # a black patch) got "a pharmacist or 111 is quicker than me", which is the wrong person to send
 # someone about a tomato. The body words decide which route is said, not which kind it is.
 IS_IT_OK_PLAIN_ROUTES = (
-    "Tell me the detail that matters most in your case and I will say how it looks.",
-    "Give me that detail and I will tell you what I would check first.",
+    "Senin durumunda en çok önemli olan ayrıntıyı söyle, nasıl göründüğünü söyleyeyim.",
+    "O ayrıntıyı ver, önce neyi kontrol edeceğimi söyleyeyim.",
 )
 # A body, a medicine or a place people swim: the yes-or-no that really does end at a pharmacist
 # or 111.
@@ -206,9 +206,9 @@ A_FOOD_IN_IT = re.compile(
     r"use by|best before|drink|drinking|water|soup|sauce|mayo|mayonnaise|salad|bread|fruit|"
     r"tomato(?:es)?|veg|vegetables?)(?![a-z])")
 IS_IT_OK_FOOD_ROUTES = (
-    "Tell me how long it has been and how warm it has been kept, and I will say how it looks; if "
-    "anyone has eaten it and is unwell, 111 is quicker than me.",
-    "Give me those two - how long, and how warm - and I will tell you which of them decides it.",
+    "Ne kadar süredir olduğunu ve ne kadar sıcak tutulduğunu söyle, nasıl göründüğünü söyleyeyim; "
+    "birisi ondan yiyip kötüleştiyse ALO 182 benden hızlıdır.",
+    "Bu ikisini ver — ne kadar süre ve ne kadar sıcak — hangisinin belirlediğini söyleyeyim.",
 )
 WATCH_OUT = re.compile(
     r"(?<![a-z])(?:what should i watch (?:out )?for|anything i should (?:watch|look out) for|"
@@ -236,40 +236,38 @@ SOMEONE_ELSES_OWN = re.compile(
 # route is where the answer lives. Both are true of the kind, so nothing here is invented about the
 # subject, and neither half repeats the other.
 LIVE_TODAY_LEADS = (
-    "That changes by the day and by the place, so anything I said would be yesterday's - the day "
-    "and the place decide it.",
-    "This is one of the ones that turns over daily, and I cannot see today's from here.",
+    "Bu güne ve yere göre değişir, o yüzden söyleyeceğim her şey dünkü olurdu — gün ve yer "
+    "belirler.",
+    "Bu, her gün yenilenenlerden biri ve bugünkünü buradan göremem.",
 )
 LIVE_TODAY_ROUTES = (
-    "The place's own page has today's, one phone call confirms it, and a map listing carries the "
-    "hours underneath the address.",
-    "Their own page or its map listing is the only place that is right today; ring them if it is "
-    "close to closing time.",
+    "Mekânın kendi sayfasında bugünküsü var, bir telefon teyit eder ve harita kaydı saatleri "
+    "adresin altında taşır.",
+    "Kendi sayfaları ya da harita kaydı bugün doğru olan tek yerdir; kapanışa yakınsa ara.",
 )
 A_MACHINE_LEADS = (
-    "The model number and the exact code on the display are what settle these - the number is on "
-    "a sticker on the machine, or in the settings screen under About.",
-    "For a machine, the maker's own sheet is written for your exact model: the sticker on the "
-    "back or inside the door has the number, and the code on the display is the other half.",
+    "Bunları model numarası ve ekrandaki tam kod belirler — numara makinenin üstündeki bir etikette "
+    "ya da ayarlar ekranında Hakkında altında vardır.",
+    "Bir makine için üreticinin kendi föyü tam senin modelin için yazılmıştır: arkadaki ya da "
+    "kapının içindeki etikette numara, ekrandaki kod ise diğer yarısıdır.",
 )
 A_MACHINE_ROUTES = (
-    "Put the model number into the maker's own support page and it gives the manual and what that "
-    "code means.",
-    "The maker's support page with that model has the manual, the fault codes and the reset "
-    "sequence.",
+    "Model numarasını üreticinin kendi destek sayfasına gir, kılavuzu ve o kodun ne anlama "
+    "geldiğini verir.",
+    "O modelle üreticinin destek sayfasında kılavuz, arıza kodları ve sıfırlama dizisi var.",
 )
 RULES_LEADS = (
-    "Two things decide these: the exact wording of the rule, and your own dates. A general answer "
-    "from me could be right about the rule and wrong about you.",
-    "These turn on the exact wording and on your own dates rather than on the rule itself, and I "
-    "cannot see either from here.",
+    "Bunları iki şey belirler: kuralın tam ifadesi ve kendi tarihlerin. Benden genel bir cevap "
+    "kuralda doğru, sende yanlış olabilir.",
+    "Bunlar kuralın kendisine değil tam ifadeye ve kendi tarihlerine bağlı ve ikisini de buradan "
+    "göremem.",
 )
 RULES_ROUTES = (
-    "Whoever runs it - the office named on the letter, the department, or the helpline that owns "
-    "the rule (GOV.UK for most of these) - is the one that will confirm your own case, and a free "
-    "advice line will read it with you.",
-    "Ask whoever decided it to confirm it for your dates, and keep the reply: a free advice line "
-    "will read it with you.",
+    "Onu yürüten — mektupta adı geçen daire, departman ya da kuralın sahibi hat (çoğu için "
+    "e-Devlet) — senin durumunu teyit edecek olandır ve ücretsiz bir danışma hattı bunu seninle "
+    "birlikte okur.",
+    "Karar verenden kendi tarihlerin için teyit iste ve cevabı sakla: ücretsiz bir danışma hattı "
+    "bunu seninle birlikte okur.",
 )
 # The same answer when no document was mentioned. "My boss has changed my shifts without asking /
 # is that even allowed" was told to "take the exact name and reference number off the letter", and
@@ -279,85 +277,80 @@ DOCUMENT_NAMED = re.compile(
     r"(?<![a-z])(?:letter|paperwork|papers?|email|e-mail|form|contract|policy|terms|bill|"
     r"invoice|statement|receipt|quote|quotation|agreement|tenancy|p45|p60)(?![a-z])")
 RULES_PLAIN_ROUTES = (
-    "Whoever runs it - the office, the department, or the helpline that owns the rule (GOV.UK for "
-    "most of these) - is the one that will confirm your own case, and a free advice line will "
-    "read it with you.",
-    "Ask whoever decided it, in writing, to confirm it for your dates, and keep the reply: a free "
-    "advice line will read it with you.",
+    "Onu yürüten — daire, departman ya da kuralın sahibi hat (çoğu için e-Devlet) — senin durumunu "
+    "teyit edecek olandır ve ücretsiz bir danışma hattı bunu seninle birlikte okur.",
+    "Karar verenden kendi tarihlerin için yazılı teyit iste ve cevabı sakla: ücretsiz bir danışma "
+    "hattı bunu seninle birlikte okur.",
 )
 A_PRICE_LEADS = (
-    "Prices move week to week and shop to shop, so a number from me would be out of date the "
-    "moment I said it.",
-    "The price depends on where you buy and when, which is not something I can see.",
+    "Fiyatlar haftadan haftaya ve dükkândan dükkâna değişir, o yüzden benden bir rakam söylediğim "
+    "anda eski olurdu.",
+    "Fiyat nereden ve ne zaman aldığına bağlı ve bunu göremem.",
 )
 A_PRICE_ROUTES = (
-    "The shop's own page has today's price, and a comparison site shows what the others are "
-    "charging this week.",
-    "Look at two or three sellers' own pages - the spread is usually bigger than people expect.",
+    "Mağazanın kendi sayfasında bugünkü fiyat var, bir karşılaştırma sitesi diğerlerinin bu hafta "
+    "ne aldığını gösterir.",
+    "İki üç satıcının kendi sayfalarına bak — fark genelde insanların sandığından büyüktür.",
 )
 SOMEONE_ELSES_LEADS = (
-    "Only they can say that - it is their own head, and I have nothing on it from here.",
-    "That one lives with them rather than with me: no one else can answer it for them.",
+    "Bunu yalnızca onlar söyleyebilir — onların kendi kafası ve bu konuda buradan bende bir şey "
+    "yok.",
+    "Bu bendetir değil onlarda yaşar: başka kimse onlar adına cevaplayamaz.",
 )
 SOMEONE_ELSES_ROUTES = (
-    "Ask them straight - a plain question gets a straighter answer than working it out from the "
-    "outside.",
-    "Say it to them in one line and let them fill in the rest.",
+    "Doğrudan sor — düz bir soru, dışarıdan çözmekten daha net cevap alır.",
+    "Onlara tek cümleyle söyle, gerisini onlar doldursun.",
 )
 # An amount people usually give is not a fact about the world but a range decided by the occasion
 # and the relationship, and that much can be said without knowing either.
 USUAL_AMOUNT_LEADS = (
-    "There is no right number for this: the occasion and how close you are decide it, and people "
-    "usually settle on a range they can repeat for everyone in the same circle so nobody is "
-    "singled out.",
-    "What people give is a range rather than a figure - what the occasion calls for, what you "
-    "would be comfortable receiving, and what the others in the same group are doing.",
+    "Bunun doğru bir rakamı yok: vesile ve ne kadar yakın olduğunuz belirler ve insanlar genelde "
+    "aynı çevredeki herkese tekrarlayabilecekleri bir aralıkta karar kılar, kimse ayrışmasın diye.",
+    "İnsanların verdikleri bir rakam değil bir aralıktır — vesilenin gerektirdiği, senin almakta "
+    "rahat edeceğin ve aynı gruptaki diğerlerinin yaptığı.",
 )
 # "What should i watch out for" is a request for the risks, and the risks of most things are the
 # same handful: the total cost, who is responsible when two people are involved, and the deadline.
 WATCH_OUT_LEADS = (
-    "The things that catch people out are usually the same few: the total cost rather than the "
-    "headline price, who is responsible when two people are involved, and the deadline nobody "
-    "mentions until it has passed.",
-    "What goes wrong is rarely the obvious part - it is the small print, the thing that was "
-    "somebody else's job, and the timing.",
+    "İnsanları yanıltan şeyler genelde aynı birkaç tanedir: manşet fiyat değil toplam maliyet, iki "
+    "kişi söz konusu olduğunda kimin sorumlu olduğu ve kimsenin geçene kadar bahsetmediği son "
+    "tarih.",
+    "Ters giden şey nadiren apaçık olan kısımdır — ufak yazı, başkasının işi olan şey ve zamanlama.",
 )
 # "is there anything i should watch for" after a knee that grinds was answered with the total
 # cost, who is responsible when two people are involved and a deadline - three things about
 # paperwork on a line about a body. The three for a body are the ones a physio would ask about,
 # and they are the whole of the answer whatever the joint is.
 WATCH_OUT_BODY_LEADS = (
-    "Three things, and they are the same for most joints: pain that carries on after you stop, "
-    "swelling that comes up over the next day, and the joint locking or giving way under you.",
-    "What to watch for is not the noise - it is pain that settles in, a swell you can see, and "
-    "anything that stops you putting weight on it or straightening it.",
+    "Üç şey ve çoğu eklem için aynıdır: durduktan sonra devam eden ağrı, ertesi gün ortaya çıkan "
+    "şişlik ve eklemin kilitlenmesi ya da altından kayması.",
+    "Dikkat edilecek şey ses değil — yerleşen ağrı, gözle görülür bir şişlik ve üstüne basmanı ya "
+    "da düzleştirmeni engelleyen her şey.",
 )
 WATCH_OUT_BODY_ROUTES = (
-    "Any of those and it is worth a physio or your GP rather than waiting it out; none of them "
-    "and it is usually just the joint being noisy.",
-    "If any of the three turns up, get it looked at rather than resting it for weeks; if none "
-    "does, keep moving it.",
+    "Bunlardan herhangi biri varsa geçmesini beklemek yerine bir fizyoterapiste ya da aile hekimine "
+    "gitmeye değer; hiçbiri yoksa genelde sadece eklem ses çıkarıyordur.",
+    "Üçünden herhangi biri ortaya çıkarsa haftalarca dinlendirmek yerine birine göster; hiçbiri "
+    "çıkmazsa hareket ettirmeye devam et.",
 )
 WATCH_OUT_ROUTES = (
-    "Say what you are about to do and I will go through those three against it.",
-    "Tell me the situation and I will name the one I would check first.",
+    "Yapmak üzere olduğun şeyi söyle, bu üçünü ona göre gözden geçireyim.",
+    "Durumu söyle, önce hangisini kontrol edeceğimi adlandırayım.",
 )
 USUAL_AMOUNT_ROUTES = (
-    "Ask one person who is going to the same thing what they are giving, and match it; that is "
-    "how most of these are settled.",
+    "Aynı şeye giden birine ne verdiklerini sor ve ona uy; bunların çoğu böyle çözülür.",
     "If it is a gift, a card and something small and chosen beats a bigger amount given flatly - "
     "tell me who it is for and I will help you pick.",
 )
 NEWS_LEADS = (
-    "I have no feed from here, so I cannot see what happened - the result is the one thing I would "
-    "be guessing at.",
-    "That is happening where I cannot see it: no papers, no bulletins, nothing that reaches me.",
+    "Buradan bir beslemem yok, o yüzden ne olduğunu göremem — sonuç tahmin edeceğim tek şey.",
+    "Bu benim göremediğim bir yerde oluyor: ne gazete, ne bülten, bana ulaşan hiçbir şey.",
 )
 NEWS_ROUTES = (
-    "Whoever ran it will have the result - the organiser, the office that sent it, or the news "
-    "site for it. Tell me what it says and I will help you read it.",
-    "The body's own page or a news report has the outcome; say what it says and we can work out "
-    "what it means for you.",
+    "Onu yürüten sonucu bilir — düzenleyen, gönderen daire ya da onun haber sitesi. Ne dediğini "
+    "söyle, okumana yardım edeyim.",
+    "Kurumun kendi sayfasında ya da bir haber raporunda sonuç var; ne dediğini söyle, senin için ne "
+    "anlama geldiğini çıkaralım.",
 )
 # A reply that only points somewhere is the one thing this replaces: what the bot can say about the
 # kind of question comes first, and the pointer stays only where it is the end of a real answer.
@@ -435,22 +428,20 @@ GET_READY_ASKS = re.compile(
 # The usual first moves, said about no subject in particular so that they hold whatever the chat
 # is on, and a question narrow enough that the next turn can be specific.
 WHERE_TO_START_LINES = (
-    "Start with what you want to end up with and what you cannot go past - money, time, or "
-    "somebody else's say-so - then take the smallest action that moves it. Where are you with it "
-    "now?",
-    "Put the end result into a sentence, then the one thing that has to happen before any of the "
-    "rest can. What is stopping that one thing?",
+    "Sonunda neyle bitmek istediğinle ve geçemeyeceğin şeyle başla — para, zaman ya da bir "
+    "başkasının onayı — sonra onu ilerleten en küçük adımı at. Şu an neredesin?",
+    "Sonucu bir cümleye koy, sonra gerisinden önce olması gereken tek şeyi. O tek şeyi ne "
+    "durduruyor?",
 )
 # Nothing here assumes the thing is carried or bought: "i need to renew my passport" then "what
 # should i have ready" was answered "something to carry it, something to clean up after", which is
 # a bag rather than a passport. The list comes from whoever set the rule, and the boring half is
 # the same for a renewal, a trip or a first day.
 WHAT_YOU_NEED_LINES = (
-    "The list is theirs rather than mine: whoever you are dealing with sets it and publishes it, "
-    "and it is short. Read it once and tell me what is on it - it is the part people get stuck on "
-    "that is worth checking before you go.",
-    "Start from what they ask for in writing rather than from memory, and go down it a line at a "
-    "time. What is on their list?",
+    "Liste benim değil onların: muhatabın olan kişi belirler ve yayımlar ve kısadır. Bir kez oku ve "
+    "ne olduğunu söyle — insanların takıldığı kısım odur ve gitmeden önce kontrol etmeye değer.",
+    "Hafızadan değil, yazılı olarak istedikleri şeyden başla ve satır satır ilerle. Onların "
+    "listesinde ne var?",
 )
 # The way into a job or a trade is the same handful of doors whatever the trade is, so the doors
 # can be named even when the trade has not been said yet - and the last line is the one that
@@ -458,26 +449,25 @@ WHAT_YOU_NEED_LINES = (
 # The first go at anything should be shorter and easier than the person expects: the day after is
 # the only feedback that counts, and a first session that leaves something in the tank gets repeated.
 FIRST_ATTEMPT_LINES = (
-    "Shorter and easier than you think: fifteen or twenty minutes, stop while you could still do "
-    "more, and judge it by how you feel the next day rather than how you feel at the end.",
-    "The first one is a test of the plan rather than the thing itself - small enough that you "
-    "would do it again, and written down so the second one is easy to repeat. What are you "
-    "starting with?",
+    "Sandığından daha kısa ve kolay: on beş yirmi dakika, hâlâ yapabilecekken bırak ve sonunda "
+    "nasıl hissettiğinle değil ertesi gün nasıl hissettiğinle değerlendir.",
+    "Birincisi şeyin kendisinin değil planın testidir — tekrar yapacağın kadar küçük ve ikincisinin "
+    "tekrarlanması kolay olsun diye yazılı. Neyle başlıyorsun?",
 )
 ROUTE_IN_LINES = (
-    "There are usually three ways in: the qualification, a paid trainee or apprenticeship place "
-    "where you earn while you learn, and a side door through a related job. Which of those fits "
-    "depends on whether you can afford to study full time.",
-    "The doors are the same most places: the course, the paid training place, and starting lower "
-    "down in the same trade and moving up. The one to take depends on what you can afford to do "
-    "and what is hiring near you - want me to go through them?",
+    "Genelde üç giriş yolu var: diploma, çalışırken öğrenip para kazandığın ücretli bir çırak ya da "
+    "stajyer yeri ve ilgili bir işten yan kapı. Hangisinin uyduğu tam zamanlı okumayı karşılayıp "
+    "karşılayamadığına bağlı.",
+    "Kapılar çoğu yerde aynı: kurs, ücretli eğitim yeri ve aynı meslekte daha aşağıdan başlayıp "
+    "yükselme. Hangisini seçeceğin neyi karşılayabildiğine ve yakınında neyin işe alım yaptığına "
+    "bağlı — üzerinden geçeyim mi?",
 )
 GET_READY_LINES = (
-    "Split it in two: what will be wanted from you - what gets asked, what to bring - and the "
-    "practical half like what you wear and how you get there, which is the half people leave "
-    "until the morning. Which half worries you?",
-    "Know the order things happen in and what you need with you, then sort the clothes and the "
-    "journey the night before rather than on the day. What is the part you are unsure about?",
+    "İkiye böl: senden ne istenecek — ne sorulacak, ne getireceksin — ve ne giyeceğin ile oraya "
+    "nasıl gideceğin gibi pratik yarı — insanların sabaha bıraktığı yarı. Hangi yarı seni "
+    "endişelendiriyor?",
+    "İşlerin hangi sırayla olduğunu ve yanında ne gerektiğini bil, sonra kıyafetleri ve yolculuğu o "
+    "gün değil bir gece önce hallet. Emin olmadığın kısım ne?",
 )
 
 
