@@ -12725,7 +12725,7 @@ THING_REPLIES = {
     "keeps": (
         "{X} keeps happening \u2014 that's usually the routine rather than you. "
         "What have you tried?",
-        "Annoying. Is it the same every time, or does it vary?",
+        "Sinir bozucu. Her seferinde aynı mı, yoksa değişiyor mu?",
         "Her hafta değil, bir kez düzeltmeye değer. Ters gittiği an ne?",
     ),
     # The same thing done to somebody: "i keep saying sorry to my wife", "i keep letting people
@@ -13852,14 +13852,14 @@ SAID_WRONG_AT_THEMSELVES = re.compile(
     r"\bi (?:feel|felt|look|sound|am|'m) (?:like )?(?:such )?(?:an? )?"
     r"(?:idiot|fool|mug|failure|fraud|moron|mess|disgrace)\b")
 SAID_WRONG_NEXT = (
-    "Pick the moment rather than the words: not mid-argument and not as they walk out. Ask for "
-    "two minutes, say the one sentence, and let them answer it.",
-    "Say it once and then let them talk. The explaining is what turns a repair back into the row.",
-    "Don't ask them to tell you it's fine. Say what you got wrong, then let them be annoyed or "
-    "not - that part is theirs.",
-    "Ask what they heard. If it is not what you meant, that is the next sentence, and it is worth "
-    "saying rather than arguing.",
-    "Let what you do next carry it: the few days after matter more than the apology itself.",
+    "Kelimeleri değil anı seç: tartışmanın ortasında ya da tam çıkarken değil. İki dakika iste, tek "
+    "cümleyi söyle ve cevap vermelerine izin ver.",
+    "Bir kez söyle, sonra konuşmalarına izin ver. Tamiri yeniden kavgaya çeviren şey açıklamadır.",
+    "Sana iyi olduğunu söylemelerini isteme. Neyi yanlış yaptığını söyle, sonra kızgın olsunlar ya "
+    "da olmasınlar — o kısım onların.",
+    "Ne duyduklarını sor. Kastettiğin bu değilse, sıradaki cümle odur; tartışmak yerine söylemeye "
+    "değer.",
+    "Bunu bir sonraki yaptıkların taşısın: sonraki birkaç gün, özrün kendisinden daha önemlidir.",
 )
 # The follow-up to a repair: asking what to do, not asking what was said.
 # The follow-up that asks for the sentence rather than the next step: "what do i actually say to
@@ -13872,17 +13872,18 @@ ASKS_FOR_THE_WORDS = repair.ASKS_FOR_THE_WORDS
 ASKS_WHAT_TO_DO = repair.ASKS_WHAT_TO_DO
 
 SAID_WRONG_REPLIES = (
-    "Say it sooner than feels comfortable, and name the sentence itself rather than hinting at "
-    "it: people forgive a plain \"that came out badly, I didn't mean it\" far more easily than a "
-    "vague apology for everything.",
-    "Keep it to what you said and that you got it wrong. The explaining is the part that makes "
-    "it land as an excuse, so leave it for later, or out.",
-    "Own the one sentence, not everything around it: naming the exact thing you regret shows you "
-    "heard it, and a general apology mostly sounds like you want it over with.",
-    "Most people want to know you noticed, not that you are sorry in general, so go back and say "
-    "which bit was wrong. It costs you a minute and it is usually the whole repair.",
-    "It is fixable, and the fix is a sentence rather than a gesture. Say the one thing you got "
-    "wrong, plainly, and stop there - they can be annoyed while you leave the details alone.",
+    "Rahat hissettirdiğinden daha erken söyle ve üstü kapalı geçiştirmek yerine o cümleyi adıyla "
+    "koy: insanlar düz bir \"ağzımdan kötü çıktı, öyle demek istemedim\"i, her şey için edilen "
+    "belirsiz bir özürden çok daha kolay affeder.",
+    "Söylediğin şeyle ve yanlış yaptığınla sınırla. Mazeret gibi duyulmasına yol açan şey "
+    "açıklamadır; onu sonraya bırak, ya da hiç koyma.",
+    "Etrafındaki her şeyi değil, o tek cümleyi sahiplen: tam olarak neye pişman olduğunu söylemek "
+    "duyduğunu gösterir; genel bir özür çoğunlukla bir an önce bitsin istiyormuşsun gibi duyulur.",
+    "İnsanlar çoğunlukla genel olarak üzgün olduğunu değil, fark ettiğini bilmek ister; o yüzden "
+    "geri dön ve hangi kısmın yanlış olduğunu söyle. Bir dakikana mal olur ve genelde tamir de "
+    "budur.",
+    "Düzeltilebilir ve düzeltme bir jest değil bir cümledir. Yanlış yaptığın tek şeyi açıkça söyle "
+    "ve orada dur — sen ayrıntılara dokunmazken onlar kızgın kalabilir.",
 )
 
 # A deed of their own that was not a sentence: a birthday let pass, a promise broken, a night
@@ -13894,81 +13895,79 @@ SAID_WRONG_REPLIES = (
 # own it plainly, name the one thing rather than the whole story, and do something - and the
 # words differ only because the deed was an act rather than a sentence.
 DEED_REPLIES = (
-    "Own it before they have to bring it up, and keep it to one sentence: what you did, that "
-    "you are sorry, and what you will do instead. The explaining can come later, or not at all.",
-    "Say the plain version first - name what you did, say you are sorry, and add no reason "
-    "unless they ask for one - then do the small thing you can actually do this week.",
-    "The apology is the small part; the change is the rest. Name what you did once, then let the "
-    "next few weeks show it rather than repeating it every time you speak.",
-    "Put it right sooner than feels comfortable, and name the one thing rather than a list of "
-    "everything you feel bad about. People forgive a specific \"I got that wrong\" far more "
-    "easily than a general apology for a whole week.",
-    "Say what you did, then stop. Adding why is the part that sounds like an excuse, and they "
-    "can be annoyed for a bit without you talking them out of it.",
+    "Konuyu onlar açmadan sahiplen ve tek cümlede tut: ne yaptığın, üzgün olduğun ve onun yerine ne "
+    "yapacağın. Açıklama sonra gelebilir, ya da hiç gelmeyebilir.",
+    "Önce düz hâlini söyle — ne yaptığını söyle, üzgün olduğunu söyle ve istemedikçe sebep ekleme — "
+    "sonra bu hafta gerçekten yapabileceğin küçük şeyi yap.",
+    "Özür küçük kısımdır; gerisi değişimdir. Ne yaptığını bir kez söyle, sonra her konuştuğunda "
+    "tekrarlamak yerine sonraki birkaç hafta göstersin.",
+    "Rahat hissettirdiğinden daha erken düzelt ve kötü hissettiğin her şeyin listesi yerine tek şeyi "
+    "söyle. İnsanlar belirli bir \"onu yanlış yaptım\"ı, koca bir hafta için edilen genel bir "
+    "özürden çok daha kolay affeder.",
+    "Ne yaptığını söyle, sonra dur. Sebep eklemek mazeret gibi duyulan kısımdır; sen onları "
+    "vazgeçirmeye çalışmadan da bir süre kızgın kalabilirler.",
 )
 # A deed that was a thing not done - the call not made, the visit not paid, the present not
 # bought - takes the same repair with a different first move: there is nothing to own that they
 # have not noticed already, so the answer is the doing of it now.
 LEFT_IT_TOO_LONG_REPLIES = (
-    "Do it today, before you explain anything: the call, the visit, the present that is late "
-    "arriving. Then say the one line - \"I left it too long and I'm sorry\" - because a reason "
-    "offered first sounds like the reason you did not.",
-    "Ring rather than message, and lead with them rather than with your week: they have been "
-    "waiting, and what they want to hear is that you know it. Put the next one in your phone "
-    "before you hang up.",
-    "Name the gap once, plainly, and then be there: \"It's been too long and that's on me.\" A "
-    "visit or a call booked this week says the rest, and asking them to reassure you costs them "
-    "the thing you owe them.",
-    "Pick the smallest real thing that ends the gap today - a call on the walk home, a note, a "
-    "date in the diary with the day fixed - and do that rather than plan a bigger gesture later.",
+    "Bugün yap, bir şey açıklamadan: telefonu, ziyareti, gecikmiş hediyeyi. Sonra tek satırı söyle — "
+    "\"çok uzattım, özür dilerim\" — çünkü önce sunulan bir sebep, yapmama sebebin gibi duyulur.",
+    "Mesaj yerine ara ve haftandan çok onlarla başla: bekliyorlardı ve duymak istedikleri, bunu "
+    "bildiğindir. Telefonu kapatmadan bir sonrakini telefonuna gir.",
+    "Arayı bir kez, açıkça söyle, sonra yanlarında ol: \"Çok uzadı, bu benim hatam.\" Bu hafta "
+    "ayarlanmış bir ziyaret ya da telefon gerisini anlatır; onlardan seni rahatlatmalarını istemek, "
+    "onlara borçlu olduğun şeyi onlara yükler.",
+    "Bugün arayı kapatan en küçük gerçek şeyi seç — eve yürürken bir telefon, bir not, günü belli "
+    "ajandaya yazılmış bir randevu — ve sonra daha büyük bir jest planlamak yerine onu yap.",
 )
 # A date that was missed has its own words, because the day is the thing and the make-up is the
 # answer: "i forgot my mums birthday" is not helped by advice for a promise or a lie.
 FORGOT_DATE_REPLIES = (
-    "Own it today, and take the sting out of it by naming the day: \"I got the date wrong and "
-    "I'm sorry - it isn't that it doesn't matter.\" Then book the thing, because a make-up that "
-    "happens this week beats a bigger sorry that stays a plan.",
-    "Say it before they have to ask, and don't hide behind the date: \"I knew it was coming and I "
-    "still let it pass, and I'm sorry.\" Then do the specific thing - a dinner, a card, a visit - "
-    "rather than waiting to be forgiven.",
-    "Ring rather than text, and keep it to the one thing: you missed the day, you are sorry, and "
-    "here is what you are doing about it. A late card that arrives is worth more than an apology "
-    "that asks them to tell you it is fine.",
+    "Bugün sahiplen ve günü söyleyerek acısını al: \"Tarihi karıştırdım, özür dilerim — önemsiz "
+    "olduğundan değil.\" Sonra o şeyi ayarla, çünkü bu hafta gerçekleşen bir telafi, plan olarak "
+    "kalan daha büyük bir özründen iyidir.",
+    "Sormalarına gerek kalmadan söyle ve tarihin arkasına saklanma: \"Geleceğini biliyordum ve yine "
+    "de geçmesine izin verdim, özür dilerim.\" Sonra affedilmeyi beklemek yerine somut şeyi yap — "
+    "bir akşam yemeği, bir kart, bir ziyaret.",
+    "Mesaj yerine ara ve tek şeyde tut: günü kaçırdın, üzgünsün ve bu konuda şunu yapıyorsun. Geç de "
+    "olsa gelen bir kart, sana iyi olduğunu söylemelerini isteyen bir özürden değerlidir.",
 )
 # "what do i actually say to her" after a deed: the words of the apology rather than what to do
 # next, which DEED_NEXT answers. The pool is the sentence itself because that is the whole ask.
 DEED_WORDS = (
-    "Name it in one line and stop: \"I let you down over this and I'm sorry - that was my doing.\" "
-    "Then the one thing you are doing about it, because a sentence with a next step in it is heard "
-    "as meant rather than as sorry-sounding.",
-    "Say what you did, that it was yours, and leave why out of the first sentence: \"I got that "
-    "wrong and I'm sorry.\" If they ask why, answer it then; before that it arrives as a defence.",
-    "Start with the thing they are owed rather than how bad you feel: \"You had every right to be "
-    "annoyed with me, and I'm sorry.\" Then ask what would help, and do that one thing.",
-    "Keep it short and specific: what you did, that you are sorry, and the change they can see in "
-    "the next few weeks. \"I'm sorry - I won't do that again\" is worth more when you name which "
-    "\"that\" was.",
+    "Tek satırda söyle ve dur: \"Bu konuda seni yüzüstü bıraktım, özür dilerim — benim yaptığımdı.\" "
+    "Sonra bu konuda yaptığın tek şeyi söyle, çünkü içinde bir sonraki adım olan cümle, özür gibi "
+    "değil, ciddiye alınmış gibi duyulur.",
+    "Ne yaptığını ve bunun sana ait olduğunu söyle, sebebi ilk cümlenin dışında bırak: \"Onu yanlış "
+    "yaptım, özür dilerim.\" Nedenini sorarlarsa o zaman cevapla; ondan önce savunma gibi gelir.",
+    "Ne kadar kötü hissettiğinle değil, onlara borçlu olduğun şeyle başla: \"Bana kızmakta sonuna "
+    "kadar haklıydın, özür dilerim.\" Sonra neyin işe yarayacağını sor ve o tek şeyi yap.",
+    "Kısa ve somut tut: ne yaptığın, üzgün olduğun ve sonraki birkaç haftada görecekleri değişim. "
+    "\"Özür dilerim — bir daha yapmayacağım\", hangi \"onu\"nun kastedildiğini söyleyince daha "
+    "değerlidir.",
 )
 FORGOT_DATE_WORDS = (
     "\"I missed your birthday and I'm sorry - I'm not going to pretend I was saving it up.\" Say "
     "that on the phone rather than in a message, then ask when they are free this week, so the "
     "next thing after the apology is a date in the diary.",
-    "\"I got the day wrong and I've felt rotten about it all week.\" Naming the day is what makes "
-    "it land as an oversight rather than as not caring, and it is the one thing they are waiting "
-    "to hear.",
-    "Lead with the sorry and then the plan: \"I'm sorry I let it go by - I've booked a table for "
-    "Friday, if you're free.\" The booking is the apology; asking them to reassure you is not.",
+    "\"Günü karıştırdım ve bütün hafta bundan kötü hissettim.\" Günü adıyla söylemek, onun "
+    "önemsemezlik değil bir dalgınlık olarak duyulmasını sağlar ve duymayı bekledikleri tek şey "
+    "odur.",
+    "Özürle başla, sonra planı söyle: \"Geçmesine izin verdiğim için özür dilerim — cuma için bir "
+    "masa ayırttım, müsait olursan.\" Rezervasyon özrün kendisidir; onlardan seni rahatlatmalarını "
+    "istemek değil.",
 )
 # "how do i make it up to my mum": no deed is named, so what they want is the thing that would put
 # it right rather than the words. Two of these lines were answered with a tray bake, because
 # "make" and "up to" are also how a dish is sized for a table.
 AMENDS_REPLIES = (
-    "Pick the one thing they would actually notice and do it this week: the visit, the lift they "
-    "always ask for, the money paid back, the afternoon spent with the child. Amends is a verb - "
-    "what they are owed is the thing made good, not a longer apology.",
-    "Say sorry for your part of it in one sentence, then ask them: \"what would help?\" once, and "
-    "do that rather than what you would have chosen. Most people want the thing put right, and the "
-    "ones who want to say their piece get to say it.",
+    "Gerçekten fark edecekleri tek şeyi seç ve bu hafta yap: ziyaret, hep istedikleri yol yardımı, "
+    "geri ödenen para, çocukla geçirilen öğleden sonra. Telafi bir fiildir — borçlu olduğun şey, "
+    "daha uzun bir özür değil, düzeltilmiş o şeydir.",
+    "Kendi payın için tek cümlede özür dile, sonra onlara bir kez \"ne işe yarar?\" diye sor ve "
+    "senin seçeceğin şey yerine onu yap. İnsanlar çoğunlukla işin düzeltilmesini ister; söyleyecek "
+    "sözü olanlar da söyler.",
     "Do it in their language rather than yours: if they tidy and cook, turn up and help with that "
     "rather than buying something. Then keep it up for a few weeks, because the change after the "
     "apology is the part that reads as meant.",
@@ -14018,24 +14017,23 @@ NOT_TALKING_AFTER_A_REPAIR = (
     "Give them the day, then send one message with no question in it: what you did, that you are "
     "sorry, and that you will be there when they are ready. Asking them to say it is fine is the "
     "part that keeps it going.",
-    "Their silence is the answer for now, so do not fill it. Keep the ordinary things going - the "
-    "call at the usual time, the lift you promised - and let that, rather than a second apology, "
-    "be the thing that says you meant it.",
-    "Try once the way they cannot ignore - the phone rather than a text, in person if you can - "
-    "then wait. Say the sentence, ask nothing of them, and leave the next move with them: two "
-    "apologies in a week sound like you want something back.",
+    "Sessizlikleri şimdilik cevaptır, onu doldurma. Olağan şeyleri sürdür — her zamanki saatte "
+    "telefon, söz verdiğin yol yardımı — ve ciddi olduğunu ikinci bir özür değil, bu söylesin.",
+    "Görmezden gelemeyecekleri şekilde bir kez dene — mesaj değil telefon, mümkünse yüz yüze — sonra "
+    "bekle. Cümleyi söyle, onlardan bir şey isteme ve sıradaki adımı onlara bırak: bir haftada iki "
+    "özür, karşılığında bir şey istiyormuşsun gibi duyulur.",
 )
 
 
 DEED_NEXT = (
-    "Do it today rather than waiting for a good moment, and in person or on the phone rather than "
-    "a text: name the one thing you did, then ask what would help.",
-    "Ask what they want from you now and do that rather than what you would choose. People usually "
-    "want the thing made good, not a longer apology.",
-    "Pick the smallest real thing you can put right this week - the dinner you book, the money you "
-    "pay back, the call you make - and do it before you explain anything.",
-    "Go back to them rather than round it: say the one sentence you owe them, then leave the next "
-    "move with them instead of asking to be told it is fine.",
+    "İyi bir anı beklemek yerine bugün yap; mesaj değil, yüz yüze ya da telefonla: yaptığın tek şeyi "
+    "söyle, sonra neyin işe yarayacağını sor.",
+    "Şimdi senden ne istediklerini sor ve senin seçeceğin şey yerine onu yap. İnsanlar genelde işin "
+    "düzeltilmesini ister, daha uzun bir özrü değil.",
+    "Bu hafta düzeltebileceğin en küçük gerçek şeyi seç — ayarladığın akşam yemeği, geri ödediğin "
+    "para, yaptığın telefon — ve bir şey açıklamadan onu yap.",
+    "Etrafından dolanmak yerine onlara dön: borçlu olduğun tek cümleyi söyle, sonra sana iyi "
+    "olduğunu söylemelerini istemek yerine sıradaki adımı onlara bırak.",
 )
 
 
@@ -14061,20 +14059,19 @@ FEELING_CLAUSE = re.compile(
 # Whether it was family decides only the words: "especially from family" is a claim about the
 # person, and a boss in a meeting is not that. Nothing else in the reply changes.
 SAID_UNKINDLY_REPLIES = (
-    "That stings, and it is worse from someone whose opinion you cannot just shrug off. Tell me "
-    "what was said and we can work out whether it is worth taking up with them.",
-    "Words like that lodge: give it a night before you answer it, and if it is still there "
-    "tomorrow, say plainly which bit hurt - people often have no idea.",
-    "It is fair to be hurt by that. Say the sentence back to me and we can work out what they "
-    "probably meant by it.",
+    "Bu acıtır ve fikrini kolayca omuz silkip geçemeyeceğin birinden gelince daha da kötü. Ne "
+    "söylendiğini anlat, onlarla konuşmaya değer mi bakalım.",
+    "Böyle sözler insanın içine yerleşir: cevap vermeden önce bir gece ver; yarın hâlâ oradaysa "
+    "hangi kısmın acıttığını açıkça söyle — insanlar çoğu zaman hiç fark etmez.",
+    "Bundan incinmen yerinde. O cümleyi bana tekrar söyle, muhtemelen ne demek istediklerini "
+    "bulalım.",
 )
 SAID_UNKINDLY_FAMILY = (
-    "That stings more from family. Tell me what was said and we can work out whether it is "
-    "worth taking up with them.",
-    "Words like that lodge, especially from family: give it a night before you answer it, and if "
-    "it is still there tomorrow, say plainly which bit hurt - people often have no idea.",
-    "It is fair to be hurt by that, and harder from someone close. Say the sentence back to me "
-    "and we can work out what they probably meant by it.",
+    "Aileden gelince daha çok acıtır. Ne söylendiğini anlat, onlarla konuşmaya değer mi bakalım.",
+    "Böyle sözler insanın içine yerleşir, hele aileden gelince: cevap vermeden önce bir gece ver; "
+    "yarın hâlâ oradaysa hangi kısmın acıttığını açıkça söyle — insanlar çoğu zaman hiç fark etmez.",
+    "Bundan incinmen yerinde, yakın birinden gelince daha da zor. O cümleyi bana tekrar söyle, "
+    "muhtemelen ne demek istediklerini bulalım.",
 )
 FAMILY_NAMED = re.compile(
     r"\b(?:mum|mom|mam|mother|dad|father|son|daughter|child|kid|baby|partner|husband|wife|"
@@ -15245,27 +15242,25 @@ WORK_CONTEXT = re.compile(
 # it is not one: it is the thing nobody notices. The clause comes out before the ask is looked for.
 WORK_RELATIVE = re.compile(r"\bwhat i (?:do|did|have done)\b|\bhow i feel\b", re.I)
 WORK_GRUMBLE = (
-    "That wears a person down, and it is not you being thin-skinned. Has it always been like "
-    "this, or is it new?",
-    "It is the small ones that grind you down more than any one big thing. What was the last one?",
-    "Worth saying it once, plainly, to them rather than about them: what they did, and what you "
-    "want instead.",
-    "Grin and bear it is the usual advice and it is bad advice. Is there anyone at work you can "
-    "say it to?",
+    "Bu insanı yıpratır ve sen alıngan değilsin. Hep böyle miydi, yoksa yeni mi?",
+    "İnsanı tek büyük şeyden çok küçük şeyler öğütür. Sonuncusu neydi?",
+    "Onlar hakkında değil, onlara bir kez açıkça söylemeye değer: ne yaptıkları ve onun yerine ne "
+    "istediğin.",
+    "Dişini sıkıp katlanmak her zamanki tavsiyedir ve kötü bir tavsiyedir. İşte bunu "
+    "söyleyebileceğin biri var mı?",
 )
 
 
 # The unseen lines get their own answers, because the pool above talks about "them" and a line
 # like "nobody notices what i do at work" names nobody to say it to.
 WORK_UNSEEN_REPLY = (
-    "That wears a person down, and it is not you being thin-skinned. Has it always been like "
-    "this, or is it new?",
-    "Being the one nobody notices is its own kind of tiring. Is there one person there who would "
-    "hear it, if you said it plainly?",
-    "Grin and bear it is the usual advice and it is bad advice. Is there anyone at work you can "
-    "say it to?",
-    "Worth saying once, to the person who should have noticed: what you actually did, and what "
-    "you want to be different.",
+    "Bu insanı yıpratır ve sen alıngan değilsin. Hep böyle miydi, yoksa yeni mi?",
+    "Kimsenin fark etmediği kişi olmak başlı başına yorucudur. Açıkça söylesen, orada bunu duyacak "
+    "bir kişi var mı?",
+    "Dişini sıkıp katlanmak her zamanki tavsiyedir ve kötü bir tavsiyedir. İşte bunu "
+    "söyleyebileceğin biri var mı?",
+    "Fark etmesi gereken kişiye bir kez söylemeye değer: gerçekte ne yaptığın ve neyin farklı "
+    "olmasını istediğin.",
 )
 
 
@@ -15426,9 +15421,9 @@ LAUGH_CARRIED_ON_NOT = re.compile(
     r"\bupset\b|\bsad\b|\bscared\b|\bafraid\b|\bpanick\w*\b|\banxious\b|"
     r"\ball\s+night\b")
 LAUGH_CARRIED_ON_REPLY = (
-    "Ha, that good? I hope the ribs recover.",
-    "That is a proper laugh when it gets your ribs.",
-    "Ha - worth it. That is the kind of thing you tell people about.",
+    "Ha, o kadar mı iyi? Kaburgaların iyileşir umarım.",
+    "Kaburgalarına vuran, tam kıvamında bir kahkaha.",
+    "Ha — değdi. İşte insanın anlatacağı türden bir şey.",
 )
 
 
@@ -15478,13 +15473,13 @@ THEIR_OPINION_IS_A_HEALTH_MATTER = re.compile(
 THINKS_REPLIES = (
     "That is {who}'s idea for your life, not a decision you have made. It is your call, and no "
     "is a whole answer.",
-    "Easy advice to give from outside. You are the one who would live with it, so decide it on "
-    "what you want.",
+    "Dışarıdan vermesi kolay tavsiye. Onunla yaşayacak olan sensin, o yüzden istediğine göre karar "
+    "ver.",
     "You can hear {who} out and still not do it. What matters is what you want, not what sounds "
     "sensible to them.",
     "It is your life and your call. {who_cap} thinking it does not make it a plan.",
-    "Nobody else has to live with it. Take the thought seriously if it helps and drop it if it "
-    "does not - either way it is yours to decide.",
+    "Onunla yaşamak zorunda olan başkası yok. İşe yarıyorsa düşünceyi ciddiye al, yaramıyorsa bırak "
+    "— her iki durumda da karar senin.",
 )
 
 
@@ -15575,11 +15570,11 @@ A_RECOMMENDATION_IS_NOT = re.compile(
     r"antibiotics|checked|check\s+it|scan|test|tested|operation|surgery|injur\w*|symptom\w*|"
     r"bleeding|pain|hurt|sore|fever|rash|pregnant|pregnancy|contagious|infection)\b", re.I)
 SECONDHAND_PRAISE_REPLIES = (
-    "Worth a look, then. What did they say was so good about it?",
-    "Word of mouth is the best kind of recommendation. Is it your sort of thing?",
-    "That is one to keep in mind. What made it stick with you?",
-    "Praise from someone you know counts for more than a review. What is the draw?",
-    "Second-hand or not, that is a good sign. What did they like most about it?",
+    "Öyleyse bir bakmaya değer. Bu kadar iyi olan neymiş, ne dediler?",
+    "Ağızdan ağıza tavsiye, en iyi tavsiye türüdür. Senin tarzın mı?",
+    "Akılda tutulacak bir şey. Aklında kalmasını ne sağladı?",
+    "Tanıdığın birinden gelen övgü, bir yorumdan daha çok değer. Cazip yanı ne?",
+    "Kulaktan duyma da olsa iyi bir işaret. En çok neyi sevmişler?",
 )
 
 
