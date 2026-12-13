@@ -100,71 +100,70 @@ HOLDS_THE_TEXT = re.compile(r":\s*\S+(?:\s+\S+){5,}")
 # What the person can do instead, one pool per family, because the way to hand it over differs.
 CANNOT_SEE = {
     "link": (
-        "I can't open links, sorry - nothing on my side can browse. Tell me what it says, or what "
-        "you want from it, and I'll help you with that.",
-        "No link opening from here, sorry. Paste the bit that matters into the chat and I'll work "
-        "through it with you.",
-        "I can't follow a link, sorry. Copy the words you need and send them here - I'll take it "
-        "from there.",
+        "Bağlantı açamıyorum, kusura bakma — benim tarafta hiçbir şey gezinemiyor. Ne dediğini ya "
+        "da ondan ne istediğini söyle, onda yardım edeyim.",
+        "Buradan bağlantı açmak yok, kusura bakma. Önemli kısmı sohbete yapıştır, seninle birlikte "
+        "üzerinden geçeyim.",
+        "Bağlantıyı takip edemiyorum, kusura bakma. İhtiyacın olan kelimeleri kopyala ve buraya "
+        "gönder — gerisini ben alırım.",
     ),
     "photo": (
-        "I can't see your screen or your photos, sorry - I only get the words you type. Describe "
-        "what's there, or type out the part that matters, and I'll help.",
-        "Nothing on my side can look at a photo or a screen, sorry. Tell me what it shows and what "
-        "you need to know about it.",
-        "I can't see pictures from here - no camera, no screen. Say what is in it and I'll tell "
-        "you what I make of it.",
+        "Ekranını ya da fotoğraflarını göremiyorum, kusura bakma — yalnızca yazdığın kelimeler bana "
+        "ulaşır. Orada ne olduğunu anlat ya da önemli kısmı yaz, yardım edeyim.",
+        "Benim tarafta hiçbir şey bir fotoğrafa ya da ekrana bakamaz, kusura bakma. Ne gösterdiğini "
+        "ve onun hakkında neyi bilmek istediğini söyle.",
+        "Buradan resim göremiyorum — ne kamera ne ekran. İçinde ne olduğunu söyle, ne düşündüğümü "
+        "söyleyeyim.",
     ),
     "inbox": (
-        "I can't get into your inbox or your messages, sorry - they're on your side. Copy the "
-        "words that matter in here and I'll help you answer them.",
-        "Your email is not something I can see. Paste the part you need to deal with and I'll "
-        "draft the reply.",
-        "I can't read your mail from here. Send me the gist of it and I'll help you work out what "
-        "to say back.",
+        "Gelen kutuna ya da mesajlarına giremiyorum, kusura bakma — onlar senin tarafında. Önemli "
+        "kelimeleri buraya kopyala, cevaplamana yardım edeyim.",
+        "E-postanı göremem. İlgilenmen gereken kısmı yapıştır, cevabı taslak olarak yazayım.",
+        "Postanı buradan okuyamam. Özünü gönder, ne söyleyeceğini çıkarmana yardım edeyim.",
     ),
     "form": (
-        "I can't fill in a form I can't see, sorry. Tell me what it asks, one line at a time, and "
-        "I'll give you an answer for each.",
-        "I can't write on a form from here - no hands on my side. Read me the questions and I'll "
-        "give you the words; you put them in.",
+        "Göremediğim bir formu dolduramam, kusura bakma. Ne sorduğunu satır satır söyle, her birine "
+        "bir cevap vereyim.",
+        "Buradan bir forma yazamam — benim tarafta el yok. Soruları oku, kelimeleri vereyim; sen "
+        "yazarsın.",
     ),
     "file": (
-        "I can't open files, sorry - nothing here can see or send them. Paste the text in and "
-        "I'll go through it with you.",
-        "Nothing here can open a file, sorry. Type in the part you want help with and I'll take "
-        "it from there.",
-        "I can't see a file from here, sorry - I only get what you type. Paste a bit of it in "
-        "and we'll work on that.",
+        "Dosya açamıyorum, kusura bakma — burada hiçbir şey onları göremez ya da gönderemez. Metni "
+        "yapıştır, seninle üzerinden geçeyim.",
+        "Burada hiçbir şey dosya açamaz, kusura bakma. Yardım istediğin kısmı yaz, gerisini ben "
+        "alırım.",
+        "Buradan bir dosya göremiyorum, kusura bakma — yalnızca yazdıklarını alırım. Bir kısmını "
+        "yapıştır, onun üzerinde çalışalım.",
     ),
     "text": (
-        "I can't see the page you're looking at, sorry - I only get what you type. Paste the bit "
-        "you want help with and I'll go through it with you.",
-        "Nothing on my side can see the text on your screen, sorry. Type in the part that matters "
-        "and I'll take it from there.",
-        "I only see the words you send me, sorry - not what is on your screen. Paste it in here "
-        "and I'll work on that.",
+        "Baktığın sayfayı göremiyorum, kusura bakma — yalnızca yazdıklarını alırım. Yardım "
+        "istediğin kısmı yapıştır, seninle üzerinden geçeyim.",
+        "Benim tarafta hiçbir şey ekranındaki metni göremez, kusura bakma. Önemli kısmı yaz, "
+        "gerisini ben alırım.",
+        "Yalnızca bana gönderdiğin kelimeleri görüyorum, kusura bakma — ekranındakini değil. Buraya "
+        "yapıştır, onun üzerinde çalışayım.",
     ),
     "voice": (
-        "I can't hear a voice note or a recording, sorry - no ears on this end. Type the bit that "
-        "matters in here and I'll work from that.",
-        "Nothing on my side can play or listen to audio. Write down what was said, even roughly, "
-        "and I'll take it from there.",
-        "I can't listen to a recording from here - I only get what you type. Put the words in the "
-        "chat and I'll help with them.",
+        "Sesli mesajı ya da kaydı duyamam, kusura bakma — bu tarafta kulak yok. Önemli kısmı buraya "
+        "yaz, ondan çalışayım.",
+        "Benim tarafta hiçbir şey sesi çalamaz ya da dinleyemez. Ne söylendiğini, kabaca da olsa "
+        "yaz, gerisini ben alırım.",
+        "Buradan bir kaydı dinleyemem — yalnızca yazdıklarını alırım. Kelimeleri sohbete koy, "
+        "onlarda yardım edeyim.",
     ),
     # The same missing ear with no recording named at all: "can you hear that noise", "can you
     # hear that bird", "can you play that song again". A voice-word pool would tell somebody
     # holding nothing to transcribe it, so the line says only what is true - nothing here hears
     # or plays anything - and asks for the sound in words.
     "sound": (
-        "I can't hear anything from here, sorry - no ears and no speaker on this side. Tell me "
-        "what it was like and where it came from - a knock, a bang, a hum, water, the pipes - "
-        "and I'll say what usually makes that one.",
-        "Nothing on my side can listen or play, sorry. Say what you noticed: how loud, how often, "
-        "which room. Most house sounds have two or three usual causes and the answer narrows it.",
-        "There is no microphone or speaker on this end, so I can't hear it. Describe it - a thud, "
-        "a rattle, a drip, a hum - and where it comes from, and we can work it out from that.",
+        "Buradan hiçbir şey duyamam, kusura bakma — bu tarafta ne kulak ne hoparlör. Nasıl bir ses "
+        "olduğunu ve nereden geldiğini söyle — bir tıkırtı, bir gümleme, bir uğultu, su, borular — "
+        "o sesi genelde neyin çıkardığını söyleyeyim.",
+        "Benim tarafta hiçbir şey dinleyemez ya da çalamaz, kusura bakma. Ne fark ettiğini söyle: "
+        "ne kadar yüksek, ne kadar sık, hangi oda. Ev seslerinin çoğunun iki üç olağan sebebi "
+        "vardır ve cevap daralır.",
+        "Bu tarafta mikrofon ya da hoparlör yok, o yüzden duyamam. Tarif et — bir gümbürtü, bir "
+        "tıkırtı, bir damla, bir uğultu — ve nereden geldiğini, ondan çıkaralım.",
     ),
     # A noise has a place, and the place is the part that is actually known: what goes on in a
     # loft is not what goes on in the pipes, and neither is what happens in the garden. The pool
@@ -176,45 +175,45 @@ CANNOT_SEE = {
         "rat, and it scratches and moves fast; the cold water tank filling, which is a slow "
         "gurgle; or the pipes under it, which bang once when the heating starts. I can't hear "
         "anything from here - which of those is it closest to?",
-        "A noise above the ceiling most often comes from the loft: an animal moving about, the "
-        "tank refilling, or pipes expanding when the heating comes on. I have no ears on this "
-        "side of the chat, so the sound itself is yours to place - scratchy and quick, a gurgle, "
-        "or a single bang?",
+        "Tavanın üstünden gelen ses en çok çatı arasından gelir: dolaşan bir hayvan, dolan depo ya "
+        "da ısıtma açılınca genleşen borular. Sohbetin bu tarafında kulağım yok, o yüzden sesi "
+        "yerleştirmek senin işin — cızırtılı ve hızlı mı, bir gurultu mu, yoksa tek bir gümleme mi?",
     ),
     "noise_pipes": (
-        "Banging or knocking from the pipes is usually air, or water hammer when a tap shuts "
-        "quickly; a hum that comes with the heating is often the pump. None of that needs a "
-        "plumber today - bleeding the radiators is the first thing to try. I can't hear it from "
-        "here: does it happen when the heating starts, or when a tap is turned off?",
-        "A rattle or a knock in the pipework is usually air in the system or a loose clip, and a "
-        "hum that follows the heating is the pump. There is nothing on this end that can listen, "
-        "so tell me when it starts - with the heating, or after a tap?",
+        "Borulardan gelen gümleme ya da tıkırtı genelde hava ya da bir musluk hızlı kapanınca su "
+        "darbesidir; ısıtmayla gelen uğultu çoğu zaman pompadır. Bunların hiçbiri bugün tesisatçı "
+        "gerektirmez — ilk denenecek şey radyatörlerin havasını almaktır. Buradan duyamıyorum: "
+        "ısıtma başlarken mi oluyor, yoksa bir musluk kapanınca mı?",
+        "Tesisatta tıkırtı ya da gümleme genelde sistemdeki hava ya da gevşek bir kıskaçtır, "
+        "ısıtmayı izleyen uğultu ise pompadır. Bu tarafta dinleyebilecek hiçbir şey yok, o yüzden "
+        "ne zaman başladığını söyle — ısıtmayla mı, bir musluktan sonra mı?",
     ),
     "noise_outside": (
-        "From outside the house it is usually roadworks, a boiler flue or a fan next door, or an "
-        "animal - and if it keeps you awake, the council's noise team wants the times and days "
-        "written down, which is what gets anything done. I can't hear any of it from here: which "
-        "side of the house is it on?",
-        "Sound that comes in from outside is most often work on the road, a neighbour's extractor "
-        "or boiler, or an animal - and a log of times and days is what the council acts on. "
-        "Nothing here can listen, so where in the house do you hear it clearest?",
+        "Evin dışından geliyorsa genelde yol çalışması, bir kombi bacası ya da yandaki bir fan, ya "
+        "da bir hayvandır — ve seni uykusuz bırakıyorsa belediyenin gürültü ekibi saatleri ve "
+        "günleri yazılı ister, bir şeyin yapılmasını sağlayan da budur. Buradan hiçbirini duyamam: "
+        "evin hangi tarafında?",
+        "Dışarıdan gelen ses en çok yol çalışması, komşunun aspiratörü ya da kombisi, ya da bir "
+        "hayvandır — belediyenin harekete geçtiği şey ise saat ve gün kaydıdır. Burada hiçbir şey "
+        "dinleyemez, o yüzden evin neresinde en net duyuyorsun?",
     ),
     # The one noise with an answer worth giving before asking anything: a chirp at regular
     # intervals is a smoke alarm's battery, and a CO alarm is not a battery. The pool says both,
     # because getting those two the wrong way round is the only way this line can do harm.
     "beep": (
-        "A chirp every minute or so is nearly always a smoke alarm asking for its battery - twist "
-        "it off its base and change it today rather than waiting. A carbon monoxide alarm is a "
-        "different, louder note and means out of the house and onto 0800 111 999.",
-        "One beep at regular intervals is usually a smoke alarm's battery. If it is the carbon "
-        "monoxide alarm instead - it says CO on it, and the sound is louder and harder to "
-        "ignore - get everyone out and ring the gas emergency line on 0800 111 999.",
+        "Yaklaşık dakikada bir gelen bir cıvıltı neredeyse her zaman pil isteyen bir duman "
+        "dedektörüdür — tabanından çevirip çıkar ve beklemek yerine bugün değiştir. Karbonmonoksit "
+        "dedektörü farklı, daha yüksek bir sestir ve evden çıkıp 187'yi aramak anlamına gelir.",
+        "Düzenli aralıklarla tek bir bip genelde bir duman dedektörünün pilidir. Yerine "
+        "karbonmonoksit dedektörüyse — üzerinde CO yazar ve ses daha yüksek, görmezden gelmesi daha "
+        "zordur — herkesi dışarı çıkar ve gaz acil hattını 187'den ara.",
     ),
     "hands": (
-        "I can't click, print or type on your device, sorry - I'm only words in the chat. Tell me "
-        "what's on the screen and what you want to do and I'll walk you through the steps.",
-        "No hands on my side, sorry: nothing here can press, print or send anything. Say what you "
-        "are trying to do and I'll give you the clicks in order.",
+        "Cihazında tıklayamam, yazdıramam ya da yazamam, kusura bakma — ben sohbette yalnızca "
+        "kelimeyim. Ekranda ne olduğunu ve ne yapmak istediğini söyle, adımlarda sana yol "
+        "göstereyim.",
+        "Benim tarafta el yok, kusura bakma: burada hiçbir şey basamaz, yazdıramaz ya da "
+        "gönderemez. Ne yapmaya çalıştığını söyle, tıklamaları sırayla vereyim.",
     ),
     # No nose either, and a smell is the one the answer matters for: gas and burning are a job
     # for a phone call, not a description. The pool says which smells are urgent and what the
@@ -226,29 +225,30 @@ CANNOT_SEE = {
     # internet - all three are settled by the maker's own manual or status page, which is the one
     # place the rest lives.
     "light": (
-        "I can't see it from here, sorry - only the words you type reach me. A light that blinks "
-        "on a machine is nearly always a code: count the flashes and note what it does before "
-        "repeating, and the manual or the maker's app names that pattern. On a router, red "
-        "usually means no internet at all, so check the provider's status page first.",
-        "Nothing on this end has eyes, sorry. Tell me what the light is on - a boiler, a router, "
-        "a charger, the dashboard - and whether it flashes or stays on. A steady red on a boiler "
-        "is usually a lockout and the manual's relight steps come first; a flashing pattern is a "
-        "code the manual lists.",
-        "I can't see the room you're in. If a bulb went with a bang or a pop it is the bulb - "
-        "switch it off at the wall before you change it, and if a new one does the same, the "
-        "fitting or the driver is the fault. A light on a smoke alarm that blinks about once a "
-        "minute is its battery, and a street light flickering or out is the council's to fix.",
+        "Buradan göremiyorum, kusura bakma — bana yalnızca yazdığın kelimeler ulaşır. Bir makinede "
+        "yanıp sönen ışık neredeyse her zaman bir koddur: yanıp sönmeleri say ve tekrarlamadan önce "
+        "ne yaptığını not et; kılavuz ya da üreticinin uygulaması o deseni adlandırır. Bir modeme "
+        "bakıyorsan kırmızı genelde hiç internet yok demektir, o yüzden önce sağlayıcının durum "
+        "sayfasına bak.",
+        "Bu tarafta göz yok, kusura bakma. Işığın neyin üzerinde olduğunu söyle — kombi, modem, "
+        "şarj aleti, gösterge paneli — ve yanıp sönüyor mu, sabit mi yanıyor. Bir kombide sabit "
+        "kırmızı genelde kilitlemedir ve önce kılavuzdaki yeniden yakma adımları gelir; yanıp sönen "
+        "bir desen kılavuzun listelediği bir koddur.",
+        "İçinde bulunduğun odayı göremiyorum. Bir ampul gümlemeyle ya da patlamayla gittiyse sorun "
+        "ampuldür — değiştirmeden önce duvardan kapat ve yeni bir ampul aynısını yapıyorsa sorun "
+        "duy ya da sürücüdür. Bir duman dedektöründeki yaklaşık dakikada bir yanıp sönen ışık "
+        "pilidir ve yanıp sönen ya da sönmüş bir sokak lambası belediyenin işidir.",
     ),
     # The lights going out is not a thing to describe: it has an answer, and the answer is the
     # consumer unit. Kept apart from the pool above so nobody with a router in front of them is
     # told to go and look at the breakers.
     "lights_out": (
-        "If several lights went at once, it is a tripped breaker or RCD in the consumer unit "
-        "rather than the bulbs: switch the one that is down back on, and if it trips again leave "
-        "it off and get an electrician rather than holding it up.",
-        "Several lights going together is a circuit, not a bulb - look in the consumer unit for "
-        "the switch that is down and reset it once. If it goes again straight away, leave it off "
-        "and ring an electrician; that is a fault they need to find.",
+        "Birkaç ışık birden gittiyse ampuller değil, elektrik panosundaki atan bir sigorta ya da "
+        "kaçak akım rölesidir: inmiş olanı tekrar aç ve yine atarsa kapalı bırakıp tutmak yerine "
+        "bir elektrikçi çağır.",
+        "Birkaç ışığın birden gitmesi ampul değil devredir — elektrik panosunda inmiş olan şaltere "
+        "bak ve bir kez sıfırla. Hemen tekrar atarsa kapalı bırak ve bir elektrikçi çağır; bu "
+        "onların bulması gereken bir arızadır.",
     ),
     # No power in the house or the street is not the same fault as several lights going: in a
     # street-wide cut the breakers are already up, and the one who knows is the network operator.
@@ -256,23 +256,24 @@ CANNOT_SEE = {
     # names the operator's own outage map and the number, and leaves the consumer unit for the
     # case where the neighbours are lit.
     "power_cut": (
-        "If the whole street is dark it is the network operator's cut, not a fault in your house: "
-        "check a neighbour's lights, then your operator's live outage map - 105 in the UK - which "
-        "says what is off and when it is due back. Leave the breakers alone while it is theirs.",
-        "Nothing on this end can see the outage, sorry. Neighbours dark too means the network: "
-        "ring 105 or open the operator's outage page and it will say how long. If you are the "
-        "only one without power, then it is yours - start at the consumer unit.",
+        "Bütün sokak karanlıksa bu senin evindeki bir arıza değil, dağıtım şirketinin kesintisidir: "
+        "komşunun ışıklarına bak, sonra dağıtım şirketinin canlı kesinti haritasına — Türkiye'de "
+        "186 — neyin kapalı olduğunu ve ne zaman geleceğini söyler. Onların işi iken sigortalara "
+        "dokunma.",
+        "Bu tarafta hiçbir şey kesintiyi göremez, kusura bakma. Komşular da karanlıksa sorun "
+        "şebekededir: 186'yı ara ya da dağıtım şirketinin kesinti sayfasını aç, ne kadar süreceğini "
+        "söyler. Elektriği gitmeyen tek kişi sensen o zaman seninkidir — elektrik panosundan başla.",
     ),
     "smell": (
-        "I can't smell anything from here, sorry - only the words you type reach me. If it "
-        "could be gas, get everyone out and ring the gas emergency line on 0800 111 999 before "
-        "anything else; burning is usually the oven, a plug or a pan.",
-        "Nothing on this end has a nose, sorry. Tell me what it is like - gas, burning, damp, "
-        "drains, or something dead under the floor - and I'll say what that one usually is and "
-        "who deals with it.",
-        "I can't smell it from here. Gas gets everybody out of the house first and then the gas "
-        "emergency line on 0800 111 999; anything else, say where it is strongest and whether "
-        "it is damp, drains or burning, and I'll tell you if it is a landlord job.",
+        "Buradan hiçbir şey koklayamam, kusura bakma — bana yalnızca yazdığın kelimeler ulaşır. Gaz "
+        "olabilirse herkesi dışarı çıkar ve başka her şeyden önce gaz acil hattını 187'den ara; "
+        "yanık kokusu genelde fırın, bir fiş ya da bir tavadır.",
+        "Bu tarafta burun yok, kusura bakma. Nasıl bir koku olduğunu söyle — gaz, yanık, rutubet, "
+        "lağım ya da yerin altında ölü bir şey — o kokunun genelde ne olduğunu ve kimin "
+        "ilgilendiğini söyleyeyim.",
+        "Buradan koklayamam. Gaz ise önce herkesi evden çıkar, sonra gaz acil hattını 187'den ara; "
+        "başka bir kokuysa en güçlü nerede olduğunu ve rutubet mi, lağım mı, yanık mı olduğunu "
+        "söyle, ev sahibinin işi mi söyleyeyim.",
     ),
 }
 
@@ -281,13 +282,13 @@ CANNOT_SEE = {
 # address had been filed somewhere. What it can do is help with the words, so the line says that
 # and asks what the address is for.
 CANNOT_SEE["contact"] = (
-    "Nothing here can send, dial or save a contact, so an address or a number stays in this chat "
-    "with me. Tell me what it is for - a message, a form, a complaint - and I'll write that out "
-    "for you.",
-    "I can read it, but I can't email, ring or store it: nothing leaves this chat. Say who it is "
-    "for and what you want said, and I'll put the words together.",
-    "No sending or calling from this end, sorry. If you say what you want done with that address "
-    "or number, I'll help with the wording and you send it yourself.",
+    "Burada hiçbir şey gönderemez, arayamaz ya da kişi kaydedemez, o yüzden bir adres ya da numara "
+    "benimle bu sohbette kalır. Ne için olduğunu söyle — bir mesaj, bir form, bir şikâyet — onu "
+    "senin için yazayım.",
+    "Okuyabilirim ama e-postayla gönderemem, arayamam ya da saklayamam: bu sohbetten hiçbir şey "
+    "çıkmaz. Kime olduğunu ve ne söylenmesini istediğini söyle, kelimeleri bir araya getireyim.",
+    "Buradan gönderme ya da arama yok, kusura bakma. O adresle ya da numarayla ne yapmak istediğini "
+    "söylersen ifadede yardım ederim, sen gönderirsin.",
 )
 
 # The two pools the room reader can hand back, named so it reads like the sound one.
@@ -568,15 +569,14 @@ def cannot_see_your_thing(clean):
 # opinion on a mark on them. The stand-down in `cannot_see_your_thing` already knows a body is not
 # a file; this reader is what says so.
 CANNOT_SEE_YOU = (
-    "I can't see it from here, sorry - only what you type reaches me. Tell me where it is, how big "
-    "it is and how long it has been there, and I'll say what to watch for. A pharmacist can take a "
-    "look today if you want eyes on it.",
-    "Nothing on my side can look, sorry. Describe it - where it is, what it is like, whether it has "
-    "changed - and I'll help you work out what to do next. A chemist will look at it for free, and "
-    "today.",
-    "I can't see or feel anything from here, so I can't judge it for you. Say where it is and what "
-    "it is like, and I'll tell you what I would do about it; if you want it looked at today, a "
-    "pharmacist is the quickest way in.",
+    "Buradan göremiyorum, kusura bakma — bana yalnızca yazdıkların ulaşır. Nerede olduğunu, ne "
+    "kadar büyük olduğunu ve ne zamandır orada olduğunu söyle, neye dikkat etmen gerektiğini "
+    "söyleyeyim. Üzerine bir göz istersen bir eczacı bugün bakabilir.",
+    "Benim tarafta hiçbir şey bakamaz, kusura bakma. Tarif et — nerede, nasıl bir şey, değişti mi — "
+    "sıradaki adımı çıkarmana yardım edeyim. Bir eczacı ücretsiz ve bugün bakar.",
+    "Buradan hiçbir şey göremem ya da hissedemem, o yüzden senin adına yargılayamam. Nerede "
+    "olduğunu ve nasıl bir şey olduğunu söyle, ne yapacağımı söyleyeyim; bugün baktırmak istersen "
+    "en hızlı yol eczacıdır.",
 )
 # The ask: the bot's own act, or a question about how the thing looks.
 A_LOOK_ASK = re.compile(
@@ -938,57 +938,55 @@ _ROOM_ASKS = (
 # shape. So the reading below knows which question it is answering - the bot's own last line is
 # the test - and each of the two gets its own pool.
 _DESCRIBED_GOES_QUIET_LINES = (
-    "Something that stops for a bit and comes back is usually a warning, not a fault - most "
-    "often a battery on its way out, which is the cheap thing to change first. If it comes back "
-    "at the same interval as before, get it sorted today rather than sleeping through it.",
-    "That pattern is what a battery does on its way out: it chirps, pauses, then chirps again. "
-    "Change it now, press the test button, and if it still does it, the unit itself is at the "
-    "end of its ten years and wants replacing.",
+    "Bir süre durup geri gelen şey genelde arıza değil uyarıdır — çoğu zaman ömrü biten bir pil, "
+    "ilk değiştirilecek ucuz şey de odur. Eski aralıkla geri gelirse uyuyup geçiştirmek yerine "
+    "bugün hallet.",
+    "Bu desen, ömrü biten bir pilin yaptığıdır: cıvıldar, duraklar, yine cıvıldar. Şimdi değiştir, "
+    "test düğmesine bas ve hâlâ yapıyorsa cihazın kendisi on yılını doldurmuştur ve değişmesi "
+    "gerekir.",
 )
 A_BEEP_OR_AN_ALARM = re.compile(
     r"\b(?:beep|beeps|beeping|bleep|bleeping|chirp|chirps|chirping|alarm|alarms|smoke|"
     r"carbon\s+monoxide|detector|battery|timer|clock|watch)\b")
 DESCRIBED_CYCLE = (
-    "A noise that comes and goes on its own is more often a machine doing its job than a fault: "
-    "the boiler firing and resting, a fridge, a pump, a fan. Note what is happening either side "
-    "of the quiet - the heating clicking on, water running, the fridge door - and that names the "
-    "appliance.",
-    "Something that starts and stops by itself is usually a cycle rather than a problem: heating "
-    "and hot water run on one, and so does a fridge or a pump. Tell me what it does just before "
-    "it starts and I will point at the one it is.",
+    "Kendi kendine gelen giden bir ses, arızadan çok işini yapan bir makinedir: yanan ve dinlenen "
+    "kombi, bir buzdolabı, bir pompa, bir fan. Sessizliğin iki yanında ne olduğunu not et — "
+    "ısıtmanın tıklaması, akan su, buzdolabı kapağı — bu sana cihazı adlandırır.",
+    "Kendi kendine başlayıp duran şey genelde sorun değil bir çevrimdir: ısıtma ve sıcak su bir "
+    "çevrimde çalışır, buzdolabı ya da pompa da öyle. Başlamadan hemen önce ne yaptığını söyle, "
+    "hangisi olduğunu işaret edeyim.",
 )
 DESCRIBED = (
     (("flash", "flashes", "flashed", "flashing", "blink", "blinks", "blinking", "a pattern",
       "in a pattern", "timed", "count"),
-     ("A light that flashes in a pattern is a code, and the count is the code: the number of "
-      "flashes before the pause is what the manual or the maker's app looks up. Write it down "
-      "before it stops, and if the thing is under warranty ring the maker rather than opening it.",
-      "Then the flashes are the thing to count - two then a pause is a different fault from five. "
-      "The manual's fault table or the maker's app takes that number, and a boiler that has locked "
-      "out usually wants its relight steps first.")),
+     ("Bir desenle yanıp sönen ışık bir koddur ve sayı koddur: duraklamadan önceki yanıp sönme "
+      "sayısını kılavuz ya da üreticinin uygulaması arar. Durmadan önce yaz ve cihaz garantideyse "
+      "açmak yerine üreticiyi ara.",
+      "O zaman sayılacak şey yanıp sönmelerdir — iki sonra bir duraklama, beşten farklı bir "
+      "arızadır. Kılavuzun arıza tablosu ya da üreticinin uygulaması o sayıyı alır ve kilitlenmiş "
+      "bir kombi genelde önce yeniden yakma adımlarını ister.")),
     (("stays on", "stayed on", "steady", "constant", "solid", "it is on", "its on", "always on"),
-     ("A light that stays on rather than flashing is usually a warning rather than a fault code: "
-      "the thing is running with something it does not like - a filter, a low level, a blocked "
-      "drain - and the manual's first page of warnings names it.",
-      "Steady on means it has noticed something and is still working. The manual's warning list "
-      "is the place to look, and if it is a boiler showing a lockout light, the relight steps in "
-      "the manual come before anything else.")),
+     ("Yanıp sönmek yerine sabit yanan bir ışık genelde arıza kodu değil uyarıdır: cihaz hoşuna "
+      "gitmeyen bir şeyle çalışıyor — bir filtre, düşük bir seviye, tıkalı bir tahliye — ve "
+      "kılavuzun ilk uyarı sayfası onu adlandırır.",
+      "Sabit yanması, bir şeyi fark ettiği ve hâlâ çalıştığı anlamına gelir. Bakılacak yer "
+      "kılavuzun uyarı listesidir ve kilitleme ışığı gösteren bir kombi ise başka her şeyden önce "
+      "kılavuzdaki yeniden yakma adımları gelir.")),
     (("the whole house", "whole house", "every room", "all of them", "all of the lights",
       "everywhere", "the lot went", "downstairs and upstairs"),
-     ("Several lights going together is a circuit rather than a bulb: look in the consumer unit "
-      "for the switch that is down and reset it once, and if it trips again leave it off and get "
-      "an electrician - a fault that blows twice is one they need to find, not one to keep "
-      "resetting.",
-      "Then it is the circuit, not the lamps: one reset in the consumer unit is fine, a second "
-      "trip means something on that circuit is faulty and it stays off until an electrician has "
-      "seen it.")),
+     ("Birkaç ışığın birden gitmesi ampul değil devredir: elektrik panosunda inmiş olan şaltere bak "
+      "ve bir kez sıfırla; yine atarsa kapalı bırak ve bir elektrikçi çağır — iki kez atan bir "
+      "arıza, sürekli sıfırlanacak değil onların bulması gereken bir arızadır.",
+      "Öyleyse sorun lambalarda değil devrede: elektrik panosunda bir kez sıfırlamak yeterli, "
+      "ikinci atma o devrede bir şeyin arızalı olduğu anlamına gelir ve bir elektrikçi görmeden "
+      "kapalı kalır.")),
     (("the router", "router", "wifi", "wi-fi", "hub"),
-     ("A red or amber light on the router is about the connection, not the machine: check the "
-      "provider's status page for an outage in your area first, then reseat the cable from the "
-      "wall, then power it off for a minute. Red on its own usually means it cannot see the "
-      "internet at all.",
-      "On a router, the light follows the line: the provider's outage page settles whether it is "
-      "them, and a cable that has been kicked out settles whether it is you.")),
+     ("Modemde kırmızı ya da kehribar ışık makineyle değil bağlantıyla ilgilidir: önce bölgende bir "
+      "kesinti için sağlayıcının durum sayfasına bak, sonra duvardan gelen kabloyu yerine oturt, "
+      "sonra bir dakikalığına kapat. Tek başına kırmızı genelde hiç internet görmediği anlamına "
+      "gelir.",
+      "Bir modemde ışık hattı izler: sağlayıcının kesinti sayfası onlarda mı olduğunu, tekme yiyip "
+      "çıkmış bir kablo senden mi olduğunu netleştirir.")),
     (("stops", "stop", "goes quiet", "comes back", "comes and goes", "every so often",
       "now and then", "intermittent", "not all the time", "on and off", "once in a while",
       "after a while", "then starts", "every minute", "every hour", "every few", "at intervals",
@@ -996,36 +994,35 @@ DESCRIBED = (
      _DESCRIBED_GOES_QUIET_LINES),
     (("under the sink", "drain", "drains", "plughole", "plug hole", "trap", "toilet", "bath",
       "shower", "waste", "sewer", "sink"),
-     ("A smell from a drain is nearly always the trap under the sink or the bath: it holds water "
-      "as a seal, and when it dries out the sewer comes back up. Pour a jug of water down it "
-      "every week and the smell goes; a slow drain wants a kettle of hot water and a spoon of "
-      "soda crystals, not bleach.",
-      "That is the drain, not the room: the U-bend under the sink traps water to keep the sewer "
-      "smell out, and a trap that has dried out lets it back. Run the taps in every sink, bath "
-      "and shower once a week, and if it is still there the trap unscrews by hand with a bucket "
-      "under it.")),
+     ("Lavabodan gelen koku neredeyse her zaman lavabonun ya da küvetin altındaki sifondur: suyu "
+      "conta olarak tutar ve kuruyunca kanalizasyon geri gelir. Her hafta bir sürahi su dök, koku "
+      "gider; yavaş akan bir gider bir sürahi kaynar su ve bir kaşık karbonat ister, çamaşır suyu "
+      "değil.",
+      "Bu oda değil gider: lavabonun altındaki U borusu kanalizasyon kokusunu dışarıda tutmak için "
+      "su tutar ve kurumuş bir sifon onu geri bırakır. Her lavabo, küvet ve duşun musluğunu haftada "
+      "bir akıt; hâlâ oradaysa sifon altına bir kova koyup elle sökülür.")),
     (("burning", "burn", "smoke", "smoky", "plastic", "electric", "wiring", "wire", "scorch"),
-     ("Burning plastic or hot wiring is the one to act on now: switch the appliance off at the "
-      "wall, unplug it if you can reach the plug safely and don't use it again until somebody "
-      "has looked at it. Smoke anywhere means out of the house and 999.",
-      "A burning smell with nothing on fire is usually a plug, a socket or a cable getting hot. "
-      "Switch it off at the wall and leave it off; an electrician will find which one in minutes, "
-      "and a landlord has to send one.")),
+     ("Yanan plastik ya da ısınan kablo hemen harekete geçilecek olandır: cihazı duvardan kapat, "
+      "fişe güvenle ulaşabiliyorsan çek ve birisi bakana kadar bir daha kullanma. Herhangi bir "
+      "yerde duman varsa evden çıkıp 112'yi ara.",
+      "Ortada yangın yokken yanık kokusu genelde ısınan bir fiş, priz ya da kablodur. Duvardan "
+      "kapat ve kapalı bırak; bir elektrikçi hangisi olduğunu dakikalar içinde bulur ve ev sahibi "
+      "birini göndermek zorundadır.")),
     (("damp", "musty", "musty", "mould", "mold", "wet", "dank", "cellar", "basement"),
-     ("Damp that stays is a leak or a room with no air moving through it, and painting over it "
-      "brings it back within a season. Find the wall it starts at, open a window across the room "
-      "for ten minutes a day, and tell the landlord in writing - damp and mould are their job "
-      "under the housing health and safety rating.",
-      "A musty smell is damp somewhere, often behind a unit or under a floor. Look for the "
-      "tidemark - the highest line the damp has reached - because that is where the water is "
-      "coming in from.")),
+     ("Kalan rutubet ya bir sızıntıdır ya hava dolaşmayan bir odadır ve üstünü boyamak bir sezon "
+      "içinde geri getirir. Başladığı duvarı bul, günde on dakika odanın karşısındaki pencereyi aç "
+      "ve ev sahibine yazılı bildir — rutubet ve küf, barınma sağlık ve güvenlik düzenlemesi "
+      "uyarınca onların işidir.",
+      "Küflü bir koku bir yerde rutubet demektir, çoğu zaman bir dolabın arkasında ya da bir zemin "
+      "altında. Su seviyesi izini ara — rutubetin ulaştığı en yüksek çizgiyi — suyun girdiği yer "
+      "orasıdır.")),
     (("dead", "mouse", "mice", "rat", "rats", "rodent", "rotting", "rotten", "decay"),
-     ("A smell that arrives suddenly and gets worse for a week is usually a dead rodent behind a "
-      "unit or under the floor. It fades on its own in two or three weeks; if it is in a wall or "
-      "the floor, the landlord or a pest controller should open it up rather than you.",
-      "That one is usually a mouse or a rat that died where it could not be reached. Air the "
-      "room, and if it is in a cavity or under boards, ask the landlord or a pest controller to "
-      "get to it - the smell does go on its own, but slowly.")),
+     ("Aniden gelen ve bir hafta boyunca kötüleşen bir koku genelde bir dolabın arkasında ya da "
+      "yerin altında ölü bir kemirgendir. İki üç haftada kendiliğinden geçer; bir duvarda ya da "
+      "zemindeyse senin değil ev sahibinin ya da bir haşere kontrolcüsünün açması gerekir.",
+      "O genelde ulaşılamayan bir yerde ölmüş bir fare ya da sıçandır. Odayı havalandır ve bir "
+      "boşlukta ya da tahtaların altındaysa ev sahibinden ya da bir haşere kontrolcüsünden "
+      "ulaşmasını iste — koku kendiliğinden gider ama yavaş.")),
     (("loft", "roof", "attic", "ceiling", "chimney", "eaves", "gutter"),
      ("A noise in the loft or on the roof is usually an animal: birds and squirrels start at "
       "first light, mice and rats work at night. A bird on the roof at 5am in summer is doing "
@@ -1035,34 +1032,34 @@ DESCRIBED = (
       "pest contract, settles the first; clipping the pipes settles the second.")),
     (("radiator", "pipe", "pipes", "heating", "boiler", "hot water", "central heating",
       "clanking", "banging pipes", "knocking"),
-     ("Banging pipes and radiators are usually air in the system or a pipe rubbing where it "
-      "passes through a floor or a wall. Bleed the radiators with the heating off and cold, and "
-      "if it is a single knock when the boiler fires, that is a valve shutting quickly.",
-      "That is usually air in the heating or a loose pipe moving as it warms. Bleed the "
-      "radiators - a radiator key, heating off, until water not air comes out - and if it "
-      "carries on, a heating engineer clips the run so it cannot knock.")),
+     ("Gümleyen borular ve radyatörler genelde sistemdeki hava ya da bir zeminden ya da duvardan "
+      "geçerken sürtünen bir borudur. Isıtma kapalı ve soğukken radyatörlerin havasını al ve kombi "
+      "yanınca tek bir vuruşsa bu hızlı kapanan bir vanadır.",
+      "Bu genelde ısıtmadaki hava ya da ısınırken hareket eden gevşek bir borudur. Radyatörlerin "
+      "havasını al — bir radyatör anahtarı, ısıtma kapalı, hava değil su gelene kadar — ve sürerse "
+      "bir ısıtma mühendisi hattı kıskaçlar, böylece gümleyemez.")),
     (("fridge", "freezer", "washing machine", "dishwasher", "tumble", "dryer", "oven", "fan",
       "extractor", "machine"),
-     ("An appliance that hums, rattles or buzzes is usually not level, or has something touching "
-      "it - a pipe, a cupboard, the floor. Push it an inch away from the wall, check the feet, "
-      "and if it is still there, the noise is the pump or the fan and it wants an engineer.",
-      "Appliances mostly rattle because they are not level or because something is touching them "
-      "when they spin. Move it clear of the wall and the cupboard, check the feet are flat on the "
-      "floor, and if it stays, it is a bearing or a pump.")),
+     ("Uğuldayan, tıkırdayan ya da vızıldayan bir cihaz genelde düz durmuyordur ya da ona bir şey "
+      "değiyordur — bir boru, bir dolap, zemin. Onu duvardan bir parmak uzağa it, ayaklarını "
+      "kontrol et ve hâlâ oradaysa ses pompadan ya da fandandır ve bir teknisyen ister.",
+      "Cihazlar çoğunlukla düz durmadıkları için ya da dönerken onlara bir şey değdiği için "
+      "tıkırdar. Onu duvardan ve dolaptan uzaklaştır, ayaklarının yere düz bastığını kontrol et ve "
+      "sürerse bu bir yatak ya da pompadır.")),
     (("door", "doors", "gate", "window", "windows", "draught", "draft", "latch", "cupboard"),
-     ("A door or a window that knocks is usually a draught moving it, or a latch that has worked "
-      "loose - hold each one still on a windy night and the one that stops is the one to fix. A "
-      "cupboard door that does it is a hinge or a magnetic catch.",
-      "That is usually wind on a door, a gate or a window, or a latch that no longer holds. Hold "
-      "each one still as it happens; the one that stops is the one to adjust, and a rubber wedge "
-      "does until then.")),
+     ("Tıkırdayan bir kapı ya da pencere genelde onu hareket ettiren bir hava akımı ya da gevşemiş "
+      "bir mandaldır — rüzgârlı bir gecede her birini sabit tut, duran düzeltilecek olandır. Bunu "
+      "yapan bir dolap kapağı ise bir menteşe ya da mıknatıslı kilit.",
+      "Bu genelde bir kapıya, bahçe kapısına ya da pencereye vuran rüzgâr ya da artık tutmayan bir "
+      "mandaldır. Olurken her birini sabit tut; duran ayarlanacak olandır ve o zamana kadar bir "
+      "kauçuk takoz yeter.")),
     (("outside", "next door", "neighbour", "neighbors", "street", "garden", "road", "alley"),
-     ("Coming from outside, it is usually something in the street rather than in your walls: a "
-      "fan, a fridge unit on a shop, a door, traffic. Note the time and how long it lasts - if it "
-      "is after 11pm on a regular night, the council's noise team is who acts on it.",
-      "From outside, the useful thing is a note of when it happens and how long it lasts, since "
-      "that is what the council's noise team acts on. Record a minute of it on your phone if you "
-      "can - a recording is what turns a complaint into a case.")),
+     ("Dışarıdan geliyorsa genelde duvarlarında değil sokakta bir şeydir: bir fan, bir dükkânın "
+      "soğutucu ünitesi, bir kapı, trafik. Saati ve ne kadar sürdüğünü not et — düzenli bir gecede "
+      "23.00'ten sonraysa belediyenin gürültü ekibi harekete geçen taraftır.",
+      "Dışarıdansa işe yarayan şey ne zaman olduğu ve ne kadar sürdüğünün notudur, çünkü "
+      "belediyenin gürültü ekibi bunun üzerine harekete geçer. Mümkünse telefonuna bir dakikasını "
+      "kaydet — bir kayıt, şikâyeti bir dosyaya çeviren şeydir.")),
     (("every morning", "at night", "at 3am", "at 5am", "5am", "3am", "night", "dawn", "morning",
       "when it rains", "when it is windy", "when the heating comes on"),
      ("The time it happens narrows it more than the sound does. Dawn is birds and the heating "
@@ -1073,11 +1070,11 @@ DESCRIBED = (
       "which of those it is and I can take it further.")),
 )
 DESCRIBED_ROOM = (
-    "That points at the room rather than the sound - a knock in one place at one time is usually "
-    "something fixed moving, and a sound that moves about is usually air or water. Tell me which "
-    "room and how often, and I'll narrow it to the one thing.",
-    "Thanks - that helps. If it is in one spot and repeats, it is usually something fixed: a "
-    "pipe, a board, a fitting. If it wanders round the house, it is air or water. Which is it?",
+    "Bu sese değil odaya işaret ediyor — tek bir yerde tek bir zamanda gümleme genelde sabit bir "
+    "şeyin hareketidir, dolaşan bir ses ise genelde hava ya da sudur. Hangi oda ve ne sıklıkta "
+    "olduğunu söyle, tek şeye indireyim.",
+    "Teşekkürler — bu yardımcı oldu. Tek bir noktada ve tekrarlıyorsa genelde sabit bir şeydir: bir "
+    "boru, bir tahta, bir bağlantı. Evin içinde dolaşıyorsa havadır ya da sudur. Hangisi?",
 )
 A_DESCRIPTION = re.compile(
     r"\b(?:it|that|the noise|the sound|the smell|its|it's)\b", re.I)
