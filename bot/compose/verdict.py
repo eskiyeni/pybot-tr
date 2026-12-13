@@ -220,12 +220,10 @@ CONDITIONAL_AFTER = re.compile(r"\b(?:if|unless|once|when|whenever)\b")
 # floor - "Alright then - good luck with it." - a diagnosis heard and answered like a lunch. The
 # line gives no verdict, asks for nothing and puts nothing on a scale.
 HARD_NEWS_LINES = (
-    "There is no verdict to give on that one - some things are just hard, and that is not a "
-    "judgement on you.",
-    "I would not put that on a scale. What happened is heavy enough without working out where "
-    "it sits.",
-    "That is not something with a good or bad answer. It is a hard thing to carry, and you are "
-    "allowed to just feel it.",
+    "Buna verilecek bir hüküm yok — bazı şeyler sadece zordur ve bu senin hakkında bir yargı değil.",
+    "Bunu bir teraziye koymam. Olan şey, nereye oturduğunu hesaplamadan da yeterince ağır.",
+    "Bu, iyi ya da kötü cevabı olan bir şey değil. Taşınması zor bir şey ve sadece hissetmenin "
+    "hakkın.",
 )
 # The worst things a person brings here, as they write them. Read on the person's own line and
 # not on the bot's, because a condolence is written to say how it feels rather than what
@@ -299,46 +297,42 @@ A_RELATION_TROUBLE = re.compile(
     r"checking (?:my|his|her|their)|"
     r"doesnt go out|birthday|anniversary|seen (?:him|her|them)|see (?:him|her|them))\b", re.I)
 PERSON_ORDINARY = (
-    "There is nothing there to watch for going wrong: it is an ordinary stretch, and the answer's "
-    "own first step is what moves it. Do that for a few weeks - if it is the same after that, say "
-    "it to them plainly rather than sitting on it.",
-    "Nothing in that is a fault on either side. The small thing in the answer, done consistently, "
-    "is what changes it, and if nothing has changed after a few weeks that is the point to say "
-    "something out loud.",
+    "Orada ters gidecek bir şey yok: olağan bir dönem ve cevabın kendi ilk adımı onu ilerleten şey. "
+    "Bunu birkaç hafta yap — ondan sonra hâlâ aynıysa üstüne oturmak yerine açıkça söyle.",
+    "Bunda iki taraftan birinin kusuru yok. Cevaptaki küçük şey, tutarlı yapılınca değiştirendir ve "
+    "birkaç hafta sonra hiçbir şey değişmediyse sesli söyleme zamanı odur.",
 )
 PERSON_CALL = (
-    "Yes - take up the first half of what I said now, and the second half is what to act on: if it "
-    "is still like that after a few weeks, do the part about talking to somebody properly.",
-    "Yes, that one is worth acting on rather than watching. Start with the simple step in the "
-    "answer, and if nothing has moved in a few weeks, take the next step it names.",
+    "Evet — söylediklerimin ilk yarısını şimdi üstlen, ikinci yarısı harekete geçilecek kısım: "
+    "birkaç hafta sonra hâlâ öyleyse biriyle düzgünce konuşma kısmını yap.",
+    "Evet, o izlemek değil harekete geçmeye değer. Cevaptaki basit adımla başla ve birkaç haftada "
+    "hiçbir şey kımıldamadıysa adlandırdığı sıradaki adımı at.",
 )
 
 
 NO_LINES = (
-    "Nothing in that sounded like a warning sign. What would change it is the thing itself "
-    "changing — getting worse, or not settling — and then it's worth getting looked at.",
-    "That one is the ordinary kind, so no. Watch it rather than worry about it: if it's still "
-    "the same in a week or two, or it gets worse, get someone to look at it.",
-    "No — the part you asked about is the harmless kind. What to keep an eye on is change "
-    "rather than the thing itself.",
+    "Orada bir uyarı işareti gibi gelen bir şey yoktu. Bunu değiştirecek olan şeyin kendisinin "
+    "değişmesi — daha kötüye gitmesi ya da oturmaması — ve o zaman baktırmaya değer.",
+    "O olağan türden, o yüzden hayır. Endişelenmek yerine izle: bir iki hafta sonra hâlâ aynıysa ya "
+    "da daha kötüye giderse birine baktır.",
+    "Hayır — sorduğun kısım zararsız türden. Göz kulak olunacak şey şeyin kendisi değil değişmesi.",
 )
 # An answer can do both: "It is common at four and still common at nine ... so it is worth a GP
 # visit whatever the age". The ordinary word alone would have the bot say "nothing to act on
 # now" against the answer's own advice, so this shape gets a line that says both halves.
 BOTH_LINES = (
-    "It's the common kind rather than a warning sign — and the check is still worth doing.",
-    "Common enough, so no panic. Getting it looked at is worth doing all the same: that is what "
-    "catches the less usual ones.",
-    "Not a warning sign on its own, no. Common enough that mentioning it is enough rather than "
-    "rushing — do that, and say what they tell you.",
+    "Uyarı işareti değil yaygın türden — ve kontrol etmeye yine de değer.",
+    "Yeterince yaygın, o yüzden panik yok. Yine de baktırmaya değer: az görülenleri yakalayan şey "
+    "budur.",
+    "Tek başına uyarı işareti değil, hayır. Acele etmeye gerek olmayacak kadar yaygın, bahsetmek "
+    "yeter — bunu yap ve ne dediklerini söyle.",
 )
 DO_LINES = (
-    "It's a job rather than a danger. Do it and see whether it holds — if it comes back, that's "
-    "the point where it stops being a DIY thing.",
-    "Not bad in itself, but not something to leave alone either. Do the job properly, and if it "
-    "comes back after that, get someone in.",
-    "Worth doing rather than worrying about. Sort it out; if it keeps coming back, that's when "
-    "it's somebody else's job.",
+    "Bu bir tehlike değil bir iş. Yap ve tutup tutmadığına bak — geri gelirse bu, kendin yapma işi "
+    "olmaktan çıktığı noktadır.",
+    "Kendi başına kötü değil, ama olduğu gibi bırakılacak bir şey de değil. İşi düzgünce yap ve "
+    "ondan sonra geri gelirse birini çağır.",
+    "Endişelenmek yerine yapmaya değer. Hallet; sürekli geri geliyorsa o zaman başkasının işidir.",
 )
 # A follow-up asking whether the step just given is the fix: "and does that fix the pressure
 # too", "will that sort it out", "does that cure it". The step is in the answer the person was
@@ -348,12 +342,12 @@ DO_LINES = (
 # pressure too"), which is the same answer twice with nothing said about the question it asked.
 # The shape is what is read, never the topic: any step, any subject.
 FIX_ASKED_LINES = (
-    "Give it a day or two and see whether it holds. If the same thing comes back, the step was "
-    "not the fix and it wants a proper look.",
-    "Do it and give it a few days. Coming back after that is the sign it is not something the "
-    "step sorts out on its own.",
-    "Try it and watch what happens next. If it stays away, that was the whole of it; if it "
-    "does not, the thing behind it needs seeing to.",
+    "Bir iki gün ver ve tutup tutmadığına bak. Aynı şey geri gelirse o adım çözüm değildi ve düzgün "
+    "bir bakış ister.",
+    "Yap ve birkaç gün ver. Ondan sonra geri gelmesi, adımın kendi başına çözdüğü bir şey "
+    "olmadığının işaretidir.",
+    "Dene ve sonra ne olduğuna bak. Uzak durursa hepsi buydu; durmazsa arkasındaki şeye bakılması "
+    "gerekir.",
 )
 # ...and the same question about a step whose answer arrives at once. A blocked bath trap is
 # answered by running the tap: "do it and give it a few days" is wrong advice for it, because the
@@ -361,12 +355,12 @@ FIX_ASKED_LINES = (
 # no wait gets the verdict now. The test in the line is the one the person already used to decide
 # the thing was broken.
 FIX_ASKED_NOW_LINES = (
-    "Do it now and check it the way you checked before. If nothing has changed at all, that step "
-    "was not the fix and the next thing to look at is further in.",
-    "Try it straight away. If it does what it should, that was the fix; if it behaves the same, "
-    "the step was not the answer and something else is doing it.",
-    "Do it and look again straight after. Unchanged means the step was not the fix, rather than "
-    "that it needs longer.",
+    "Şimdi yap ve daha önce kontrol ettiğin şekilde kontrol et. Hiçbir şey değişmediyse o adım "
+    "çözüm değildi ve sırada bakılacak şey daha içeridedir.",
+    "Hemen dene. Yapması gerekeni yaparsa çözüm buydu; aynı davranırsa o adım cevap değildi ve onu "
+    "başka bir şey yapıyor.",
+    "Yap ve hemen ardından tekrar bak. Değişmemiş olması, daha uzun süre gerektirdiği değil, o "
+    "adımın çözüm olmadığı anlamına gelir.",
 )
 # The wait a step can name for itself: "leave it overnight", "check after a week", "within a few
 # days". Minutes are not a wait - "you will know in a minute" is the step answering at once.
@@ -499,20 +493,18 @@ CONDITION_LINES = (
 # The floor under a death, when the line the ask follows is a condolence rather than an answer.
 # It claims nothing about what the person is carrying, and it does not ask them to describe it.
 GRIEF_FLOOR_LINES = (
-    "Not something to be graded bad or not - it is a loss, and it deserves the room it takes. Be "
-    "gentle with yourself, and let whoever is around you know how you are.",
-    "That is not a thing to call bad, and not a thing to carry on your own. Take the help that is "
-    "offered, and tell someone close how today actually went.",
-    "Nothing about that is a fault in you. Give it the time it takes, and lean on the person who "
-    "asks how you are.",
+    "Kötü ya da değil diye not verilecek bir şey değil — bu bir kayıp ve aldığı yeri hak ediyor. "
+    "Kendine nazik davran ve etrafındaki kim varsa nasıl olduğunu bilsin.",
+    "Bu kötü diye adlandırılacak bir şey değil ve tek başına taşınacak bir şey de değil. Sunulan "
+    "yardımı al ve bugünün gerçekte nasıl geçtiğini yakınındaki birine söyle.",
+    "Bunda senin bir kusurun yok. Alacağı zamanı ver ve nasıl olduğunu soran kişiye yaslan.",
 )
 MET_CONDITION_LINES = (
-    "Then you are already at the point it named, so that is the bit to act on rather than the bit "
-    "to watch. Get it looked at, and say what you told me here when you do.",
-    "That is the thing that answer said to act on, and it is what you are describing. Get it seen "
-    "to rather than sitting with it.",
-    "So it is past the watching stage: the answer's own next step is the one for now. Get that "
-    "started today.",
+    "Öyleyse adlandırdığı noktadasın, o yüzden izlenecek değil harekete geçilecek kısım o. Baktır "
+    "ve bunu yaparken bana burada anlattıklarını da söyle.",
+    "O cevabın harekete geçilmesini söylediği şey bu ve anlattığın da o. Üstüne oturmak yerine "
+    "baktır.",
+    "Demek izleme aşamasını geçmiş: şimdi cevabın kendi sıradaki adımı. Ona bugün başla.",
 )
 # The two arms of BARE that are this ask, kept here as well so the pool below can be chosen for
 # them and for nothing else (an "is that bad" still gets its verdict).
@@ -791,9 +783,9 @@ A_THINKING_ABOUT = re.compile(r"\bthinking (?:about|of)\b|\bwondering\b|\bconsid
 # "is that ok" and "is that bad": "It is, yes" after "is that bad" reads as a verdict that the
 # thing is bad, and the method is the only thing either ask is about.
 METHOD_OK_LINES = (
-    "Nothing there is a problem - that is how I would do it too.",
-    "That is how I would go about it, and there is nothing in it to worry about.",
-    "Done that way, it needs no one else: that is the method I would use.",
+    "Orada sorun olan bir şey yok — ben de öyle yapardım.",
+    "Ben de böyle ele alırdım ve içinde endişelenecek bir şey yok.",
+    "Böyle yapılırsa başkasına gerek yok: kullanacağım yöntem bu.",
 )
 # A check on the effect of the method just given: "will that work", "will that help", "is that
 # enough". It is the same ask as "is that ok" about a method, said about whether the method does
@@ -806,24 +798,22 @@ METHOD_OK_LINES = (
 # the method pool is: "will that help" over the back-pain answer must not drop the line about
 # getting it looked at if it is no better.
 CHECK_WORKS_LINES = (
-    "It is the right thing to try first, and it works for most people. Give it a week or two and "
-    "tell me how it goes.",
-    "Yes - that is the standard way, so it is the one I would count on to start with. What changes "
-    "after you have tried it is what tells us the next step.",
-    "That is the usual way to go at it and it tends to do the job. If nothing has moved in a "
-    "week, say so and we will go a step further.",
-    "That is what I would do myself, so yes - it is worth a run. A fortnight of it is usually "
-    "enough to know.",
+    "Önce denenmesi gereken doğru şey ve çoğu insana iyi gelir. Bir iki hafta ver ve nasıl "
+    "gittiğini söyle.",
+    "Evet — standart yol bu, o yüzden başlangıçta güvendiğim o. Denedikten sonra neyin değiştiği "
+    "bize sıradaki adımı söyler.",
+    "Bu, ona yaklaşmanın olağan yolu ve genelde işi görür. Bir haftada hiçbir şey kımıldamadıysa "
+    "söyle, bir adım daha ileri gidelim.",
+    "Ben de böyle yapardım, o yüzden evet — bir denemeye değer. İki hafta genelde bilmeye yeter.",
 )
 # The check after a method with no length to it: "how do i cook rice" / "will that work". Rice is
 # cooked tonight, so "if nothing has moved in a week" is not true of it - the same sentence would
 # land on a stain, a blocked drain or a flat tyre. This pool answers the check and says nothing
 # about how long the thing is meant to take, because the answer above gave it no time at all.
 CHECK_ONCE_LINES = (
-    "That is the standard way of doing it and it works - tell me how it goes and we will take it "
-    "from there.",
-    "Yes, that is how it is done. Do it that way and tell me how you get on.",
-    "That way of doing it is the right one, so go ahead - tell me if it does not do the trick.",
+    "Bu onu yapmanın standart yolu ve işe yarıyor — nasıl gittiğini söyle, oradan devam ederiz.",
+    "Evet, böyle yapılır. Öyle yap ve nasıl gittiğini söyle.",
+    "Bu yapma biçimi doğru olanı, o yüzden devam et — işe yaramazsa söyle.",
 )
 # The answer above says how long the thing takes to show ("give it a week", "two to six weeks",
 # "if it has gone on for weeks"), so a check on it can talk about that length. A method with no
@@ -839,10 +829,10 @@ A_LENGTH_IN_THE_ANSWER = re.compile(
     r"(?:day|days|week|weeks|night|nights|hour|hours|fortnight|fortnights)(?![a-z])"
     r"|(?<![a-z])a few (?:days|weeks|nights)(?![a-z])|(?<![a-z])fortnight(?![a-z])")
 CHECK_WATCH_LINES = (
-    "That is the thing to try first, and most people do well on it. If it is no better in a week "
-    "or two, that is when it wants someone to look rather than more of the same.",
-    "Yes, that is worth doing first. If it stops helping, or it goes the wrong way, that is the "
-    "point to get it looked at rather than wait.",
+    "Önce denenmesi gereken şey bu ve çoğu insan bunda iyi gider. Bir iki haftada daha iyi değilse "
+    "o zaman aynısını sürdürmek değil birine baktırmak gerekir.",
+    "Evet, önce bunu yapmaya değer. Yardım etmeyi bırakırsa ya da yanlış yöne giderse beklemek "
+    "yerine o noktada baktır.",
 )
 # The pools above are about a remedy - "most people do well on it", "give it a week or two" - and
 # that is only true of a body or a habit. A job that is not a remedy is a price, a form, a wait or
@@ -880,10 +870,9 @@ def _about_a_body(*texts):
 
 
 CHECK_JOB_LINES = (
-    "That is how I would go about it, and it is the right thing to do first. Tell me how you get "
-    "on and I will pick it up from there.",
-    "Yes, do it that way - it is the sensible order to do it in. Say how it goes.",
-    "That is the right first move, and what comes back from it decides the next step.",
+    "Ben de böyle ele alırdım ve önce yapılacak doğru şey bu. Nasıl gittiğini söyle, oradan alırım.",
+    "Evet, böyle yap — yapılacak makul sıra bu. Nasıl gittiğini söyle.",
+    "Doğru ilk hamle bu ve ondan geri gelen şey sıradaki adımı belirler.",
 )
 # A choice the answer made for them ("what should i cook tonight" -> three dinners, "should i get a
 # dog" -> the test to apply) and its "is that ok?" is a question about the suggestion, not about a
@@ -895,29 +884,29 @@ ASKS_FINE = re.compile(
     r"\b(?:ok|okay|alright|all right|fine|sensible|a good idea|worth it)\b", re.I)
 ASKS_WRONG = re.compile(r"\b(?:bad|wrong|worrying|worry|a problem|dangerous|stupid)\b", re.I)
 CHOICE_OK_LINES = (
-    "Yes - that is a good call, and there is nothing in it I would change.",
-    "Yes, go with it. It is a sensible thing to do and nothing in it is a problem.",
-    "That one is fine as it stands. Nothing in it needs second-guessing.",
-    "Nothing wrong with that choice. If it is the one that suits you, take it.",
-    "Yes, I would. That is the pick I would make from where you are standing.",
+    "Evet — bu iyi bir karar ve içinde değiştireceğim bir şey yok.",
+    "Evet, onunla git. Yapılacak makul bir şey ve içinde sorun olan bir şey yok.",
+    "O, olduğu gibi iyi. İçinde ikinci kez sorgulanması gereken bir şey yok.",
+    "O seçimde yanlış bir şey yok. Sana uyan buysa, al.",
+    "Evet, alırdım. Senin durduğun yerden yapacağım seçim o.",
 )
 # The lines talk about the thing, not about the conversation: "there was no warning in what I
 # told you" reads as a system message about itself, and a person asking whether something is bad
 # wants to hear that it is ordinary on its own and what would change that.
 NOTHING_WARNED_LINES = (
-    "Nothing there is a warning sign - it is the ordinary thing to do. What would change it is "
-    "the thing itself getting worse, or not settling.",
-    "There is no warning in it: that is the everyday fix. What would matter is it getting worse "
-    "or not shifting, so watch for that.",
-    "Nobody needs to be called over it yet - it is the standard way to handle it. The point to "
-    "get someone is if it does not settle.",
-    "It is the usual handling of a thing like that rather than a warning about it. What would "
-    "matter is it getting worse or not shifting.",
+    "Orada uyarı işareti olan bir şey yok — yapılacak olağan şey bu. Bunu değiştirecek olan şeyin "
+    "kendisinin daha kötüye gitmesi ya da oturmaması.",
+    "İçinde uyarı yok: o gündelik çözüm. Önemli olan daha kötüye gitmesi ya da kımıldamaması, ona "
+    "dikkat et.",
+    "Bunun için henüz kimsenin çağrılması gerekmiyor — ele almanın standart yolu bu. Birini çağırma "
+    "noktası, oturmaması.",
+    "Bu, böyle bir şeyin olağan ele alınışı, onunla ilgili bir uyarı değil. Önemli olan daha kötüye "
+    "gitmesi ya da kımıldamaması.",
     # No line here rules on how bad the thing is. Three months of a landlord's damp gets this pool,
     # and "On its own, no" about that decided something the answer never decided: the fix in it
     # says the thing wants putting right, not that it is nothing.
-    "It is a job to do rather than a sign of how bad it is. Do that, and the thing to watch is it "
-    "getting worse or not settling.",
+    "Bu, işin ne kadar kötü olduğuna dair değil yapılacak bir iş. Onu yap ve dikkat edilecek şey "
+    "daha kötüye gitmesi ya da oturmaması.",
 )
 
 # A doubt asked over money is not a doubt about a symptom, and the "fix with no warning" pool
@@ -931,14 +920,14 @@ NOTHING_WARNED_LINES = (
 # thing, and the date on the next letter is what makes it urgent. Nothing here says how it ends or
 # what they can afford, and nothing here calls it their fault.
 MONEY_TROUBLE_LINES = (
-    "Nothing here is broken - it is the money that does not stretch, and that is a thing letters "
-    "and calls fix faster than waiting does. What is the first date you have to meet?",
-    "It matters, and it is the sort of thing that shrinks as soon as somebody official is told "
-    "about it. Ring the one the answer named before the next payment date, not after.",
-    "That is a real hole in the month rather than a fault in you. Start with the one the answer "
-    "named, and tell me what they say.",
-    "It is a squeeze, not a sign that you have done something wrong, and it is the kind that gets "
-    "smaller once it is written down. What is the number you cannot meet?",
+    "Burada bozuk olan bir şey yok — yetmeyen para ve bunu beklemekten hızlıca mektuplar ve "
+    "aramalar çözer. Uymak zorunda olduğun ilk tarih ne?",
+    "Önemli ve resmî birine söylenir söylenmez küçülen türden bir şey. Cevabın adlandırdığı yeri "
+    "bir sonraki ödeme tarihinden önce ara, sonra değil.",
+    "Bu senin bir kusurun değil ayın gerçek bir deliği. Cevabın adlandırdığı şeyle başla ve ne "
+    "dediklerini söyle.",
+    "Bu bir sıkışma, yanlış bir şey yaptığının işareti değil ve yazılınca küçülen türden. "
+    "Karşılayamadığın rakam ne?",
 )
 # The words a money line is made of. A noun alone is not a trouble ("i got a pay rise" has wages
 # in it), so the line needs one of these and a word that says something is not being met.
@@ -998,12 +987,12 @@ def _a_doubt_about_money(memory):
 # thing itself, no. What would change it is you wake drenched for weeks" by the same answer that
 # named the weeks, which is a ruling contradicted by its own condition.
 MET_LINES = (
-    "That answer put a timescale on watching it, and you are already past it. That is the point it "
-    "meant, so get it looked at rather than sitting on it.",
-    "The answer's own line on this is the timescale, and yours has been going on longer. That is "
-    "the bit to act on, and it sounds like it is now.",
-    "It said to watch it, and gave the timescale for doing that. You are past the timescale, so it "
-    "is past watching - get it seen to.",
+    "O cevap izlemeye bir zaman ölçüsü koydu ve sen onu çoktan geçmişsin. Kastettiği nokta bu, o "
+    "yüzden üstüne oturmak yerine baktır.",
+    "Cevabın bu konudaki kendi cümlesi zaman ölçüsü ve seninki daha uzun sürmüş. Harekete geçilecek "
+    "kısım o ve şimdi gibi görünüyor.",
+    "İzlemesini söyledi ve bunu yapmanın zaman ölçüsünü verdi. Ölçüyü geçmişsin, o yüzden izleme "
+    "bitmiş — baktır.",
 )
 # An amount of money is not a condition, so nothing here is "ordinary". "i owe 300 on my gas bill" /
 # "is that bad" was answered "That one is the ordinary kind, so no. Watch it rather than worry about
@@ -1021,12 +1010,12 @@ MET_LINES = (
 # actually gets weighed against what the money would otherwise do, and that whether it is a lot
 # depends on that comparison rather than on the number alone.
 FIGURE_LINES = (
-    "Same money every month adds up to a yearly figure, and that is the one to weigh: if a year of "
-    "it still feels worth what you would otherwise do with the money, it is not too much.",
-    "It is only ever a lot next to something. Put the year's total beside what else that money "
-    "would do for you, and the answer usually picks itself.",
-    "A monthly figure hides its size. Work out the year, then ask what you get for the year - to "
-    "one budget it is loose change and to another it is the whole of the saving.",
+    "Her ay aynı para bir yıllık bir rakama çıkar ve tartılacak olan odur: bir yıllık tutar hâlâ o "
+    "parayla başka ne yapacağına değiyormuş gibi geliyorsa çok fazla değildir.",
+    "Çok olmak ancak bir şeyin yanında belli olur. Yılın toplamını o paranın senin için yapacağı "
+    "başka şeylerin yanına koy, cevap genelde kendini seçer.",
+    "Aylık rakam boyutunu saklar. Yılı çıkar, sonra yıl karşılığında ne aldığını sor — bir bütçeye "
+    "göre bozuk para, bir başkasına göre birikimin tamamı.",
 )
 # The ask for a judgement on a figure. Read before the bare doubts, so a price question keeps the
 # money reading: as a bare doubt ("is that a lot" is not in BARE) it fell to the chat floor.
@@ -1037,12 +1026,12 @@ A_FIGURE_ASK = re.compile(
     r"(?: then| though| or not)?$", re.I)
 
 MONEY_LINES = (
-    "That is a figure to compare rather than a fault: the answer above gives the usual one, so put "
-    "yours beside it, and if yours is the big one, that is what to change.",
-    "Not bad so much as a number to check. The answer above quotes what is usual, and the gap "
-    "between that and yours is the bit worth acting on.",
-    "Nothing is broken there - it is your figure against the usual one the answer gave. If yours is "
-    "the higher of the two, that is the thing to do something about.",
+    "Bu bir kusur değil karşılaştırılacak bir rakam: yukarıdaki cevap olağanı veriyor, o yüzden "
+    "seninkini yanına koy ve seninki büyük olansa değiştirilecek şey odur.",
+    "Kötüden çok kontrol edilecek bir rakam. Yukarıdaki cevap olağanı söylüyor ve onunla senin "
+    "arandaki fark harekete geçmeye değer kısımdır.",
+    "Orada bozuk bir şey yok — senin rakamın cevabın verdiği olağan rakama karşı. Seninki ikisinden "
+    "yüksekse bir şey yapılacak olan odur.",
 )
 # The words a line about an amount of money is made of. Nothing about a body is in here: a body word
 # in the line keeps the verdict, because "my back went and the bill was 300" is about the back.
@@ -1084,12 +1073,12 @@ JUST_AGE = re.compile(
     r"\b(?:just|only)\b[^.!?]{0,24}\b(?:age|a phase|a stage|tiredness|the tiredness)\b",
     re.I)
 AGE_LINES = (
-    "Often it is age, and the thing that is not ordinary is a change: slower than before is usual, "
-    "new or getting worse is the part to get looked at.",
-    "Some of that is ordinary at that age. What is worth a word with the GP is a change - something "
-    "that came on recently, or that keeps getting worse.",
-    "Mostly age, as a rule, and it is the change that settles it rather than the thing itself: "
-    "suddenly different, or worse each month, is the point to ask someone about it.",
+    "Genelde yaştır ve olağan olmayan şey değişimdir: öncekinden yavaş olması olağan, yeni olması "
+    "ya da kötüleşmesi baktırılacak kısımdır.",
+    "Bunun bir kısmı o yaşta olağandır. Aile hekimiyle konuşmaya değer olan bir değişimdir — yakın "
+    "zamanda başlamış ya da sürekli kötüleşen bir şey.",
+    "Kural olarak çoğunlukla yaş ve belirleyen şeyin kendisi değil değişimdir: birdenbire farklı ya "
+    "da her ay daha kötü olması, biriyle konuşma noktasıdır.",
 )
 
 
@@ -1147,42 +1136,38 @@ FEELING_FAMILY = {
 }
 FEELING_DOUBT_LINES = {
     "tired": (
-        "That is what running on empty feels like, and it is not a fault in you. Sleep and food "
-        "come first - tiredness from a hard stretch lifts once those are back.",
-        "Nothing about it is a sign something is broken. Tired like that is what carrying a lot "
-        "does to a person, and it comes back up slowly rather than all at once.",
-        "Being this worn out is ordinary for the run you have had, and it is allowed to be this "
-        "heavy. If a couple of weeks pass with no better days in them, that is worth saying to a "
-        "GP.",
+        "Hiçbir şeyle gidiyor olmak böyle hissettirir ve bu senin bir kusurun değil. Önce uyku ve "
+        "yemek gelir — zor bir dönemin yorgunluğu bunlar geri gelince hafifler.",
+        "Bunda bozuk bir şeyin işareti yok. Böyle yorgunluk, çok şey taşımanın insana yaptığıdır ve "
+        "birden değil yavaşça geri gelir.",
+        "Bu kadar tükenmiş olmak geçirdiğin dönem için olağan ve bu kadar ağır olmasına izin var. "
+        "Daha iyi bir günü olmayan bir iki hafta geçerse bunu aile hekimine söylemeye değer.",
     ),
     "anxious": (
-        "That is worry doing its work, and it is not a sign something is wrong with you. It eases "
-        "once the thing on your mind eases; until then, sleep and eating are the two worth "
-        "guarding.",
-        "Nothing about it is unusual, and nothing to be ashamed of. The part worth watching is "
-        "whether it is there all day every day - weeks of that is worth saying to a GP.",
+        "Bu endişenin işini yapması ve sende bir sorun olduğunun işareti değil. Aklındaki şey "
+        "hafifleyince hafifler; o zamana kadar korunmaya değer iki şey uyku ve yemektir.",
+        "Bunda olağan dışı bir şey yok ve utanılacak bir şey de yok. Dikkat edilecek kısım her gün "
+        "bütün gün orada mı — haftalarca sürmesi aile hekimine söylenmeye değer.",
     ),
     "crying": (
-        "That is tiredness and grief coming out of you, and it is not a weakness. It comes in "
-        "waves, and the waves get further apart - they do not keep to a timetable.",
-        "Nothing about crying like that is a sign something is broken. It usually eases within a "
-        "few weeks of the thing that set it off; a month of it is worth saying to a GP.",
+        "Bu, yorgunluğun ve yasın senden çıkması ve bir zayıflık değil. Dalgalar hâlinde gelir ve "
+        "dalgalar seyrekleşir — bir takvime uymazlar.",
+        "Böyle ağlamakta bir şeyin bozulduğunun işareti yok. Genelde onu tetikleyen şeyden sonraki "
+        "birkaç hafta içinde hafifler; bir ay sürmesi aile hekimine söylenmeye değer.",
     ),
     "flat": (
-        "That is what a low stretch does to a person, and it is not a fault in you. It lifts, "
-        "slowly and not in a straight line - watch the good hours rather than the bad ones.",
-        "Nothing there is a sign something is broken. Feeling flat is what a heavy few months "
-        "looks like from the inside, and the way back is usually small and boring: sleep, food, "
-        "one person who knows.",
-        "That is ordinary for the run you have had, and it is allowed to be this heavy. If a "
-        "couple of weeks go by with no better hours in them, that is the point to say it to a "
-        "GP.",
+        "Düşük bir dönemin insana yaptığı budur ve senin bir kusurun değil. Yavaşça ve düz bir "
+        "çizgide olmadan açılır — kötü saatlere değil iyi saatlere bak.",
+        "Orada bozuk bir şeyin işareti yok. Düz hissetmek, ağır birkaç ayın içeriden görünüşüdür ve "
+        "dönüş yolu genelde küçük ve sıkıcıdır: uyku, yemek, bilen bir kişi.",
+        "Bu, geçirdiğin dönem için olağan ve bu kadar ağır olmasına izin var. Daha iyi bir saati "
+        "olmayan bir iki hafta geçerse aile hekimine söyleme noktası odur.",
     ),
     "heavy": (
-        "That is a lot to carry, and it is not a measure of you. If a couple of weeks pass with "
-        "no better hours in them, say it to a GP - that is what they are there for.",
-        "Nothing there is a weakness. What you are describing is what too much for too long feels "
-        "like, and the first thing that helps is usually a shorter list rather than more effort.",
+        "Bu taşınası çok bir şey ve senin ölçün değil. Daha iyi bir saati olmayan bir iki hafta "
+        "geçerse aile hekimine söyle — onlar tam bunun için var.",
+        "Orada bir zayıflık yok. Anlattığın, uzun süre çok fazla şeyin hissettirdiği şey ve ilk "
+        "yardım eden genelde daha çok çaba değil daha kısa bir listedir.",
     ),
 }
 # Which doubt was asked. "is that bad" asks whether the thing matters, and the pools above
@@ -1203,34 +1188,32 @@ ASKS_NORMAL = re.compile(
 # normality ask above.
 ASKS_OK = re.compile(r"\b(?:ok|okay|alright|all\s+right|acceptable|fine|safe)\b", re.I)
 OK_LINES = (
-    "Nothing in that sounded like a warning sign \u2014 so yes, it is fine. What would change it "
-    "is the thing itself changing: getting worse, or not settling.",
-    "Yes \u2014 that one is the ordinary kind. Watch it rather than worry about it: if it is still "
-    "the same in a week or two, or it gets worse, get someone to look at it.",
-    "Yes \u2014 the part you asked about is the harmless kind. What to keep an eye on is change "
-    "rather than the thing itself.",
+    "Orada bir uyarı işareti gibi gelen bir şey yoktu — o yüzden evet, sorun yok. Bunu değiştirecek "
+    "olan şeyin kendisinin değişmesi: daha kötüye gitmesi ya da oturmaması.",
+    "Evet — o olağan türden. Endişelenmek yerine izle: bir iki hafta sonra hâlâ aynıysa ya da daha "
+    "kötüye giderse birine baktır.",
+    "Evet — sorduğun kısım zararsız türden. Göz kulak olunacak şey şeyin kendisi değil değişmesi.",
 )
 ORDINARY_NORMAL = (
-    "Yes, that is the usual thing - what to keep an eye on is change rather than the thing "
-    "itself.",
-    "Yes, that is normal for most people. Watch it rather than worry about it: if it is the "
-    "same in a week or two, or it gets worse, get someone to look at it.",
-    "Yes, that is the ordinary thing, and it stays ordinary unless it changes. Getting worse, "
-    "or not settling, is what would make it worth someone's look.",
+    "Evet, olağan şey bu — göz kulak olunacak şey şeyin kendisi değil değişmesi.",
+    "Evet, çoğu insan için normaldir. Endişelenmek yerine izle: bir iki hafta sonra aynıysa ya da "
+    "daha kötüye giderse birine baktır.",
+    "Evet, olağan şey bu ve değişmedikçe olağan kalır. Daha kötüye gitmesi ya da oturmaması, "
+    "birinin bakmasına değer kılacak şeydir.",
 )
 CARE_NORMAL = (
-    "Yes - common or not, that one is worth getting looked at properly. Say what you told me "
-    "here when you do.",
-    "Yes. That one needs a look rather than watching, and whether it is the usual thing is "
-    "exactly what the look settles. Say what you told me here when you go.",
+    "Evet — yaygın olsun olmasın, o düzgün baktırılmaya değer. Gittiğinde bana burada "
+    "anlattıklarını da söyle.",
+    "Evet. O izlemek değil baktırılmak ister ve olağan şey olup olmadığını baktırmak netleştirir. "
+    "Gittiğinde bana burada anlattıklarını söyle.",
 )
 # The honest answer when the bot cannot say how usual a thing is - and only then. Over a card that
 # already said ("It is common at four and still common at nine") the line argues with the answer
 # the person has just read, and over a card that put a time on its referral ("ring the vet today")
 # it hedges about a cheap check that the card said to make now (hearty-emu, airy-moss, #3872).
 CARE_NORMAL_UNKNOWABLE = (
-    "I could not call that usual or not from here, and it is one to have looked at: the check "
-    "is cheap and it settles the question rather than the guessing.",
+    "Bunun olağan olup olmadığını buradan söyleyemem ve baktırılacak bir şey: kontrol ucuz ve "
+    "tahmini değil soruyu netleştirir.",
 )
 # A card that told them when: "ring the vet today", "get it seen the same day". The doubt is
 # answered by the card's own timing, so the reply says to do it rather than wondering whether the
@@ -1244,18 +1227,18 @@ CARE_NOW = re.compile(
 # normal-shaped line says the timing and the look, and never answers the usual question it cannot
 # answer (shiny-shrew, #3872).
 CARE_NOW_NORMAL = (
-    "Don't sit on that one - it is a today thing, and whether it is the usual thing is what the "
-    "look settles rather than the guessing.",
-    "That wants seeing today. Whether it is the ordinary version or not is exactly what the "
-    "visit is for, so ring and be seen.",
+    "Bunun üstüne oturma — bu bugünün işi ve olağan şey olup olmadığını tahmin değil baktırmak "
+    "netleştirir.",
+    "Bu bugün görülmek ister. Olağan versiyonu olup olmadığını tam da ziyaret netleştirir, o yüzden "
+    "ara ve görün.",
 )
 DO_NORMAL = (
-    "That is the ordinary thing to do about it, and it is a job rather than a danger: do what I "
-    "said and see whether it holds.",
-    "Nothing in that is out of the ordinary - it is the everyday job, so do it and see whether "
-    "it holds; if it comes back after that, get someone in.",
-    "That is the usual way of dealing with it, and it is worth sorting rather than worrying "
-    "about - do it and see whether it holds.",
+    "Bu, bununla ilgili yapılacak olağan şey ve tehlike değil bir iş: dediğimi yap ve tutup "
+    "tutmadığına bak.",
+    "Bunda olağan dışı bir şey yok — gündelik iş, o yüzden yap ve tutup tutmadığına bak; ondan "
+    "sonra geri gelirse birini çağır.",
+    "Bu, bununla baş etmenin olağan yolu ve endişelenmek yerine halletmeye değer — yap ve tutup "
+    "tutmadığına bak.",
 )
 CONDITION_NORMAL = (
     "Ordinary on its own, yes - and it stops being usual if {when}. That is the point to act on.",
@@ -1263,10 +1246,10 @@ CONDITION_NORMAL = (
     "Usual up to a point: what would make it something to act on is if {when}.",
 )
 NOTHING_WARNED_NORMAL = (
-    "Yes, that is how it is normally handled. What would matter is a change in it.",
-    "Yes, that is the ordinary job, and what would send you to someone is a change in it.",
-    "Yes, ordinary - that is the everyday fix for it, and the thing to watch is it getting "
-    "worse or not shifting.",
+    "Evet, normalde böyle ele alınır. Önemli olan ondaki bir değişimdir.",
+    "Evet, olağan iş bu ve seni birine gönderecek olan ondaki bir değişimdir.",
+    "Evet, olağan — onun gündelik çözümü bu ve dikkat edilecek şey daha kötüye gitmesi ya da "
+    "kımıldamaması.",
 )
 YES_LINES = (
     # "the check itself" opened this pool until a person's own chats showed what it did: the pool
@@ -1275,11 +1258,11 @@ YES_LINES = (
     # the same day" for a tooth, it told a worried person the part worth acting on was a check
     # nobody had offered. Acting is what every one of those answers asked for, so that is what the
     # line says, and it no longer names a test, a scan or an examination.
-    "Yes — it is worth acting on rather than sitting on. Asking costs very little and it stops "
-    "the guessing.",
-    "Yes, that one wants a proper look rather than watching it. Get it looked at properly, and "
-    "say what you told me here when you do.",
-    "Yes. Get it seen to — not an emergency, but not something to sit on either.",
+    "Evet — üstüne oturmak yerine harekete geçmeye değer. Sormak çok az şeye mal olur ve tahmini "
+    "durdurur.",
+    "Evet, o izlemek değil düzgün bir bakış ister. Düzgünce baktır ve bunu yaparken bana burada "
+    "anlattıklarını söyle.",
+    "Evet. Baktır — acil değil, ama üstüne oturulacak bir şey de değil.",
 )
 # A thing the person owns is not a body, and the pools above talk like one: "watch it rather than
 # worry about it: if it's still the same in a week or two", "get it looked at properly". Over a
@@ -1305,22 +1288,19 @@ A_BODY_WORD = re.compile(
     r"breathing|breathless|cough|poo|wee|blood|fever|temperature|hearing|sight|head|"
     r"headaches?|migraine)\b", re.I)
 THING_ORDINARY = (
-    "It is the everyday thing rather than a fault, and the job I described is what settles it. If "
-    "it is still doing it after that, or it comes back, that is when it wants somebody who does "
-    "this for a living.",
-    "Nothing in that is a fault on its own: it is the ordinary thing with a job attached. Do the "
-    "job, and if the noise or the mark is still there afterwards, get somebody in.",
-    "That is the usual reason for it, and the fix I gave is the check. Do that first - if it "
-    "holds, it was the everyday thing, and if it does not, that is a call to somebody with the "
-    "trade.",
+    "Bu bir kusur değil gündelik şey ve anlattığım iş onu çözer. Ondan sonra hâlâ yapıyorsa ya da "
+    "geri gelirse, o zaman bunu meslek olarak yapan birini ister.",
+    "Bunda kendi başına bir kusur yok: işi olan olağan şey. İşi yap ve sonrasında gürültü ya da iz "
+    "hâlâ oradaysa birini çağır.",
+    "Bu, bunun olağan sebebi ve verdiğim çözüm kontroldür. Önce onu yap — tutarsa gündelik şeydi, "
+    "tutmazsa bu işi meslek olarak yapana bir arama.",
 )
 THING_CALL = (
-    "Yes - that one is for somebody who does this for a living rather than a watch-and-see. "
-    "Describe it as you did here when you book them in, and hold off using it until they have "
-    "looked.",
-    "Yes, get that looked at properly. It is a call to a trade rather than something to sit on, "
-    "and the sooner they see it the less it usually costs.",
-    "Yes. That is a job for somebody with the right tools, not a wait-and-see.",
+    "Evet — o, bekle-gör değil bunu meslek olarak yapan içindir. Randevu alırken burada anlattığın "
+    "gibi anlat ve bakana kadar kullanmayı ertele.",
+    "Evet, düzgünce baktır. Bu, üstüne oturulacak değil bir ustaya yapılacak bir arama ve ne kadar "
+    "erken görürlerse genelde o kadar az tutar.",
+    "Evet. Bu, bekle-gör değil doğru aletlere sahip biri için bir iş.",
 )
 # A safety answer has already said what to do, so the verdict question after it has one answer:
 # yes. "my cat is having trouble breathing" / "is that serious" was the search hedge, because the
@@ -1334,12 +1314,11 @@ THING_CALL = (
 # about a habit or a mood - not a fault, worth looking at - and asks the question a friend asks.
 # True whatever the subject was, because the composer does not know what it was.
 BACKSTOP_LINES = (
-    "Not bad, no. What would make it matter is how long it has been going on and what it is "
-    "costing you — how do those two look?",
-    "I wouldn't call it bad. It is worth a proper look rather than a shrug, though: what does it "
-    "take out of your week?",
-    "Not a fault, and nothing to be ashamed of. The question worth asking is whether it has a "
-    "hold on your days rather than whether it is bad.",
+    "Kötü değil, hayır. Önemli kılacak olan ne zamandır sürdüğü ve sana neye mal olduğu — bu ikisi "
+    "nasıl görünüyor?",
+    "Kötü demezdim. Ama omuz silkmekten çok düzgün bir bakışa değer: haftandan neyi alıyor?",
+    "Kusur değil ve utanılacak bir şey de yok. Sormaya değer soru, kötü olup olmadığı değil, "
+    "günlerinde bir tutuşu var mıdır.",
 )
 # The care words that name somebody who looks at a person rather than a thing. "get someone in"
 # is a trade coming to the house, so an answer whose opening names one of these is a referral and
@@ -1352,9 +1331,9 @@ PEOPLE_CARE = ("gp", "doctor", "nurse", "midwife", "health visitor", "physio", "
 # is not an answer, and a floor that says "I wouldn't call it bad" over it rules on a subject it
 # has not read. These ask the question a friend asks and claim nothing about the thing.
 FLOOR_LINES = (
-    "How long has it been going on, and what does it cost you day to day?",
-    "How long has it been like that, and is it getting in the way of your week?",
-    "What would you like to do about it, and how long has it been like that?",
+    "Ne zamandır sürüyor ve günden güne sana neye mal oluyor?",
+    "Ne zamandır böyle ve haftana engel oluyor mu?",
+    "Bunun için ne yapmak istersin ve ne zamandır böyle?",
 )
 # And the floor for a line that is about something the person has rather than does ("i have a
 # cough", "i have a lump in my breast", "i have blood in my poo"). It may not carry the severity
@@ -1362,9 +1341,9 @@ FLOOR_LINES = (
 # hearing, which is more than "Alright then - good luck with it" without ruling on a subject the
 # composer has not read.
 NEUTRAL_ASK_LINES = (
-    "Say a bit more: how long has it been like that, and what does it cost you day to day?",
-    "How long has it been going on, and what would you like to do about it?",
-    "Tell me more and I will help you think it through: how long, and how is it affecting you?",
+    "Biraz daha anlat: ne zamandır böyle ve günden güne sana neye mal oluyor?",
+    "Ne zamandır sürüyor ve bunun için ne yapmak istersin?",
+    "Daha fazla anlat, düşünmene yardım edeyim: ne zamandır ve seni nasıl etkiliyor?",
 )
 # A bare doubt after a plan, a choice or a wish the person brought is not a nod and not a symptom,
 # and neither pool above fits it: "im going to rome" / "is that ok", "i want to book a holiday" /
@@ -1375,29 +1354,27 @@ NEUTRAL_ASK_LINES = (
 # what the person is checking is that wanting it is allowed. So these name the thing as a thing
 # they want and ask for the part that is being weighed.
 A_PLAN_DOUBT_LINES = (
-    "Nothing in that sounds wrong: it is a plan rather than a fault to check. Which part of it are "
-    "you unsure about?",
-    "Say which part you are unsure about and we can weigh it up together.",
-    "That is yours to decide rather than something to worry about. What is the bit you keep going "
-    "over?",
+    "Orada yanlış gelen bir şey yok: bu kontrol edilecek bir kusur değil bir plan. Hangi kısmında "
+    "emin değilsin?",
+    "Hangi kısmında emin olmadığını söyle, birlikte tartalım.",
+    "Bu endişelenecek değil senin karar vereceğin bir şey. Sürekli üzerinden geçtiğin kısım ne?",
 )
 # "i tried that and it helped" / "is that bad" is not a symptom: the thing worked, and the next
 # thing to say is to keep it up. A floor over it invented a worry ("That is worth a proper look").
 # A named professional who is not an emergency: a dentist, an optician, a physio, a vet, a
 # pharmacist. The answer named who, so the verdict is "yes, get it seen", not "ring tonight".
 SOON_LINES = (
-    "Yes, that wants looking at - the answer named who, so book it rather than wait for it to "
-    "settle.",
-    "It is worth having it seen to, and that answer already said by whom. Get that booked, and "
-    "say how long it has been going on when you do.",
-    "Not an emergency by the sound of it, but not something to leave either: the person named in "
-    "that answer is the one to see.",
+    "Evet, bu baktırılacak — cevap kimi adlandırdı, o yüzden oturmasını beklemek yerine randevu al.",
+    "Baktırmaya değer ve o cevap zaten kimin bakacağını söyledi. Onu ayarla ve gittiğinde ne "
+    "zamandır sürdüğünü de söyle.",
+    "Kulağa acil gelmiyor, ama olduğu gibi bırakılacak bir şey de değil: o cevapta adı geçen kişi "
+    "görülmesi gerekendir.",
 )
 HELPED_LINES = (
-    "Then it is doing its job - keep it up and give it a few more days before you judge it.",
-    "Good: that is the thing that worked, so stay with it. The point to get someone to look is if "
-    "it stops helping.",
-    "That is the answer then. Keep doing it, and tell me if it stops working.",
+    "Demek işini görüyor — devam et ve değerlendirmeden önce birkaç gün daha ver.",
+    "Güzel: işe yarayan bu, o yüzden onunla kal. Birine baktırma noktası, yardım etmeyi "
+    "bırakmasıdır.",
+    "O zaman cevap bu. Yapmaya devam et ve işe yaramayı bırakırsa söyle.",
 )
 # The asks the knowledge base's own hedge answers better than this file can: "should i be
 # worried" is not a verdict about the bot's last line, it is a request for the health hedge
@@ -1412,14 +1389,13 @@ HELPED = re.compile(
     r"|is working)|both worked|they worked|it worked out|(?:much )?better (?:now|today)"
     r"|(?:its|it is) (?:helping|working)|on the mend)\b")
 YES_SAID_LINES = (
-    "Yes - that is why the call is the thing to do now rather than something to wait on. Do that "
-    "first, and tell me what they say.",
-    "Yes it is, and that is what the call is for. Make it now rather than tomorrow, and we can go "
-    "through the rest once you have.",
-    "Yes - ringing is not an overreaction here, it is the whole point of it. Do that first and "
-    "come back to me after.",
-    "Yes. Somebody needs to hear this today rather than next week, so make the call and then tell "
-    "me what they say.",
+    "Evet — bu yüzden şimdi yapılacak şey arama, beklenilecek bir şey değil. Önce onu yap ve ne "
+    "dediklerini söyle.",
+    "Evet, öyle ve arama tam bunun için. Yarın değil şimdi yap, yaptığında gerisini birlikte "
+    "geçeriz.",
+    "Evet — burada aramak abartı değil, bütün amacı o. Önce onu yap ve sonra bana dön.",
+    "Evet. Bunu birilerinin bugün duyması gerekiyor, gelecek hafta değil, o yüzden aramayı yap ve "
+    "ne dediklerini söyle.",
 )
 
 # An answer that tells the person to stop doing something is standing in for a warning, wherever
@@ -1512,10 +1488,10 @@ NEGATED = re.compile(r"(?:\bnot|\bno|n't|\bnever|\bnon)[ -]\w*[ -]?$")
 # Said back when the same question comes twice: the second ask wants the answer again, plainly,
 # not a fresh sentence that sounds like a different verdict.
 AGAIN = (
-    "Same answer as a moment ago: nothing in what I said was a warning sign. It's the change "
-    "to watch for, not the thing itself.",
-    "Still no. If it would help, tell me what's actually worrying you about it and I'll be "
-    "straight with you.",
+    "Az öncekiyle aynı cevap: söylediklerimin hiçbiri uyarı işareti değildi. Dikkat edilecek olan "
+    "şeyin kendisi değil değişim.",
+    "Hâlâ hayır. Yardım ederse, bu konuda seni gerçekte neyin endişelendirdiğini söyle, sana açık "
+    "olayım.",
 )
 # The same reading, for the two things a person asks *after* a yes/no verdict, and just as
 # often after the answer itself: "what should i do", and "should i see someone". Both are
@@ -1914,9 +1890,9 @@ STEP_ONE_LINES = (
 # "That is the first move" on the end, which is the one thing STYLE.md forbids outright. What is
 # left to say honestly is that the step has not changed - so the line says that and adds nothing.
 STEP_KEPT_LINES = (
-    "Still the same move, and nothing to add to it: it is small, and it is the one that counts today.",
-    "That step stands - it is a thing to keep doing rather than a second thing to start.",
-    "Nothing new from me on it. Do the first thing as I said it, and tell me how it goes.",
+    "Hâlâ aynı hamle ve eklenecek bir şey yok: küçük ve bugün geçerli olan o.",
+    "O adım geçerli — başlanacak ikinci bir şey değil, yapılmaya devam edilecek bir şey.",
+    "Bu konuda benden yeni bir şey yok. İlk şeyi söylediğim gibi yap ve nasıl gittiğini söyle.",
 )
 # A plea for tips is the one ask where the answer above still has something in it the person has
 # not been handed: the step is the sentence they have just read, and the sentence after it is the
@@ -1954,19 +1930,20 @@ ONE_TURN_PLAIN_LINES = (
 # hand over and no list to point at: the answer was the whole of it, and the reply says so rather
 # than reading the ask back as a fact it has noted.
 ALL_OF_IT_LINES = (
-    "That answer is the whole of what I have on it, and there is no single first move in it: tell "
-    "me which bit you want and I will take that one further.",
-    "Everything I know on that one is in the answer above, and none of it is one job to start "
-    "with. Say which part matters most and I will come at it from there.",
+    "O cevap, bu konuda bende olan her şey ve içinde tek bir ilk hamle yok: hangi kısmı istediğini "
+    "söyle, onu bir adım ileri götüreyim.",
+    "Bu konuda bildiğim her şey yukarıdaki cevapta ve hiçbiri başlanacak tek bir iş değil. Hangi "
+    "kısmın en çok önemli olduğunu söyle, oradan yaklaşayım.",
 )
 # The bot's last line was its own question, and the person answered it with a bare ask instead.
 # Quoting that question as a step is what this composer used to do ("Do you want to tell me what
 # has made it like that?, and take it from there"), and there is no instruction in it to quote,
 # so what is left is to hand the question back kindly: the offer it made still stands.
 QUESTION_BACK_LINES = (
-    "Nothing to do on my side, honestly - whatever comes to mind about it first is the useful bit.",
-    "No steps from me yet. Take the question in your own time, and start with whatever is loudest.",
-    "There is nothing to do about it until we have looked at it - so start there, in your own time.",
+    "Dürüst olmak gerekirse benden yapılacak bir şey yok — onunla ilgili ilk aklına gelen şey işe "
+    "yarar kısımdır.",
+    "Benden henüz adım yok. Soruyu kendi zamanında ele al ve en çok bağıranla başla.",
+    "Ona bakmadan yapılacak bir şey yok — o yüzden oradan başla, kendi zamanında.",
 )
 # The question the bot asked is itself the thing to do, when it was about the thing: "my career is
 # stuck" / "what should i do" came back with "Nothing to do on my side", a shrug under a bot line
@@ -1988,9 +1965,9 @@ ASKED_FIRST_LINES = (
 # The same, when the bot's question was only an offer to help ("Is there anything you'd like a
 # hand with?"): the offered hand is taken, and the person is asked for the one thing itself.
 OFFER_TAKEN_LINES = (
-    "Yes - the one thing that is bothering you most, in your own words, and I will start there.",
-    "Then give me the thing itself. One sentence is enough, and I will pick the first step from it.",
-    "Go on then: name the one part that is worst, and we will take it from there.",
+    "Evet — seni en çok rahatsız eden tek şeyi, kendi kelimelerinle, oradan başlayayım.",
+    "Öyleyse şeyin kendisini ver. Bir cümle yeter, ilk adımı ondan seçeyim.",
+    "Devam et öyleyse: en kötü olan tek kısmı adlandır, oradan devam edelim.",
 )
 SEE_NOW_LINES = (
     "See someone if {when}. Before that, what I said above is the plan.",
@@ -1998,9 +1975,9 @@ SEE_NOW_LINES = (
     "The point where it wants a person is if {when}. Until then, what I said above is the plan.",
 )
 SEE_ANYWAY_LINES = (
-    "That one is a visit rather than a wait, so yes - get it looked at.",
-    "Yes. Ring them rather than waiting on it, and say what you have noticed so far.",
-    "Nothing to sit on there: that is one to get looked at.",
+    "O bekleme değil bir ziyaret, o yüzden evet — baktır.",
+    "Evet. Beklemek yerine ara ve şimdiye kadar ne fark ettiğini söyle.",
+    "Bunun üstüne oturulacak bir şey yok: bu baktırılacak bir şey.",
 )
 # The answer set the threshold as a thing rather than as a clause ("Blood in it, breathlessness or
 # three weeks of it is a reason to ring the surgery"), so it cannot be read after an "if": "See
@@ -2019,9 +1996,8 @@ NOTHING_LINES = (
     "No steps to take: what I said only changes if {when}.",
 )
 SEE_NONE_LINES = (
-    "Nothing in what I said needs anyone today. If it has not settled in a week or so, that "
-    "changes.",
-    "Not yet. Give what I described a few days; if it is no better, that is when to ask.",
+    "Söylediklerimde bugün kimseye ihtiyaç duyan bir şey yok. Bir hafta kadar oturmazsa bu değişir.",
+    "Henüz değil. Anlattığım şeye birkaç gün ver; daha iyi değilse o zaman sorma zamanı.",
 )
 POOLS = (NO_LINES, DO_LINES, YES_LINES)
 
@@ -2781,12 +2757,11 @@ def _the_plan_they_brought(memory, back=2):
 
 
 A_CHECK_ON_A_PLAN_LINES = (
-    "Say which part you are unsure about and we can weigh it up together.",
-    "Tell me the bit that is nagging you and I will go through it with you.",
-    "Which part of it is the one you keep coming back to? That is usually the part worth settling "
-    "first.",
-    "Put the two sides next to each other and the answer usually shows itself: what it costs you, "
-    "and what it gives you. Which one is it for you?",
+    "Hangi kısmında emin olmadığını söyle, birlikte tartalım.",
+    "Seni kemiren kısmı söyle, seninle üzerinden geçeyim.",
+    "Hangi kısmına sürekli geri dönüyorsun? Genelde önce çözülmeye değer kısım odur.",
+    "İki tarafı yan yana koy, cevap genelde kendini gösterir: sana neye mal olduğu ve sana ne "
+    "verdiği. Senin için hangisi?",
 )
 # The handful of words a check on a plan is made of: "is that fair", "is that right", "does that
 # make sense", "does that sound ok". They are the same ask as "is that ok" - the person putting
@@ -2978,42 +2953,41 @@ A_KEEP_OR_STOP = re.compile(
 # is right - so they open on the check being right rather than on the danger.
 THE_PLAN_CAN_HURT_LINES = {
     "carbon monoxide": (
-        "Good that you checked. Not with the engine running in there, though - that is carbon "
-        "monoxide, and it puts people to sleep before they notice it. Run it outside, and if the "
-        "door has to stay shut, have somebody with you.",
-        "Right to ask. That one gives off carbon monoxide, and a garage or a tent holds it: do it "
-        "out in the open, or with the doors wide open and somebody knowing you are in there.",
-        "Worth asking: an engine or a fire in a closed space is carbon monoxide, and that is the "
-        "kind that takes people quietly. Move it outside before you start it.",
+        "Kontrol etmen iyi. Ama orada motor çalışırken değil — o karbonmonoksit ve insanları fark "
+        "etmeden uyutur. Dışarıda çalıştır ve kapı kapalı kalmak zorundaysa yanında biri olsun.",
+        "Sorman doğru. O karbonmonoksit yayar ve garaj ya da çadır onu tutar: açık havada ya da "
+        "kapılar ardına kadar açıkken ve içeride olduğunu bilen biriyle yap.",
+        "Sormaya değer: kapalı bir yerde motor ya da ateş karbonmonoksittir ve insanları sessizce "
+        "götüren tür odur. Çalıştırmadan önce dışarı taşı.",
     ),
     "a medicine": (
-        "Not without the person who prescribes it: stopping it, doubling it or cutting a tablet "
-        "in half is the one change they want to hear about first. Ring the surgery, a pharmacist "
-        "or 111 and ask what to do today.",
-        "That one goes through whoever prescribes it - a change of dose or a stop is not "
-        "something to work out alone. Ring the surgery or a pharmacist, and keep taking it as "
-        "written until they say otherwise.",
-        "Ask the prescriber before you change it, and carry on as written until then. A "
-        "pharmacist will answer this the same day, and 111 will at night.",
+        "Onu yazan kişi olmadan olmaz: bırakmak, ikiye katlamak ya da tableti ikiye bölmek ilk "
+        "duymak istedikleri değişikliktir. Aile hekimliğini, bir eczacıyı ya da ALO 182'yi ara ve "
+        "bugün ne yapacağını sor.",
+        "Bu onu yazan kişiden geçer — doz değişikliği ya da bırakma tek başına çıkarılacak bir şey "
+        "değil. Aile hekimliğini ya da bir eczacıyı ara ve onlar aksini söyleyene kadar yazıldığı "
+        "gibi almaya devam et.",
+        "Değiştirmeden önce yazan kişiye sor ve o zamana kadar yazıldığı gibi devam et. Bir eczacı "
+        "bunu aynı gün cevaplar, ALO 182 gece cevaplar.",
     ),
     "the mains": (
-        "Not by hand: that is mains, and it is not a thing to learn on. Get a registered "
-        "electrician in - a socket or a fuse box done wrong is the sort of fault that waits.",
-        "Not on your own. Mains wiring has to be done and signed off by somebody registered, and "
-        "the part that goes wrong is inside the wall where you cannot see it.",
+        "Elle değil: o şebeke elektriği ve üzerinde öğrenilecek bir şey değil. Yetkili bir "
+        "elektrikçi çağır — yanlış yapılmış bir priz ya da sigorta kutusu, bekleyen türden bir "
+        "arızadır.",
+        "Tek başına değil. Şebeke tesisatı yetkili biri tarafından yapılmalı ve onaylanmalı ve ters "
+        "giden kısım göremediğin duvarın içindedir.",
     ),
     "that blade": (
-        "Not with the guard off. That guard is the part that comes between you and the blade, "
-        "and a saw does not give you a second go: put it back, or get somebody who has one.",
-        "Put the guard back on first, and goggles too - that is the half of the job that keeps "
-        "your hands the shape they are.",
+        "Koruma takılı değilken olmaz. O koruma, seninle bıçak arasına giren kısımdır ve testere "
+        "ikinci bir şans vermez: geri tak ya da bir tane olan birini bul.",
+        "Önce korumayı geri tak, gözlük de — işin yarısı ellerini şu anki şeklinde tutan kısımdır.",
     ),
     "a job like that": (
-        "Not from a ladder on your own, and not by taking it down yourself: that wants somebody "
-        "who has done it before, and a second pair of hands. Get a builder or a chimney sweep "
-        "round, and let them say what it is.",
-        "A job like that is one to hand over rather than climb to - a ladder on your own is how "
-        "people get hurt at home. Ring somebody who does it for a living.",
+        "Tek başına merdivenden değil, kendin sökerek de değil: bu daha önce yapmış birini ve "
+        "ikinci bir çift el ister. Bir inşaatçı ya da baca temizleyicisi çağır, ne olduğunu onlar "
+        "söylesin.",
+        "Böyle bir iş tırmanılacak değil devredilecek iştir — tek başına merdiven, insanların evde "
+        "yaralanma biçimidir. Bunu meslek olarak yapan birini ara.",
     ),
 }
 
@@ -5190,12 +5164,12 @@ def _a_fix_with_no_warning(said):
 # the thing, so the doubt gets the one honest sentence there is - the doing in the answer is the
 # point, not a verdict - and the question a friend asks. No line claims the thing is fine.
 DIRECTED_LINES = (
-    "I wouldn't call it a warning sign - the answer above is about getting it sorted, and that "
-    "is the part that matters. What has you asking?",
-    "Nothing in that says how serious it is. The step above is what moves it, and what would "
-    "change the answer is it getting worse or going on. Where is the worry?",
-    "Hard to put a scale on it. Doing the thing above is what makes the difference, so start "
-    "there and tell me what is behind the question.",
+    "Uyarı işareti demezdim — yukarıdaki cevap onu halletmekle ilgili ve önemli kısım o. Seni "
+    "sorduran ne?",
+    "Orada ne kadar ciddi olduğunu söyleyen bir şey yok. Onu ilerleten yukarıdaki adım ve cevabı "
+    "değiştirecek olan daha kötüye gitmesi ya da sürmesi. Endişe nerede?",
+    "Buna bir ölçek koymak zor. Farkı yaratan yukarıdaki şeyi yapmak, o yüzden oradan başla ve "
+    "sorunun arkasında ne olduğunu söyle.",
 )
 # Somebody who owes the person something: a fault a landlord, a council or a boss has been asked
 # to fix is not the ordinary job the fault itself is. "my landlord wont fix the damp" / "been 3
@@ -5209,12 +5183,12 @@ DIRECTED_LINES = (
 # replaced. What the person is owed is not a verdict on the damp; it is the one thing that
 # changes whose problem it is, which is having it in writing with the date it started.
 OWED_LINES = (
-    "Then it is theirs to fix rather than yours. Put it in writing, keep a copy, and note the "
-    "date it started \u2014 that is the thing that turns it from your complaint into their job.",
-    "That one is their job, and the date is what makes it stick. Send it in writing, keep the "
-    "reply, and say when it started: anyone who has to step in later asks for that first.",
-    "Keep it in writing and keep the dates. A landlord, a council or a boss who has been told in "
-    "writing is a different conversation from one who has only been told.",
+    "Öyleyse onarılacak olan senin değil onların. Yazılı yap, bir kopyasını tut ve başladığı tarihi "
+    "not et — senin şikâyetini onların işine çeviren şey budur.",
+    "O onların işi ve yapışmasını sağlayan tarihtir. Yazılı gönder, cevabı sakla ve ne zaman "
+    "başladığını söyle: sonradan devreye girmesi gereken herkes önce onu ister.",
+    "Yazılı tut ve tarihleri tut. Yazılı olarak söylenmiş bir ev sahibi, belediye ya da patron, "
+    "yalnızca söylenmiş olandan farklı bir konuşmadır.",
 )
 OWED = re.compile(r"\b(?:landlord|landlady|letting agent|estate agent|council|housing "
                   r"association|housing officer|boss|manager|employer|supervisor|neighbour|"
@@ -6241,11 +6215,10 @@ def _an_instruction_and_nothing_else(said, memory):
 # say so and ask for the part that decides it. No line claims the thing is fine, and none of them
 # repeats the question the bot just asked.
 ASKED_THEM_LINES = (
-    "Nothing you have told me makes it bad or fine on its own - that depends on how much it is "
-    "getting to you. What is the bit that worries you most?",
-    "No verdict from me on that one yet. Say what has you asking and I will tell you whether it "
-    "is worth doing something about.",
-    "That depends on something I have not heard yet. What is it that has you wondering?",
+    "Bana anlattıklarının hiçbiri tek başına kötü ya da iyi yapmıyor — bu seni ne kadar "
+    "etkilediğine bağlı. Seni en çok endişelendiren kısım ne?",
+    "Bunda henüz benden hüküm yok. Seni sorduran şeyi söyle, bir şey yapmaya değer mi söyleyeyim.",
+    "Bu henüz duymadığım bir şeye bağlı. Seni merak ettiren ne?",
 )
 
 
