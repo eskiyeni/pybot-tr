@@ -2733,22 +2733,23 @@ def _a_limit(text, memory):
         return reply
     except Exception:  # noqa: BLE001 - a limit that cannot be worked out claims no turn
         return None
-"""A verdict the person has already reached on their own life.
+"""Kişinin kendi hayatı hakkında kendi vardığı bir hüküm.
 
-"i live alone and love it" got the neutral nod ("I'm listening - say more if it helps"), "i
-live on my own and wouldnt change it" the loneliness plan, "i got divorced and its the best
-thing i ever did" "Sorry to hear that", "i quit my job and its great" a resignation letter and
-"i work nights and love it" a lecture on the body clock. In every one of those the person has
-already said how they read the thing, and the reply argues with them - the one thing a friend
-never does.
+"i live alone and love it" nötr bir baş selamı aldı ("I'm listening - say more if it helps"),
+"i live on my own and wouldnt change it" yalnızlık planını, "i got divorced and its the best
+thing i ever did" "Sorry to hear that"i, "i quit my job and its great" bir istifa mektubunu ve
+"i work nights and love it" biyolojik saat üzerine bir dersi. Bunların her birinde kişi o şeyi
+nasıl okuduğunu zaten söylemişti ve yanıt onunla tartışıyordu — bir arkadaşın asla yapmadığı
+şey.
 
-The shape is what is read, never the topic: a statement about their own life, then a verdict on
-it with the thing standing as "it"/"that"/"them" ("and love it", "and i dont miss it", "and
+Okunan şey konu değil, kalıptır: kendi hayatı hakkında bir ifade, ardından o şey
+"it"/"that"/"them" olarak dururken ona dair bir hüküm ("and love it", "and i dont miss it", "and
 wouldnt change it", "and it works for us", "and its the best thing i ever did", "and no
-regrets"). A verdict about somebody else ("my kids love it", "she loves it") is theirs and stays
-with whoever can answer it, and so is a verdict on a thing they bought or made: "i bought an air
-fryer and i love it" is a question about the air fryer, so a bare "love it"/"its great" is read
-only when the fact in front of it is a change of life or the shape of their days.
+regrets"). Başkası hakkındaki bir hüküm ("my kids love it", "she loves it") onlarındır ve cevabı
+verebilecek kişide kalır; satın aldıkları ya da yaptıkları bir şey hakkındaki hüküm de öyle:
+"i bought an air fryer and i love it" air fryer hakkında bir sorudur, o yüzden çıplak bir
+"love it"/"its great" yalnızca önündeki olgu bir hayat değişikliği ya da günlerinin biçimiyse
+okunur.
 """
 _SAY = r"(?:really|absolutely|totally|honestly|actually|still|just|genuinely)?"
 _THING = r"(?:it|that|this|them|every minute of it)"
@@ -4111,8 +4112,8 @@ SELF_ABOUT = (
     (re.compile(r"\bhow did your (?:meeting|appointment|interview|exam|test|shift|"
                 r"presentation|scan|operation) go\b"),
      ("Bende toplantı yok — bundan başka bir şey de yok. Seninki nasıl geçti?",
-      "I don't have one of those, so nothing to report. How did yours go?",
-      "Nothing like that in my day. Tell me how yours went.")),
+      "Bende öyle bir şey yok, o yüzden anlatacak bir şey de yok. Seninki nasıl geçti?",
+      "Benim günümde öyle bir şey yok. Seninki nasıl geçti, anlat.")),
 )
 
 # Words that may follow the ask without changing who it is about ("do you ever get bored then?").
@@ -4138,8 +4139,8 @@ BOT_LIFE = {
     "people": (
         "None of that, no — I'm a program, so no family and no birthday list. Happy to hear "
         "about yours, though.",
-        "Nothing like that on my side: I'm a program, so no family, no partner, nobody to ring "
-        "on a Sunday. How about yours?",
+        "Bende öyle bir şey yok: ben bir programım, o yüzden ne aile ne eş, pazar günü arayacak "
+        "kimse yok. Seninki nasıl?",
         "Kendi ailem ve arkadaşlarım yok — ben bir programım, o yüzden akşamı birlikte geçirecek "
         "kimsem yok. Seninkiler için buradayım, onların nasıl olduğunu anlat.",
     ),
@@ -9335,8 +9336,7 @@ SOMEONE_AGAIN = {
     "ill": "Tarihi ve neyin değiştiğini not tut: bir kış içinde herhangi bir şeyin üç kez olması, "
            "aile hekimine yüksek sesle söylenmeye değer.",
     "known": "Olduğu anda tarihiyle yaz: üst üste birikenler, onların sorduğu şeylerdir.",
-    "hospital": "Ask them, while you are there: what the operation was for, and what normal "
-                "looks like afterwards.",
+    "hospital": "Oradayken onlara sor: ameliyat ne içindi ve sonrasında normal nasıl görünür?",
 }
 
 
@@ -9344,16 +9344,16 @@ SOMEONE_NEXT = {
     "memory": "Go with your {who} and take a written note: what you have noticed, when it "
               "started, and anything that changed around then. The GP will ask for exactly that, "
               "and you will be the one who knows.",
-    "falls": "Ask about balance and a medication review in the same appointment, and get the "
-             "eyes checked: those three cover most of it. At home, good light on the stairs and "
-             "nothing to trip over on the way to the bathroom.",
-    "sleep": "Same wake-up time every day, no caffeine after early afternoon, a cool dark room, "
-             "and out of bed if they are awake more than twenty minutes. If it is weeks, ask the "
-             "GP to check their bloods and what they take.",
+    "falls": "Aynı randevuda dengeyi ve ilaçların gözden geçirilmesini sor, bir de gözleri kontrol "
+             "ettir: bu üçü çoğunu kapsar. Evde merdivenlerde iyi ışık ve banyoya giderken takılacak "
+             "bir şey olmasın.",
+    "sleep": "Her gün aynı uyanma saati, öğleden sonranın başından sonra kafein yok, serin ve "
+             "karanlık bir oda, yirmi dakikadan fazla uyanıksa yataktan çıksınlar. Haftalardır "
+             "sürüyorsa aile hekiminden kan değerlerine ve aldıkları ilaçlara bakmasını iste.",
     "low": "Go along if your {who} will let you, and say the things they will not. Keep the "
            "visits and the small invitations going — they matter more than advice.",
-    "ill": "Take a note of what has changed and when, and ring rather than wait for it to get "
-           "worse. Sudden and getting worse is the same day.",
+    "ill": "Neyin değiştiğini ve ne zaman değiştiğini not et ve kötüleşmesini beklemek yerine ara. "
+           "Aniden olan ve kötüleşen aynı gündür.",
     "known": "Son birkaç günde neyin değiştiğini not et — yemek, içmek, uyku, ateş — ve bunlarla "
              "aile hekimini ara; ilk sordukları sorular bunlardır.",
     "hospital": "Servise planın ne olduğunu ve gece bir şey değişirse kimi arayacağını sor; yaz, "
@@ -13968,22 +13968,22 @@ AMENDS_REPLIES = (
     "Kendi payın için tek cümlede özür dile, sonra onlara bir kez \"ne işe yarar?\" diye sor ve "
     "senin seçeceğin şey yerine onu yap. İnsanlar çoğunlukla işin düzeltilmesini ister; söyleyecek "
     "sözü olanlar da söyler.",
-    "Do it in their language rather than yours: if they tidy and cook, turn up and help with that "
-    "rather than buying something. Then keep it up for a few weeks, because the change after the "
-    "apology is the part that reads as meant.",
-    "Start with the smallest real thing you can finish today - the call you have put off, the "
-    "message that says you know you owe them - then tell them what you are doing about the rest "
-    "rather than asking them to trust the intention.",
+    "Senin dilinde değil, onların dilinde yap: toparlıyor ve yemek yapıyorlarsa, bir şey satın almak "
+    "yerine gel ve onlara yardım et. Sonra birkaç hafta sürdür, çünkü özürden sonraki değişim, "
+    "ciddiye alındığı duyulan kısımdır.",
+    "Bugün bitirebileceğin en küçük gerçek şeyle başla — ertelediğin telefon, onlara borçlu olduğunu "
+    "bildiğini söyleyen mesaj — sonra niyetine güvenmelerini istemek yerine geri kalanı için ne "
+    "yaptığını anlat.",
 )
 FORGOT_DATE_NEXT = (
-    "Ring them today rather than waiting for a better moment, and keep it to the three things: you "
-    "missed the day, you are sorry, and here is what you are doing about it. Then put the next one "
-    "in your phone with a week's warning on it, because the second miss is the one that hurts.",
-    "A card and a date beat a longer apology: book something they would like for this week and "
-    "tell them the day rather than asking them to choose it. What they are owed now is the thing "
-    "made up, not the explaining.",
-    "Get the next one right in public: say the sorry once, then let the dinner or the visit do the "
-    "rest. Bringing it up again a month later makes them do the forgiving twice.",
+    "Daha iyi bir anı beklemek yerine bugün ara ve üç şeyde tut: günü kaçırdın, üzgünsün ve bu "
+    "konuda şunu yapıyorsun. Sonra bir sonrakini bir hafta önceden hatırlatmayla telefonuna gir, "
+    "çünkü acıtan, ikinci kaçırmadır.",
+    "Bir kart ve bir tarih, daha uzun bir özründen iyidir: bu hafta için sevecekleri bir şey ayarla "
+    "ve günü seçmelerini istemek yerine onlara söyle. Şimdi borçlu olduğun şey, açıklama değil, "
+    "telafi edilmiş o şeydir.",
+    "Bir sonrakini herkesin önünde doğru yap: özrü bir kez söyle, gerisini akşam yemeği ya da "
+    "ziyaret yapsın. Bir ay sonra tekrar açmak, onlara affetmeyi iki kez yaptırır.",
 )
 # The turn after one of those, when the ask is "what do i do": the first move has been said, so
 # the second one is the answer. Handing back the first pool is the repeat the pool above is
@@ -14014,9 +14014,8 @@ THEY_ARE_NOT_TALKING = re.compile(
     r"blanking me|gone quiet on me)\b")
 
 NOT_TALKING_AFTER_A_REPAIR = (
-    "Give them the day, then send one message with no question in it: what you did, that you are "
-    "sorry, and that you will be there when they are ready. Asking them to say it is fine is the "
-    "part that keeps it going.",
+    "Onlara günü ver, sonra içinde soru olmayan tek bir mesaj gönder: ne yaptığın, üzgün olduğun ve "
+    "hazır olduklarında orada olacağın. İyi olduğunu söylemelerini istemek, bunu uzatan kısımdır.",
     "Sessizlikleri şimdilik cevaptır, onu doldurma. Olağan şeyleri sürdür — her zamanki saatte "
     "telefon, söz verdiğin yol yardımı — ve ciddi olduğunu ikinci bir özür değil, bu söylesin.",
     "Görmezden gelemeyecekleri şekilde bir kez dene — mesaj değil telefon, mümkünse yüz yüze — sonra "
@@ -15929,9 +15928,9 @@ def _respond(text, memory, as_said=True):
         if said:
             # A plan said as a whole clause ("you're getting married in june") needs the dash, or
             # the welcome reads "you're getting married in june sounds like a good one".
-            join = " — that" if said.lower().startswith("you") else ""
-            return "Hi " + met + " — good to meet you, and " + said + join + \
-                   " sounds like a good one. What do you need a hand with?"
+            join = ", bu" if said.lower().startswith("you") else ""
+            return "Merhaba " + met + " — tanıştığımıza sevindim. " + said + join + \
+                   " kulağa hoş geliyor. Nerede yardım istiyorsun?"
         # An introduction in front of something to answer is not a hello: "hi im jess, i cant
         # sleep" and "hi im dan, is it going to rain" were answered with the welcome alone
         # ("Nice to meet you, Dan. What can I help with?"), which answers neither half. The
