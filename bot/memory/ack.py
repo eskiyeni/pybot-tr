@@ -2774,8 +2774,8 @@ CHAT_OFFER_REPLY = (
     "Ne zaman istersen — aklında ne var?",
     "Buradayım. Konuşmak istediğin bir şey var mı, büyük ya da küçük?",
     "Güzel, vaktim var. Neler oluyor?",
-    "Any time. What shall we talk about?",
-    "Nice \u2014 I'm all yours. What's up?",
+    "Her zaman. Ne konuşalım?",
+    "Güzel — tamamen seninim. Ne var ne yok?",
 )
 
 
@@ -3370,46 +3370,46 @@ REMARK_REPLIES = {
     "expense": (
         "Not cheap, that.",
         "They never are.",
-        "The bits nobody quotes for are always the ones that cost.",
-        "Ouch. Do you think it was worth it?",
+        "Kimsenin fiyata katmadığı kısımlar hep para tutanlardır.",
+        "Of. Sence değdi mi?",
     ),
     # A price still to pay is a bill to move rather than money gone, so none of the endings above
     # fits it: "the bits nobody quotes for" is about a job already done, and "was it worth it" asks
     # about a trip nobody has booked. The one thing a friend asks first is what the figure is.
     "long": (
-        "It always takes longer than the plan says it will.",
-        "Longer than anyone warns you, every time.",
-        "That is the way of it, and at least it is done.",
+        "Her zaman planın dediğinden uzun sürer.",
+        "Her seferinde kimsenin uyardığından uzun.",
+        "Bu işler böyledir, hiç değilse bitti.",
     ),
     "better": (
-        "Good - that is the bit that matters.",
-        "That is the bit that makes the difference.",
-        "That sounds like the right move.",
+        "Güzel — önemli olan kısım bu.",
+        "Farkı yaratan kısım bu.",
+        "Doğru hamle gibi görünüyor.",
     ),
     "hard": (
-        "That is the thing nobody warns you about.",
-        "It does take it out of you.",
-        "It is - and it gets easier once the new bit is routine.",
-        "Fair enough. What has been the hardest bit?",
+        "İşte kimsenin seni uyarmadığı şey bu.",
+        "Gerçekten insanı yoruyor.",
+        "Öyle — yeni kısım rutine binince kolaylaşıyor.",
+        "Anlaşıldı. En zor kısım ne oldu?",
     ),
     "work": (
-        "Bigger job than it looked, then.",
-        "That is how these go: the first quote is never the whole of it.",
-        "Worth getting a second price before you say yes to it.",
+        "Göründüğünden büyük bir işmiş, öyleyse.",
+        "Böyle işler böyle gider: ilk fiyat hiçbir zaman tamamı değildir.",
+        "Evet demeden önce ikinci bir fiyat almaya değer.",
     ),
     "gone": (
         "Ah, that is a shame.",
         "That is gutting.",
-        "Netting is the only thing that stops it happening again.",
-        "Will you put another lot in?",
+        "Tekrar olmasını durduran tek şey file.",
+        "Yeniden ekip dikmeyi düşünüyor musun?",
     ),
 }
 
 REMARK_PRICE_AHEAD = (
     "Not cheap, that.",
     "They never are.",
-    "What are they quoting for it? That is usually the bit worth moving.",
-    "Worth pricing it a couple of ways round before you commit.",
+    "Ne için fiyat veriyorlar? Genelde oynatılmaya değer kısım orasıdır.",
+    "Bağlanmadan önce birkaç farklı şekilde fiyat çıkarmaya değer.",
 )
 
 # A remark with a "but" in it is two-sided - "its more money but its a longer day" is a person
@@ -3436,9 +3436,9 @@ REMARK_JUDGES_THE_PRICE = re.compile(
 REMARK_FIGURE = re.compile(
     r"(?:£|\$|€)\s*\d|\b\d{2,}\b|\b\d+\s*(?:quid|pounds?|euros?|dollars?|grand|k)\b", re.I)
 REMARK_FIGURE_REPLIES = (
-    "Then it comes down to what you get for it, and a second price usually moves the figure.",
-    "That is the number to weigh up against what doing nothing would cost you.",
-    "Worth checking that against one more quote before you commit to it.",
+    "O zaman mesele o paraya ne aldığına kalıyor; ikinci bir fiyat genelde rakamı oynatır.",
+    "Hiçbir şey yapmamanın sana neye mal olacağıyla tartılacak rakam bu.",
+    "Bağlanmadan önce bunu bir fiyatla daha karşılaştırmaya değer.",
 )
 
 REMARK_KINDS = ((REMARK_EXPENSE, "expense"), (REMARK_LONG, "long"), (REMARK_BETTER, "better"),
@@ -3715,10 +3715,10 @@ def _a_heavy_reply_just_before(memory, index):
 # first". So this branch answers. The lines are short and they ask nothing, because the person is
 # already telling it and a question at the end of every turn is the thing STYLE.md warns about.
 THE_STORY_GOES_ON = (
-    "I'm listening \u2014 say more if it helps.",
+    "Dinliyorum — işe yarıyorsa daha fazlasını anlat.",
     "Go on. I'm here.",
-    "That sounds like a lot to be in the middle of. Tell me the rest.",
-    "I'm with you. Keep going if you want to.",
+    "Tam ortasında olmak için çok şey gibi geliyor. Gerisini anlat.",
+    "Yanındayım. İstersen devam et.",
 )
 THIRD_PERSON = re.compile(r"^(?:he|she|they|him|her|his|their|them|hes|shes|theyre|theyd|"
                           r"theyll|she'd|he'd|she'll|he'll)\b", re.I)
@@ -4237,8 +4237,8 @@ ANIMAL_HAD_ONCE = (
 
 # "the kids want a pet" names no animal, so the reply is the question a friend asks first.
 A_PET_WANTED = (
-    "Which animal are they after \u2014 a dog, a cat, something small?",
-    "What have they got in mind? A pet is a long commitment and the answer changes with the animal.",
+    "Hangi hayvanı istiyorlar — köpek mi, kedi mi, küçük bir şey mi?",
+    "Akıllarında ne var? Evcil hayvan uzun bir bağlılıktır ve cevap hayvana göre değişir.",
 )
 
 # A want no entry answers: the next question a friend asks about getting one.
@@ -4651,42 +4651,38 @@ BACK_AT_IT = re.compile(
 GOING_HOME_TAIL = (
     "Out {soon} \u2014 that is the news you want. The first days at home are usually the flat ones, "
     "so keep them quiet.",
-    "That is a relief. Coming home is the milestone; the tiredness tends to last a few weeks past "
-    "it.",
-    "Good to hear. Home beats any ward for sleeping, even with the stairs in the way.",
+    "Bu bir rahatlama. Eve dönmek dönüm noktası; yorgunluk genelde ondan sonra birkaç hafta daha "
+    "sürer.",
+    "Duymak güzel. Uyumak için ev her servisten iyidir, merdivenler engel olsa bile.",
 )
 ON_THE_MEND_TAIL = (
-    "Good to hear it. Recovery goes in fits and starts \u2014 a good day, then a flat one, and both "
-    "are normal.",
-    "That is the direction you want. Better is slower than people expect, and it counts all the "
-    "same.",
-    "Worth saying out loud. On the mend is the part that takes patience from everyone round them.",
+    "Bunu duymak güzel. İyileşme inişli çıkışlıdır — iyi bir gün, sonra durgun bir gün; ikisi de "
+    "normal.",
+    "İstediğin yön bu. İyileşme insanların sandığından yavaştır ve yine de sayılır.",
+    "Bunu yüksek sesle söylemeye değer. İyileşme dönemi, çevresindeki herkesten sabır isteyen "
+    "kısımdır.",
 )
 BACK_AT_IT_TAIL = (
-    "Back at it already is quick going. The first week back is the tiring one for most people.",
-    "That is a good sign. Getting back to normal takes longer than people expect, and the first "
-    "week of it is the hardest.",
-    "Good news. Back to it \u2014 and the first week is the one to take gently.",
+    "Şimdiden geri dönmüşsün, hızlı gidiyor. Dönüşün ilk haftası çoğu kişi için yorucu olandır.",
+    "Bu iyi bir işaret. Normale dönmek insanların sandığından uzun sürer ve ilk haftası en zorudur.",
+    "İyi haber. İşe dönmüşsün — ilk haftayı sakin geçirmek gerek.",
 )
 
 
 GOING_HOME_MINE = (
     "Out {soon} \u2014 good. The first days at home are the flat ones, so keep them quiet and let "
     "people bring things.",
-    "That is a relief to hear. Home is where the sleep happens; the ward is not.",
+    "Bunu duymak rahatlatıcı. Uyku evde olur; serviste değil.",
 )
 ON_THE_MEND_MINE = (
-    "Good to hear. Recovery goes in fits and starts \u2014 a good day, then a flat one, and both are "
-    "normal.",
-    "That is the direction you want. Better is slower than people expect, and it counts all the "
-    "same.",
-    "Worth saying out loud. Take the good days as they come rather than testing them.",
+    "Duymak güzel. İyileşme inişli çıkışlıdır — iyi bir gün, sonra durgun bir gün; ikisi de normal.",
+    "İstediğin yön bu. İyileşme insanların sandığından yavaştır ve yine de sayılır.",
+    "Bunu yüksek sesle söylemeye değer. İyi günleri sınamak yerine geldikleri gibi yaşa.",
 )
 BACK_AT_IT_MINE = (
-    "Back at it already is quick going. The first week back is the tiring one for most people.",
-    "Good sign. Getting back to normal takes longer than people expect, so keep the first week "
-    "light.",
-    "Good news. Back to it \u2014 and the first week is the one to take gently.",
+    "Şimdiden geri dönmüşsün, hızlı gidiyor. Dönüşün ilk haftası çoğu kişi için yorucu olandır.",
+    "İyi işaret. Normale dönmek insanların sandığından uzun sürer, o yüzden ilk haftayı hafif tut.",
+    "İyi haber. İşe dönmüşsün — ilk haftayı sakin geçirmek gerek.",
 )
 A_RELATION = frozenset("""mum mom mother dad father nan nanna granny gran grandma grandad grandpa
     son daughter kid child baby sister brother mate friend partner wife husband aunt uncle cousin
@@ -4754,32 +4750,30 @@ A_MOVE = re.compile(r"\b(?:moved|moving|move|relocat|emigrat|new (?:city|town|ar
 # Two pools, because a line that names a move is answered about the move: the first months are the
 # part nobody warns you about, and that is worth saying to someone in them.
 ALONE_AFTER_A_MOVE = (
-    "The first months somewhere new are the emptiest part of a move, and it does ease off. "
-    "Whatever meets weekly near you - a class, a club, a five-a-side - fills it faster than "
-    "waiting to be asked.",
-    "That's the hard part of moving, and nobody warns you how long it lasts. One thing you turn "
-    "up to at the same time every week is how the same faces start.",
-    "Being new somewhere is lonely in a way that has nothing to do with how likeable you are. "
-    "Say yes to the first small invitation that comes, even the boring one.",
+    "Yeni bir yerde ilk aylar taşınmanın en boş kısmıdır ve zamanla hafifler. Yakınında her hafta "
+    "toplanan ne varsa — bir kurs, bir kulüp, bir halı saha — davet beklemekten hızlı doldurur.",
+    "Taşınmanın zor kısmı bu ve kimse ne kadar sürdüğü konusunda uyarmıyor. Her hafta aynı saatte "
+    "gittiğin bir şey, aynı yüzlerin başlama yoludur.",
+    "Bir yerde yeni olmak, ne kadar sevilen biri olduğunla ilgisi olmayan bir yalnızlıktır. Gelen "
+    "ilk küçük davete evet de, sıkıcı olanına bile.",
 )
 ALONE_TAIL = (
-    "That's a lonely way to spend the week, and it isn't a fault in you. One message to someone "
-    "you already like does more than waiting for a night out.",
-    "That's a quiet way to live. The people who get to know you are the ones you see at the same "
-    "time each week, so it is worth having one of those.",
-    "That's hard going. Being on your own in a place with no history to it wears thin, and the "
-    "way out is nearly always the same small step: one regular thing, one person you keep saying "
-    "hello to.",
+    "Haftayı geçirmenin yalnız bir yolu bu ve senin bir kusurun değil. Zaten sevdiğin birine bir "
+    "mesaj, bir gece dışarı çıkmayı beklemekten çok işe yarar.",
+    "Sessiz bir yaşam biçimi bu. Seni tanıyanlar, her hafta aynı saatte gördüklerindir; o yüzden "
+    "böyle bir şeyin olmasına değer.",
+    "Zor bir durum. Geçmişi olmayan bir yerde tek başına olmak yorucudur ve çıkış yolu neredeyse hep "
+    "aynı küçük adımdır: düzenli tek bir şey, selam vermeyi sürdürdüğün tek bir kişi.",
 )
 
 
 # After a death the empty week is the grief itself, and the move pool's "fill it with something
 # weekly" is far too brisk for it: this is the one thing worth saying to someone in that week.
 ALONE_AFTER_A_LOSS = (
-    "That's the hardest part of it, the empty week afterwards. The people who knew them are "
-    "usually the ones who most want to hear from you.",
-    "Being on your own after something like that is a weight of its own, and it is not something "
-    "to push through. A short call to someone who knew them helps more than you'd think.",
+    "En zor kısmı bu, sonrasındaki boş hafta. Onu tanıyanlar genelde senden haber almayı en çok "
+    "isteyenlerdir.",
+    "Böyle bir şeyden sonra tek başına olmak başlı başına bir yüktür ve zorlayarak aşılacak bir şey "
+    "değil. Onu tanıyan birine kısa bir telefon, sandığından çok işe yarar.",
 )
 
 
@@ -5090,7 +5084,7 @@ WHO_THE_FIGURE_IS = (
 WHO_IS_IT = (
     "Who do you mean?",
     "Who's that, then?",
-    "Who are we talking about?",
+    "Kimden bahsediyoruz?",
 )
 WHAT_OF_THEM = (
     "{Count} of what?",
@@ -5917,8 +5911,8 @@ def _says_something(body):
 NO_REFERENT = (
     "The same one as what?",
     "Which one do you mean?",
-    "Same as what? Tell me what we are talking about and I will pick it up.",
-    "I have lost the thread - which one do you mean?",
+    "Neyle aynı? Neden bahsettiğimizi söyle, oradan devam ederim.",
+    "İpi kaçırdım — hangisini kastediyorsun?",
 )
 # A line whose whole subject is a pointer back at what the chat is already about: "we had another
 # one", "my wife got one too", "we had one before". Nothing in it names a thing, so there is
@@ -5971,7 +5965,7 @@ ANOTHER_ONES = (
     "More {things} - how are the first lot doing?",
 )
 BEFORE_ONE = (
-    "How does this one compare to the last?",
+    "Bu, bir öncekine göre nasıl?",
     "What happened to the first {thing}?",
     "Still got the first {thing}?",
 )
