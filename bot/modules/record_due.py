@@ -69,24 +69,24 @@ def _the_record(clean):
 
 
 LIBRARY_CARD_LINES = (
-    "Your library account has the expiry date: sign in with the card number and PIN, or ring the "
-    "branch and they can renew the card in a minute - usually free if nothing is owed on it.",
-    "That lives with the library rather than anywhere I can see. The card number gets you into "
-    "your account, which shows when it runs out, and the desk can renew it on the spot.",
+    "Kütüphane hesabında son kullanma tarihi var: kart numarası ve şifreyle gir ya da şubeyi ara, "
+    "kartı bir dakikada yenilerler — üzerinde borç yoksa genelde ücretsiz.",
+    "O, görebildiğim bir yerde değil kütüphanede. Kart numarası hesabına sokar, ne zaman bittiğini "
+    "gösterir; gişe de yerinde yeniler.",
 )
 LIBRARY_LOAN_LINES = (
-    "Your library account has the due date: sign in with the card number and PIN to see the loans "
-    "and renew them, and the desk or the number on the card can do it in a minute.",
-    "That one lives in your library account rather than here. The card number shows what is out, "
-    "when it is due and how many renewals are left; the branch can renew it by phone.",
+    "Kütüphane hesabında iade tarihi var: ödünç alınanları ve yenilemeleri görmek için kart "
+    "numarası ve şifreyle gir, gişe ya da kartın üzerindeki numara da bir dakikada yapar.",
+    "O burada değil kütüphane hesabında. Kart numarası neyin dışarıda olduğunu, ne zaman iade "
+    "edileceğini ve kaç yenileme kaldığını gösterir; şube telefonla yeniler.",
 )
 LIBRARY_LATE_LINES = (
-    "Ugh, the late ones are a pain. Renew it in your library account first: the card number and PIN "
-    "do it if nothing is reserved, and that stops the clock. If it is already overdue, take it back "
-    "and the desk will tell you what is owed - I can't see the fine from here.",
-    "Late books happen. The account with the card number and PIN is where the renewal is, if the "
-    "book is not reserved. Once it is overdue the desk has the amount and can take it back; I "
-    "can't see either from here.",
+    "Off, gecikenler derttir. Önce kütüphane hesabından yenile: ayırtılmamışsa kart numarası ve "
+    "şifre yapar ve saati durdurur. Zaten gecikmişse geri götür, gişe ne kadar borç olduğunu söyler "
+    "— cezayı buradan göremem.",
+    "Geciken kitap olur. Yenileme, kart numarası ve şifreyle girilen hesaptadır, kitap "
+    "ayırtılmamışsa. Geciktikten sonra tutar gişededir ve kitabı geri alabilirler; ikisini de "
+    "buradan göremem.",
 )
 _LATE = re.compile(r"\b(?:late|overdue)\b", re.I)
 # A past state with no auxiliary: "my order never turned up", "my parcel never came".
@@ -94,33 +94,35 @@ _BARE_STATE = re.compile(
     r"\b(?:never|not)\s+(?:arrived|came|come|turned\s+up|shown\s+up|moved)\b", re.I)
 _LOST = re.compile(r"\b(?:lost|stolen)\b", re.I)
 LIBRARY_LOST_LINES = (
-    "Tell the library as soon as you can: the desk or the number on their site can cancel the card "
-    "or mark the book lost, and tell you what a replacement costs. I can't see the charge from here.",
-    "That is the library's to sort, not something I can see: ring them or call at the desk with your "
-    "card number, and they will cancel it or mark the book lost and say what is owed.",
+    "Kütüphaneye mümkün olduğunca çabuk söyle: gişe ya da sitelerindeki numara kartı iptal edebilir "
+    "ya da kitabı kayıp olarak işaretleyebilir ve yerine ne ödeneceğini söyler. Ücreti buradan "
+    "göremem.",
+    "Bu kütüphanenin halledeceği bir şey, görebileceğim değil: ara ya da kart numaranla gişeye "
+    "uğra, iptal ederler ya da kitabı kayıp işaretler ve ne kadar borç olduğunu söylerler.",
 )
 DELIVERY_LINES = (
-    "The tracking link in the confirmation email or the shop's app has the last scan, and if it "
-    "has not moved for a day or two it is the shop to chase - they open the case with the courier, "
-    "not you. I can't see the tracking from here.",
-    "The tracking link in the order email shows where a parcel is and the day it is due, and if "
-    "that day has gone the shop chases the courier for you; no window on it from this end.",
+    "Onay e-postasındaki kargo takip bağlantısı ya da mağazanın uygulaması son taramayı gösterir ve "
+    "bir iki gündür kımıldamadıysa kovalayacak olan mağazadır — dosyayı kuryeyle onlar açar, sen "
+    "değil. Takibi buradan göremem.",
+    "Sipariş e-postasındaki takip bağlantısı kargonun nerede olduğunu ve hangi gün geleceğini "
+    "gösterir; o gün geçtiyse kuryeyi mağaza kovalar; bu taraftan ona bir pencere yok.",
 )
 # A parcel that is late or stuck is a trouble as well as a record: lead with the sympathy a
 # friend gives, then the tracking and the shop, rather than a cold "I can't see it" first.
 DELIVERY_TROUBLE_LINES = (
-    "That's a pain. The tracking link in the order email has the last scan and the day it was due; "
-    "if that day has gone or it has not moved for a day or two, the shop chases the courier - they "
-    "open the case, not you.",
-    "Sorry - that is annoying. The order email's tracking shows where it got to; once the promised "
-    "day has gone, the shop can chase the courier or refund and replace it, so ask them rather than "
-    "the courier.",
+    "Bu bir dert. Sipariş e-postasındaki takip bağlantısında son tarama ve olması gereken gün var; "
+    "o gün geçtiyse ya da bir iki gündür kımıldamadıysa kuryeyi mağaza kovalar — dosyayı onlar "
+    "açar, sen değil.",
+    "Üzgünüm — bu sinir bozucu. Sipariş e-postasındaki takip nereye kadar geldiğini gösterir; vaat "
+    "edilen gün geçince mağaza kuryeyi kovalayabilir ya da iade edip yenisini gönderebilir, o "
+    "yüzden kuryeye değil onlara sor.",
 )
 DELIVERY_AGAIN_LINES = (
-    "Again? That's a pain. The tracking in the order email has the last scan; if it has not moved "
-    "for a day or two, the shop is the one to chase the courier, and they can refund or replace it.",
-    "Not again - sorry. Check the tracking in the order email first, then ask the shop to chase the "
-    "courier: they open the case and can refund or replace it, and the courier cannot do that for you.",
+    "Yine mi? Bu bir dert. Sipariş e-postasındaki takipte son tarama var; bir iki gündür "
+    "kımıldamadıysa kuryeyi kovalayacak olan mağazadır ve iade edip yenileyebilirler.",
+    "Yine olmaz — üzgünüm. Önce sipariş e-postasındaki takibi kontrol et, sonra mağazadan kuryeyi "
+    "kovalamasını iste: dosyayı onlar açar, iade edip yenileyebilirler; kurye bunu senin için "
+    "yapamaz.",
 )
 _TROUBLE = re.compile(r"\b(?:late|delayed|lost|missing|stuck|held|still|never|overdue)\b|"
                       r"\bhas(?:n't|nt)\b|\bnot\s+moved\b|\b(?:meant|supposed)\s+to\b", re.I)

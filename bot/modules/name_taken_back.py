@@ -41,9 +41,9 @@ NAME_TAKEN_BACK_SAY = (
 # The line denies the name without saying which ("thats not my name", "my name is wrong"), and
 # there is nothing to say back but the apology and the question.
 NAME_TAKEN_BACK_BARE = (
-    "Sorry about that — what should I call you?",
-    "My mistake. What should I call you?",
-    "Sorry — what do you go by?",
+    "Bunun için üzgünüm — sana ne diye hitap edeyim?",
+    "Benim hatam. Sana ne diye hitap edeyim?",
+    "Üzgünüm — adın ne?",
 )
 
 

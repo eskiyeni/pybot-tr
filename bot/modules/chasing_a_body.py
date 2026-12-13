@@ -180,16 +180,16 @@ RAISED = re.compile(
 # has nothing to hang on, so the two things that are still true are said on their own - the
 # reference they gave you, the date, the writing, and the timescale you cannot see from here.
 THE_SHAPE_UNNAMED = (
-    "Write once with the reference they gave you, what has not happened, the date you first raised "
-    "it and the day you need to hear by, and keep a copy. Past that day a complaint goes to an "
-    "ombudsman, usually after eight weeks, and their own complaints page has the timescale - the "
-    "part I cannot see from here.",
-    "The letter only needs the reference, what has not happened, the date you first asked and the "
-    "day you want an answer by. That copy is what makes the next step easy: their complaints page "
-    "names the timescale and who takes it on after it, and I cannot see that page from here.",
-    "Put it in writing once, with the reference, the dates and the day you need to hear by. "
-    "Complaints usually go on to an ombudsman after eight weeks if nothing comes back, and the "
-    "page that says how long they allow for this case is the one I cannot see.",
+    "Bir kez, verdikleri referansla, neyin olmadığını, ilk ne zaman gündeme getirdiğini ve ne "
+    "zamana kadar haber alman gerektiğini yaz ve bir kopyasını sakla. O günden sonra bir şikâyet "
+    "kamu denetçisine gider, genelde sekiz hafta sonra; kendi şikâyet sayfalarında süre yazılıdır — "
+    "buradan göremediğim kısım orası.",
+    "Mektuba yalnızca referans, neyin olmadığı, ilk ne zaman sorduğun ve ne zamana kadar cevap "
+    "istediğin gerekir. O kopya sıradaki adımı kolaylaştıran şeydir: şikâyet sayfaları süreyi ve "
+    "ondan sonra kimin devraldığını yazar, o sayfayı buradan göremem.",
+    "Bir kez yazılı yap; referans, tarihler ve ne zamana kadar haber alman gerektiğiyle. Şikâyetler "
+    "genelde bir şey gelmezse sekiz hafta sonra kamu denetçisine gider ve bu durum için ne kadar "
+    "süre tanıdıklarını söyleyen sayfa, göremediğim sayfadır.",
 )
 
 
@@ -208,9 +208,10 @@ IVE_TRIED = re.compile(
     r"no\s+one\s+(?:answers|picks\s+up|rings\s+back)|keeps?\s+passing\s+me\s+(?:round|around))")
 
 IVE_TRIED_LEAD = (
-    "A call leaves nothing they have to answer, so the step that works now is one line in writing.",
-    "Phoning again will get the same answer; what counts is the ask in writing.",
-    "That is the point to stop ringing and put it in writing, because a call is not a record.",
+    "Bir telefon geri cevaplamaları gereken bir şey bırakmaz, o yüzden şimdi işe yarayan adım "
+    "yazılı tek bir satırdır.",
+    "Tekrar aramak aynı cevabı verir; önemli olan yazılı istektir.",
+    "Aramayı bırakıp yazılı yapma noktası bu, çünkü telefon bir kayıt değildir.",
 )
 
 
@@ -274,13 +275,13 @@ THE_NEXT_STEP = (
 # sorry - I'd rather not guess. A quick search online will get you a solid answer", which is the
 # search hedge this lane exists to replace.
 THE_NEXT_STEP_UNNAMED = (
-    "Then write it once: the reference they gave you, what has not happened, the date you first "
-    "raised it and the day you need to hear by, and keep a copy of it. Past that day a complaint "
-    "usually goes on to an ombudsman after eight weeks, and their own page has the timescale for "
-    "your case - the part I cannot see.",
-    "One short letter: the reference, what has not happened, the date you first asked and the day "
-    "you want an answer by, with a copy kept. Their complaints page says how long they allow and "
-    "who takes it on after that, and your copy is what proves the date you gave them.",
+    "Öyleyse bir kez yaz: verdikleri referans, neyin olmadığı, ilk ne zaman gündeme getirdiğin ve "
+    "ne zamana kadar haber alman gerektiği, ve bir kopyasını sakla. O günden sonra bir şikâyet "
+    "genelde sekiz hafta sonra kamu denetçisine gider ve kendi sayfalarında senin durumun için süre "
+    "yazılıdır — göremediğim kısım.",
+    "Kısa bir mektup: referans, neyin olmadığı, ilk ne zaman sorduğun ve ne zamana kadar cevap "
+    "istediğin, bir kopya saklayarak. Şikâyet sayfaları ne kadar süre tanıdıklarını ve ondan sonra "
+    "kimin devraldığını söyler, senin kopyan da onlara verdiğin tarihi kanıtlayan şeydir.",
 )
 
 
@@ -364,16 +365,14 @@ A_PERSON_DID_THE_SILENT_THING = re.compile(
     r"left\s+me\s+on\s+read|gave\s+me\s+the\s+silent\s+treatment)\b", re.I)
 
 THE_WAIT_FOR_A_PERSON = (
-    "No word back, and the waiting is the worst of it. One plain message - \"no rush, just "
-    "checking you're ok\" - beats three follow-ups, and it is easy to answer, which matters more "
-    "than saying it perfectly.",
-    "A silence like that does the talking on its own, so it is worth one clear message rather than "
-    "guessing: say you would like to hear from them and that there is no pressure, then leave the "
-    "ball with them. A first nudge reads as care and a third reads as a chase.",
-    "Waiting on somebody to answer is its own kind of tired. Send one message that is easy to "
-    "answer - no list of complaints, no \"we need to talk\" - and then let a day or two pass "
-    "before you read anything into it: people go quiet for reasons that have nothing to do with "
-    "you.",
+    "Ses yok ve en kötüsü bekleme. Tek sade mesaj — \"acele yok, sadece iyi misin diye bakıyorum\" "
+    "— üç takibi yener ve cevaplaması kolaydır, bu da mükemmel söylemekten daha önemli.",
+    "Böyle bir sessizlik kendi konuşur, o yüzden tahmin etmek yerine tek net mesaja değer: onlardan "
+    "haber almak istediğini ve baskı olmadığını söyle, sonra topu onlara bırak. İlk dürtme ilgi "
+    "gibi okunur, üçüncüsü kovalama gibi.",
+    "Birinin cevap vermesini beklemek kendi başına bir yorgunluk. Cevaplaması kolay tek mesaj at — "
+    "şikâyet listesi yok, \"konuşmamız lazım\" yok — sonra bir iki gün geçmeden bir anlam yükleme: "
+    "insanlar seninle hiç ilgisi olmayan sebeplerle susar.",
 )
 
 

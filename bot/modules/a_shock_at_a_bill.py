@@ -192,30 +192,29 @@ def _the_ending_and_the_page(text):
 # The page-check a friend gives, and the one question left over: what it is charging for and how
 # much, unless the line has already said the figure.
 _BILL_LINES = (
-    "A bill is worth checking before you pay it: the dates it covers, what it says you are being "
-    "charged for, and the reference. Ask for the breakdown in writing, and if it is wrong say so "
-    "in writing before the date on it, keeping a copy. What is it for, and how much?",
-    "Before paying a bill you did not expect, check the dates it covers, what it is charging for "
-    "and the reference. Ask for the breakdown in writing, and answer in writing before the date "
-    "on it, keeping a copy. What is it charging you for?",
+    "Bir fatura ödemeden önce kontrol etmeye değer: kapsadığı tarihler, neyin ücretlendirildiği ve "
+    "referans. Dökümü yazılı iste ve yanlışsa üzerindeki tarihten önce yazılı söyle, bir kopya "
+    "saklayarak. Ne için ve ne kadar?",
+    "Beklemediğin bir faturayı ödemeden önce kapsadığı tarihleri, neyin ücretlendirildiğini ve "
+    "referansı kontrol et. Dökümü yazılı iste ve üzerindeki tarihten önce yazılı cevap ver, bir "
+    "kopya saklayarak. Neyin ücretini alıyor?",
 )
 _WITHOUT_A_FIGURE = (
-    "That is worth checking before you pay it: the dates it covers, what it says you are being "
-    "charged for, and the reference. Ask for the breakdown in writing, and if it is wrong say so "
-    "in writing before the date on it, keeping a copy. What is the reference on it?",
-    "Before you pay it, check the dates it covers, what it says you are charged for and the "
-    "reference. Ask for the breakdown in writing and keep a copy of everything. Does it say what "
-    "period it covers?",
+    "Ödemeden önce kontrol etmeye değer: kapsadığı tarihler, neyin ücretlendirildiği ve referans. "
+    "Dökümü yazılı iste ve yanlışsa üzerindeki tarihten önce yazılı söyle, bir kopya saklayarak. "
+    "Üzerindeki referans ne?",
+    "Ödemeden önce kapsadığı tarihleri, neyin ücretlendirildiğini ve referansı kontrol et. Dökümü "
+    "yazılı iste ve her şeyin bir kopyasını sakla. Hangi dönemi kapsadığını söylüyor mu?",
 )
 # A bill that has not come yet is not one to check, so the same page-check is said for it: what to
 # find on the page when it lands, and the one thing worth doing before it does.
 _BEFORE_IT_COMES = (
-    "When it comes, the three things to find are the date they want an answer by, what it says you "
-    "are charged for and the reference. Ask them to confirm when it was sent and to which address, "
-    "and note who you spoke to and when.",
-    "While you wait, it is worth confirming they have your right address, and noting "
-    "the date and the name of whoever you speak to. When it lands, the reply-by date, what it "
-    "charges for and the reference are the things to check first.",
+    "Geldiğinde bulunacak üç şey ne zamana kadar cevap istedikleri, neyin ücretlendirildiği ve "
+    "referanstır. Ne zaman ve hangi adrese gönderildiğini teyit etmelerini iste ve kiminle ne zaman "
+    "konuştuğunu not et.",
+    "Beklerken doğru adresin ellerinde olduğunu teyit etmeye ve konuştuğun kişinin adını ve "
+    "tarihini not etmeye değer. Geldiğinde ilk kontrol edilecek şeyler cevap tarihi, neyin "
+    "ücretlendirildiği ve referanstır.",
 )
 _A_FIGURE = re.compile(
     r"(?:\u00a3\s*\d|\b\d+(?:[.,]\d+)?\s*(?:pounds?|quid|p|per\s?cent|%)\b"

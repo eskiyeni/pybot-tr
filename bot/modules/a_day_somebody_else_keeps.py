@@ -59,33 +59,32 @@ A_CHILD = re.compile(
 # A child's school day or a nursery, a club or a childminder: what is known about such a day, who
 # has this term's version, and what can be done once the times are in hand.
 SCHOOL_LINES = (
-    "A school day is usually the same length every day of the week, so the finish time they gave "
-    "you in September still holds unless it is the last day of term, an inset day or a trip. The "
-    "school office, its app or the newsletter has this term's version; give me the times and how "
-    "long the journey takes and I'll work out when you need to set off.",
-    "The times are set by the school or club, not by anything I can look up, but they rarely move "
-    "inside a term - it is the last day of term, inset days and trips that shift them. Their "
-    "office will tell you in one call and the app you sign them in on has the same; hand me the "
-    "times once you have them and I'll plan the pick-up around the rest of your day.",
-    "Those hours belong to the school or club, so I can't know this week's, but a school day holds "
-    "steady through a term apart from the last day of it and any inset day - and those are on the "
-    "school's own calendar. Tell me the finish time and the trip and the rest is arithmetic I can "
-    "do with you.",
+    "Bir okul günü genelde haftanın her günü aynı uzunluktadır, o yüzden eylülde verdikleri bitiş "
+    "saati, dönemin son günü, öğretmen seminer günü ya da bir gezi olmadıkça geçerlidir. Okul "
+    "idaresi, uygulaması ya da bülten bu dönemin sürümünü verir; saatleri ve yolculuğun ne kadar "
+    "sürdüğünü söyle, ne zaman yola çıkman gerektiğini çıkarayım.",
+    "Saatleri okul ya da kulüp belirler, bakabileceğim bir şey değil, ama dönem içinde nadiren "
+    "değişir — dönemin son günü, seminer günleri ve geziler kaydırır. İdaresi bir telefonla söyler, "
+    "çocuğu teslim ettiğin uygulamada da aynısı var; saatleri eline alınca bana ver, gününün geri "
+    "kalanına göre alışı planlayayım.",
+    "O saatler okula ya da kulübe ait, o yüzden bu haftanınkini bilemem, ama bir okul günü dönem "
+    "boyunca sabit kalır, son günü ve seminer günleri dışında — onlar da okulun kendi "
+    "takvimindedir. Bitiş saatini ve yolculuğu söyle, gerisi seninle yapabileceğim aritmetik.",
 )
 # Their own class or lesson, kept by whoever runs it: a new tutor, a cancelled session or a room
 # change moves it, so the timetable you were given is the starting point and the provider's own
 # message is the correction. Same shape: what is known, where the rest is, what can be done.
 CLASS_LINES = (
-    "A class time is set by whoever runs the course and it can move week to week - a new tutor, a "
-    "session off, a room change - so the timetable you were given is the starting point rather "
-    "than the answer. The provider's app, email or the notice on the door carries this week's; "
-    "tell me the times and what you're fitting around them and I'll plan it with you.",
-    "I can't see your timetable from here. What I can say is that classes move more often than "
-    "people expect - a session cancelled, a tutor changed - and it is the provider's own message "
-    "that carries the change. Bring me the times and I'll do the planning around them.",
-    "The provider keeps that timetable, not me, and it changes: a bank holiday, a cancelled "
-    "session, a new room. Their app or the email they send is where this week's version sits; "
-    "give me the times and I'll work out the rest of your day around them.",
+    "Bir ders saati kursu yürüten belirler ve haftadan haftaya değişebilir — yeni bir eğitmen, "
+    "iptal bir ders, oda değişikliği — o yüzden sana verilen program cevap değil başlangıç "
+    "noktasıdır. Sağlayıcının uygulaması, e-postası ya da kapıdaki ilan bu haftakini taşır; "
+    "saatleri ve onlara göre neyi sığdırdığını söyle, seninle planlayayım.",
+    "Programını buradan göremem. Söyleyebileceğim, dersler insanların sandığından sık değişir — "
+    "iptal bir ders, değişen bir eğitmen — ve değişikliği taşıyan sağlayıcının kendi mesajıdır. "
+    "Saatleri getir, planlamayı onlara göre yapayım.",
+    "O programı ben değil sağlayıcı tutar ve değişir: bir resmî tatil, iptal bir ders, yeni bir "
+    "oda. Bu haftanın sürümü uygulamalarında ya da gönderdikleri e-postadadır; saatleri ver, "
+    "gününün gerisini onlara göre çıkarayım.",
 )
 
 

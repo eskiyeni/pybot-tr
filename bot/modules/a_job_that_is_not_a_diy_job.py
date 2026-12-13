@@ -153,8 +153,8 @@ NOT_A_JOB_TO_TRY_POOL = (
 # A gas or electrical job is also checkable: the register is what a landlord, a buyer or an
 # insurer asks about later, so it is worth having the number before anybody starts.
 REGISTER_HINT = {
-    "a Gas Safe registered engineer": "Ask for the Gas Safe number before you book.",
-    "an electrician": "Ask which competent-person scheme they are with before you book.",
+    "a Gas Safe registered engineer": "Rezervasyondan önce yetkili gaz servis belgesini sor.",
+    "an electrician": "Rezervasyondan önce hangi yetkili servis şemasına bağlı olduklarını sor.",
 }
 
 

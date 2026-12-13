@@ -125,80 +125,74 @@ ASKS = re.compile(r"^(?:when|what|which|who|whose|where|why|how|is|are|was|were|
 # Monday. Which Monday it is this year is the part it cannot see, and gov.uk's page is the one
 # that has it - so the reply leads with the pattern and ends with the page, rather than pointing.
 BANK_LINES = (
-    "In England and Wales the bank holidays are 1 January, Good Friday, Easter Monday, the first "
-    "and last Mondays in May, the last Monday in August, then 25 and 26 December - so only the "
-    "Easter ones and this year's May and August Mondays need looking up. Scotland adds 2 January "
-    "and 30 November and has no Easter Monday, and Northern Ireland adds 17 March and 12 July; "
-    "gov.uk's bank-holidays page has the exact date for each nation.",
-    "The bank holidays that move are the Easter ones and the first and last Mondays in May and "
-    "August; the rest are 1 January, 25 December and 26 December - in England and Wales. Scotland "
-    "and Northern Ireland differ (2 January and St Andrew's Day, St Patrick's Day and the "
-    "Twelfth), so I can't give one list for the UK: gov.uk's bank-holidays page has the date, "
-    "nation by nation.",
+    "Resmî tatiller her yıl ve her ülkeye göre değişir; Türkiye'de sabit tarihli olanlar 1 Ocak, 23 "
+    "Nisan, 1 Mayıs, 19 Mayıs, 30 Ağustos ve 29 Ekim'dir, Ramazan ve Kurban bayramları ise her yıl "
+    "yaklaşık on bir gün öne gelir. Yılın tam listesi ve hangi güne denk geldiği resmî kaynakta "
+    "yazılıdır — o listeyi buradan göremem.",
+    "Yeri değişen tatiller dini bayramlar ve idari tatillerdir; gerisi sabit tarihlerdedir. Dinî "
+    "bayramlar her yıl kaydığı için tek liste vermem yanlış olur: resmî tatil takviminde yıl yıl "
+    "yazılıdır ve buradan göremem.",
 )
 # A term has a shape everybody in England knows, and the exact weeks are set locally - so the
 # shape comes first and the council or the school is where the weeks are.
 TERM_LINES = (
-    "English state schools run three terms - September to December, January to Easter, and "
-    "Easter to July - with a week off in October, February and May and about six weeks in "
-    "summer. The exact weeks are set locally, so the council's school-term-dates page or the "
-    "school's own site has this year's.",
-    "A school year in England is three terms with a week's half term in October, February and "
-    "May, two weeks at Christmas and about six weeks in summer, with the summer break starting in "
-    "the second half of July. Which week is which is the council's or the school's to publish, "
-    "because it differs by area - and Scotland and private schools run to their own calendar.",
+    "Türkiye'de okul yılı iki dönemdir — eylülden ocağa ve şubattan hazirana — kasımda ve nisanda "
+    "bir hafta, sömestrde iki hafta ve yazın yaklaşık üç ay tatil vardır. Hangi haftanın hangisi "
+    "olduğunu Bakanlığın takvimi ve okulun kendi sitesi yayımlar; buradan göremem.",
+    "Bir okul yılı iki dönemdir, kasımda ve nisanda bir hafta tatil, sömestrde iki hafta ve yazın "
+    "yaklaşık üç ay, yaz tatili temmuz başında başlar. Hangi haftanın hangisi olduğunu Bakanlık ya "
+    "da okul yayımlar, çünkü bölgeye göre değişir — özel okullar kendi takvimlerini izler.",
 )
 AIRPORT_LINES = (
-    "Most airlines want you there two hours before a short-haul flight and three before a "
-    "long-haul one, and security is the queue that eats the time - the airport's own site and "
-    "the boards in the terminal show that wait live, and the airline's app has the gate.",
-    "Two hours before a short-haul departure and three before long-haul is the check-in rule, "
-    "and passport control is the queue that surprises people at peak times. The airport itself "
-    "publishes both waits on its site and on the boards, because I can't see them from here.",
+    "Havayolları yurt içi uçuşlarda genelde iki saat önce, uzun uçuşlarda üç saat önce orada olmanı "
+    "ister ve zamanı yiyen kuyruk güvenliktir — havalimanının kendi sitesi ve terminaldeki panolar "
+    "o beklemeyi canlı gösterir, havayolunun uygulamasında kapı vardır.",
+    "Yurt içi kalkıştan iki saat, uzun uçuştan üç saat önce check-in kuralıdır ve yoğun saatlerde "
+    "insanları şaşırtan kuyruk pasaport kontrolüdür. Havalimanı ikisini de sitesinde ve panolarda "
+    "yayımlar, çünkü buradan göremem.",
 )
 A_E_LINES = (
-    "For anything that is not life-threatening, an urgent-care centre or a minor injuries unit "
-    "usually sees you faster than A&E, and NHS 111 will say which one near you has room tonight "
-    "as well as the A&E waits, which the hospital publishes itself.",
-    "A&E is for the things that cannot wait, and everything else moves quicker at urgent care or "
-    "a minor injuries unit. Ring 111 - it knows which of them near you is quietest tonight and "
-    "what the A&E wait is - because that changes by the hour and I can't see it.",
+    "Hayati olmayan her şey için bir acil bakım merkezi ya da semt polikliniği seni genelde acil "
+    "servisten hızlı görür ve ALO 182, yakınındaki hangisinin bu gece yeri olduğunu ve acil servis "
+    "bekleme süresini söyler; onu da hastane kendi yayımlar.",
+    "Acil servis bekleyemeyecek şeyler içindir, gerisi acil bakımda ya da semt polikliniğinde daha "
+    "hızlı ilerler. ALO 182'yi ara — yakınındakilerden hangisinin bu gece en sakin olduğunu ve acil "
+    "servis beklemesini bilir — çünkü bu saatten saate değişir ve ben göremem.",
 )
 NATIONAL_LINES = (
-    "Lotto draws on Wednesday and Saturday evenings and EuroMillions on Tuesday and Friday, so a "
-    "result that is not up yet usually is not in yet. Your numbers are on the ticket: the app or "
-    "the terminal in the shop that sold it checks a ticket in a second.",
-    "The draws are in the evening - Lotto on Wednesday and Saturday, EuroMillions on Tuesday and "
-    "Friday - and the result goes up with the operator straight after. Checking is instant on "
-    "the ticket's own app or at the shop terminal, because I can't see the draw from here.",
+    "Sayısal Loto salı ve cuma, şans oyunları hafta içi akşamları çekilir, o yüzden henüz çıkmamış "
+    "bir sonuç genelde henüz açıklanmamıştır. Numaraların bilettedir: uygulama ya da bileti "
+    "sattığın bayideki terminal bir saniyede kontrol eder.",
+    "Çekilişler akşamdır — Sayısal Loto salı ve cuma — ve sonuç hemen ardından yayımlanır. Kontrol, "
+    "biletin kendi uygulamasında ya da bayi terminalinde anlıktır, çünkü çekilişi buradan göremem.",
 )
 # A raffle ticket is not checked at a shop terminal and there is rarely an app: the organiser
 # holds the numbers, and at a club the caller has them. Naming Lotto here would answer a game
 # the person did not mention.
 LOCAL_LINES = (
-    "A raffle, a sweepstake or a tombola is the organiser's to confirm - they hold the numbers, "
-    "and at a club the caller has them on the night or they go up on the board by the door. I "
-    "can't see a draw I was not in, so whoever sold you the ticket is the one to ask.",
-    "There is no page to look a local draw up on: the organiser keeps the numbers, and a work or "
-    "club sweepstake is called out on the night or pinned up afterwards. The seller or the "
-    "organiser is the person who can check a ticket, not me.",
+    "Bir çekiliş ya da kura organizatörün teyit edeceği şeydir — numaralar onlardadır ve bir "
+    "kulüpte görevli o gece elinde tutar ya da kapının yanındaki panoya asılır. Katılmadığım bir "
+    "çekilişi göremem, o yüzden bileti sana satan kişi sorulacak olandır.",
+    "Yerel bir çekilişi bakacağın bir sayfa yok: numaraları organizatör tutar ve işyeri ya da kulüp "
+    "kurası o gece anons edilir ya da sonradan asılır. Bileti kontrol edebilecek kişi satıcı ya da "
+    "organizatördür, ben değilim.",
 )
 TICKET_LINES = (
-    "Whether a ticket won depends on what it is for: a Lotto or EuroMillions ticket checks itself "
-    "in the Lotto app or at the shop terminal, and a raffle or sweepstake ticket is the "
-    "organiser's to confirm. The numbers are on the ticket either way, and I can't see the draw.",
-    "It depends on the kind of ticket - the national draws check in the Lotto app or at a shop "
-    "terminal, and a raffle or a sweepstake is the organiser's to call. Your numbers are printed "
-    "on it, which is the only part I could not see for you.",
+    "Bir biletin kazanıp kazanmadığı ne için olduğuna bağlı: Sayısal Loto bileti uygulamada ya da "
+    "bayi terminalinde kendini kontrol eder, bir çekiliş ya da kura bileti ise organizatörün teyit "
+    "edeceği şeydir. Numaralar her durumda biletin üzerindedir ve çekilişi göremem.",
+    "Biletin türüne bağlı — ulusal çekilişler uygulamada ya da bayi terminalinde kontrol edilir, "
+    "çekiliş ya da kura ise organizatörün anons edeceği şeydir. Numaraların üzerinde basılıdır, "
+    "senin için göremediğim tek kısım da odur.",
 )
 # Drawn monthly, by the operator, and the operator is the only one who can match a number.
 MONTHLY_LINES = (
-    "Premium Bonds are drawn at the start of each month and the Postcode Lottery through the "
-    "month, and both check your numbers for you: NS&I's own site or app for the Bonds, the "
-    "Postcode Lottery's site with your postcode. I can't see either draw from here.",
-    "The monthly draws are the operator's - NS&I publishes each Premium Bonds prize and its "
-    "holder on its own site, and the Postcode Lottery's site takes your postcode and shows "
-    "whether it has come up. That is the only place a result is real.",
+    "Banka promosyon ve kura çekilişleri ayda bir, yerel kampanyalar ise ay boyunca yapılır ve "
+    "ikisi de numaralarını senin için kontrol eder: bankanın kendi sitesi ya da uygulaması ve "
+    "kampanyanın posta kodunla çalışan sayfası. İkisini de buradan göremem.",
+    "Aylık çekilişler işletmenin — banka her ikramiyeyi ve sahibini kendi sitesinde yayımlar, "
+    "kampanya sitesi de posta kodunu alır ve çıkıp çıkmadığını gösterir. Bir sonucun gerçek olduğu "
+    "tek yer orasıdır.",
 )
 
 _BOUNDED = {}

@@ -75,33 +75,30 @@ _MONEY = re.compile(
     r"student\s+loan|fine|fines)\b", re.I)
 
 LETTER_LINES = (
-    "I can't read the letter from here, but the answer is on the page: the date they want a reply "
-    "by, the amount and the period it covers, and the reference. Ask for the breakdown in "
-    "writing, answer in writing before that date, and keep a copy; if it is a decision, the "
-    "letter says how to challenge it and by when. Tell me the amount and the dates on it and "
-    "I'll help you check it.",
-    "That letter has three things worth finding before anything else: the date they want an "
-    "answer by, the amount and the period it covers, and the reference. Ask for the breakdown "
-    "in writing and put your answer in writing too, keeping a copy. If it is a decision you can "
-    "challenge, the deadline is on the letter. What does it say the amount is?",
+    "Mektubu buradan okuyamam, ama cevap kâğıtta: ne zamana kadar cevap istedikleri, tutar ve "
+    "kapsadığı dönem, ve referans. Dökümü yazılı iste, o tarihten önce yazılı cevap ver ve bir "
+    "kopya sakla; bir kararsa mektup nasıl ve ne zamana kadar itiraz edileceğini söyler. Tutarı ve "
+    "üzerindeki tarihleri söyle, kontrol etmene yardım edeyim.",
+    "O mektupta her şeyden önce bulunmaya değer üç şey var: ne zamana kadar cevap istedikleri, "
+    "tutar ve kapsadığı dönem, ve referans. Dökümü yazılı iste ve cevabını da yazılı ver, bir kopya "
+    "saklayarak. İtiraz edebileceğin bir kararsa son tarih mektuptadır. Tutarın ne dediğini söyle.",
 )
 BILL_LINES = (
-    "A bill is worth checking before you pay it: the dates it covers, "
-    "what it says you are being charged for, and the reference. Ask for the breakdown in "
-    "writing, and if it is wrong say so in writing before the date on it; keep a copy. Tell me "
-    "the amount and the dates on it and I'll help you check it.",
-    "Before paying a bill you did not expect, check the dates it covers, what it is charging "
-    "for, and the reference. Ask for the breakdown in writing, and answer in writing before "
-    "the date on it, keeping a copy. What is it for, and how much?",
+    "Bir fatura ödemeden önce kontrol etmeye değer: kapsadığı tarihler, neyin ücretlendirildiği ve "
+    "referans. Dökümü yazılı iste ve yanlışsa üzerindeki tarihten önce yazılı söyle; bir kopya "
+    "sakla. Tutarı ve üzerindeki tarihleri söyle, kontrol etmene yardım edeyim.",
+    "Beklemediğin bir faturayı ödemeden önce kapsadığı tarihleri, neyin ücretlendirildiğini ve "
+    "referansı kontrol et. Dökümü yazılı iste ve üzerindeki tarihten önce yazılı cevap ver, bir "
+    "kopya saklayarak. Ne için ve ne kadar?",
 )
 NOT_YET_LINES = (
-    "If it should have arrived, the sender's own account page or phone line is where to check it "
-    "was sent and to which address - ask them to confirm the date it went out, and note who you "
-    "spoke to and when. When it comes, the reply-by date and the reference are the two things to "
-    "look for first.",
-    "Before it arrives, check the sender has your current address: their account page or a phone "
-    "call can confirm when it was sent and to where. Keep a note of the call. When it comes, the "
-    "reply-by date and the reference are the two things to note first.",
+    "Gelmesi gerekiyorsa, gönderenin kendi hesap sayfası ya da telefon hattı, gönderilip "
+    "gönderilmediğini ve hangi adrese gittiğini kontrol edeceğin yerdir — ne zaman çıktığını teyit "
+    "etmelerini iste ve kiminle ne zaman konuştuğunu not et. Geldiğinde ilk bakılacak iki şey cevap "
+    "tarihi ve referanstır.",
+    "Gelmeden önce gönderenin güncel adresini bildiğini kontrol et: hesap sayfaları ya da bir "
+    "telefon ne zaman ve nereye gönderildiğini teyit eder. Aramayı da not et. Geldiğinde ilk not "
+    "edilecek iki şey cevap tarihi ve referanstır.",
 )
 # The reply should ask for what the person has not already said. A line that carries the figure
 # does not need "how much?" back; a line that carries the date does not need "the dates". The
@@ -131,26 +128,26 @@ def _ask_for_what_is_missing(line, clean, thing):
         if not has_date:
             return line
         return line.replace(
-            "Tell me the amount and the dates on it and I'll help you check it.",
-            "Tell me the amount on it and I'll help you check it.",
+            "Tutarı ve üzerindeki tarihleri söyle, kontrol etmene yardım edeyim.",
+            "Üzerindeki tutarı söyle, kontrol etmene yardım edeyim.",
         )
     if not has_date:
         return line.replace(
-            "Tell me the amount and the dates on it and I'll help you check it.",
-            "Tell me the dates it covers and I'll help you check it.",
+            "Tutarı ve üzerindeki tarihleri söyle, kontrol etmene yardım edeyim.",
+            "Kapsadığı tarihleri söyle, kontrol etmene yardım edeyim.",
         ).replace(
-            "What is it for, and how much?",
-            "What is it for, and what dates does it cover?",
+            "Ne için ve ne kadar?",
+            "Ne için ve hangi tarihleri kapsıyor?",
         )
     return line.replace(
-        "Tell me the amount and the dates on it and I'll help you check it.",
-        "Tell me the reference and I'll help you check it.",
+        "Tutarı ve üzerindeki tarihleri söyle, kontrol etmene yardım edeyim.",
+        "Referansı söyle, kontrol etmene yardım edeyim.",
     ).replace(
-        "What does it say the amount is?",
-        "What is the reference on it?",
+        "Tutarın ne dediğini söyle?",
+        "Üzerindeki referans ne?",
     ).replace(
-        "What is it for, and how much?",
-        "What is it for, and what is the reference?",
+        "Ne için ve ne kadar?",
+        "Ne için ve referansı ne?",
     )
 
 

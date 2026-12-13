@@ -45,9 +45,9 @@ WITH_A_THING_LINES = (
 # about "it" asks them to say what it is, which is the one thing they came without, so the pool
 # asks for the smallest piece of it that is still a piece.
 WITHOUT_A_THING_LINES = (
-    "What is the thing itself - a letter, a form, a set of instructions? Even the name helps.",
-    "Say the last bit that made sense and I'll take it from there.",
-    "Which part is clear and which part is foggy? Start where it stops making sense.",
+    "Şeyin kendisi ne — bir mektup, bir form, bir talimat listesi? Adı bile yardım eder.",
+    "Mantıklı olan son kısmı söyle, oradan devam edeyim.",
+    "Hangi kısım net, hangisi bulanık? Anlam ifade etmeyi bıraktığı yerden başla.",
 )
 
 # The words that are part of the thing's name and stay as they are, and the ones said by the

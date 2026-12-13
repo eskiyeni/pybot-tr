@@ -174,8 +174,8 @@ def respond(text, memory):
     found = SERVICE.search(clean)
     vehicle = found.group("vehicle").lower() if found else ""
     if re.search(r"\b(?:replacement|engineering\s+works?)\b", clean):
-        return ("A replacement is the operator's own announcement: their app or site says where it "
-                "leaves from and when, and the station's board carries it on the day.")
+        return ("Yenisini işletmenin kendi duyurusu söyler: uygulamaları ya da siteleri nereden ve "
+                "ne zaman kalktığını söyler, istasyonun panosu da o gün taşır.")
     # The vehicle the line names decides the reply: a bus to the airport is a bus, not a flight,
     # and a ferry is not a bus. "Airport" alone is read as a flight only when no service word is
     # there to say otherwise.
@@ -209,12 +209,12 @@ def respond(text, memory):
 # live line never repeats the wording above it, and the same question twice gets the same answer
 # in the other words a friend would use.
 BUS = (
-    "I can't see live bus times from here. The operator's app, or the timetable at the stop, has "
-    "the next one; where the stop has a code, a text to it brings the times back. A journey "
-    "planner puts the whole trip together.",
-    "The next one is live, so nothing here can see it. The bus operator's app, or the timetable "
-    "printed at the stop, has the time - text the stop's code where it has one - and a journey "
-    "planner joins the trip up.",
+    "Canlı otobüs saatlerini buradan göremem. İşletmenin uygulaması ya da duraktaki tarife "
+    "sıradakini verir; durağın kodu varsa ona mesaj atmak saatleri getirir. Bir ulaşım planlayıcısı "
+    "bütün yolculuğu bir araya getirir.",
+    "Sıradaki canlı, o yüzden burada hiçbir şey göremez. Otobüs işletmesinin uygulaması ya da "
+    "durakta basılı tarife saati verir — kodu olan durağa mesaj at — ve bir ulaşım planlayıcısı "
+    "yolculuğu birleştirir.",
 )
 # One pool for the rail and road services, filled with the vehicle the line named and the board
 # that keeps its times: a tram's times are at the stop, not at the station, and a coach's at the
@@ -234,16 +234,17 @@ RAIL = (
 # A name some other code or test still reads. `respond` fills `RAIL` now.
 TRAIN = tuple(text.format(vehicle="train", where="the board at the station") for text in RAIL)
 FLIGHT = (
-    "I can't see live flights from here. The airline's app, or the airport's own departures board, "
-    "has the gate and any delay; the booking reference brings it up.",
-    "The gate and any delay are live, and I can't see them from here. The airline's app, or the "
-    "airport's own departures board, has them, and the booking reference brings the booking up.",
+    "Canlı uçuşları buradan göremem. Havayolunun uygulaması ya da havalimanının kendi kalkış panosu "
+    "kapıyı ve gecikmeyi verir; rezervasyon referansı onu çıkarır.",
+    "Kapı ve gecikme canlıdır ve buradan göremem. Havayolunun uygulaması ya da havalimanının kendi "
+    "kalkış panosunda var, rezervasyon referansı da rezervasyonu çıkarır.",
 )
 FERRY = (
-    "I can't see live ferry times from here. The operator's app, or the port's own departure board, "
-    "has the next sailing and any delay; a journey planner puts the whole crossing together.",
-    "That sailing is a live one, and I can't see it from here. The ferry operator's app, or the "
-    "board at the port, has the next one and any delay; a journey planner joins the crossing up.",
+    "Canlı feribot saatlerini buradan göremem. İşletmenin uygulaması ya da limanın kendi kalkış "
+    "panosu sıradaki seferi ve gecikmeyi verir; bir ulaşım planlayıcısı bütün geçişi bir araya "
+    "getirir.",
+    "O sefer canlı ve buradan göremem. Feribot işletmesinin uygulaması ya da limandaki pano "
+    "sıradakini ve gecikmeyi verir; bir ulaşım planlayıcısı geçişi birleştirir.",
 )
 
 

@@ -116,13 +116,13 @@ A_DEBT_RATE = (
 )
 
 A_DEBT_BALANCE = (
-    "A balance like that is usually the first thing to clear: it costs more than most saving "
-    "pays, so spare money is better off going to it than to a saver. Can you pay more than the "
-    "minimum?",
-    "That is the one to aim spare money at, since borrowing costs more than a saver pays you. "
-    "What is the rate on it, and is it the only one?",
-    "It is usually the first thing to clear, ahead of saving: what goes on the balance saves you "
-    "more than the same money earns in a saver. Is it just the one balance?",
+    "Böyle bir bakiye genelde ilk kapatılacak şeydir: çoğu tasarrufun ödediğinden fazlaya mal olur, "
+    "o yüzden artan para birikime değil ona gitmek daha iyidir. Asgariden fazlasını ödeyebiliyor "
+    "musun?",
+    "Artan parayı yönelteceğin yer o, çünkü borç birikimin sana ödediğinden fazlaya mal olur. Oranı "
+    "ne ve tek bu mu?",
+    "Genelde tasarruftan önce ilk kapatılacak şeydir: bakiyeye giden, aynı paranın birikimde "
+    "kazandığından fazlasını kurtarır. Tek bakiye mi?",
 )
 
 # Below 8% the claim the pools above make is false, and standing down left the store's receipt
@@ -142,24 +142,24 @@ A_DEBT_CHEAP = (
 # The two things that decide a card, said as knowledge rather than a nudge, then the one figure
 # that would let the bot say something useful about this one.
 A_DEBT_STORE = (
-    "Store cards and catalogues are usually the dearest borrowing in the shop: the rate is on the "
-    "statement, and it is often twice what a credit card charges. How much is on it?",
-    "Catalogue and store card rates are the ones worth checking first, because they are sold at "
-    "the till rather than compared. What is the rate, and how much is left on it?",
+    "Mağaza kartları ve kataloglar genelde mağazadaki en pahalı borçlanmadır: oran ekstrededir ve "
+    "çoğu zaman bir kredi kartının aldığının iki katıdır. Üzerinde ne kadar var?",
+    "Katalog ve mağaza kartı oranları önce kontrol edilmeye değer olanlardır, çünkü "
+    "karşılaştırılarak değil kasada satılırlar. Oran ne ve üzerinde ne kadar kaldı?",
 )
 
 A_DEBT_BNPL = (
-    "Buy now pay later is free until the date it is not: what catches people is the deadline "
-    "passing and the fee that lands with it. When is the payment due?",
-    "The thing that matters with buy now pay later is the date the interest-free bit ends, and "
-    "whether the repayments come out on time. Which one is it, and when?",
+    "Sonradan öde taksitler, ödenmediği tarihe kadar ücretsizdir: insanları yakalayan şey son "
+    "tarihin geçmesi ve onunla gelen ücrettir. Ödeme ne zaman?",
+    "Sonradan öde taksitlerde önemli olan faizsiz kısmın bittiği tarih ve taksitlerin zamanında "
+    "çıkıp çıkmadığıdır. Hangisi ve ne zaman?",
 )
 
 A_DEBT_NO_FIGURE = (
-    "The rate is the figure that decides what to do about a borrowing - it is on the statement or "
-    "the agreement - and after that what is left on it. Do you know either?",
-    "What to do about borrowing turns on two things: what it costs a year, and how much is left on "
-    "it. The rate is usually the one printed on the statement. Which have you got?",
+    "Bir borçlanmada ne yapılacağını belirleyen rakam orandır — ekstrede ya da sözleşmede yazılıdır "
+    "— ondan sonra da üzerinde kalan tutar. İkisini biliyor musun?",
+    "Borçlanmada ne yapılacağı iki şeye bağlı: yılda neye mal olduğu ve üzerinde ne kadar kaldığı. "
+    "Oran genelde ekstrede basılı olandır. Hangisi elinde?",
 )
 
 A_BORROWING_WORDS = re.compile(

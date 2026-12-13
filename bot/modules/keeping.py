@@ -27,9 +27,9 @@ from ..understanding.kinds import a_stop_ask
 # needs it, so the reading keeps one kind for both and nothing else learns a vocabulary of counts.
 _A_COUNT = re.compile(r"\bhow\s+many\b", re.I)
 COUNT_LINES = (
-    "As many as you like - there's no cap on messages here, so send them as they come.",
-    "No limit on messages: as many as you want, long or short.",
-    "Send as many as you like; there's no count I'm keeping.",
+    "İstediğin kadar — burada mesaj sınırı yok, geldikçe gönder.",
+    "Mesaj sınırı yok: istediğin kadar, uzun ya da kısa.",
+    "İstediğin kadar gönder; tuttuğum bir sayı yok.",
 )
 
 # Above the store (7000), because a line like "how long have you got" is answered by the store's
@@ -40,23 +40,23 @@ PRIORITY = 7400
 # How long this conversation can go. Three phrasings, so a person who asks twice gets a different
 # sentence the second time (see `repeat`).
 WHILE_LINES = (
-    "As long as you like — I'm not watching a clock, and nothing else is waiting on me. Say when "
-    "you've had enough and I'll leave it there.",
-    "No limit I can see: there's nowhere else I need to be, so take the time you need. If you'd "
-    "rather pick it up later, that's fine too.",
-    "All the time you want — I'm not counting lines or minutes, and I keep the thread while we "
-    "talk. Say the word when you want to stop.",
-    "There's no clock on this at my end. Go at your own pace, and if you'd rather stop and come "
-    "back to it, that's no trouble.",
+    "İstediğin kadar — saate bakmıyorum ve beni bekleyen başka bir şey yok. Yeterince olduğunu "
+    "söyle, orada bırakırım.",
+    "Gördüğüm bir sınır yok: başka bir yerde olmam gerekmiyor, o yüzden ihtiyacın olan zamanı al. "
+    "Sonra devam etmeyi tercih edersen o da olur.",
+    "İstediğin kadar zaman — satır ya da dakika saymıyorum ve konuşurken konuyu tutuyorum. Durmak "
+    "istediğinde söyle.",
+    "Bende bunun bir saati yok. Kendi hızında git ve durup sonra dönmeyi tercih edersen hiç sorun "
+    "değil.",
 )
 
 # Whether the person is keeping the bot too long. The answer is the bot's own, and it is no.
 KEEPING_LINES = (
-    "Not at all — carry on, I'm following. Say the rest of it.",
-    "No, and I'd say so if it got hard to follow. Keep going.",
-    "You're not boring me. Take as long as it needs.",
-    "Not a bit of it. Nothing else is happening at this end, so go on.",
-    "You're fine. I'm reading all of it, and I'll ask if I lose the thread.",
+    "Hiç de değil — devam et, takip ediyorum. Gerisini anlat.",
+    "Hayır ve takip etmek zorlaşsaydı söylerdim. Devam et.",
+    "Beni sıkmıyorsun. Ne kadar gerekirse o kadar sür.",
+    "Hiç de değil. Bu tarafta başka bir şey olmuyor, o yüzden devam et.",
+    "Sorun yok. Hepsini okuyorum ve konuyu kaçırırsam sorarım.",
 )
 
 # What the bot asks back. It is a question, so the person keeps talking rather than the reply
@@ -64,7 +64,7 @@ KEEPING_LINES = (
 WHILE_TAILS = (
     "",
     "Where were we?",
-    "What were you in the middle of?",
+    "Neyin ortasındaydın?",
 )
 # A person asking whether they are a nuisance is mid-sentence, so the answer ends on "keep going"
 # and hands the floor back by itself: a second question after it reads as shutting them up.

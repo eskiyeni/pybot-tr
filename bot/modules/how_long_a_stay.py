@@ -94,12 +94,12 @@ A_LENGTH_REPLY = (
 # The line asks for advice rather than for a time - "how long should she stay" - so the length is
 # the bot's to suggest, and asking them for it would be a question back to the person who asked.
 ADVICE = (
-    "Three or four days is the sweet spot for a first stay: long enough to settle in, short "
-    "enough that nobody runs out of things to say.",
-    "A weekend to a week. Past a week, plan one evening apart or the visit starts to feel like a "
-    "duty for both of you.",
-    "Up to a week is the usual answer - long enough to settle in, and the length where an outing "
-    "a day and one evening kept back still feel like a visit.",
+    "İlk kalış için üç dört gün ideal: yerleşmeye yetecek kadar uzun, kimsenin konuşacak şeyi "
+    "bitmeyecek kadar kısa.",
+    "Bir hafta sonu ile bir hafta arası. Bir haftayı geçince bir akşamı ayrı planla, yoksa ziyaret "
+    "ikiniz için de görev gibi hissettirmeye başlar.",
+    "Bir haftaya kadar olağan cevap — yerleşmeye yetecek kadar uzun ve günde bir gezi ile kenara "
+    "ayrılmış bir akşamın hâlâ ziyaret gibi hissettirdiği uzunluk.",
 )
 
 # The person asked for advice, not for a timetable: "how long should she stay" wants a length
@@ -111,12 +111,12 @@ ASKS_ADVICE = re.compile(
     re.I)
 
 NO_LENGTH = (
-    "You have not said how long they are staying, and that is what decides it: a weekend is one "
-    "outing, a week is three or four. How long is it?",
-    "How long is the stay? A weekend wants one thing planned and a week wants two or three, so "
-    "the answer changes with it.",
-    "How long are they with you for? Tell me and I will say how much to plan - the bed and the "
-    "meal times are the same either way.",
+    "Ne kadar kalacaklarını söylemedin ve bunu belirleyen odur: bir hafta sonu tek gezi, bir hafta "
+    "üç dört gezi. Ne kadar?",
+    "Kalış ne kadar? Bir hafta sonu planlanmış tek şey, bir hafta iki üç şey ister, o yüzden cevap "
+    "onunla değişir.",
+    "Ne kadar süre seninleler? Söyle, ne kadar plan yapılacağını söyleyeyim — yatak ve yemek "
+    "saatleri iki durumda da aynı.",
 )
 
 
