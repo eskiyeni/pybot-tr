@@ -83,82 +83,78 @@ PEOPLE_HURT = re.compile(
 # sentence names the dream and takes the alarm out of it, the second gives the one thing worth
 # knowing, and no reply ends with a question - a dream is told, not asked about.
 DEATH_LINES = (
-    "Dreaming that someone died is one of the commonest dreams there is, and it is not a sign "
-    "about them: it usually turns up when they have been on your mind, or when something between "
-    "you is shifting. They are alive and ordinary this morning, and that is the part to trust.",
-    "That dream is not an omen, it is your head working on the person: most people who dream of a "
-    "death say the person had been on their mind, or that something with them was changing. "
-    "Nothing in the dream is a warning about them.",
+    "Birinin öldüğünü görmek rüyaların en yaygınlarından biridir ve o kişiyle ilgili bir işaret "
+    "değildir: genelde aklında olduğunda ya da aranızda bir şey değişirken ortaya çıkar. Bu sabah o "
+    "kişi hayatta ve her zamanki gibi, güvenilecek kısım o.",
+    "O rüya bir işaret değil, kafanın o kişiyle uğraşmasıdır: ölüm rüyası görenlerin çoğu, kişinin "
+    "aklında olduğunu ya da onunla bir şeyin değiştiğini söyler. Rüyadaki hiçbir şey o kişiyle "
+    "ilgili bir uyarı değil.",
 )
 BREAK_IN_LINES = (
-    "A house broken into in a dream is the worry about being safe at home, not a warning that "
-    "somebody is coming: it turns up in weeks when the flat, the money or the door has been on "
-    "your mind. Check the lock in daylight and leave it there.",
-    "Dreaming about a break-in is what the head does with feeling got at, and it is one of the "
-    "commonest dreams there is. Nothing in it is going to happen - the door is the same door you "
-    "locked last night.",
-    "That dream is about safety rather than about burglars: the nights after a scare often bring "
-    "it. What usually helps is the dull, practical thing - a light on a timer, a bolt on the door "
-    "- rather than going over the dream again.",
+    "Rüyada eve girilmesi, evde güvende olma endişesidir, birinin gelmekte olduğu uyarısı değil: "
+    "daire, para ya da kapı aklında olduğu haftalarda ortaya çıkar. Kilidi gün ışığında kontrol et "
+    "ve orada bırak.",
+    "Hırsızlık rüyası, kafanın kendini sıkışmış hissetmekle yaptığı şeydir ve en yaygın rüyalardan "
+    "biridir. İçinde olacak bir şey yok — kapı dün gece kilitlediğin aynı kapı.",
+    "O rüya hırsızlarla değil güvenle ilgili: korkunun ardından gelen gecelerde sık görülür. "
+    "Genelde işe yarayan sıkıcı ve pratik şeydir — zaman ayarlı bir ışık, kapıya bir sürgü — rüyayı "
+    "tekrar tekrar düşünmek değil.",
 )
 FIRE_LINES = (
-    "A fire in a dream usually reads as worry about the place rather than anything about fire - a "
-    "bill, a repair, something you cannot quite keep an eye on. It tends to fade on its own; if "
-    "the same one keeps coming back, write it down in the morning.",
-    "Dreaming the house is on fire is a stress dream, and the thing behind it is usually a "
-    "practical worry rather than any danger - money, a job, a repair waiting on somebody. "
-    "Nothing about the house needs doing because of it.",
+    "Rüyada yangın genelde ateşle değil o yerle ilgili endişe olarak okunur — bir fatura, bir "
+    "tamir, göz kulak olamadığın bir şey. Genelde kendiliğinden solar; aynısı sürekli geri "
+    "geliyorsa sabah yaz.",
+    "Evin yandığını görmek bir stres rüyasıdır ve arkasındaki şey genelde tehlike değil pratik bir "
+    "kaygıdır — para, iş, birini bekleyen bir tamir. Bu yüzden evde yapılması gereken bir şey yok.",
 )
 CHASE_LINES = (
-    "Being chased, drowning or falling is the standard stress dream, and it usually follows a "
-    "stretch where something is out of your hands. A cooler room, less alcohol and half an hour "
-    "off the screen before bed take most of the edge off it.",
-    "That is the shape a busy week takes in sleep - out of control, no footing, running late. "
-    "The dream follows the week rather than the other way round, so it eases when the week does.",
+    "Kovalanmak, boğulmak ya da düşmek standart stres rüyasıdır ve genelde bir şeyin elinde "
+    "olmadığı bir dönemin ardından gelir. Daha serin bir oda, daha az alkol ve yatmadan önce "
+    "ekrandan yarım saat uzaklaşmak kenarını çoğunlukla alır.",
+    "Yoğun bir haftanın uykudaki şekli bu — kontrolden çıkmış, ayağı yerde yok, geç kalmış. Rüya "
+    "haftayı izler, tersi değil, o yüzden hafta hafifleyince o da hafifler.",
 )
 TEETH_LINES = (
-    "Dreaming your teeth fall out is one of the most reported dreams there is, and it is not "
-    "about your teeth: it tends to go with a spell of worry about how you come across, or a "
-    "change you cannot control. It stops when that does.",
-    "That dream is about being seen, not about your teeth - it is one of the commonest there is "
-    "and it clusters in the weeks when somebody is judging you or a change is coming. No dentist "
-    "needed.",
+    "Dişlerinin döküldüğünü görmek en çok bildirilen rüyalardan biridir ve dişlerinle ilgili "
+    "değildir: genelde nasıl göründüğüne dair bir kaygı dönemi ya da kontrol edemediğin bir "
+    "değişimle beraber gider. O bitince durur.",
+    "O rüya dişlerle değil görülmekle ilgili — en yaygınlardan biri ve biri seni yargılarken ya da "
+    "bir değişim gelirken o haftalarda toplanır. Diş hekimine gerek yok.",
 )
 EX_LINES = (
-    "Dreaming about an ex does not mean you want them back: your head digs up whatever is left "
-    "unfinished, and it often surfaces when something in your current life is unsettled. It says "
-    "more about this week than about them.",
-    "An ex in a dream is usually unfinished business rather than a wish - the brain reaches for "
-    "an old face when something now feels unresolved. Nothing to act on.",
+    "Eski bir sevgiliyi görmek onu geri istediğin anlamına gelmez: kafan yarım kalmış ne varsa onu "
+    "çıkarır ve genelde şu anki hayatında oturmamış bir şey varken yüzeye çıkar. Onunla ilgili "
+    "olduğundan çok bu haftayla ilgili bir şey söyler.",
+    "Rüyada eski bir sevgili genelde bir istek değil yarım kalmış bir iştir — beyin, şu an "
+    "çözülmemiş bir şey varken eski bir yüze uzanır. Yapılacak bir şey yok.",
 )
 BABY_LINES = (
-    "A dream about the baby being hurt is horrible to wake from and very common on broken sleep, "
-    "and nothing in it is a warning. The waking every couple of hours is what makes those dreams "
-    "so vivid and so hard to shake.",
-    "That one comes with the tiredness rather than with any danger: fragmented nights make "
-    "frightening dreams much more likely. It gets better as the nights get longer.",
+    "Bebeğin zarar gördüğü bir rüyadan uyanmak berbattır ve bölük uykuda çok yaygındır, içinde "
+    "uyarı olan bir şey yok. O rüyaları bu kadar canlı ve bu kadar zor silinen yapan, her iki "
+    "saatte bir uyanmaktır.",
+    "O, herhangi bir tehlikeden değil yorgunluktan gelir: bölük geceler korkutucu rüyaları çok daha "
+    "olası yapar. Geceler uzadıkça iyileşir.",
 )
 GOOD_LINES = (
-    "Nothing in a dream is a warning, and that one is the good kind: flying and the people you "
-    "love turn up in sleep when things are going alright. Enjoy it and let it go.",
-    "That is the sort the brain keeps - flying, a win, somebody you love turning up - and it "
-    "usually follows a stretch that felt light. Nothing to do with it but have it.",
+    "Rüyada hiçbir şey uyarı değildir ve o iyi türden: işler yolundayken uykuda uçmak ve "
+    "sevdiklerin ortaya çıkar. Tadını çıkar ve bırak.",
+    "Bu, beynin sakladığı türden — uçmak, bir kazanç, sevdiğin birinin ortaya çıkması — ve genelde "
+    "hafif geçen bir dönemin ardından gelir. Onunla yapılacak şey sadece yaşamak.",
 )
 OWN_DEATH_LINES = (
-    "Dying, or being hurt, in a dream is frightening and very common, and it is not a sign about "
-    "your health: it tends to come when something in life is ending - a job, a habit, a way of "
-    "doing things - rather than anything about the body.",
-    "Dreaming your own death reads as a change rather than a warning, and it clusters when "
-    "something in the day to day is finishing. Anything about the body belongs to a doctor, not "
-    "to a dream.",
+    "Rüyada ölmek ya da yaralanmak korkutucudur ve çok yaygındır, sağlığınla ilgili bir işaret "
+    "değildir: genelde hayatta bir şey biterken — bir iş, bir alışkanlık, bir yapma biçimi — gelir, "
+    "bedenle ilgili bir şey değil.",
+    "Kendi ölümünü görmek bir uyarı değil bir değişim olarak okunur ve gündelik hayatta bir şey "
+    "biterken toplanır. Bedenle ilgili her şey rüyanın değil doktorun konusudur.",
 )
 ATTACK_LINES = (
-    "Being attacked in a dream is not a sign of anything coming: it is what a day that felt unsafe "
-    "or watched turns into at night. Uneasy sleep makes it more likely, so a door checked and a "
-    "proper wind-down before bed does more for it than reading anything into it.",
-    "A dream like that follows a stretch of feeling got at rather than any real threat - a "
-    "difficult person, a job, a row left hanging. Nothing about it is a warning, and it eases when "
-    "the day does.",
+    "Rüyada saldırıya uğramak gelecek bir şeyin işareti değil: gün içinde güvensiz ya da izlenmiş "
+    "hissetmenin geceye dönüştüğü şeydir. Huzursuz uyku daha olası kılar, o yüzden kapıyı kontrol "
+    "etmek ve yatmadan önce düzgün gevşemek, ona bir anlam yüklemekten çok daha işe yarar.",
+    "Böyle bir rüya gerçek bir tehditten değil, üstüne gelinmiş hissettiğin bir dönemin ardından "
+    "gelir — zor bir insan, bir iş, havada kalmış bir tartışma. Hiçbir yanı uyarı değil ve gün "
+    "hafifleyince hafifler.",
 )
 # Somebody being there rather than being hurt: the dream people hold on to.
 A_VISIT = re.compile(
@@ -166,47 +162,43 @@ A_VISIT = re.compile(
     r"standing\s+(?:there|in))|came\s+to\s+see\s+me|visited\s+me|sat\s+with\s+me|"
     r"spoke\s+to\s+me|said\s+hello|hugged\s+me|holding\s+my\s+hand\b")
 VISIT_LINES = (
-    "Dreaming that somebody you love is with you is one of the kinder ones, and it usually comes "
-    "when they have been on your mind. There is nothing to read into it, and nothing wrong with "
-    "enjoying it.",
-    "That sort of dream is the good kind: somebody you love, there and ordinary, while you sleep. "
-    "It turns up when they are on your mind, and it means nothing more than that.",
+    "Sevdiğin birinin seninle olduğunu görmek daha nazik olanlardan ve genelde aklında olduğunda "
+    "gelir. Ona yüklenecek bir anlam yok ve tadını çıkarmakta yanlış bir şey yok.",
+    "O tür rüya iyi olanı: sen uyurken sevdiğin biri, orada ve her zamanki gibi. Aklında olduğunda "
+    "ortaya çıkar ve bundan fazlasını ifade etmez.",
 )
 PEOPLE_HURT_LINES = (
-    "Dreaming that somebody you love is hurt is the worry dream almost everybody has, and it is "
-    "not a premonition: it turns up in the weeks when you are carrying them in your head. They are "
-    "where they were when you went to bed.",
-    "That dream is the shape worry takes at night rather than anything coming to them. It is worth "
-    "noting what was on your mind about them that day, because that is what the dream was made of.",
+    "Sevdiğin birinin zarar gördüğünü görmek neredeyse herkesin gördüğü endişe rüyasıdır ve bir "
+    "önsezi değil: onu kafanda taşıdığın haftalarda ortaya çıkar. Yattığında neredeyse hâlâ orada.",
+    "O rüya, endişenin gecedeki şekli, onlara gelen bir şey değil. O gün onlar hakkında aklında ne "
+    "olduğunu not etmeye değer, çünkü rüya ondan yapılmıştı.",
 )
 ILL_LINES = (
-    "A dream about being ill frightens people because it names a disease, and it is not a sign "
-    "about your body: dreams like that follow a scare, a wait for results, or somebody close being "
-    "unwell. Anything you have actually noticed in the day to day is a doctor's question, not a "
-    "dream's.",
-    "Nothing in a dream diagnoses anything. That one usually comes after a health scare in the "
-    "family or a wait for a test, and it fades once the worry does.",
+    "Hasta olduğunu görmek insanları korkutur çünkü bir hastalık adlandırır ve bedeninle ilgili bir "
+    "işaret değildir: böyle rüyalar bir korkunun, sonuç bekleyişinin ya da yakın birinin "
+    "hastalığının ardından gelir. Gündelik hayatta gerçekten fark ettiğin her şey rüyanın değil "
+    "doktorun sorusudur.",
+    "Rüyada hiçbir şey teşhis koymaz. O genelde ailede bir sağlık korkusunun ya da bir test sonucu "
+    "bekleyişinin ardından gelir ve endişe geçince solar.",
 )
 PLAIN_LINES = (
-    "Dreams like that are usually the brain sorting the day out, and they come on strongest in a "
-    "week with something on your mind. Writing it down in the morning is the usual trick for one "
-    "that keeps coming back.",
-    "Nothing in a dream is a warning - it is the day being filed, and a vivid one usually means a "
-    "lot was going on. A pen by the bed and a few lines in the morning take the sting out of the "
-    "ones that keep coming back.",
+    "Böyle rüyalar genelde beynin günü tasnif etmesidir ve aklında bir şey olan haftalarda en güçlü "
+    "gelir. Sabah yazmak, sürekli geri gelenler için olağan hiledir.",
+    "Rüyada hiçbir şey uyarı değil — gün dosyalanıyor ve canlı olması genelde çok şey olduğu "
+    "anlamına gelir. Yatağın yanında bir kalem ve sabah birkaç satır, sürekli geri gelenlerin "
+    "acısını alır.",
 )
 
 
 SETTLED_LINES = (
-    "Then nobody in it is any different for it - a dream is the head clearing, not a message "
-    "about them. If the same one keeps coming back, that is worth saying to a GP, because broken "
-    "sleep is usually the whole of it.",
-    "Good. Dreams like that are the worry being worked through at night, and they ease off when "
-    "the worry does. Sleeping badly makes them louder, so a steadier night is the thing that "
-    "quiets them.",
-    "That is the whole of it, then: a dream, and everyone in it where they were. Worth writing "
-    "down if it comes back - the mornings after are what show whether it is a worry to see "
-    "someone about or just a run of bad nights.",
+    "Öyleyse içindeki kimse bundan farklı değil — rüya kafanın temizlenmesi, onlar hakkında bir "
+    "mesaj değil. Aynısı sürekli geri geliyorsa bunu aile hekimine söylemeye değer, çünkü genelde "
+    "bütün mesele bölük uykudur.",
+    "Güzel. Böyle rüyalar endişenin gece işlenmesidir ve endişe geçince hafifler. Kötü uyumak "
+    "onları yükseltir, o yüzden onları susturan şey daha düzenli bir gecedir.",
+    "O zaman hepsi bu: bir rüya ve içindeki herkes olduğu yerde. Geri gelirse yazmaya değer — "
+    "birine görünmesi gereken bir endişe mi yoksa sadece kötü geceler dizisi mi olduğunu sabahlar "
+    "gösterir.",
 )
 
 
