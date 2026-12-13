@@ -12726,7 +12726,7 @@ THING_REPLIES = {
         "{X} keeps happening \u2014 that's usually the routine rather than you. "
         "What have you tried?",
         "Annoying. Is it the same every time, or does it vary?",
-        "Worth fixing once rather than every week. What's the moment it goes wrong?",
+        "Her hafta değil, bir kez düzeltmeye değer. Ters gittiği an ne?",
     ),
     # The same thing done to somebody: "i keep saying sorry to my wife", "i keep letting people
     # down". Nothing about that annoys them - they are minding it themselves - so the reply talks
@@ -12734,8 +12734,8 @@ THING_REPLIES = {
     "keeps_someone": (
         "{X} keeps happening \u2014 that's usually the routine rather than you. "
         "What have you tried?",
-        "That would wear anyone down. How long has it been like that?",
-        "Worth fixing once rather than every week. What's the moment it goes wrong?",
+        "Bu herkesi yorar. Ne zamandır böyle?",
+        "Her hafta değil, bir kez düzeltmeye değer. Ters gittiği an ne?",
     ),
     "always": (
         "Always {x}? That's a routine thing more than a character thing.",
@@ -13345,11 +13345,11 @@ STANDING_LINE = re.compile(
 # A length that names nothing yet. The reply can only ask, and it says the length back so the
 # person knows the length itself was read rather than heard as a greeting.
 STANDING_WHAT_REPLIES = {
-    "days": ("A few days of what - has something been going on?",
-             "Days of what, sorry? Tell me what has been happening and I can help.",
-             "What is it that has been going on for a few days?"),
-    "weeks": ("Weeks of what - has something been going on?",
-              "Weeks of what, sorry? Tell me what it is and I can help.",
+    "days": ("Neyin birkaç günü — bir şey mi oluyor?",
+             "Neyin günleri, pardon? Ne olup bittiğini anlat, yardımcı olabilirim.",
+             "Birkaç gündür süren şey ne?"),
+    "weeks": ("Neyin haftaları — bir şey mi oluyor?",
+              "Neyin haftaları, pardon? Ne olduğunu söyle, yardımcı olabilirim.",
               "Haftalardır süren şey ne?"),
     "months": ("Neyin ayları — o kadar süredir ne oluyor?",
                "Aylardır süren şey ne?",
@@ -13416,27 +13416,26 @@ A_THING_THAT_BREAKS = re.compile(
 # been worth doing: nothing here promises a doctor, and nothing here counts the days.
 STANDING_THING_REPLIES = {
     "days": (
-        "Two days of it is still worth watching rather than fixing. Note when it does it, "
-        "because that is the first thing anyone will ask you.",
-        "A couple of days is early for a repair. If it does it again tomorrow, that is when to "
-        "start asking.",
+        "İki gün, düzeltmekten çok izlemeye değer. Ne zaman yaptığını not et, çünkü herkesin sana "
+        "soracağı ilk şey odur.",
+        "Bir iki gün tamir için erken. Yarın yine yaparsa, o zaman sormaya başla.",
     ),
     "weeks": (
-        "Two or three weeks of that is past bad luck. Back anything up that matters, then have "
-        "it looked at properly rather than living with it.",
-        "Weeks of it is long enough to stop waiting it out. Say how long it has been doing it "
-        "when you ring, because it moves the job along.",
+        "İki üç hafta artık kötü şansı geçer. Önemli olan her şeyi yedekle, sonra bununla yaşamak "
+        "yerine düzgünce baktır.",
+        "Haftalarca sürmesi, beklemeyi bırakmak için yeterince uzundur. Ararken ne zamandır "
+        "yaptığını söyle, çünkü işi ilerletir.",
     ),
     "months": (
-        "Months of it is worth sorting out rather than working around. Say how long it has been "
-        "doing it, and ask what a repair costs before they start.",
-        "Months of putting up with it usually means it is cheaper to fix it properly now than to "
-        "keep patching it. Get one quote and compare what is covered.",
+        "Aylarca sürmesi, etrafından dolanmaktan çok halletmeye değer. Ne zamandır yaptığını söyle "
+        "ve başlamadan önce tamirin ne tutacağını sor.",
+        "Aylarca katlanmak genelde yamayı sürdürmektense şimdi düzgünce tamir etmenin daha ucuz "
+        "olduğu anlamına gelir. Bir fiyat al ve neleri kapsadığını karşılaştır.",
     ),
     "long": (
-        "That long is worth a proper repair rather than another workaround.",
-        "After that long, ask whether repairing it is still worth it against replacing it: say "
-        "the age and what it cost before they quote.",
+        "Bu kadar uzun, bir geçici çözümden çok düzgün bir tamire değer.",
+        "Bu kadar sonra, tamir etmenin yenisiyle değiştirmeye karşı hâlâ değip değmediğini sor: "
+        "fiyat vermeden önce yaşını ve ne kadara alındığını söyle.",
     ),
 }
 
@@ -13446,28 +13445,28 @@ STANDING_FEELING_REPLIES = {
     # Nothing here counts the days: the line may be "since last night" or "since monday", so
     # "a couple of days of it is" would put a number in their mouth that they never gave.
     "days": (
-        "A rough patch like that is not a verdict. Sleep, food and daylight first, and if most "
-        "days still feel like that for weeks, that is worth a GP.",
-        "A mood that has only just started is not a verdict on anything. Tell one person how it "
-        "actually is, and give it a few weeks and some sleep before you read anything into it.",
+        "Böyle zor bir dönem bir hüküm değildir. Önce uyku, yemek ve gün ışığı; haftalarca günlerin "
+        "çoğu hâlâ öyle geçiyorsa, o zaman aile hekimine gitmeye değer.",
+        "Yeni başlayan bir ruh hâli hiçbir şey hakkında hüküm değildir. Birine gerçekte nasıl "
+        "olduğunu anlat, birkaç hafta ve biraz uyku ver, ondan sonra anlam yükle.",
     ),
     "weeks": (
-        "Weeks of feeling like that is worth telling someone — a GP first, and a friend who will "
-        "keep asking how you are.",
-        "A few weeks of it is the point to say it out loud to a GP rather than waiting for it to "
-        "lift on its own.",
+        "Haftalarca böyle hissetmek birine söylemeye değer — önce aile hekimine, bir de nasıl "
+        "olduğunu sormayı sürdürecek bir arkadaşa.",
+        "Birkaç hafta, kendiliğinden geçmesini beklemek yerine aile hekimine yüksek sesle söylemenin "
+        "zamanıdır.",
     ),
     "months": (
-        "Months of feeling like that is the point to ask for help: a GP can refer you for talking "
-        "therapy, and you don't have to explain it well to ask.",
-        "Months is a long time to carry a mood on your own. Book a longer appointment, say how long "
-        "it has been, and ask what is available.",
+        "Aylarca böyle hissetmek yardım istemenin zamanıdır: aile hekimi seni konuşma terapisini "
+        "yönlendirebilir ve istemek için iyi anlatmak zorunda değilsin.",
+        "Aylar, bir ruh hâlini tek başına taşımak için uzun bir süredir. Daha uzun bir randevu al, "
+        "ne kadar sürdüğünü söyle ve nelerin mümkün olduğunu sor.",
     ),
     "long": (
-        "That long is worth asking for talking therapy by name — a GP can refer you, and it is "
-        "there for exactly this.",
-        "Years of it is not something to keep managing alone. Say how long it has been, and ask "
-        "what help there is.",
+        "Bu kadar uzun, konuşma terapisini adıyla istemeye değer — aile hekimi seni yönlendirebilir "
+        "ve tam bunun için var.",
+        "Yıllarca sürmesi tek başına idare edilmeye devam edilecek bir şey değil. Ne kadar sürdüğünü "
+        "söyle ve ne yardım olduğunu sor.",
     ),
 }
 
@@ -13722,9 +13721,9 @@ CHAT_SCATTER_REPLIES = (
 # One thing on the table, or nothing the store can name: the same warmth without a list, because
 # a list of one ("I'm holding the guitar") claims more than the chat holds.
 CHAT_SCATTER_ALONE = (
-    "Jump about as much as you like - I'm keeping the thread, not marking you on it.",
-    "No need to apologise. Jump between them as you like and I'll keep track.",
-    "That's what I'm here for - carry on in any order.",
+    "İstediğin kadar konu atla — ben ipi takip ediyorum, seni bundan not vermiyorum.",
+    "Özür dilemene gerek yok. İstediğin gibi aralarında geç, ben takip ederim.",
+    "Ben tam bunun için buradayım — istediğin sırayla devam et.",
 )
 # An apology for asking is not an apology for hopping about: they said sorry for the number of
 # questions, and a line about "jumping about" answers a charge they did not make. So the two
@@ -13735,9 +13734,9 @@ CHAT_ASKING_REPLIES = (
     "Ask as many as you like - I'm holding {list}, and nothing is lost.",
 )
 CHAT_ASKING_ALONE = (
-    "No need to apologise - asking is what I'm here for.",
-    "Ask as many as you like, whenever you like.",
-    "None of that needs an apology. Ask away.",
+    "Özür dilemene gerek yok — sormak benim işim.",
+    "İstediğin kadar, istediğin zaman sor.",
+    "Bunların hiçbiri özür gerektirmez. Sor bakalım.",
 )
 
 
