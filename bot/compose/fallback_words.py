@@ -30,9 +30,8 @@ CRISIS_ASK = re.compile(
     r"|\b(?:need|want|like)\b[^.!?]{0,12}?\b(?:someone|somebody|anyone|a\s+person)\b"
     r"[^.!?]{0,20}?\b(?:talk|speak|listen|there)\b")
 A_PERSON_IN_A_CRISIS = (
-    "Ring 116 123 - Samaritans, free, any hour, and they will stay on the line as long as you "
-    "need. If you are in danger right now, 999. I am still here too, for as long as you want to "
-    "type.",)
+    "112'yi ara — ücretsiz, her saat ve ihtiyacın olduğu sürece hatta kalırlar. Şu an tehlikedeyse "
+    "112. Ben de hâlâ buradayım, yazmak istediğin sürece.",)
 # The person the thread named a turn ago, said back: "my tooth hurts" / "who do i ring about it".
 # The row it comes from is a spoken sentence already ("Your vet is the one to ask, and a call to
 # the desk is usually free"), so the tail joins on rather than starting a second sentence about
@@ -70,19 +69,18 @@ WHO_NAMED_BEFORE = (
 # Who to ring about a body the thread has already named: the GP, and 111 when it cannot wait.
 # Not a diagnosis and not a guess at what it is - the thing a person can actually do tonight.
 WHO_FOR_IT_BODY = (
-    "A body is not something I can look at, so the person to ring is your GP - and 111 tonight if "
-    "it is getting worse. Give them the one line: what it is, when it started, and what you are "
-    "afraid it might be.",
-    "Your GP is the one who can look at it, or 111 if it cannot wait until morning. Write down "
-    "when it started first - that is the first thing they will ask.",
+    "Bir bedene bakamam, o yüzden aranacak kişi aile hekimin — ve gece kötüleşiyorsa ALO 182. "
+    "Onlara tek cümleyi ver: ne olduğu, ne zaman başladığı ve ne olabileceğinden korktuğun.",
+    "Ona bakabilecek olan aile hekimin, sabahı bekleyemiyorsa ALO 182. Önce ne zaman başladığını "
+    "yaz — ilk soracakları şey bu.",
 )
 WHO_FOR_IT_ROUTES = (
-    "It depends what it is, so give me the one line and I will point you at the right person: "
-    "money, housing or a company that will not play ball is Citizens Advice; a job is a union rep "
-    "or ACAS; a body or a medicine is a pharmacist or the GP; a leak, gas, the electrics or a "
-    "broken appliance is a plumber, a gas engineer or an electrician.",
-    "There is no one answer to that, so tell me what it is about - money, a repair, a body, a "
-    "pet, a form - and I will name whose job it is.",
+    "Ne olduğuna bağlı, o yüzden tek cümleyi ver, seni doğru kişiye yönlendireyim: para, barınma ya "
+    "da yokuşa süren bir şirket tüketici dernekleridir; bir iş sendika temsilcisi ya da iş hukuku "
+    "danışmanlığıdır; bir beden ya da ilaç bir eczacı ya da aile hekimidir; bir sızıntı, gaz, "
+    "elektrik ya da bozuk bir cihaz bir tesisatçı, gaz teknisyeni ya da elektrikçidir.",
+    "Bunun tek bir cevabı yok, o yüzden neyle ilgili olduğunu söyle — para, bir tamir, bir beden, "
+    "bir evcil hayvan, bir form — kimin işi olduğunu söyleyeyim.",
 )
 # "who can i talk to" outside a crisis: not a service to ring, a person to talk to, and the person
 # is the part the bot has no record of. The line above it usually knows which kind of person, and
@@ -93,11 +91,11 @@ WHO_TO_TALK_ASK = re.compile(
     r"|\b(?:need|want)\b[^.!?]{0,15}?\b(?:someone|somebody|anyone|a\s+person)\b"
     r"[^.!?]{0,20}?\b(?:talk|speak|listen)\b")
 WHO_TO_TALK_TO = (
-    "Who you can talk to is the one thing I have no record of, so say what it is about - a class, "
-    "a job, a repair, a body - and I will name the kind of person worth asking, then help you "
-    "word the first message.",
-    "I cannot pick the person for you, because I only have what you type. Tell me what it is "
-    "about and I will say which kind of person knows, and what to say to them first.",
+    "Kiminle konuşabileceğin, kaydımın olmadığı tek şey, o yüzden neyle ilgili olduğunu söyle — bir "
+    "ders, bir iş, bir tamir, bir beden — sormaya değer kişi türünü adlandırayım, sonra ilk mesajı "
+    "kelimelendirmene yardım edeyim.",
+    "Senin için kişiyi seçemem, çünkü yalnızca yazdıklarım var. Neyle ilgili olduğunu söyle, hangi "
+    "tür kişinin bildiğini ve ona ilk ne söyleneceğini söyleyeyim.",
 )
 # The same ask, when the thread is a bad one. "i feel lonely at the weekends" and "i keep crying
 # at work" then "who can i talk to" is somebody asking who could take some of it, and a route
@@ -105,14 +103,14 @@ WHO_TO_TALK_TO = (
 # and only here: it reads as "your doctor can get you to somebody trained", which is a claim about
 # a body and a mood, and told to a person asking who runs a painting class it is an accusation.
 WHO_TO_TALK_TO_A_BAD_STRETCH = (
-    "Who you can talk to is the one thing I have no record of, so it has to be your people: "
-    "whoever you would ring at eleven at night, and if that is nobody this week, the GP is not "
-    "only for a body - say it is too much and they can get you talking to someone properly. I "
-    "can help you word the first message if you tell me who it is.",
-    "I cannot pick the person for you, because I only have what you type. The ordinary way in is "
-    "one person who already knows you, and one sentence about how things actually are; if it is "
-    "bigger than a bad week, your GP can put you in front of somebody trained for it. Say who "
-    "you have in mind and I will help you work out what to say.",
+    "Kiminle konuşabileceğin, kaydımın olmadığı tek şey, o yüzden senin insanların olmalı: gece on "
+    "birde kimi arardın ve bu hafta o kimse yoksa aile hekimi yalnızca beden için değil — çok fazla "
+    "geldiğini söyle, seni düzgünce biriyle konuşturabilirler. Kim olduğunu söylersen ilk mesajı "
+    "kelimelendirmene yardım edebilirim.",
+    "Senin için kişiyi seçemem, çünkü yalnızca yazdıklarım var. Olağan giriş yolu, seni zaten "
+    "tanıyan bir kişi ve işlerin gerçekte nasıl olduğuna dair bir cümledir; kötü bir haftadan "
+    "büyükse aile hekimin seni bunun için eğitilmiş birinin karşısına çıkarabilir. Aklında kimi "
+    "olduğunu söyle, ne söyleyeceğini çıkarmana yardım edeyim.",
 )
 
 # "is it worth fixing or shall i live with it", "should i bother fixing my old bike": a repair

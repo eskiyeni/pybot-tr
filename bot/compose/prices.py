@@ -47,22 +47,22 @@ PRICE_ASK_HEADLESS = re.compile(
 # No seller's page has that figure, because it depends on who does the work and what they find
 # when they open it up, so a comparison site is the wrong place to send somebody.
 PRICE_OF_A_JOB = (
-    "I can't price a job from here, sorry - it comes down to who does it and what they find when "
-    "they open it up. Two quotes will give you a real range, and I can help you weigh them up.",
-    "No figure from me on a job like that, sorry: it is a quote rather than a price list. Ring "
-    "two firms and compare what each one covers, not just the total.",
+    "Bir işi buradan fiyatlandıramam, kusura bakma — kimin yapacağına ve açtıklarında ne "
+    "bulacaklarına bağlı. İki teklif sana gerçek bir aralık verir, tartmalarına yardım edebilirim.",
+    "Böyle bir işte benden rakam yok, kusura bakma: bu fiyat listesi değil bir tekliftir. İki "
+    "firmayı ara ve yalnızca toplamı değil her birinin neyi kapsadığını karşılaştır.",
 )
 # A judgement on a job with a figure already in the chat: what settles it is a second quote, and
 # the answer says that first rather than opening on what the bot cannot see. The pool above opens
 # "I can't price a job from here", which is honest but is the hedge in front of the answer, and a
 # person who has just been told 900 quid wants to know how to test that figure.
 A_JOB_JUDGED = (
-    "A quote is only normal against another one: ring a second firm for the same job and compare "
-    "what each one covers, not just the total, because who does it and what they find when they "
-    "open it up is why two figures for the same job come out apart.",
-    "What tells you whether that figure is normal is a second quote for the same job, in writing, "
-    "compared on what each one includes rather than the total alone. The range moves with who does "
-    "it and what they find, so the second quote is the only real test of the first.",
+    "Bir teklif ancak bir başkasına karşı normaldir: aynı iş için ikinci bir firmayı ara ve "
+    "yalnızca toplamı değil her birinin neyi kapsadığını karşılaştır, çünkü kimin yaptığı ve "
+    "açtıklarında ne bulunduğu, aynı iş için iki rakamın neden ayrı çıktığının sebebidir.",
+    "O rakamın normal olup olmadığını sana söyleyen şey, aynı iş için yazılı ikinci bir teklif ve "
+    "toplamın yanında her birinin neyi içerdiğine göre karşılaştırmadır. Aralık kimin yaptığına ve "
+    "ne bulunduğuna göre oynar, o yüzden ikinci teklif birincinin tek gerçek testidir.",
 )
 JOB_WORDS = frozenset("""
 plumber plumbing builder builders decorator decorating electrician electrics joiner carpenter
@@ -77,12 +77,12 @@ fix fixing fixed mend mending rewire rewiring replumb
 # haircut - so a judgement on an unnamed thing says the one thing that is true of every price and
 # is the thing that settles it: the same thing, priced in three places.
 PRICE_OF_A_THING = (
-    "What decides it is the same thing priced in more than one place, and what each one includes: "
-    "two or three quotes for the same job tell you whether a figure is normal. Today's prices move "
-    "with where you are, so I can't see them from here.",
-    "Two or three places, the same thing, and compare what each one includes rather than the total "
-    "alone - that is what answers whether a price is fair. The figures themselves move with where "
-    "you are and when you go, so they are not mine to see.",
+    "Belirleyen, aynı şeyin birden fazla yerde fiyatlandırılması ve her birinin neyi içerdiği: aynı "
+    "iş için iki üç teklif bir rakamın normal olup olmadığını söyler. Bugünün fiyatları nerede "
+    "olduğuna göre değişir, o yüzden onları buradan göremem.",
+    "İki üç yer, aynı şey ve yalnızca toplamı değil her birinin neyi içerdiğini karşılaştır — bir "
+    "fiyatın adil olup olmadığını cevaplayan budur. Rakamların kendisi nerede olduğuna ve ne zaman "
+    "gittiğine göre değişir, o yüzden göreceğim şeyler değiller.",
 )
 
 # A judgement on an amount somebody has asked for. The words alone are about fairness - "i work
@@ -242,14 +242,14 @@ A_BUDGET_IS_THEIR_OWN_SUM = (
     # written down - housing, council tax and energy are the three that are fixed for the year,
     # and the band is on the council's own site. Then the sum, then the one thing the bot cannot
     # see from here.
-    "Housing, council tax and energy are the three that decide whether a month stretches, and the "
-    "first two are fixed for the year - your council's site has your band and what it comes to. "
-    "Add those, take them off the figure, and what is left is what has to cover food and travel. "
-    "I can't see your bills from here, so tell me if the rent is already inside that figure.",
-    "Most of a month goes on housing, council tax, energy and food. The first three are written "
-    "down somewhere - the band is on your council's site and the energy figure is on the bill - "
-    "and food you can judge from one week's shop. Put those against it and the rest is "
-    "arithmetic; the bills are the part I can't see, so I can't do that sum from here.")
+    "Barınma, emlak vergisi ve enerji, bir ayın yetip yetmediğini belirleyen üç şeydir ve ilk ikisi "
+    "yıl için sabittir — belediyenin sitesinde vergi sınıfın ve ne tuttuğu var. Bunları ekle, "
+    "rakamdan çıkar ve kalan, yemek ve yol için yetmesi gereken şeydir. Faturalarını buradan "
+    "göremem, o yüzden kira o rakamın içinde mi, söyle.",
+    "Bir ayın çoğu barınmaya, emlak vergisine, enerjiye ve yemeğe gider. İlk üçü bir yerde "
+    "yazılıdır — sınıf belediyenin sitesinde, enerji rakamı faturada — yemeği de bir haftalık "
+    "alışverişten tahmin edebilirsin. Bunları ona karşı koy, gerisi aritmetik; faturalar "
+    "göremediğim kısım, o yüzden o hesabı buradan yapamam.")
 
 
 def _bounded(phrase):

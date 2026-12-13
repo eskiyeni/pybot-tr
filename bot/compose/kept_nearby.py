@@ -92,16 +92,15 @@ BAGGAGE = re.compile(
     r"|suitcase|allowance|weight limit|kilos?|kilograms?|oversize|oversized|extra bag"
     r"|bag drop|legroom)\b", re.I)
 BAGGAGE_POOL = (
-    "That is your airline's rather than mine, sorry - the allowance is set by the fare, so two "
-    "people on the same plane can have different ones. Your booking's own page shows the kilos "
-    "you have paid for, and adding a bag before the airport is always the cheaper way. Tell me "
-    "what it says and I'll help you pack to it.",
-    "The airline sets that and the fare decides it, sorry, so it is your booking that answers it: "
-    "open it and look for the baggage line rather than the airline's general page. Bring me the "
-    "figure and I'll help you fit everything in.",
-    "I can't call that one - it belongs to the ticket rather than to the plane, sorry. Your "
-    "booking shows what you have paid for and the desk weighs it to the kilo; tell me the number "
-    "and I'll help you sort the rest.",
+    "Bu benim değil havayolunun, kusura bakma — hakkı tarife belirler, o yüzden aynı uçaktaki iki "
+    "kişinin farklı hakkı olabilir. Rezervasyonunun kendi sayfası ödediğin kiloları gösterir ve "
+    "havalimanından önce bagaj eklemek her zaman daha ucuz yoldur. Ne dediğini söyle, ona göre "
+    "bavul toplamana yardım edeyim.",
+    "Onu havayolu belirler ve tarife karar verir, kusura bakma, o yüzden cevabı senin rezervasyonun "
+    "verir: onu aç ve havayolunun genel sayfasına değil bagaj satırına bak. Rakamı getir, her şeyi "
+    "sığdırmana yardım edeyim.",
+    "Bunu söyleyemem — uçağa değil bilete ait, kusura bakma. Rezervasyonun neyin parasını ödediğini "
+    "gösterir, gişe de kiloyla tartar; rakamı söyle, gerisini halletmene yardım edeyim.",
 )
 
 
