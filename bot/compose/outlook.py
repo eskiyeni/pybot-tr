@@ -72,40 +72,39 @@ except Exception:  # noqa: BLE001 - a reading without its word list declines, it
 # the call not made yet: the number stays open, and the person is not made to feel they rang for
 # nothing or that ringing once has used it up.
 LINES_IN_CRISIS = (
-    "I can't promise how it goes from here, and anyone who says they can is guessing. What is in "
-    "your hands is the line - people ring it again the same day, and that is what it is for. Ring "
-    "it if it turns, and tell me what the next hour looks like.",
-    "Nobody can put a shape on that from here, and I won't pretend to. The part you can act on is "
-    "the call: they have heard all of this before, at three in the morning included, so use it "
-    "again the moment it gets heavier.",
-    "That is not a thing I can answer for you, and it does not need an answer tonight. The number "
-    "does not run out - ring it again if it turns, and say what today is like for you.",
+    "Bundan sonra nasıl gideceğini vaat edemem ve edebilirim diyen tahmin ediyordur. Senin elinde "
+    "olan hat: insanlar aynı gün tekrar arıyor ve hat bunun için var. Dönerse ara ve önümüzdeki "
+    "saatin nasıl göründüğünü söyle.",
+    "Buradan kimse buna bir şekil veremez ve ben de verecekmiş gibi yapmam. Harekete geçebileceğin "
+    "kısım o arama: bunların hepsini daha önce, sabahın üçünde bile duydular, o yüzden ağırlaştığı "
+    "anda tekrar kullan.",
+    "Bu, senin adına cevaplayabileceğim bir şey değil ve bu gece cevap da gerektirmiyor. Numara "
+    "tükenmez — dönerse tekrar ara ve bugünün senin için nasıl olduğunu söyle.",
 )
 
 # A card that told them to ring 999 or 911 now, with no crisis line in it (an overdose, a
 # breathing emergency, a stroke). The call is the answer's own next step and the person may not
 # have made it yet, so the line points at it without presuming it is done.
 LINES_IN_AN_EMERGENCY = (
-    "I can't promise how it goes, and nobody can from here. The thing that changes it is the call "
-    "in the answer above - if you have not rung yet, ring now and stay on the line with them; they "
-    "can hear what I can't.",
-    "Nobody can say how it goes, and the part you can act on is the call you were told to make. If "
-    "you have made it, do what they say over anything I could add; if not, make it before anything "
-    "else.",
-    "That is not a thing I can answer for you, and my guess would be worth less than the one in the "
-    "answer above. The call is what stands between you and how it goes - everything else waits.",
+    "Nasıl gideceğini vaat edemem ve buradan kimse edemez. Bunu değiştiren şey yukarıdaki cevaptaki "
+    "arama — henüz aramadıysan şimdi ara ve hatta kal; benim duyamadığımı onlar duyar.",
+    "Kimse nasıl gideceğini söyleyemez ve harekete geçebileceğin kısım sana yapman söylenen arama. "
+    "Yaptıysan, benim ekleyebileceğim her şeyin üstünde onların dediğini yap; yapmadıysan her "
+    "şeyden önce yap.",
+    "Bu, senin adına cevaplayabileceğim bir şey değil ve benim tahminim yukarıdaki cevaptakinden az "
+    "değerde olurdu. Seninle nasıl gideceği arasında duran şey o aramadır — gerisi bekler.",
 )
 
 # The same ask once the call is made or somebody is with them: the line's own advice comes first
 # now, and the number stays open for the next time it turns.
 LINES_WITH_HELP = (
-    "I can't promise how it goes, and nobody honestly can. What they told you on that call is "
-    "worth more than anything I could add, so stay with it - and ring again if it turns rather "
-    "than waiting it out.",
-    "Nobody can say how it goes from here, and the part in your hands is what the line told you to "
-    "do next. Do that, and ring them back if anything changes.",
-    "That is not something I can answer for you, and it does not need an answer tonight. Somebody "
-    "who can help knows about it now - keep that number open and use it again if it gets heavier.",
+    "Nasıl gideceğini vaat edemem ve dürüstçe kimse edemez. O aramada sana söyledikleri benim "
+    "ekleyebileceğim her şeyden değerlidir, o yüzden ona bağlı kal — ve geçmesini beklemek yerine "
+    "dönerse tekrar ara.",
+    "Buradan kimse nasıl gideceğini söyleyemez ve senin elinde olan kısım hattın sana söylediği "
+    "sıradaki adım. Onu yap ve bir şey değişirse onları tekrar ara.",
+    "Bu, senin adına cevaplayabileceğim bir şey değil ve bu gece cevap da gerektirmiyor. Yardım "
+    "edebilecek biri artık bunu biliyor — o numarayı açık tut ve ağırlaşırsa tekrar kullan.",
 )
 
 # The abuse card, where the outcome asked about is the relationship and the person's own days at
@@ -113,14 +112,14 @@ LINES_WITH_HELP = (
 # above fits it. The line says what is true and leaves the number in front of them, and it does not
 # answer the question with a promise.
 LINES_WHEN_SOMEONE_IS_HURTING_YOU = (
-    "I can't promise how it goes, and nobody honestly can - not from a line of chat. What I can say "
-    "is that none of it is your fault, and the number in the answer above is for exactly the "
-    "question you just asked; they hear it all day.",
-    "Nobody can say how it goes, and you should not have to work it out alone. The line above can "
-    "talk it through with you - what you want, not only what is happening - and that is worth more "
-    "than my guess.",
-    "I can't say how it goes from here, and I would be making it up if I tried. What is in your "
-    "hands is the call: they will not tell you to leave or to stay, and asking costs nothing.",
+    "Nasıl gideceğini vaat edemem ve dürüstçe kimse edemez — bir sohbet satırından hiç değil. "
+    "Söyleyebileceğim şu ki hiçbiri senin suçun değil ve yukarıdaki cevaptaki numara tam da az önce "
+    "sorduğun soru için; bunu gün boyu duyuyorlar.",
+    "Kimse nasıl gideceğini söyleyemez ve bunu tek başına çözmek zorunda olmamalısın. Yukarıdaki "
+    "hat bunu seninle konuşabilir — sadece ne olduğunu değil ne istediğini de — ve bu benim "
+    "tahminimden değerlidir.",
+    "Buradan nasıl gideceğini söyleyemem ve denesem uydurmuş olurdum. Senin elinde olan o arama: "
+    "sana git ya da kal demeyecekler ve sormak hiçbir şeye mal olmaz.",
 )
 
 def points_at_the_thread(text):

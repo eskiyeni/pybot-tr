@@ -129,30 +129,30 @@ AGE_IS_THE_RULE = re.compile(
     r"foster\w*|adopt\w*|vote|voting|voter|licence|license|driv\w*|pension|retire\w*|"
     r"insurance|mortgage|visa|pilot|airline|midwife\w*|nurse|teach\w*|carer|childminder)\b")
 TOO_OLD_FOR_IT = (
-    "The number is the least useful part of it: what matters is whether you would enjoy the "
-    "thing. What is the bit you would look forward to?",
-    "Nobody is too old for a thing they want to do - the ones who regret it are the ones who "
-    "waited. What is it that has you hesitating?",
-    "I would go on what you want rather than on your age, honestly. What would you do if nobody "
-    "was going to comment?",
+    "Rakam bunun en az işe yarayan kısmı: önemli olan o şeyden keyif alıp almayacağın. İple "
+    "çekeceğin kısım ne?",
+    "Kimse yapmak istediği bir şey için çok yaşlı değildir — pişman olanlar bekleyenlerdir. Seni "
+    "tereddüde düşüren ne?",
+    "Dürüst olmak gerekirse yaşına değil istediğine göre giderdim. Kimse yorum yapmayacak olsa ne "
+    "yapardın?",
 )
 JUDGE_SOMEONE_ELSE = (
-    "I would go on what you have seen them do - you know them and I never will. What is it you "
-    "are not sure about?",
-    "Only you know them well enough to say, and I would trust that over anything I could guess. "
-    "What has you wondering?",
-    "That one is yours rather than mine, honestly: you are the one who knows them. What would a "
-    "good version of it look like?",
+    "Onları yaparken gördüklerine göre giderdim — sen onları tanıyorsun, ben asla tanımayacağım. "
+    "Emin olmadığın şey ne?",
+    "Onları yeterince tanıyıp söyleyebilecek tek kişi sensin ve ben tahmin edebileceğim her şeyden "
+    "çok buna güvenirdim. Seni düşündüren ne?",
+    "Dürüst olmak gerekirse o senin, benim değil: onları tanıyan sensin. İyi bir hâli nasıl "
+    "görünürdü?",
 )
 # The same ask with an age or a milestone in it - "do you think shes too old for a day out", "do
 # you think hes ready for school" - where the number really is the thing being weighed, and a
 # reply about a number is right. Without one in the line it says nothing: "was that too harsh
 # what i said to my mate" is not a question about anybody's age.
 JUDGE_SOMEONE_AT_AN_AGE = (
-    "I would go on what you have seen them do, not on a number - you know them and I never will. "
-    "What is it you are not sure about?",
-    "Nobody can weigh that from outside, and the number is the least useful part of it anyway. "
-    "What would a good day of it look like for them?",
+    "Rakama değil onları yaparken gördüklerine göre giderdim — sen onları tanıyorsun, ben asla "
+    "tanımayacağım. Emin olmadığın şey ne?",
+    "Bunu dışarıdan kimse tartamaz ve zaten rakam en az işe yarayan kısmı. Onlar için iyi bir gün "
+    "nasıl görünürdü?",
 )
 A_NUMBER_IN_THE_LINE = re.compile(
     r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|"
@@ -183,24 +183,21 @@ A_ROW_IN_THE_LINE = re.compile(
     r"handled|handle|overreacted|overreacting|rude|harsh|unfair|out of order|my fault|"
     r"apologise|apologize|apology|confronted|tackled it|brought it up)\b")
 JUDGE_MYSELF = (
-    "I cannot call that from one line, and one side of a row always sounds better. What did you "
-    "actually say?",
-    "Not from here, no. Tell me what happened and what you would do differently, and I will tell "
-    "you what I make of it.",
-    "That needs the whole thing rather than a line of it. What is the bit you keep going back "
-    "over?",
+    "Bunu tek satırdan söyleyemem ve bir kavganın bir tarafı her zaman daha iyi kulağa gelir. "
+    "Gerçekte ne dedin?",
+    "Buradan hayır. Ne olduğunu ve farklı ne yapacağını anlat, ne düşündüğümü söyleyeyim.",
+    "Bu tek satırını değil tamamını ister. Sürekli döndüğün kısım ne?",
 )
 # The same doubt about their own head or their own plan, with no row in the line.
 JUDGE_MYSELF_NO_ROW = (
-    "I cannot call that one for you from a line, and I would rather not guess at it. What is it "
-    "that has you doubting it?",
-    "That is yours to weigh rather than mine, honestly. What would change your mind?",
-    "No way for me to say yes or no to that. Tell me what you would do if it went well.",
+    "Bunu senin için tek satırdan söyleyemem ve tahmin etmemeyi tercih ederim. Kuşkuya düşüren ne?",
+    "Dürüst olmak gerekirse bu senin tartacağın, benim değil. Fikrini ne değiştirirdi?",
+    "Buna evet ya da hayır dememin yolu yok. İyi giderse ne yapardın, söyle.",
 )
 JUDGE_THE_TWO_OF_US = (
-    "Nobody outside the two of you can weigh that, me least of all. What are the rows like "
-    "after - forgotten by the next day, or sore for a while?",
-    "I cannot count somebody else's rows from here. Are they about the same thing each time?",
+    "İkinizin dışında kimse bunu tartamaz, en az ben. Kavgalar sonrasında nasıl — ertesi gün "
+    "unutulur mu, yoksa bir süre can mı yakar?",
+    "Buradan başkasının kavgalarını sayamam. Her seferinde aynı şey hakkında mı?",
 )
 
 
@@ -373,7 +370,7 @@ THEIR_FEELINGS_LINES = (
     "Only {subject} can tell you that, and I would not guess at it. What has happened between you?",
     "That is not mine to answer, but I would ask {object} plainly rather than sit guessing. What "
     "has you wondering?",
-    "Nobody can settle that from outside the two of you. What made you ask?",
+    "İkinizin dışında kimse bunu çözemez. Sana bunu ne sordurdu?",
 )
 ABOUT_ME_ASKED = re.compile(
     r"\b(?:about|for|with|of)\s+me\b"
@@ -458,12 +455,11 @@ WHY_THEY_DID_THAT = (
     "has you asking now?",
 )
 A_SUSPICION_LINES = (
-    "That is not something I can see or check, and I would not guess at it. What has made you "
-    "wonder?",
-    "I can't know what is going on there, and guessing will hurt more than asking. Is there "
-    "something specific that has changed?",
-    "That one is between the two of you - I have none of it in front of me. What happened that "
-    "has you asking?",
+    "Bu, görebileceğim ya da kontrol edebileceğim bir şey değil ve tahmin etmem. Seni merak ettiren "
+    "ne oldu?",
+    "Orada ne olduğunu bilemem ve tahmin etmek sormaktan çok yaralar. Değişen belirli bir şey var "
+    "mı?",
+    "Bu ikinizin arasında — bende hiçbiri önümde yok. Sana bunu sorduran ne oldu?",
 )
 
 

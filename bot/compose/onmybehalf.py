@@ -110,15 +110,14 @@ A_NO_SEARCH = (
 )
 
 A_NO_SPEND = (
-    "I can't book, order or pay for anything - no account, no card, no hands. Do it in their app "
-    "or on their site, and tell me the price first: I'll say whether it looks fair and what to "
-    "check before you pay.",
-    "Nothing on my side can hold a booking or take money. Read their cancellation line before you "
-    "click buy - it is the one part of this that costs you later - and say what you are buying "
-    "and I'll say what to watch.",
-    "That one needs your account, not me: I can't reach a basket or a booking form. Tell me what "
-    "it costs and what it covers, and I'll help you work out whether the dearer one earns its "
-    "money.",
+    "Rezervasyon yapamam, sipariş veremem ya da ödeme yapamam — hesap yok, kart yok, el yok. "
+    "Uygulamalarında ya da sitelerinde yap ve önce fiyatı söyle: adil görünüp görünmediğini ve "
+    "ödemeden önce neyi kontrol edeceğini söyleyeyim.",
+    "Benim tarafta hiçbir şey bir rezervasyonu tutamaz ya da para alamaz. Satın al'a tıklamadan "
+    "önce iptal maddelerini oku — sonradan sana pahalıya patlayan tek kısım odur — ne aldığını "
+    "söyle, neye dikkat etmeni söyleyeyim.",
+    "O beni değil senin hesabını ister: sepete ya da rezervasyon formuna ulaşamam. Ne tuttuğunu ve "
+    "neyi kapsadığını söyle, pahalının parasını hak edip etmediğini çıkarmana yardım edeyim.",
 )
 
 A_NO_SEND = (
@@ -131,13 +130,14 @@ A_NO_SEND = (
 )
 
 A_NO_LIST = (
-    "Nothing here keeps a list between chats - every chat starts fresh, so what you put here does "
-    "not come back tomorrow. Write it where you'll see it (your phone's notes, a paper by the "
-    "door) and tell me the items: I'll help you sort them.",
-    "I can't save anything, sorry - there is nowhere on my side for it to live. Say the items out "
-    "loud here and I'll help you order and trim the list; then keep it in your own notes.",
-    "No memory of a list once we stop talking. Give me the lot and I'll group them by where they "
-    "are in the shop; your notes app is the thing that will still have it tomorrow.",
+    "Burada sohbetler arasında bir liste tutulmaz — her sohbet sıfırdan başlar, o yüzden buraya "
+    "koyduğun şey yarın geri gelmez. Göreceğin bir yere yaz (telefonunun notları, kapının yanında "
+    "bir kâğıt) ve maddeleri söyle: sıralamana yardım edeyim.",
+    "Hiçbir şeyi kaydedemem, kusura bakma — benim tarafta duracağı bir yer yok. Maddeleri burada "
+    "yüksek sesle söyle, sıralamana ve listeyi kısaltmana yardım edeyim; sonra kendi notlarında "
+    "tut.",
+    "Konuşmayı bitirince listenin hatırası kalmaz. Hepsini ver, mağazadaki yerine göre "
+    "gruplandırayım; yarın hâlâ onda olacak olan notlar uygulamandır.",
 )
 
 

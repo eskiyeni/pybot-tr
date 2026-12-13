@@ -91,45 +91,42 @@ AN_AGE_UNDER_A_YEAR = re.compile(
     r"nine months|ten months|eleven months)\b", re.I)
 
 WATER_IN_THE_HOUSE = (
-    "Water where it should not be is a today job. Stopcock off first - under the kitchen sink "
-    "or where the pipe comes into the house - and a tap that will not close is usually the "
-    "washer, which costs pennies.",
-    "Turn the water off at the stopcock before anything else, then look: a tap that runs on is "
-    "nearly always the washer, and once it is isolated a leak stops being an emergency.",
+    "Olmaması gereken yerde su bugünün işi. Önce ana vanayı kapat — mutfak tezgâhının altında ya da "
+    "borunun eve girdiği yerde — ve kapanmayan bir musluk genelde contasıdır, kuruşluk şeydir.",
+    "Her şeyden önce suyu ana vanadan kapat, sonra bak: durmayan bir musluk neredeyse her zaman "
+    "contadır ve suyu kesince bir sızıntı acil olmaktan çıkar.",
 )
 
 SHORT_PAY = (
-    "Get the payslip out before you say anything to anyone. The gap is nearly always a break "
-    "taken off twice, an hour that was not counted, or a tax code that changed without anybody "
-    "telling you.",
-    "Compare the payslip against your own hours, then raise it with the number in your hand: it "
-    "is usually one unpaid hour, a break deducted that you did not take, or the wrong tax code.",
+    "Kimseye bir şey söylemeden önce maaş bordrosunu çıkar. Fark neredeyse her zaman iki kez "
+    "düşülen bir mola, sayılmayan bir saat ya da kimsenin haber vermeden değiştirdiği bir vergi "
+    "kodudur.",
+    "Bordroyu kendi saatlerinle karşılaştır, sonra elinde rakamla gündeme getir: genelde ödenmemiş "
+    "bir saat, almadığın bir molanın düşülmesi ya da yanlış vergi kodu.",
 )
 
 # The reply never names an hour: the pool is the same line for a five, a half five and a six, and
 # "a half-five start" told somebody who said five about a number they never said.
 EARLY_START = (
-    "An early start is decided the night before: bag by the door, clothes out, and lights off "
-    "early rather than catching up at the weekend - the lie-in is what makes the next morning "
-    "worse.",
-    "The people who cope with an early start go to bed early rather than making up for it later. "
-    "The same bedtime on days off, if you can: the lie-in is what makes the next week harder.",
+    "Erken başlangıç bir gece önce kararlaştırılır: çanta kapının yanında, kıyafetler hazır ve "
+    "hafta sonu telafi etmek yerine erken ışıklar kapalı — ertesi sabahı kötüleştiren şey geç "
+    "yatmaktır.",
+    "Erken başlangıçla baş edenler sonradan telafi etmek yerine erken yatarlar. Mümkünse izin "
+    "günlerinde de aynı yatış saati: ertesi haftayı zorlaştıran şey geç yatmaktır.",
 )
 
 A_STANDING_UP = (
-    "Vision going as you stand is usually blood pressure dipping for a second. Go up in two "
-    "stages - sit on the edge, then stand - and get it looked at if it keeps happening or you "
-    "feel faint.",
-    "That is the ordinary stand-up drop in blood pressure. Two stages getting up, water rather "
-    "than coffee first thing, and have it checked if it happens again today.",
+    "Ayağa kalkarken görüşün gitmesi genelde tansiyonun bir an düşmesidir. İki aşamada kalk — "
+    "kenara otur, sonra kalk — ve devam ederse ya da bayılır gibi olursan baktır.",
+    "Bu, ayağa kalkınca olan olağan tansiyon düşmesidir. Kalkarken iki aşama, sabah ilk iş kahve "
+    "yerine su ve bugün yine olursa baktır.",
 )
 
 UNDER_A_YEAR = (
-    "Under a year, the next thing arrives before you have got used to the last one - sitting "
-    "up, then lumps of food, then pulling to stand. Whatever stage they are at will be gone in "
-    "a month.",
-    "That age is mostly a run of small milestones: sitting, then lumps, then pulling up. It "
-    "changes faster than anybody gets comfortable with, so nothing odd lasts.",
+    "Bir yaşın altında sıradaki şey, öncekine alışmadan gelir — oturmak, sonra pütürlü yiyecek, "
+    "sonra tutunup kalkmak. Hangi aşamada olurlarsa olsunlar bir ay içinde geçecek.",
+    "O yaş çoğunlukla küçük kilometre taşlarından oluşur: oturma, sonra pütürlü yiyecek, sonra "
+    "tutunup kalkma. Kimsenin rahat etmesinden hızlı değişir, o yüzden tuhaf bir şey uzun sürmez.",
 )
 
 # A baby and a struggle named in the same line is not a line about milestones: a bottle fight is
@@ -142,12 +139,12 @@ A_FEED_FIGHT = re.compile(
     r"\b(?:fights|fighting|refuses|refusing|refused|wont|won't|keeps?|screams?|screaming|"
     r"cries|howling|colic|colicky|reflux|sick|posset\w*|not taking|turns away)\b", re.I)
 A_FEED_FIGHT_REPLY = (
-    "A feed that is a fight is usually pace, wind or the teat: sit them up, keep the bottle level "
-    "so the milk is in the teat and not pouring in, and stop halfway to burp. If they are still "
-    "fighting it after that, the health visitor is the person to ask.",
-    "Try paced feeding before anything else - upright, bottle level, a pause to burp in the "
-    "middle - and check the teat: too fast a flow makes a baby gulp and pull away. A health "
-    "visitor can watch a feed if it carries on.",
+    "Kavga gibi geçen bir besleme genelde hız, gaz ya da emzik yüzündendir: dik oturt, süt emzikte "
+    "kalsın diye biberonu düz tut, içeri akıtma, ve yarıda durup gazını çıkar. Bundan sonra hâlâ "
+    "direniyorsa sorulacak kişi sağlık ocağı hemşiresidir.",
+    "Her şeyden önce tempolu beslemeyi dene — dik, biberon düz, ortada gaz çıkarma molası — ve "
+    "emziği kontrol et: çok hızlı akış bebeği yutturup iter. Sürerse bir sağlık ocağı hemşiresi bir "
+    "beslemeyi izleyebilir.",
 )
 
 
@@ -207,14 +204,14 @@ van man removal man removals surveyor vet farrier groom
 A_VISIT_CARE = (
     "{Day} then. Is it the usual check, or has something changed since the last one?",
     "Right - {Day}. Do you know what they are coming for, or is it a general check?",
-    "Good to have it in the diary. Is somebody going to be with you for it?",
+    "Ajandada olması iyi. O sırada yanında biri olacak mı?",
     "{Day} it is. Worth writing down the two or three things you want to ask while you think "
     "of them.",
 )
 A_VISIT_TRADE = (
     "Right - {day} then. Are they coming to look at it, or to do the job?",
     "{Day} it is. Is it the same one as last time, or somebody new?",
-    "Good, that's in the diary. Do you have to be in for them, or can they get in?",
+    "Güzel, ajandada. Onlar için evde bulunman mı gerekiyor, yoksa kendileri girebilir mi?",
     "So {day} is the visit. Have they said how long they will be, or is it a wait in all "
     "morning?",
     "{Day} then. Is there anything you need to have ready for them before they get there?",
@@ -223,7 +220,7 @@ A_VISIT_PLACE = (
     "{Day} then. Do you need to be in for them, or can they get in?",
     "Right - {Day}. Have they said what they want to see, or is it just a look round?",
     "{Day} it is. Worth having whatever paperwork they asked about to hand.",
-    "Good. Is it the first time they have been out, or do you know who you are getting?",
+    "Güzel. İlk kez mi dışarı çıkıyorlar, yoksa kimi alacağını biliyor musun?",
 )
 
 
@@ -335,12 +332,12 @@ A_MEDS_SYMPTOM = re.compile(
     r"|dizzy|faint\w*|sick|vomit\w*|temperature|fever|numb|collapse\w*|seizure|fit"
     r"|too many|double|twice the|overdose|took \d|swallow\w*)\b", re.I)
 A_MEDS_CHANGE_REPLY = (
-    "A changed dose or a new tablet usually takes a week or two before you can tell what it is "
-    "doing, so the pharmacist is worth one question: what to expect, and what to do about a "
-    "missed one. They know more about the timing than anybody else on the high street.",
-    "Give it a week or two before you judge it - most medicines take that long to settle - and ask "
-    "the pharmacist about anything that bothers you in between rather than waiting for the next "
-    "appointment. A missed dose is their kind of question too.",
+    "Değişen bir doz ya da yeni bir ilaç, ne yaptığını anlayabilmen için genelde bir iki hafta "
+    "ister, o yüzden eczacıya bir soru sormaya değer: ne beklemelisin ve bir dozu kaçırınca ne "
+    "yapmalısın. Zamanlama konusunda sokaktaki herkesten çok bilirler.",
+    "Değerlendirmeden önce bir iki hafta ver — çoğu ilacın oturması o kadar sürer — ve bu arada "
+    "seni rahatsız eden bir şeyi bir sonraki randevuyu beklemek yerine eczacıya sor. Kaçırılan doz "
+    "da onların soru türüdür.",
 )
 
 # A subject on its own and nothing else. People type "cv", "pension", "car insurance",
@@ -364,29 +361,29 @@ A_SUBJECT_FAMILY = (
     # turns on the rate you can get now", which is a lender's question about a rate. Life cover
     # is the amount, the term and what it pays out, so it reads with the insurance family below.
     (re.compile(r"\b(?:mortgages?|remortgag\w*|re-?mortgag\w*)\b"), (
-        "A remortgage turns on the rate you can get now against the one you are on, plus the fee "
-        "on top. Your lender's own figures and a broker's quote are the two to put side by side. "
-        "Is this the borrowing side, picking a deal, or a letter from a lender?",
-        "Mortgage paperwork comes down to the offer, the terms and the early repayment charge, "
-        "and the pack they sent has each one written out. What are you trying to pin down - the "
-        "amount, the deal, or something you have been sent?",
+        "Yeniden finansman, şu an alabildiğin oranın mevcut oranına karşılığına ve üstüne ücretine "
+        "bağlı. Bankanın kendi rakamlarıyla bir aracının teklifini yan yana koymak gerek. Bu borç "
+        "tarafı mı, anlaşma seçmek mi, yoksa bankadan gelen bir mektup mu?",
+        "İpotek evrakı teklife, koşullara ve erken ödeme cezasına dayanır ve gönderdikleri pakette "
+        "her biri yazılıdır. Neyi netleştirmeye çalışıyorsun — tutarı mı, anlaşmayı mı, yoksa sana "
+        "gönderilen bir şeyi mi?",
     )),
     (re.compile(r"\b(?:pensions?|state pension|workplace pension|company pension|personal "
                 r"pension|annuit\w+)\b"), (
-        "Pensions split into the state one, a workplace pot and one you may have lost track of, "
-        "and each has its own place to look: the state forecast comes off your National "
-        "Insurance record, and a workplace pot sends a statement each year. Which one is yours?",
-        "A pension question is usually about how much is in it, when it can be taken, or what it "
-        "is invested in, and the statement answers the first. Is this one you are paying into "
-        "now, one you are about to draw, or one you are trying to find?",
+        "Emeklilik devlet emekliliği, işyeri birikimi ve izini kaybetmiş olabileceğin bir birikim "
+        "olarak ayrılır ve her birinin bakılacak kendi yeri var: devlet tahmini sosyal güvenlik "
+        "kaydından gelir ve işyeri birikimi her yıl bir ekstre gönderir. Hangisi seninki?",
+        "Bir emeklilik sorusu genelde içinde ne kadar olduğu, ne zaman çekilebileceği ya da neye "
+        "yatırıldığıyla ilgilidir ve ekstre birincisini cevaplar. Bu şu an ödeme yaptığın mı, "
+        "çekmek üzere olduğun mu, yoksa bulmaya çalıştığın mı?",
     )),
     (re.compile(r"\b(?:council tax|energy bills?|electric(?:ity)? bills?|gas bills?|water "
                 r"bills?|utility bills?|bills?)\b"), (
-        "A bill comes down to the reading it was worked out from, the tariff you are on and any "
-        "discount you are owed, and your supplier's account page shows all three for your "
-        "address. Is it the amount that looks wrong, or more than you can carry this month?",
-        "Energy, water and council tax each have their own account page and their own discount "
-        "scheme, and the reading behind the figure is printed on the bill. Which bill is it?",
+        "Bir fatura hesaplandığı okumaya, bulunduğun tarifeye ve hak ettiğin indirime dayanır ve "
+        "tedarikçinin hesap sayfası adresin için üçünü de gösterir. Yanlış görünen tutar mı, yoksa "
+        "bu ay taşıyamayacağın kadar mı?",
+        "Elektrik, su ve emlak vergisinin her birinin kendi hesap sayfası ve kendi indirim düzeni "
+        "var ve rakamın arkasındaki okuma faturada basılıdır. Hangi fatura?",
     )),
     # The two-word forms come before the bare "tax": the engine takes the first alternative
     # that matches at a position, so "tax code" would otherwise leave "code" behind and fall
@@ -396,29 +393,28 @@ A_SUBJECT_FAMILY = (
     # question is usually about how much is in it", which is a pot they are not.
     (re.compile(r"\b(?:tax returns?|tax codes?|tax rebates?|tax refunds?|self[- ]assessment|"
                 r"p45s?|p60s?|tax|taxes|hmrc)\b"), (
-        "Tax codes, returns and rebates are all worked out from your own record, and HMRC's "
-        "personal tax account shows what they hold for you. Is it what you owe, something you "
-        "can claim, or the form itself?",
-        "A tax question is usually about what you owe, what you can claim back, or the form "
-        "itself, and the record behind it is yours to see. Is this a first return, or one you "
-        "have done before and something has changed?",
+        "Vergi kodları, beyannameler ve iadeler hep kendi kaydından hesaplanır ve vergi dairesinin "
+        "kişisel vergi hesabı senin adına tuttuklarını gösterir. Borçlu olduğun mu, talep "
+        "edebileceğin bir şey mi, yoksa formun kendisi mi?",
+        "Bir vergi sorusu genelde ne kadar borçlu olduğun, neyi geri alabileceğin ya da formun "
+        "kendisiyle ilgilidir ve arkasındaki kayıt senin görebileceğindir. Bu ilk beyanname mi, "
+        "yoksa daha önce yaptığın ve bir şeyin değiştiği bir tane mi?",
     )),
     (re.compile(r"\b(?:life insurance|life cover|term insurance|car insurance|home insurance|"
                 r"contents insurance|travel insurance|insurance|insurances)\b"), (
-        "An insurance question comes down to what is covered, the excess, and what you had to "
-        "tell them, and all three are in the policy wording they sent you. Is it what it covers, "
-        "what it costs, or a claim you are in the middle of?",
-        "The cover, the excess and the exclusions are the three that decide an insurance "
-        "question, and the wording you were sent names all three. Is this a quote, a claim, or "
-        "something you are not sure you have to declare?",
+        "Bir sigorta sorusu neyin kapsandığına, muafiyete ve onlara neyi bildirmen gerektiğine "
+        "dayanır ve üçü de sana gönderdikleri poliçe metnindedir. Neyi kapsadığı mı, neye mal "
+        "olduğu mu, yoksa ortasında olduğun bir hasar mı?",
+        "Teminat, muafiyet ve hariç tutulanlar bir sigorta sorusunu belirleyen üç şeydir ve sana "
+        "gönderilen metin üçünü de adlandırır. Bu bir teklif mi, bir hasar mı, yoksa beyan etmen "
+        "gerekip gerekmediğinden emin olmadığın bir şey mi?",
     )),
     (re.compile(r"\b(?:cv|cvs|curriculum vitae|cover letters?|resume|job applications?)\b"), (
-        "A CV is read in about a minute, so the last job, what you did in it and one line of what "
-        "came of it do most of the work. Is it what to put in, what to cut, or shaping it for one "
-        "advert?",
-        "For most jobs one page and the recent years are enough, and the advert tells you which "
-        "of your jobs it wants first. Is this starting one from nothing, or reworking one you "
-        "already have?",
+        "Bir CV yaklaşık bir dakikada okunur, o yüzden son iş, onda ne yaptığın ve bir satır sonucu "
+        "işin çoğunu yapar. Neyi koyacağın mı, neyi çıkaracağın mı, yoksa tek bir ilana göre "
+        "şekillendirmek mi?",
+        "Çoğu iş için bir sayfa ve son yıllar yeter ve ilan hangi işini önce istediğini söyler. Bu "
+        "sıfırdan bir tane başlatmak mı, yoksa elindekini yeniden düzenlemek mi?",
     )),
     # Only the words that mean self-assembly. A "wardrobe" or "bookcase" on its own is a piece of
     # furniture somebody may be moving, selling or measuring, and "is it what should be in the
@@ -426,31 +422,31 @@ A_SUBJECT_FAMILY = (
     # about, so the line has to say flat pack or the shop that sells them.
     (re.compile(r"\b(?:flat[- ]?pack\w*|flatpack\w*|ikea|self[- ]assembly|assembl(?:y|ing)|"
                 r"billy bookcase)\b"), (
-        "Flat pack goes together in the order the sheet gives, and the parts are lettered, so a "
-        "part missing from the box is usually a letter you have not got to yet. Which bit - the "
-        "parts, the instructions, or getting it square on the wall?",
-        "With flat pack the sheet is the authority: parts are lettered, and the fixings are in a "
-        "bag with a count on it. Is it what should be in the box, the order, or one step that is "
-        "not going in?",
+        "Demonte mobilya kâğıdın verdiği sırayla birleşir ve parçalar harflidir, o yüzden kutuda "
+        "eksik bir parça genelde henüz gelmediğin bir harftir. Hangisi — parçalar mı, talimatlar "
+        "mı, yoksa duvara düz asmak mı?",
+        "Demonte mobilyada kâğıt otoritedir: parçalar harflidir ve bağlantı elemanları üzerinde "
+        "sayı yazan bir torbadadır. Kutuda ne olması gerektiği mi, sıra mı, yoksa tutmayan bir adım "
+        "mı?",
     )),
     (re.compile(r"\b(?:woodworm|wood worm|damp|fence|fencing|guttering|boiler service|"
                 r"loft insulation)\b"), (
-        "Damp, woodworm and a leaking gutter are usually one job with a cause above it, and a "
-        "trade tells you which in one visit. Is it what it is, how to treat it yourself, or who "
-        "to get in?",
-        "The cause is usually higher up than the symptom - a gutter, a roof edge, a bridged "
-        "damp course - so a photo from outside is worth taking first. Is it a job you want to do "
-        "yourself, or one for somebody with the right kit?",
+        "Rutubet, ahşap kurdu ve akan bir oluk genelde yukarısında bir sebebi olan tek bir iştir ve "
+        "bir usta bir ziyarette hangisi olduğunu söyler. Ne olduğu mu, kendin nasıl tedavi edeceğin "
+        "mi, yoksa kimi çağıracağın mı?",
+        "Sebep genelde belirtiden daha yukarıdadır — bir oluk, bir çatı kenarı, köprülenmiş bir "
+        "rutubet yalıtımı — o yüzden önce dışarıdan bir fotoğraf çekmeye değer. Kendin yapmak "
+        "istediğin bir iş mi, yoksa doğru ekipmanı olan biri için mi?",
     )),
     # The words here are the ones that can only be about a culture or a ferment. "bread" and
     # "stock" are not: a loaf is a recipe the knowledge base has, and a stock can be soup, a
     # shop's stock or livestock, so a question about what is feeding it would be a guess.
     (re.compile(r"\b(?:sourdough|yoghurt|yogurt|kefir|kombucha|kimchi|ferment\w*|"
                 r"starter culture)\b"), (
-        "A ferment is alive, so the look and the smell of it tell you more than the clock does. "
-        "Is this getting one going from nothing, or one that has stopped working?",
-        "A starter is flour and water and time, and what it does in the jar is the whole "
-        "report. Is it the first few days, or the baking side of it?",
+        "Bir maya canlıdır, o yüzden görünüşü ve kokusu sana saatten fazlasını söyler. Bu sıfırdan "
+        "bir tane başlatmak mı, yoksa çalışmayı bırakmış bir tane mi?",
+        "Bir maya un, su ve zamandır ve kavanozda yaptığı şey bütün rapordur. Bu ilk birkaç gün mü, "
+        "yoksa pişirme tarafı mı?",
     )),
     # A bare `formula` is a guess: it is a baby's or a spreadsheet's. It takes a feeding word
     # with it before this family can say "with a baby it is usually readiness that decides it".
@@ -458,27 +454,27 @@ A_SUBJECT_FAMILY = (
                 r"(?:baby|infant|first|stage\s+\d|ready[- ]made|powdered)\s+formula|"
                 r"formula\s+(?:milk|feed|feeds|feeding))"
                 r"(?:\s+(?:advice|help))?\b"), (
-        "With a baby it is usually readiness that decides the timing, and the signs show before "
-        "anything needs doing. Is this when to start, or what to do now it has started?",
-        "Most of these come down to what the child is doing already rather than the calendar. Is "
-        "it the timing you are unsure of, or something that is already not working?",
+        "Bir bebekte zamanlamayı genelde hazır olma belirler ve işaretler bir şey yapılması "
+        "gerekmeden önce görünür. Bu ne zaman başlanacağı mı, yoksa başladıktan sonra ne yapılacağı "
+        "mı?",
+        "Bunların çoğu takvime değil çocuğun zaten ne yaptığına dayanır. Emin olmadığın zamanlama "
+        "mı, yoksa zaten işe yaramayan bir şey mi?",
     )),
     # A warning light is its own subject: the handbook names the light and a garage reads the
     # code, while an MOT is a date and a price. One pool cannot fit both, so it gets its own.
     (re.compile(r"\b(?:warning light|warning lights|engine light|light on the dash)\b"), (
-        "The handbook has a page for every light on the dash and says which ones mean stop now, "
-        "and a garage can read the code behind it in minutes. Which light is it, and is the car "
-        "still driving normally?",
-        "Every light on that dash has one meaning for your model, printed in the handbook, and "
-        "the code behind it is what a garage plugs in to read. Is it on all the time, or only "
-        "now and then?",
+        "Kılavuzda gösterge panelindeki her ışık için bir sayfa var ve hangilerinin hemen dur "
+        "anlamına geldiğini söyler, bir servis de arkasındaki kodu dakikalar içinde okur. Hangi "
+        "ışık ve araba hâlâ normal gidiyor mu?",
+        "O paneldeki her ışığın senin modelin için tek bir anlamı vardır, kılavuzda basılıdır ve "
+        "arkasındaki kod servisin takarak okuduğu şeydir. Sürekli mi yanıyor, yoksa ara sıra mı?",
     )),
     (re.compile(r"\b(?:mot|mots|car service|bike chains?|brakes?|clutch)\b"), (
-        "An MOT is the safety check and a service is the upkeep, and the garage's sheet lists "
-        "what each one covers for your car. Is it the date, the price, or doing it at home?",
-        "The garage's own sheet says what a check or a repair covers and what it charges, and the "
-        "handbook says how often the maker wants each one. Is it whether it needs doing, what it "
-        "should cost, or how long the car will be off the road?",
+        "Muayene güvenlik kontrolüdür ve bakım düzenli tutumdur, servisin föyü her birinin senin "
+        "araban için neyi kapsadığını listeler. Tarih mi, fiyat mı, yoksa evde yapmak mı?",
+        "Servisin kendi föyü bir kontrolün ya da tamirin neyi kapsadığını ve ne aldığını söyler, "
+        "kılavuz da üreticinin her birini ne sıklıkla istediğini söyler. Gerekip gerekmediği mi, ne "
+        "tutması gerektiği mi, yoksa arabanın ne kadar yolda olmayacağı mı?",
     )),
     # A bare `renewal` or `renewing` is not a family word: it could be a passport, a season
     # ticket, a licence or a car insurance. It says passport only with the thing being renewed
@@ -491,26 +487,24 @@ A_SUBJECT_FAMILY = (
                 r"(?:passport|licence|license|visa)|"
                 r"passports?|visas?|driving licences?|driving license|licences?|license|"
                 r"provisional)\b"), (
-        "A renewal runs off your old document and a photo that meets the rules, and the official "
-        "site takes you through the rest. Is this applying, renewing, or how long it takes?",
-        "The form is the same one every time; what changes is the photo and what you have to "
-        "send with the old document. Is it the form, the timing, or what they will want from "
-        "you?",
+        "Yenileme eski belgenden ve kurallara uyan bir fotoğraftan gider, resmî site gerisinde sana "
+        "yol gösterir. Bu başvurmak mı, yenilemek mi, yoksa ne kadar sürdüğü mü?",
+        "Form her seferinde aynıdır; değişen fotoğraf ve eski belgeyle birlikte göndermen "
+        "gerekenlerdir. Form mu, zamanlama mı, yoksa senden ne isteyecekleri mi?",
     )),
     (re.compile(r"\b(?:childcare|nursery|childmind\w*|childminder|wrap[- ]around care|"
                 r"after[- ]school club)\b"), (
-        "Nursery places are booked months ahead and the inspection report for each one is "
-        "public, so the visit and the report are what decide it. Is it the cost, finding a "
-        "place, or what they will actually do with them?",
-        "A childminder and a nursery are held to the same inspection, and the report says what "
-        "the last visit found. Is this choosing the place, or the money side of it?",
+        "Kreş yerleri aylar önceden ayarlanır ve her biri için denetim raporu kamuya açıktır, o "
+        "yüzden ziyaret ve rapor belirler. Ücret mi, yer bulmak mı, yoksa onlarla gerçekte ne "
+        "yapacakları mı?",
+        "Bir çocuk bakıcısı ve bir kreş aynı denetime tabidir ve rapor son ziyaretin ne bulduğunu "
+        "söyler. Yeri seçmek mi, yoksa para tarafı mı?",
     )),
     (re.compile(r"\b(?:first aid|first[- ]aid|a first aid kit|resuscitat\w+|cpr)\b"), (
-        "First aid is the same few steps every time - danger, response, breathing, then help - "
-        "and a course is where the practice comes from. Is this a situation you are in now, or "
-        "getting ready for one?",
-        "The steps are the easy part; doing them on a person is what a course gives you. Is it "
-        "now, or the kit and the course?",
+        "İlk yardım her seferinde aynı birkaç adımdır — tehlike, tepki, solunum, sonra yardım — ve "
+        "pratik bir kurstan gelir. Şu an içinde olduğun bir durum mu, yoksa birine hazırlanmak mı?",
+        "Adımlar kolay kısmı; onları bir insan üzerinde yapmak kursun verdiği şeydir. Şimdi mi, "
+        "yoksa çanta ve kurs mu?",
     )),
 )
 

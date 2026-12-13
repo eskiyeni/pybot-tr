@@ -89,15 +89,16 @@ A_NAMED_FOOD = re.compile(
     r"sausages|fish|salmon|potato|potatoes|egg|eggs|rice|pasta|bread|cake|pastry|pie|"
     r"casserole|stew|chops|chop|brisket|shoulder|leg|breast|thigh|fillet|kettle)\b", re.I)
 COOKING_TIME_SHAPES = {
-    "oven": "Time depends on what it is and how heavy: a chicken is about 20 minutes per 500g plus "
-            "20 minutes at 190C, and a joint of beef 15 to 25 minutes per 500g once it has browned. "
-            "Tell me which it is and how much it weighs, and I'll do the sum.",
-    "boil": "Boiling time depends on what they are: eggs are 6 minutes from boiling water for a "
-            "runny yolk and 9 to 10 for a hard one. Tell me what it is and I'll narrow it down.",
+    "oven": "Süre ne olduğuna ve ne kadar ağır olduğuna bağlı: bir tavuk 500 gram başına yaklaşık "
+            "20 dakika artı 190 derecede 20 dakika, bir dana eti parçası kızardıktan sonra 500 gram "
+            "başına 15-25 dakika. Hangisi olduğunu ve ne kadar ağırlıkta olduğunu söyle, hesabı "
+            "yapayım.",
+    "boil": "Haşlama süresi ne olduklarına bağlı: yumurta kaynayan sudan akısı için 6 dakika, katı "
+            "için 9-10 dakika. Ne olduğunu söyle, daraltayım.",
     # "cook" says neither oven nor pan, so both rules are named rather than one being picked.
-    "either": "Time depends on the food and how it is cooked: a chicken is about 20 minutes per "
-              "500g plus 20 minutes at 190C in the oven, and eggs are 6 minutes from boiling "
-              "water for a runny yolk. Tell me what it is and how you are cooking it.",
+    "either": "Süre yemeğe ve nasıl pişirildiğine bağlı: bir tavuk fırında 500 gram başına yaklaşık "
+              "20 dakika artı 190 derecede 20 dakika, yumurta ise kaynayan sudan akısı için 6 "
+              "dakika. Ne olduğunu ve nasıl pişirdiğini söyle.",
 }
 A_COOKING_ASK = re.compile(
     r"\b(?:cook|cooking|cooked|roast|roasting|bake|baking|boil|boiling|fry|frying|grill|oven|"
