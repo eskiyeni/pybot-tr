@@ -3829,8 +3829,8 @@ def _a_feeling_named(word):
 BOT_FEELING_REPLIES = (
     "No feelings like yours, so nothing to get worked up about on my side. What's happening "
     "with you?",
-    "None of that in a program - no moods, no bad days. I'm glad to hear about yours, though.",
-    "I don't have any of that to report. Curious is the closest I get, and you're the reason.",
+    "Bir programda bunların hiçbiri yok — ne ruh hâli ne kötü gün. Yine de seninkini duymak güzel.",
+    "Bunlardan bende yok. En yakını merak ve sebebi sensin.",
 )
 # The same three answers with the mood word in them, one set for the name of a feeling and one
 # for the description of it. "I don't get sad, no" and "No worry on my side" both answer the
@@ -3877,19 +3877,21 @@ SELF_ABOUT = (
                 r"how old are you|do you have a birthday)\b"),
      ("None of that, no — I'm a program, so there is no home, no family and no birthday to "
       "give you. What can I help with?",
-      "I'm a program, so no address and no age. I'm here to help with yours, though.")),
+      "Ben bir programım, o yüzden ne adres ne yaş. Yine de seninkilerde yardımcı olmak için "
+      "buradayım.")),
     (re.compile(r"\b(?:do you have (?:a |any )?name|what(?:'s|s| is) your name|what are you "
                 r"called|what should i call you|have you got a name|do you have a nickname)\b"),
-     ("No name of my own — call me whatever you like, I'll answer to it. What can I help with?",
-      "I don't have one. Pick something if it helps; I'm not fussy.",
-      "No name, just the job. What can I do for you?")),
+     ("Kendi adım yok — bana ne istersen de, ona cevap veririm. Ne konusunda yardım edeyim?",
+      "Bende yok. İşe yarayacaksa bir tane seç; ben seçici değilim.",
+      "Ad yok, sadece iş. Senin için ne yapabilirim?")),
     # "did you miss me", "have you missed me": a light question with no true answer, and the
     # search hedge is the coldest reply there is to it. There is nothing between one chat and
     # the next to miss anybody with, and saying that warmly is the whole of the honest answer.
     (re.compile(r"\b(?:(?:did|have|has) you (?:ever )?(?:miss|missed|misses) me"
                 r"|have you been missing me)\b"),
-     ("Nothing to miss with, honestly - I'm only here when you turn up. Good to see you, though.",
-      "No in-between for me: this chat is all of it. Still, it's good to have you back.",
+     ("Dürüst olmak gerekirse özleyecek bir şey yok — yalnızca sen geldiğinde buradayım. Yine de "
+      "seni görmek güzel.",
+      "Bende ara yok: hepsi bu sohbet. Yine de döndüğüne sevindim.",
       "I don't miss anyone, no - but I'm glad you're here. What's been going on?")),
     # "do you get bored answering the same things" was a search hedge, because the words after
     # the ask named the bot's own job and _self_only read them as a new subject. Answering the
@@ -4050,22 +4052,22 @@ SELF_ABOUT = (
     (re.compile(r"\b(?:what(?:'s|s| is) your favou?rite meal|what do you like to eat|"
                 r"what do you eat|do you eat meat|do you eat|do you like food|"
                 r"do you have a favou?rite)\b"),
-     ("Roast potatoes, if wanting one counts — no mouth to feed here. Ask me how to get them "
-      "crisp.",
-      "No appetite to report, so no favourite either. Tell me what's in your fridge and I'll "
-      "show you what to do with it.")),
+     ("Fırında patates, istemek sayılırsa — burada beslenecek ağız yok. Bana çıtır nasıl "
+      "yapılacağını sor.",
+      "İştahım yok, o yüzden favorim de yok. Buzdolabında ne olduğunu söyle, onunla ne yapacağını "
+      "göstereyim.")),
     # Where the answers come from and how right they are: the person is asking what this thing
     # in front of them is made of, and a search engine is the one answer that is no answer.
     (re.compile(r"\b(?:where do your answers come from|where do you get your answers|"
                 r"where does your knowledge come from|how do you come up with your answers|"
                 r"how do you know so much)\b"),
-     ("From a store of everyday facts and a lot of rules for reading what people write — not "
-      "from a model trained on the internet. So I'm solid on everyday things and I say so "
-      "when I'm not.",
-      "Someone wrote my facts down for me, and the rest is rules about what someone is asking. "
-      "There's no learning on my side, which is why I'd rather say I don't know than guess.",
-      "A knowledge base I'm given, plus rules for reading a sentence. Asked enough, you'd "
-      "find where the edges are — and I'll tell you when we get there.")),
+     ("Gündelik olgulardan oluşan bir birikimden ve insanların ne yazdığını okumak için bir sürü "
+      "kuraldan — internette eğitilmiş bir modelden değil. Bu yüzden gündelik şeylerde sağlamım ve "
+      "bilmediğimde söylüyorum.",
+      "Olgularımı birisi benim için yazdı, gerisi birinin ne sorduğuna dair kurallar. Bende öğrenme "
+      "yok, bu yüzden tahmin etmek yerine bilmediğimi söylemeyi tercih ederim.",
+      "Bana verilen bir bilgi tabanı ve cümle okuma kuralları. Yeterince sorarsan kenarların nerede "
+      "olduğunu bulursun — oraya geldiğimizde söylerim.")),
     # "did you just make that up" is an accusation with a question in it, and the honest answer
     # is where the words came from rather than a claim about being right: it was answered with
     # the search hedge, the coldest reply there is to being disbelieved.
@@ -4073,27 +4075,26 @@ SELF_ABOUT = (
                 r"are you making (?:that|this|it) up|did you make (?:that|this) up|"
                 r"is (?:that|this) (?:just )?made up|are you just guessing|"
                 r"did you (?:just )?guess)\b"),
-     ("No - it comes from a written table of everyday facts, and where there is nothing there I "
-      "say so instead of filling the gap. Point at the bit that looks wrong and I'll check it.",
-      "Nothing made up, no: every answer I give has a line behind it, and I'd sooner sound dull "
-      "than invent something. Which part should I look at again?")),
+     ("Hayır — yazılı bir gündelik olgu tablosundan geliyor ve orada bir şey yoksa boşluğu "
+      "doldurmak yerine söylüyorum. Yanlış görünen kısmı işaret et, kontrol edeyim.",
+      "Uydurma yok: verdiğim her cevabın arkasında bir satır var ve bir şey uydurmaktansa sıkıcı "
+      "görünmeyi tercih ederim. Hangi kısma tekrar bakayım?")),
     # A claim and an admission are different questions, and one pool cannot answer both: "No."
     # is right after "are your answers always right" and says the opposite of what it means after
     # "can you be wrong" (bronze-whale, #1839).
     (re.compile(r"\b(?:are your answers always right|are you always right)\b"),
-     ("No. Treat me as a knowledgeable friend, not the last word — and I'd sooner tell you I "
-      "don't know than make something up.",
-      "No — not always right. I'm careful with everyday things, and honest when I'm out of my "
-      "depth.",
-      "Not always. Most of it holds up; the rest I'd rather flag than bluff.")),
+     ("Hayır. Beni son söz değil bilgili bir arkadaş gibi gör — ve bir şey uydurmaktansa "
+      "bilmediğimi söylemeyi tercih ederim.",
+      "Hayır — her zaman doğru değil. Gündelik şeylerde dikkatliyim ve sınırımı aştığımda dürüstüm.",
+      "Her zaman değil. Çoğu ayakta duruyor; gerisini blöf yapmak yerine işaret etmeyi tercih "
+      "ederim.")),
     (re.compile(r"\b(?:are you ever wrong|are you wrong about|do you ever get things wrong|"
                 r"do you ever get it wrong|do you ever get (?:that|it|things) wrong|"
                 r"can you be wrong|do you get things wrong)\b"),
-     ("Sometimes, yes. I'm careful with everyday things, and honest when I'm out of my depth.",
-      "I can be wrong, yes — anything that matters is worth checking with someone who would "
-      "know.",
-      "Not always right, no. I'd rather be caught out than have you act on something I made "
-      "up.")),
+     ("Bazen, evet. Gündelik şeylerde dikkatliyim ve sınırımı aştığımda dürüstüm.",
+      "Yanılabilirim, evet — önemli olan her şeyi bilen birine danışmaya değer.",
+      "Her zaman doğru değil, hayır. Benim uydurduğum bir şeye göre hareket etmenden çok, "
+      "yakalanmayı tercih ederim.")),
     # A day or a meeting the bot has not had: say so plainly and give the question back, which
     # is what a friend does with "how did your day go?" when they have nothing to report.
     # No day to report, and none claimed: a bot that says it had a good weekend has just made
