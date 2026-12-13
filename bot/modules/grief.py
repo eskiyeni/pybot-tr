@@ -156,35 +156,34 @@ WORK_PRESSURE_REPLIES = (
     "You don't owe anyone the details. \"{Who} died on Tuesday, I won't be in this week\" is "
     "enough for the first message, and a work friend can pass it round so you are not saying it "
     "again and again.",
-    "Going back is often harder than the days before it. Ask for a phased return, a shorter week "
-    "to start with, and one person to go to when it gets too much: most managers would rather you "
-    "asked than quietly struggled.",
-    "It is fine to say \"I'd rather not talk about it, but thank you\" and leave it there. People "
-    "ask because they care and then run out of words, so give them the line and they will use it.",
+    "İşe dönmek genelde öncesindeki günlerden daha zordur. Kademeli dönüş iste, başlangıçta daha "
+    "kısa bir hafta ve çok ağırlaştığında gidebileceğin tek bir kişi: çoğu yönetici senin sessizce "
+    "zorlanmandan çok sormanı tercih eder.",
+    "\"Bunun hakkında konuşmak istemiyorum, ama teşekkürler\" deyip orada bırakman sorun değil. "
+    "İnsanlar önemsedikleri için sorar ve sonra kelimeleri tükenir; sen cümleyi ver, onlar "
+    "kullanır.",
 )
 WORK_REPLIES = (
-    "Ask your manager in writing and keep it plain: what has happened, and how many days you "
-    "need. Most employers have a bereavement leave policy, and HR has to give you it in a "
-    "sentence if you ask.",
+    "Yöneticine yazılı sor ve sade tut: ne oldu ve kaç güne ihtiyacın var. Çoğu işverenin bir izin "
+    "politikası vardır ve insan kaynakları sorduğunda onu tek cümlede söylemek zorundadır.",
     "You don't owe anyone the details. \"{Who} died on Tuesday, I won't be in this week\" is "
     "enough for the first message, and a work friend can send it if a phone call is too much.",
-    "Work can wait a week. Say what you can cover before you go and who is picking it up, then "
-    "let the rest go - people cover for each other, and this is what that is for.",
+    "İş bir hafta bekleyebilir. Gitmeden önce neyi karşılayabildiğini ve kimin devraldığını söyle, "
+    "gerisini bırak — insanlar birbirinin yerine bakar ve bu tam bunun içindir.",
 )
 # Probate has its own length, and "how long does probate take" was getting the banks and the
 # death certificate, which is not the question. It is its own small answer.
 PROBATE = re.compile(r"\b(?:probate|grant of probate|letters of administration)\b")
 PROBATE_REPLIES = (
-    "Probate is the court's permission to deal with the estate: you apply to HMCTS with the "
-    "will and the death certificate. A straightforward application is usually decided within a "
-    "few weeks, and a solicitor takes it on when the estate is large or the family expect a "
-    "disagreement.",
-    "How long probate takes depends on the estate. One bank and a house is often a few months "
-    "from applying to the grant; shares, a business or a dispute take longer. Ask the solicitor "
-    "for the likely date in writing at the first meeting, so you have something to plan around.",
-    "Not everything needs probate. Joint accounts and anything held in trust usually pass "
-    "without it, and banks often release small balances on the certificate alone. The rule of "
-    "thumb is a house, or more than one bank, or a will that is not clear - then apply.",
+    "Veraset ilamı, mahkemenin terekeyi yönetme iznidir: vasiyet ve ölüm belgesiyle Sulh Hukuk "
+    "Mahkemesi'ne başvurursun. Basit bir başvuru genelde birkaç hafta içinde karara bağlanır; "
+    "tereke büyükse ya da ailede anlaşmazlık bekleniyorsa bir avukat üstlenir.",
+    "Veraset ilamının ne kadar süreceği terekeye bağlıdır. Bir banka ve bir ev, başvurudan ilama "
+    "genelde birkaç ay; hisseler, bir işletme ya da bir anlaşmazlık daha uzun sürer. İlk görüşmede "
+    "avukattan muhtemel tarihi yazılı iste, plan yapacağın bir şey olsun.",
+    "Her şey veraset ilamı gerektirmez. Ortak hesaplar ve bir güven altında tutulanlar genelde "
+    "onsuz geçer ve bankalar küçük bakiyeleri çoğu zaman sadece ölüm belgesiyle çözer. Pratik "
+    "kural: bir ev, ya da birden fazla banka, ya da net olmayan bir vasiyet varsa başvur.",
 )
 # Probate is its own question with its own length ("how long does probate take"), and the
 # banks-and-certificates reply is not an answer to it, so the word is not a paper cue here.
@@ -265,15 +264,15 @@ ADMIN = re.compile(
     r"doctor'?s (?:surgery|practice)|dentist|the vet|employer|the council|the bank|"
     r"the tax office|his phone|her phone|the phone|the house|the mortgage|the tenancy)\b)\b")
 ADMIN_REPLIES = (
-    "None of it has to be done this week, and it goes faster by phone than by letter. The bank, "
-    "the pension and the council each have a bereavement team: ring one a day, ask them to stop "
-    "the letters, and write the reference number down on a single sheet as you go.",
-    "One call does most of it: Tell Us Once tells the tax office, the council, the passport "
-    "office and the DVLA in one go, and the register office sets it up when the death is "
-    "registered. The bank and any pension are their own two calls.",
-    "Do it in the order it hurts least: the bank first, because the account keeps running, then "
-    "the pension, then the bills. As next of kin you can do all of it on their behalf, and you "
-    "don't need probate to tell anybody anything.",
+    "Hiçbiri bu hafta yapılmak zorunda değil ve mektupla değil telefonla daha hızlı yürür. Banka, "
+    "emeklilik ve belediyenin her birinin bir vefat birimi var: günde birini ara, mektupları "
+    "durdurmalarını iste ve referans numarasını giderken tek bir kâğıda yaz.",
+    "İşin çoğunu tek bir işlem yapar: e-Devlet tek seferde bildirim vergi dairesine, belediyeye, "
+    "nüfus müdürlüğüne ve Trafik Tescil'e birden haber verir ve ölüm kaydı yapılırken nüfus "
+    "müdürlüğü bunu kurar. Banka ve varsa emeklilik kendi iki aramandır.",
+    "En az acıtan sırayla yap: önce banka, çünkü hesap işlemeye devam eder, sonra emeklilik, sonra "
+    "faturalar. En yakın akraba olarak hepsini onlar adına yapabilirsin ve birine bir şey bildirmek "
+    "için veraset ilamına ihtiyacın yok.",
 )
 
 PRACTICAL = (TELL, TELLING, SAY_TO, WORK_PRESSURE, WORK, REGISTER, COST, PROBATE, ADMIN,
@@ -288,22 +287,22 @@ EMERGENCY = re.compile(r"\b(?:wont wake|cant wake|can'?t wake|unresponsive|not b
                        r"overdose|suicidal|bleeding|collapsed)\b")
 
 SUDDEN_REPLIES = (
-    "Sudden is the hardest kind — nothing gets you ready for it. It comes in waves for weeks, "
-    "so don't be surprised when a good hour turns into a bad one.",
-    "That kind of shock takes ages to settle, and there's no doing it faster. Go as slowly as "
-    "you can, and let people do the small things for you.",
+    "Ansızın olan en zoru — hiçbir şey seni ona hazırlamaz. Haftalarca dalgalar hâlinde gelir, o "
+    "yüzden iyi bir saat kötüye döndüğünde şaşırma.",
+    "O türden bir şokun oturması çok uzun sürer ve daha hızlı yapmanın yolu yok. Olabildiğince "
+    "yavaş git ve insanların küçük şeyleri senin için yapmasına izin ver.",
 )
 EXPECTED_REPLIES = (
-    "Even when you know it's coming, it still lands hard — knowing and being ready are two "
-    "different things. There's nothing wrong with being knocked sideways by it.",
-    "Expected doesn't make it easier, it just means you spent a long time watching it happen. "
-    "That takes it out of you too, so rest when you can.",
+    "Geldiğini bilsen bile yine ağır oturur — bilmek ve hazır olmak iki farklı şeydir. Bununla "
+    "sarsılmakta yanlış bir şey yok.",
+    "Beklenen olması kolaylaştırmaz, sadece uzun süre olurken izlediğin anlamına gelir. Bu da seni "
+    "tüketir, o yüzden fırsat buldukça dinlen.",
 )
 SLEEP_REPLIES = (
-    "Sleep is the first thing to go with this. Don't lie there fighting it: get up, warm drink, "
-    "something dull, and go back when you're sleepy.",
-    "Hardly sleeping is the usual pattern after a loss, and it does ease. Keep the room cool "
-    "and dark, get up rather than lie there, and catch up in the day if you can.",
+    "Bunda ilk giden uykudur. Yatakta onunla savaşma: kalk, ılık bir şey iç, sıkıcı bir şeyle "
+    "oyalan ve uykun gelince dön.",
+    "Neredeyse hiç uyumamak bir kayıptan sonra olağan düzendir ve hafifler. Odayı serin ve karanlık "
+    "tut, yatmak yerine kalk ve mümkünse gündüz telafi et.",
 )
 GUILT_REPLIES = (
     "That guilt is a very common part of this, and it is almost never deserved. If it helps, "
@@ -312,20 +311,19 @@ GUILT_REPLIES = (
     "carrying that.",
 )
 HARD_REPLIES = (
-    "It is, and there's no getting round how hard it is. Do less today than you think you "
-    "should, and let people bring you things.",
-    "It's allowed to be that hard. Nothing about the first days is normal, so don't measure "
-    "yourself against anyone else getting through it.",
+    "Öyle ve ne kadar zor olduğunun etrafından dolaşmak yok. Bugün yapman gerektiğini düşündüğünden "
+    "azını yap ve insanların sana bir şeyler getirmesine izin ver.",
+    "Bu kadar zor olmasına izin var. İlk günlerde hiçbir şey normal değil, o yüzden kendini bunu "
+    "atlatan başkalarıyla ölçme.",
 )
 TALK_ABOUT_REPLIES = (
-    "You don't have to. Say as much or as little as you want, and I'm here for the parts that "
-    "aren't words.",
-    "That's alright. Nothing has to be said here - tell me when you want to, and not before.",
+    "Zorunda değilsin. İstediğin kadar az ya da çok anlat ve kelime olmayan kısımlar için de "
+    "buradayım.",
+    "Sorun değil. Burada bir şey söylenmek zorunda değil — istediğinde anlat, öncesinde değil.",
 )
 CRYING_REPLIES = (
-    "Crying is the pressure valve, not a setback. Let it come, then get outside for ten minutes "
-    "if you can.",
-    "That's normal, and better out than held in. It gets further apart, not gone.",
+    "Ağlamak basınç valfidir, geri adım değil. Bırak gelsin, sonra mümkünse on dakika dışarı çık.",
+    "Bu normal ve içinde tutmaktan iyidir. Seyrekleşir, geçmez.",
 )
 MISSING_REPLIES = (
     "That's a big miss, and it doesn't fade quickly. The stories keep {who} close, so go on "
@@ -334,23 +332,22 @@ MISSING_REPLIES = (
     "thing for {who}, a photo out or a meal they liked, can take the edge off.",
 )
 CANT_TALK_REPLIES = (
-    "That's alright, you don't have to — not now, not with me. I'm here whenever it helps, "
-    "and we can talk about anything else in the meantime.",
+    "Sorun değil, zorunda değilsin — ne şimdi ne benimle. Yardım ettiği her an buradayım ve bu "
+    "arada başka bir şey de konuşabiliriz.",
     "Then we won't. Say as much or as little as you want, and we can leave {who} out of it "
     "for now.",
-    "Fair enough. Nothing to explain, and no rush: tell me about something ordinary instead "
-    "if that's easier today.",
+    "Peki. Açıklanacak bir şey yok ve acele de yok: bugün daha kolaysa sıradan bir şeyden bahset.",
 )
 SIGNS_REPLIES = (
     "That's one of the strangest parts — the house keeps the shape of {who}. It eases on its "
     "own, slowly, so don't talk yourself out of it.",
-    "Keep going if it helps. Saying goodnight, or talking out loud, is how a lot of people get "
-    "through the first year, and it isn't daft.",
+    "Yardım ediyorsa devam et. İyi geceler demek ya da yüksek sesle konuşmak, çoğu insanın ilk yılı "
+    "atlatma biçimidir ve bu aptallık değil.",
 )
 AGE_REPLIES = (
-    "That's a long time together. It's the routines that catch you out more than the big days: "
-    "the same chair at the same time, nobody in it.",
-    "A good long life still leaves a big hole. Be as sad as you need to be about it.",
+    "Birlikte uzun bir zaman. İnsanı büyük günlerden çok düzenler yakalar: aynı saatte aynı "
+    "sandalye, içinde kimse yok.",
+    "İyi ve uzun bir hayat yine de büyük bir boşluk bırakır. Bunun için gerektiği kadar üzgün ol.",
 )
 # Under YOUNG: a life cut short needs no consolation about how long it was.
 # An animal that reached the end of its span: "fourteen is a good age for a dog" is the true
@@ -368,56 +365,53 @@ PET_YOUNG_REPLIES = (
     "be made of it.",
 )
 YOUNG_AGE_REPLIES = (
-    "That's far too young, and there is no sense to be made of it. You don't have to try tonight.",
+    "Bu çok genç ve buna bir anlam vermenin yolu yok. Bu gece denemek zorunda değilsin.",
     "{Who} should have had years more than that. Nothing about it is fair, and it's alright to "
     "say so out loud.",
 )
 BELONGINGS_REPLIES = (
-    "Do a little at a time, and don't do it alone: one drawer with someone there, then stop. "
-    "Nothing has to go this week.",
+    "Azar azar yap ve tek başına yapma: yanında biri varken bir çekmece, sonra dur. Bu hafta hiçbir "
+    "şeyin gitmesi gerekmiyor.",
     "You don't have to sort {who}'s things to be doing it right. Pick one small thing, give "
     "the rest a few months, and keep anything you're not sure about.",
 )
 REGISTER_REPLIES = (
-    "The death is registered at the local register office, usually within five days. The "
-    "hospital or the funeral director tells you which one; take the medical certificate, and "
-    "get several copies of the death certificate while you're there.",
-    "You do that at the register office for the area where it happened. Book first, take the "
-    "medical certificate, and buy a few extra certificates — every bank and pension will want "
-    "one.",
+    "Ölüm yerel nüfus müdürlüğünde kaydedilir, genelde yasal süre içinde. Hangisi olduğunu hastane "
+    "ya da cenaze levazımatçısı söyler; tıbbi belgeyi götür ve oradayken ölüm belgesinden birkaç "
+    "kopya al.",
+    "Bunu olayın olduğu yerin nüfus müdürlüğünde yaparsın. Önce randevu al, tıbbi belgeyi götür ve "
+    "birkaç fazla belge al — her banka ve emeklilik bir tane ister.",
 )
 COST_REPLIES = (
-    "Ask two funeral directors for a written, itemised quote — the coffin and the cars are "
-    "where it adds up, and a cremation with no service costs a fraction of a full funeral. "
-    "Nothing has to be decided on the first call.",
-    "Say what you actually want before they price it: a simple coffin, no cars, family carrying "
-    "it. If money is tight there's a funeral expenses payment from the DWP, and the council will "
-    "help as a last resort.",
+    "İki cenaze levazımatçısından yazılı, kalem kalem teklif iste — tabut ve araçlar tutarın "
+    "arttığı yerdir ve törensiz bir kremasyon tam bir cenazenin çok küçük bir kısmına gelir. İlk "
+    "görüşmede hiçbir şeye karar verilmesi gerekmiyor.",
+    "Fiyat vermeden önce gerçekte ne istediğini söyle: sade bir tabut, araç yok, ailenin taşıması. "
+    "Para darsa sosyal yardım vakfının cenaze yardımı var ve belediye son çare olarak yardım eder.",
 )
 ARRANGEMENTS_REPLIES = (
-    "Ring the funeral director first — they do the rest of it. Take someone with you to the "
-    "meeting, and ask about costs up front.",
-    "For the day itself: be early, sit near the back if you might need air, and don't feel you "
-    "have to talk to everyone.",
+    "Önce cenaze levazımatçısını ara — gerisini onlar yapar. Görüşmeye yanında birini götür ve "
+    "maliyetleri baştan sor.",
+    "Günün kendisi için: erken git, nefes alman gerekebilirse arkaya yakın otur ve herkesle "
+    "konuşmak zorunda hissetme.",
 )
 PAPERWORK_REPLIES = (
-    "The bank and the council want the death certificate, and most places have a bereavement "
-    "line that does the telling once. Ask them to do that rather than ringing round yourself.",
-    "Probate is only needed if there's a house, savings over the limit or shares. A solicitor "
-    "will do a free first call, and it can wait a few weeks.",
+    "Banka ve belediye ölüm belgesini ister ve çoğu yerin bir vefat hattı vardır, haber verme işini "
+    "bir kez yapar. Kendin telefon turu atmak yerine onlardan bunu yapmalarını iste.",
+    "Veraset ilamı yalnızca bir ev, sınırın üstünde birikim ya da hisse varsa gerekir. Bir avukat "
+    "ilk görüşmeyi ücretsiz yapar ve bu birkaç hafta bekleyebilir.",
 )
 FAMILY_REPLIES = (
-    "That happens in nearly every family, and it's the grief talking as much as anything — "
-    "everyone is at a different speed. Split the jobs so you're not doing the same one: you "
-    "take the house, they take the paperwork.",
-    "It's worth naming it out loud, once, when nobody's tired: \"we're going to snap at each "
-    "other and that's fine, but let's not do it over the house\". Then give each other room.",
+    "Bu neredeyse her ailede olur ve en az her şey kadar yasın konuşmasıdır — herkes farklı hızda. "
+    "İşleri böl ki aynısını yapmayasınız: sen evi üstlen, onlar evrakı.",
+    "Hiç kimse yorgun değilken bir kez yüksek sesle adlandırmaya değer: \"birbirimize batacağız ve "
+    "sorun değil, ama bunu ev yüzünden yapmayalım\". Sonra birbirinize alan bırakın.",
 )
 TELLING_REPLIES = (
     "Keep it plain, and say the name: \"{who} died on Tuesday\" is kinder than a soft way round "
     "it. Then let them talk, and don't be afraid to say you don't know what to say either.",
-    "Say it once, plainly, and then be quiet with them for a bit. People remember being told "
-    "kindly far longer than the exact words.",
+    "Bir kez, sade bir şekilde söyle ve sonra bir süre onlarla sessiz kal. İnsanlar nazikçe "
+    "söylenmiş olmayı, tam kelimelerden çok daha uzun hatırlar.",
 )
 # Being with someone who already knows: there is no announcement to make, and offering words for
 # one is what turned "what do i say to her" into advice to tell her about the death.
@@ -426,20 +420,20 @@ SAY_TO_REPLIES = (
     "that does more than anything you could say.",
     "Say the true things: that you're sorry, that you miss {who} too, and that you're around. "
     "Then follow their lead - if they want to laugh about something, laugh.",
-    "Ask what the day has been like, and take the answer however it comes. Not filling the "
-    "silence is a kindness in itself.",
+    "Günün nasıl geçtiğini sor ve cevabı nasıl gelirse öyle al. Sessizliği doldurmamak başlı başına "
+    "bir nezakettir.",
 )
 TELL_REPLIES = (
-    "Tell Us Once does most of it in one go — the passport, driving licence, HMRC and the "
-    "council. The bank and any pension want their own call, and their bereavement line is the "
-    "quickest way in.",
-    "Start with the people who need to act this week: the employer, the bank, the landlord if "
-    "there is one. Everything else can wait until you've had a few days.",
+    "İşin çoğunu e-Devlet tek seferde bildirim bir defada yapar — pasaport, ehliyet, vergi dairesi "
+    "ve belediye. Banka ve varsa emeklilik kendi aramasını ister ve vefat hatları en hızlı "
+    "giriştir.",
+    "Bu hafta harekete geçmesi gereken insanlarla başla: işveren, banka, varsa ev sahibi. Gerisi "
+    "birkaç gün geçene kadar bekleyebilir.",
 )
 COMPANY_REPLIES = (
     "I'm here. Say as much or as little as you like about {who}.",
-    "No need to be all right about it with me. If you'd rather talk about something else for a "
-    "while, that's fine too.",
+    "Benim yanımda iyi olmak zorunda değilsin. Bir süre başka bir şey konuşmayı tercih edersen o da "
+    "olur.",
 )
 
 # A short doubt about themselves, a turn or two into a death: "is that bad", "am i ok", "is that
@@ -464,23 +458,22 @@ DOUBT_ME = re.compile(
     r"|does that make me (?:weird|mad|crazy))"
     r"(?: then)?[\s?.!]*$")
 DOUBT_IT_REPLIES = (
-    "It is not a bad sign, and there is nothing here you have to fix today. The part worth "
-    "keeping an eye on is eating and sleeping.",
-    "Not that, no. Grief is not an illness and it does not run to a timetable - the waves get "
-    "further apart, they do not stop.",
-    "That is grief doing its work, not a weakness. It comes in waves, and the waves get further "
-    "apart as time goes on - they do not stop.",
-    "It eases slowly, and it does not go in a straight line - a better day is not a setback.",
+    "Bu kötü bir işaret değil ve bugün düzeltmen gereken bir şey yok. Dikkat etmeye değer kısım "
+    "yemek ve uyku.",
+    "O değil, hayır. Yas bir hastalık değil ve bir takvime uymaz — dalgalar seyrekleşir, durmaz.",
+    "Bu yasın işini yapması, bir zayıflık değil. Dalgalar hâlinde gelir ve zamanla dalgalar "
+    "seyrekleşir — durmaz.",
+    "Yavaşça hafifler ve düz bir çizgide gitmez — daha iyi bir gün geri adım değildir.",
 )
 DOUBT_ME_REPLIES = (
-    "Nothing about that is wrong with you. Grief is not an illness and it does not run to a "
-    "timetable - the waves get further apart, they do not stop.",
-    "No, you are not losing it. This is what a death does to a person, and it comes in waves "
-    "rather than a straight line down.",
-    "You are allowed to be like this. If you are not sleeping or eating at all after a couple of "
-    "weeks, that is the point to say it to your GP.",
-    "It is not something to be good at. If it helps, the thing to hold on to is that a bad hour "
-    "does not undo a good one.",
+    "Bunda senin bir kusurun yok. Yas bir hastalık değil ve bir takvime uymaz — dalgalar "
+    "seyrekleşir, durmaz.",
+    "Hayır, aklını kaçırmıyorsun. Bir ölümün insana yaptığı budur ve düz bir inişle değil dalgalar "
+    "hâlinde gelir.",
+    "Böyle olmanın hakkın. Bir iki hafta sonra hâlâ hiç uyumuyor ya da hiç yemiyorsan aile hekimine "
+    "söyleme noktası odur.",
+    "Bunun iyi olunacak bir şey değil. Yardım ederse tutunacak şey, kötü bir saatin iyi bir saati "
+    "geri almamasıdır.",
 )
 
 
@@ -503,18 +496,16 @@ OPEN_ASK = re.compile(r"^(?:so |and |ok(?:ay)?,? )?(?:"
                       r"|(?:i |we )?(?:don'?t|dont|do not) know where to (?:start|begin)"
                       r")(?:\s+then)?\s*[.?!]*$")
 OPEN_ASK_REPLIES = (
-    "Nothing big, today. Eat something, drink some water, and let one person who knows be with "
-    "you. The rest can wait until tomorrow.",
-    "Keep it small. One phone call, one meal, and say yes to anybody who offers to help - nobody "
-    "expects you to hold it all at once.",
-    "You do not have to work anything out today. Take the offers that come, and leave the "
-    "decisions until you have slept.",
+    "Bugün büyük bir şey yok. Bir şeyler ye, su iç ve seni tanıyan birinin yanında olmana izin ver. "
+    "Gerisi yarına kadar bekleyebilir.",
+    "Küçük tut. Bir telefon, bir öğün ve yardım teklif eden herkese evet de — kimse hepsini birden "
+    "taşımanı beklemiyor.",
+    "Bugün hiçbir şeyi çözmen gerekmiyor. Gelen teklifleri al ve kararları uyuduktan sonraya bırak.",
     "When you have a quiet hour, write down the things only you know about {who}. The admin can "
     "wait a week; the small details are the ones that go.",
-    "Pick the one thing that would make tomorrow easier, do that, and let the rest be someone "
-    "else's job for now.",
-    "Slow is fine. Do the next necessary thing, and if there is someone who can sit with you, "
-    "ask them to.",
+    "Yarını kolaylaştıracak tek şeyi seç, onu yap ve gerisi şimdilik bir başkasının işi olsun.",
+    "Yavaş olması sorun değil. Sıradaki gerekli şeyi yap ve yanında oturabilecek biri varsa ondan "
+    "iste.",
 )
 
 
@@ -704,8 +695,8 @@ ANIMAL_PAPERWORK_REPLIES = (
     "None of that applies to {who}: nothing gets registered and there is no estate to deal "
     "with. Ring the vet who saw them - they arrange the cremation or the burial, and they will "
     "tell you what it costs.",
-    "A pet leaves no estate and no paperwork. The vet is the one who arranges the cremation or "
-    "the burial, and they will give you the options and the price in one call.",
+    "Bir evcil hayvan geriye tereke ve evrak bırakmaz. Kremasyonu ya da gömmeyi ayarlayan "
+    "veterinerdir; seçenekleri ve fiyatı tek bir aramada verir.",
     "There is nothing official to do for {who}. Tell the vet you would like them to arrange it, "
     "and ask about the ashes and the cost while you are on the phone.",
 )
