@@ -375,8 +375,8 @@ NEW_HOME = (
 )
 NEW_PLACE = (
     "How's the new place?",
-    "What's the best thing about the new place so far?",
-    "How's it feeling, being somewhere new?",
+    "Yeni yerin şimdiye kadarki en iyi tarafı ne?",
+    "Yeni bir yerde olmak nasıl geliyor?",
 )
 NEW_THING = (
     "Tell me about the {thing} — what's it like?",
@@ -1193,9 +1193,9 @@ def a_year_behind(text, today=None):
 # said back warmly - but the reply gets a question about it instead of a cheer for it, because the
 # only interesting thing about a 1998 book is what made the person mention it now.
 YEARS_BACK_LINES = (
-    "Good to hear. What made you think of it now?",
-    "Nice one - what brings it up today?",
-    "Good to hear. Is it something you still think about?",
+    "Duymak güzel. Şimdi neden aklına geldi?",
+    "Güzel — bugün ne vesileyle açıldı?",
+    "Duymak güzel. Hâlâ düşündüğün bir şey mi?",
 )
 
 
@@ -1331,14 +1331,14 @@ _ASKS_OR_THANKS = re.compile(
 # then "...better than a plain win. Well done."). The detail line's job is to take the detail, not
 # to congratulate a second time.
 MORE_OF_THE_NEWS = (
-    "However many goes it took, you have it now.",
-    "The win is the whole of it, not which go it was.",
+    "Kaç denemede olduysa oldu, artık sende.",
+    "Bütün mesele kazanmak, kaçıncı denemede olduğu değil.",
     "{X} — the way to have it.",
 )
 MORE_OF_THE_NEWS_SCORE = (
     "{X} — better than a plain win.",
-    "A score like that makes it a better story.",
-    "Even better than it sounded.",
+    "Böyle bir skor hikâyeyi daha da güzelleştirir.",
+    "Kulağa geldiğinden bile iyi.",
 )
 # The arrival's figures. No word here about the weight itself: 8 pounds is a good weight and 4
 # pounds is a worry, and the friend's move on hearing either is to be glad the baby is here, not to

@@ -28,24 +28,23 @@ A_DAY_ASKED = re.compile(
     r"(?:\s+(?:out|outside|today|tomorrow|later|this\s+\w+))?\s*\??\s*$", re.I)
 
 TOO_HOT = (
-    "What is too hot is personal, but the thing that catches people out is the muggy air rather "
-    "than the number: above the mid twenties with no breeze, go early or go shorter, and take water "
-    "even if you do not feel like it. A weather app has today's figure and the humidity - what time "
-    "were you thinking of going?",
-    "Heat is judged on the air as well as the temperature: still, humid and in the sun is a lot "
-    "harder than the same number with a breeze. If it is close or over about 25 the answer is "
-    "early, shorter, and water. The app will have the figure for today - morning or evening for "
-    "you?",
+    "Neyin çok sıcak olduğu kişiye göre değişir, ama insanları yanıltan şey rakam değil bunaltıcı "
+    "havadır: yirmili yaşların ortasının üstünde esintisizse erken git ya da kısa tut ve canın "
+    "istemese bile su al. Bir hava uygulamasında bugünkü rakam ve nem var — ne zaman gitmeyi "
+    "düşünüyordun?",
+    "Sıcak, sıcaklık kadar havaya da göre değerlendirilir: durgun, nemli ve güneşte olmak, aynı "
+    "rakamın esintili hâlinden çok daha zordur. Yakınsa ya da yaklaşık 25'in üstündeyse cevap "
+    "erken, kısa ve su. Uygulamada bugünün rakamı olur — senin için sabah mı, akşam mı?",
 )
 
 TOO_COLD = (
-    "Cold is the easier one to get wrong: it is wind and wet that turn a cold day into a bad one, "
-    "and a dry still frost is fine walking weather once you are moving. Two thin layers and "
-    "something for your ears beat one thick coat. The app will have today's wind chill - how long "
-    "are you out for?",
-    "What decides a cold day is the wind, not the number: the same 3 degrees is fine in a still "
-    "street and bitter on a hill. Layers you can open when you warm up, and gloves even when it "
-    "does not look like it. A weather app has the wind chill for today.",
+    "Soğuk, yanlış anlaşılması daha kolay olanıdır: soğuk bir günü kötü yapan rüzgâr ve "
+    "ıslaklıktır, kuru ve durgun bir ayaz hareket etmeye başlayınca iyi yürüyüş havasıdır. İki ince "
+    "kat ve kulakların için bir şey, tek kalın monttan iyidir. Uygulamada bugünün hissedilen "
+    "sıcaklığı olur — ne kadar dışarıdasın?",
+    "Soğuk bir günü belirleyen rakam değil rüzgârdır: aynı 3 derece durgun bir sokakta iyi, bir "
+    "tepede acıdır. Isındığında açabileceğin katlar ve öyle görünmese bile eldiven. Bir hava "
+    "uygulamasında bugün için hissedilen sıcaklık var.",
 )
 
 # The weather word decides which of the two the day is being weighed on. Cold is its own answer

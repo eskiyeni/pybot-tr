@@ -127,12 +127,11 @@ NOT_A_LOOKUP = re.compile(
 # only then says where the rest is. The rule comes from the lane: lead with what the bot knows -
 # the usual options, what to look for, the first step - and point at the rest afterwards.
 PLACE_POOL = (
-    "A postcode, a phone number and opening hours all change hands, so I can't hold them: a "
-    "map app turns the name into the address, the postcode and the number, and the place's "
-    "own page has today's hours.",
-    "The place's own page is the one with today's hours, and a map app has the address and "
-    "the number, so tell me what they say and I'll help with the rest - I can't look either "
-    "up from here.",
+    "Posta kodu, telefon numarası ve açılış saatleri el değiştirir, o yüzden tutamam: bir harita "
+    "uygulaması adı adrese, posta koduna ve numaraya çevirir, yerin kendi sayfasında bugünkü "
+    "saatler var.",
+    "Bugünkü saatlerin olduğu yer mekânın kendi sayfasıdır, harita uygulamasında adres ve numara "
+    "var, o yüzden ne dediklerini söyle gerisinde yardım edeyim — ikisini de buradan bakamam.",
 )
 # How to get somewhere: a journey planner knows the roads, the changes and the times, and none of
 # that is knowable from here. Only a line that names a way of travelling or two places? A "how do
@@ -165,12 +164,10 @@ GOES_TO = tuple(PLACE_NOUNS) + ("airport", "station", "town", "city", "coast", "
                                 "work", "school", "office", "home", "town centre",
                                 "city centre", "train station", "bus stop")
 PLACE_ROUTE_POOL = (
-    "Miles and minutes depend on the roads on the day, which is why a journey planner is the "
-    "one to ask - I can't measure one from here: put the two places in and it gives the "
-    "distance and the time in one go.",
-    "The roads decide it rather than the map, so I can't give you the miles and the time "
-    "myself: put the two places into a map app and it'll have both; say what you're planning "
-    "and I'll help with the rest of it.",
+    "Mil ve dakika o günkü yollara bağlıdır, bu yüzden sorulacak olan bir ulaşım planlayıcısıdır — "
+    "buradan ölçemem: iki yeri gir, mesafeyi ve süreyi bir seferde verir.",
+    "Bunu harita değil yollar belirler, o yüzden mil ve süreyi kendim veremem: iki yeri bir harita "
+    "uygulamasına gir, ikisi de olur; ne planladığını söyle, gerisinde yardım edeyim.",
 )
 
 # Somebody to do a job: the trade is named and the line asks for one. "how do i complain about a
@@ -229,9 +226,9 @@ TRADE_POOL = (
 # hairdresser and an accountant were all told to ask whether they were taking new patients. "New
 # people" is true of a dentist and of a solicitor, which is the test every line here has to pass.
 PROFESSIONAL_POOL = (
-    "Whether they're taking new people and how long the wait is are the two things that "
-    "decide it, and neither is something I can see: a map app or the profession's own finder "
-    "lists them by area - ring two and ask about the wait and the fee before you go.",
+    "Yeni hasta alıp almadıkları ve bekleme süresinin ne kadar olduğu belirleyen iki şeydir ve "
+    "ikisini de göremem: bir harita uygulaması ya da mesleğin kendi bulucusu bölgeye göre listeler "
+    "— gitmeden önce ikisini arayıp bekleme ve ücreti sor.",
     "The wait and the fee are the parts that decide it and I can't see either from here: a "
     "map app or the official finder for {trade} near you shows who is taking on new people, so "
     "read the recent reviews and ring before you set off.",
@@ -273,12 +270,12 @@ PICK_POOL = (
 # "Reviews beat a guess about the it near you" is what the slot filler produced. This pool names
 # no thing and still gives the route.
 PICK_ANYWHERE_POOL = (
-    "Reviews from people who have been beat any guess of mine about a place, and a map app or "
-    "the town's visitor site names the ones people rate: tell me what you want from the trip "
-    "and I'll help you choose.",
-    "Other people's reviews beat anything I could say about a place, and I have never been to it: "
-    "a map app or the local visitor site sorts it by what you want from the trip - say what "
-    "matters and I'll help you narrow it down.",
+    "Gitmiş insanların yorumları bir yer hakkındaki herhangi bir tahminimi yener ve bir harita "
+    "uygulaması ya da şehrin gezi sitesi insanların beğendiklerini adlandırır: geziden ne "
+    "istediğini söyle, seçmene yardım edeyim.",
+    "Başkalarının yorumları bir yer hakkında söyleyebileceğim her şeyi yener ve oraya hiç gitmedim: "
+    "bir harita uygulaması ya da yerel gezi sitesi geziden ne istediğine göre sıralar — neyin "
+    "önemli olduğunu söyle, daraltmana yardım edeyim.",
 )
 
 WORTH_VISITING = re.compile(
@@ -293,12 +290,11 @@ WHO_FACT = re.compile(
     r"wrote|writes|invented|founded|created|discovered|sang|sings|composed|directed|built|"
     r"designed|painted|won)(?![a-z])")
 WHO_POOL = (
-    "The record is the only place it is written down, and a name I got half right would stick, "
-    "so I can't check one: "
-    "Wikipedia has it with its sources and the official site will confirm it - tell me what "
-    "you find and I'll help you make sense of it.",
-    "The Wikipedia page for it answers that in a line and cites where the line comes from, "
-    "and I can't look it up from here: paste what it says and I'll help you weigh the rest.",
+    "Kayıt, yazılı olduğu tek yerdir ve yarı doğru bir ad yapışıp kalırdı, o yüzden kontrol edemem: "
+    "Wikipedia kaynaklarıyla birlikte verir, resmî site de teyit eder — ne bulduğunu söyle, "
+    "anlamlandırmana yardım edeyim.",
+    "Onun Wikipedia sayfası bunu bir satırda cevaplar ve satırın nereden geldiğini kaynak gösterir, "
+    "buradan bakamam: ne dediğini yapıştır, gerisini tartmana yardım edeyim.",
 )
 
 # A figure about the world: a population, a height, an age, an area. The bot does not guess a
@@ -320,12 +316,11 @@ METHOD_ASKS = re.compile(r"^\W*(?:how (?:do|would|can|might) (?:you|i|we|one)|wa
 POLICY_WORDS = ("return window", "refund policy", "returns policy", "warranty", "guarantee",
                 "terms and conditions", "the policy", "their policy", "rules")
 FIGURE_POOL = (
-    "The date on a figure matters as much as the figure, and I can't check one I wasn't told: "
-    "Wikipedia has that number with its source - tell me what it says and I'll help you make "
-    "sense of it.",
-    "A number I invented would be worse than none, and the year is half of it, so I would not "
-    "guess: the Wikipedia page or the official site will have it, with the source; paste what "
-    "it says and I'll help you weigh it up.",
+    "Bir rakamdaki tarih, rakam kadar önemlidir ve bana söylenmeyen bir rakamı kontrol edemem: "
+    "Wikipedia o sayıyı kaynağıyla verir — ne dediğini söyle, anlamlandırmana yardım edeyim.",
+    "Uydurduğum bir sayı hiç yoktan kötü olurdu ve yarısı da yıldır, o yüzden tahmin etmem: "
+    "Wikipedia sayfası ya da resmî site kaynağıyla verir; ne dediğini yapıştır, tartmana yardım "
+    "edeyim.",
 )
 
 # "How many paving slabs do I need", "how many tins of paint for a bedroom": the bot cannot see
@@ -341,12 +336,11 @@ MATERIAL_ASK = re.compile(
     r"(?<![a-z])(?:do i need|will i need|should i (?:get|buy)|would i need|do we need|"
     r"to cover|for a|for an|for my|needed)(?![a-z])")
 HOW_MANY_POOL = (
-    "I can do that sum if you give me the numbers: the length and width of what you're covering, "
-    "and how much one slab, pot, roll or bag covers. Tell me those and I'll work out how many to "
-    "buy, with a little extra for cuts.",
-    "Give me the measurements - the area's length and width, and the size of one of them - and "
-    "I'll do the arithmetic, waste and cuts included. That's the part I'm good for; the size of "
-    "your patio is the part I can't see.",
+    "Sayıları verirsen o hesabı yapabilirim: kapladığın alanın uzunluğu ve genişliği ve bir taşın, "
+    "saksının, rulonun ya da torbanın ne kadarını kapladığı. Bunları söyle, kesimler için biraz "
+    "fazlasıyla kaç tane alacağını çıkarayım.",
+    "Ölçüleri ver — alanın uzunluğu ve genişliği ve birinin boyutu — aritmetiği yapayım, kayıp ve "
+    "kesimler dahil. İyi olduğum kısım o; verandanın büyüklüğü göremediğim kısım.",
 )
 
 # "Where can I buy a yoyo", "where can I get a bike tyre today": a stock question about a thing
@@ -715,14 +709,15 @@ OPEN_CHEMIST_HOURS = re.compile(
     r"tonight|now|today|sunday|weekend|bank holiday|out of hours|24 ?hour|all night)(?![a-z])")
 CHEMISTS = ("pharmacy", "pharmacies", "chemist", "chemists", "dispensary")
 OPEN_CHEMIST_POOL = (
-    "Most towns have one open late: a big chain chemist usually runs to 10 or 11, a supermarket "
-    "one shuts by 8 and earlier on a Sunday, and a bank holiday moves it again. Which of the ones "
-    "near you is open tonight I can't see - the NHS pharmacy finder lists them with the closing "
-    "time and the distance, and 111 says the same on the phone.",
-    "There is nearly always a late chemist somewhere in a town - the chains stay open to about 10, "
-    "and the ones inside supermarkets shut by 8, earlier on a Sunday - but the hours near you are "
-    "not something I can look up. The NHS pharmacy finder shows what is open now and until when; "
-    "111 will find you one if the phone is easier, and an out-of-hours prescription can go there.",
+    "Çoğu şehirde geç saate kadar açık bir tane vardır: büyük bir zincir eczane genelde 22-23'e "
+    "kadar açık kalır, market içindeki 20'de kapanır ve pazar günü daha erken, resmî tatil yine "
+    "değiştirir. Yakınındakilerden hangisinin bu gece açık olduğunu göremem — eczane bulucu kapanış "
+    "saati ve mesafeyle listeler, 182 de telefonda aynısını söyler.",
+    "Bir şehirde neredeyse her zaman geç saate kadar açık bir eczane vardır — zincirler yaklaşık "
+    "22'ye kadar açık kalır, market içindekiler 20'de kapanır, pazar daha erken — ama yakınındaki "
+    "saatleri buradan bakamam. Eczane bulucu şu an neyin açık olduğunu ve ne zamana kadar olduğunu "
+    "gösterir; telefon daha kolaysa 182 sana bir tane bulur ve mesai dışı bir reçete oraya "
+    "gidebilir.",
 )
 
 
@@ -797,11 +792,10 @@ RECORD_ASKED = re.compile(
     r"(?<![a-z])(?:what|whats|what's|which|whichs|which's|who|whos|who's|where|wheres|where's|"
     r"name|tell me)(?![a-z])")
 RECORD_POOL = (
-    "I can't check a record from here, sorry - the list moves when somebody breaks it. Wikipedia "
-    "keeps it with the date each one was set; paste what it says and I'll help you weigh it up.",
-    "No record book here, sorry, and a half-remembered number would be wrong without saying so. "
-    "The Wikipedia page for it keeps the list and dates it - tell me what it says and we can go "
-    "from there.",
+    "Buradan bir kaydı kontrol edemem, kusura bakma — biri kırdığında liste değişir. Wikipedia her "
+    "birinin konduğu tarihle tutar; ne dediğini yapıştır, tartmana yardım edeyim.",
+    "Burada kayıt defteri yok, kusura bakma ve yarım hatırlanan bir sayı söylemeden yanlış olur. "
+    "Onun Wikipedia sayfası listeyi tutar ve tarihler — ne dediğini söyle, oradan devam edelim.",
 )
 
 
@@ -887,14 +881,14 @@ TIDE_WHY = re.compile(
     r"[^.!?]{0,20}(?<![a-z])tides?(?![a-z])"
     r"|(?<![a-z])tides?\b[^.!?]{0,24}(?:work|works|happen|caused|spring|neap|moon)(?![a-z])")
 TIDE_POOL = (
-    "High and low water move by up to an hour a day, and by minutes between two beaches a few "
-    "miles apart, so a tide time is the one thing I would not guess: a tide-table site for "
-    "that beach, or the harbour or pier's own page, has today and tomorrow, and the local "
-    "paper prints them too.",
-    "Two beaches a few miles apart turn minutes apart and the same one is an hour later "
-    "tomorrow, so I can't hold today's times: the harbour's page or a tide table for that "
-    "beach has them, with the height as well as the clock time - the height is the bit that "
-    "matters if you are walking a causeway or launching a boat.",
+    "Gelgit yüksek ve alçak suyu günde bir saate kadar, birkaç mil arayla iki plaj arasında "
+    "dakikalar kadar kayar, o yüzden tahmin etmeyeceğim tek şey gelgit saatidir: o plaj için bir "
+    "gelgit tablosu sitesi ya da limanın ya da iskelenin kendi sayfası bugünü ve yarını verir, "
+    "yerel gazete de basar.",
+    "Birkaç mil arayla iki plaj dakikalarla farklı döner ve aynı plaj yarın bir saat sonradır, o "
+    "yüzden bugünkü saatleri tutamam: limanın sayfası ya da o plaj için bir gelgit tablosu verir, "
+    "saatle birlikte yüksekliği de — bir geçit yürüyorsan ya da tekne indiriyorsan önemli olan "
+    "yüksekliktir.",
 )
 
 
@@ -950,14 +944,14 @@ NOT_A_WRECKED_FORM = ("in the post", "by post", "posted", "paper", "printed", "p
                       "in the letter", "through the door", "on paper", "claim", "compensation",
                       "lost my bag", "lost bag")
 WRECKED_POOL = (
-    "I can't see their system, but this order gets a lost form back more often than not: the back "
-    "button before a reload, then a saved draft or a 'continue where you left off' link, then the "
-    "service itself - ask them to check the half-finished application before you type it all "
-    "again, because a duplicate is harder to undo than a gap.",
-    "Their system isn't visible from here, so the order is what matters: back one page rather than "
-    "reloading, then the drafts or 'continue your application' link, then the service itself, "
-    "quoting any reference you were given. When you do type it again, keep the long answers in a "
-    "document and paste them in, so a second timeout costs you nothing.",
+    "Onların sistemini göremem, ama bu sıra kaybolan bir formu çoğu zaman geri getirir: yeniden "
+    "yüklemeden önce geri düğmesi, sonra kaydedilmiş bir taslak ya da \"kaldığın yerden devam et\" "
+    "bağlantısı, sonra hizmetin kendisi — hepsini yeniden yazmadan önce yarım kalan başvuruyu "
+    "kontrol etmelerini iste, çünkü bir kopyayı geri almak boşluktan zordur.",
+    "Onların sistemi buradan görünmez, o yüzden önemli olan sıradır: yeniden yüklemek yerine bir "
+    "sayfa geri, sonra taslaklar ya da \"başvuruna devam et\" bağlantısı, sonra hizmetin kendisi, "
+    "sana verilen herhangi bir referansı belirterek. Yeniden yazdığında uzun cevapları bir belgede "
+    "tut ve yapıştır, böylece ikinci bir zaman aşımı sana hiçbir şeye mal olmaz.",
 )
 
 

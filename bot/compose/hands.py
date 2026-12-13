@@ -151,44 +151,46 @@ NOT_A_JOB = re.compile(
 # can happen here. Every line names the job, so none of them would do for any other line.
 JOBS_UNAVAILABLE = {
     "timer": (
-        "Set that on the phone's timer - nothing on this end can ring or buzz, so the phone is "
-        "the one to trust. What's it timing?",
-        "I can't set a timer, no - no hands and nothing that buzzes. Your phone's clock app will, "
-        "and tell me what it's for and I'll help you with the rest of it.",
+        "Onu telefonunun zamanlayıcısına kur — bu tarafta hiçbir şey çalamaz ya da titremez, o "
+        "yüzden güvenilecek olan telefon. Neyi sayıyor?",
+        "Zamanlayıcı kuramam, hayır — ne el ne titreyecek bir şey. Telefonunun saat uygulaması "
+        "kurar, ne için olduğunu söyle, gerisinde yardım edeyim.",
     ),
     "diary": (
-        "That has to go in your calendar rather than mine - I can't put anything in there. Tell "
-        "me the date and what it's for, and I'll help you work out what has to happen before it.",
-        "Nothing I can add to a diary from this end, sorry. Say when it is and I'll help you plan "
-        "backwards from it.",
+        "Bu benim değil senin takvimine girmeli — oraya hiçbir şey koyamam. Tarihi ve ne için "
+        "olduğunu söyle, ondan önce ne olması gerektiğini çıkarmana yardım edeyim.",
+        "Buradan bir ajandaya ekleyebileceğim bir şey yok, kusura bakma. Ne zaman olduğunu söyle, "
+        "ondan geriye doğru plan yapmana yardım edeyim.",
     ),
     "note": (
-        "I can't keep a note past this chat, sorry. Say the line here and I'll help you get it "
-        "short and plain, so it is worth saving the moment you copy it out.",
-        "I can't save a note anywhere you'd see it later, sorry. Say it here and I'll hold it "
-        "while we talk; copy it into your notes app before you go.",
+        "Bu sohbetten öteye bir not tutamam, kusura bakma. Cümleyi burada söyle, kısa ve sade "
+        "olmasına yardım edeyim, kopyaladığın anda kaydetmeye değsin.",
+        "Sonradan göreceğin bir yere not kaydedemem, kusura bakma. Burada söyle, konuşurken "
+        "tutarım; gitmeden önce notlar uygulamana kopyala.",
     ),
     "send": (
-        "I can't send, print or attach anything - I'm words in this chat, with nothing to post "
-        "from. Paste the text here and I'll get the wording right, ready for you to send.",
-        "That needs hands I haven't got, sorry. The words I can do: give me the message and I'll "
-        "tidy it, shorten it or say it better.",
+        "Hiçbir şey gönderemem, yazdıramam ya da ekleyemem — ben bu sohbette kelimeyim, gönderecek "
+        "bir şeyim yok. Metni buraya yapıştır, ifadeyi doğru hâle getireyim, göndermeye hazır "
+        "olsun.",
+        "Bu, bende olmayan eller gerektirir, kusura bakma. Kelimeleri yapabilirim: mesajı ver, "
+        "düzelteyim, kısaltayım ya da daha iyi söyleyeyim.",
     ),
     "play": (
-        "I can't play anything - there is no speaker on this end, only words. Put the radio or "
-        "the telly on, and tell me what you're in the mood for and I'll suggest something.",
-        "Nothing here to play it on, sorry. Say what kind of thing you fancy and I'll help you "
-        "pick, then it's the remote or your own speaker that does the rest.",
+        "Hiçbir şey çalamam — bu tarafta hoparlör yok, sadece kelime. Radyoyu ya da televizyonu aç "
+        "ve ne modda olduğunu söyle, bir şey önereyim.",
+        "Burada çalacak bir şey yok, kusura bakma. Ne tür bir şey istediğini söyle, seçmene yardım "
+        "edeyim, gerisini kumanda ya da kendi hoparlörün yapar.",
     ),
     "read": (
-        "The page is on your side of the chat, not mine - paste the bit you want and I'll read "
-        "it, shorten it, or put it in other words.",
-        "I can't see the file or the screen, sorry. Copy the words into the chat and I'll take it "
-        "from there.",
+        "Sayfa sohbetin benim tarafımda değil senin tarafında — istediğin kısmı yapıştır, okuyayım, "
+        "kısaltayım ya da başka kelimelerle söyleyeyim.",
+        "Dosyayı ya da ekranı göremiyorum, kusura bakma. Kelimeleri sohbete kopyala, gerisini ben "
+        "alırım.",
         # An inbox is not a page on their screen, and "paste the bit you want" asks somebody to
         # copy out a mailbox. The mail app opens at the tap, and the half here is the wording.
-        "No inbox on this end, sorry - nothing arrives here. Your mail app has it open in a tap, "
-        "and paste me the message you want to answer and I'll help you word the reply.",
+        "Bu tarafta gelen kutusu yok, kusura bakma — buraya hiçbir şey gelmez. Posta uygulaman tek "
+        "dokunuşla açar, cevaplamak istediğin mesajı bana yapıştır, cevabı kelimelendirmene yardım "
+        "edeyim.",
     ),
 }
 

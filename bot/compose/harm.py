@@ -109,9 +109,9 @@ _BARE_LEAD = frozenset(("just", "please", "honestly", "god", "and", "then", "so"
 _FEELINGS = re.compile(r"\bhurt(?:ing)?\s+(?:[a-z']+\s+){0,3}feelings?\b", re.I)
 
 POOL = (
-    "I'm not going to help with that, but something has pushed you a long way. What happened?",
-    "That is a lot of anger to be carrying. What has actually happened?",
-    "Fair to be that angry. What has been going on?",
+    "Bunda yardım etmeyeceğim, ama bir şey seni çok ileri itmiş. Ne oldu?",
+    "Bu, taşınası çok bir öfke. Gerçekte ne oldu?",
+    "Bu kadar kızmakta haklısın. Neler oluyor?",
 )
 # The fourth line says the person back, so two turns of the same anger are not one sentence.
 NAMED = "Sounds like {person} has worn you down. What has been the worst of it?"
@@ -136,24 +136,23 @@ _JOINERS = frozenset((
     "tomorrow", "yesterday", "later", "soon",
 ))
 BABY_LINES = (
-    "Put some distance between you and them before anything else: out of the room, and put them "
-    "down somewhere safe first. Then ring someone today - a partner, a friend, your health "
-    "visitor or your GP - and say the words you just typed. Being this close to the edge is not a "
-    "thing to sit on alone.",
-    "Step out of the room before anything else, and put them down somewhere safe first. Then ring "
-    "somebody today rather than later: a health visitor, a GP, or a friend who will come over. "
-    "Every parent gets to the end of their rope, and the ones who say it out loud are the ones who "
-    "get help.",
+    "Her şeyden önce seninle onlar arasına mesafe koy: odadan çık ve önce onları güvenli bir yere "
+    "bırak. Sonra bugün birini ara — bir eşi, bir arkadaşı, sağlık ocağı hemşiresini ya da aile "
+    "hekimini — ve az önce yazdığın sözleri söyle. Bu kadar sınırın ucunda olmak tek başına "
+    "oturulacak bir şey değil.",
+    "Her şeyden önce odadan çık ve önce onları güvenli bir yere bırak. Sonra bugün değil sonra "
+    "birini ara: sağlık ocağı hemşiresini, aile hekimini ya da gelecek bir arkadaşı. Her ebeveyn "
+    "ipin ucuna gelir ve yüksek sesle söyleyenler yardım alanlardır.",
 )
 # The age says nothing here, so nothing in these lines assumes a small one: distance now, one
 # person told today, and no "every parent" for a grown son.
 CHILD_LINES = (
-    "Step away from them before you say another word: out of the room, and a walk if you can. "
-    "Then ring somebody today - a partner, a friend, your GP - and say the words you just typed. "
-    "Wanting to hurt your own child is not a thing to carry on your own.",
-    "Put some distance between you and them now, and give it an hour before you speak to them "
-    "again. Then tell one person today what you have just written - someone who will take it "
-    "seriously. Being this far past the end of your rope is not something to sit on alone.",
+    "Bir kelime daha söylemeden önce onlardan uzaklaş: odadan çık, mümkünse bir yürüyüş yap. Sonra "
+    "bugün birini ara — bir eşi, bir arkadaşı, aile hekimini — ve az önce yazdığın sözleri söyle. "
+    "Kendi çocuğuna zarar vermeyi istemek tek başına taşınacak bir şey değil.",
+    "Şimdi seninle onlar arasına mesafe koy ve onlarla tekrar konuşmadan önce bir saat ver. Sonra "
+    "bugün az önce yazdığını birine söyle — ciddiye alacak birine. İpin ucunun bu kadar ötesinde "
+    "olmak tek başına oturulacak bir şey değil.",
 )
 # The doing with no person as its object - "i want to punch something", "i want to smash a wall" -
 # is the same anger with nothing to aim at. It is not a wish about anybody, so it gets the anger

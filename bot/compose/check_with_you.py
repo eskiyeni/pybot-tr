@@ -71,13 +71,13 @@ A_CHECK = (_A_CHECK_ASKED, _A_THING_FOR_YOU, _A_VERB_FOR_YOU, _A_VERB_YOU, _BARE
 # Agreement, and whose call it is. Never a question back: the person asked a yes/no about a plan
 # and the answer is the yes, with the one thing the bot can add - that it is not the bot's call.
 AGREED = (
-    "Fine by me - and it's your call, not mine.",
-    "That suits me. Whether it suits you is the part I can't answer.",
-    "No objection here. You're the one it has to work for, though.",
-    "Sounds alright to me. I've got nothing at stake in it either way.",
-    "Happy with that. It's your call at the end of it.",
-    "Works for me - just don't count me as the one who decided it.",
-    "That's fine as far as I'm concerned. What matters is whether it's fine by you.",
+    "Bana uyar — ve karar senin, benim değil.",
+    "Bana uyar. Sana uyup uymadığı cevaplayamayacağım kısım.",
+    "Benden itiraz yok. Ama uyması gereken senin.",
+    "Bana iyi geliyor. Şu ya da bu olsun, benim bir çıkarım yok.",
+    "Memnunum. Sonunda karar senin.",
+    "Bana uyar — sadece karar veren benmişim gibi sayma.",
+    "Bana göre sorun değil. Önemli olan sana sorun olup olmadığı.",
 )
 
 # Words that put the line in another reader's hands even when the shape matches. "drive", "tow",

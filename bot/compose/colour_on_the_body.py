@@ -128,35 +128,34 @@ NOT_A_PATCH = frozenset((
 ))
 
 PATCH_POOL = (
-    "A patch that comes up like that is usually contact or heat - a new soap or washing powder, "
-    "a plant, sweat in a warm room - and it fades in a few days without much doing. Keep perfumed "
-    "things off it, don't scrub at it, and let a pharmacist look if it spreads or starts to hurt. "
-    "If there is a fever with it, or the patch stays red under a glass pressed on it, get seen "
-    "today. How long has it been there, and does it itch?",
-    "Redness like that is usually contact or heat and it settles on its own in a few days. Plain "
-    "water rather than soap, leave it uncovered, and show a pharmacist if it is no better by the "
-    "weekend or it is spreading. A fever with it, or red that does not blanch under a glass, is a "
-    "same-day call rather than a wait. When did you first notice it?",
-    "That sounds like contact or heat: a soap, a plant, a fabric, sweat under a coat. Cool water "
-    "and no cream until you know what it is, and a pharmacist if it is still there in a few days "
-    "or it starts to hurt. With a fever, or if it stays red where you press a glass on it, get "
-    "seen the same day. Is it in one place or spreading?",
-    "Patches like that are usually contact or heat and they calm down in a few days. Wash it with "
-    "plain water, keep anything perfumed off it, and have a pharmacist look if it spreads or gets "
-    "sore. If you also feel feverish or shivery, or the colour stays put under a glass, that is a "
-    "today job. Where is it, and has it changed since you first saw it?",
+    "Böyle ortaya çıkan bir leke genelde temas ya da ısıdır — yeni bir sabun ya da deterjan, bir "
+    "bitki, sıcak odada ter — ve pek bir şey yapmadan birkaç günde solar. Üstüne parfümlü şeyler "
+    "sürme, ovma ve yayılırsa ya da ağrımaya başlarsa bir eczacıya göster. Yanında ateş varsa ya da "
+    "leke üstüne bastırılan bir bardağın altında kırmızı kalıyorsa bugün birine göster. Ne zamandır "
+    "orada ve kaşınıyor mu?",
+    "Böyle bir kızarıklık genelde temas ya da ısıdır ve birkaç günde kendiliğinden geçer. Sabun "
+    "yerine düz su, üstünü açık bırak ve hafta sonuna kadar düzelmezse ya da yayılıyorsa bir "
+    "eczacıya göster. Yanında ateş ya da bir bardak altında solmayan kırmızı, beklemek değil aynı "
+    "gün baktırılacak bir şeydir. İlk ne zaman fark ettin?",
+    "Bu temas ya da ısı gibi görünüyor: bir sabun, bir bitki, bir kumaş, mont altında ter. Ne "
+    "olduğunu bilene kadar soğuk su ve krem sürme, birkaç gün içinde hâlâ oradaysa ya da ağrımaya "
+    "başlarsa bir eczacı. Ateşle birlikteyse ya da bastırdığın bardağın altında kırmızı kalıyorsa "
+    "aynı gün baktır. Tek bir yerde mi, yayılıyor mu?",
+    "Böyle lekeler genelde temas ya da ısıdır ve birkaç günde sakinleşir. Düz suyla yıka, parfümlü "
+    "hiçbir şey sürme ve yayılırsa ya da ağrırsa bir eczacıya göster. Ateşli ya da üşüyormuş gibi "
+    "de hissediyorsan, ya da renk bir bardak altında olduğu yerde kalıyorsa bu bugünün işi. Nerede "
+    "ve ilk gördüğünden beri değişti mi?",
 )
 BLUSH_POOL = (
-    "That is a blush rather than anything wrong: the vessels in the face open up for a moment and "
-    "there is nothing to treat. It eases as you get used to the people in the room, and finding "
-    "one friendly face to talk to helps more than trying to fight it. What sort of moment sets it "
-    "off?",
-    "Going red like that is a blush - your own body's alarm, and it fades in a minute or two. Most "
-    "people read it as being interested rather than embarrassed. Is it situations with people you "
-    "don't know, or does it happen with friends too?",
-    "A blush is the face's own thermostat rather than a sign of anything wrong, and everybody has "
-    "one. It helps to let it happen instead of fighting it - fighting it is what keeps it going. "
-    "Does it bother you more at work or with people you know?",
+    "Bu yanlış giden bir şey değil, bir yüz kızarması: yüzdeki damarlar bir an açılır ve tedavi "
+    "edilecek bir şey yoktur. Odadaki insanlara alıştıkça hafifler ve konuşacak dostane bir yüz "
+    "bulmak, onunla savaşmaktan daha çok yardım eder. Nasıl bir an tetikliyor?",
+    "Böyle kızarmak bir yüz kızarmasıdır — bedeninin kendi alarmı — ve bir iki dakikada geçer. "
+    "İnsanların çoğu bunu utanmak değil ilgilenmek olarak okur. Tanımadığın insanlarla olan "
+    "durumlarda mı, yoksa arkadaşlarla da oluyor mu?",
+    "Yüz kızarması, yanlış giden bir şeyin işareti değil yüzün kendi termostatıdır ve herkeste "
+    "vardır. Onunla savaşmak yerine olmasına izin vermek yardım eder — sürmesini sağlayan "
+    "savaşmaktır. İşte mi daha çok rahatsız ediyor, yoksa tanıdıklarınla mı?",
 )
 
 WORD = re.compile(r"[a-z']+")

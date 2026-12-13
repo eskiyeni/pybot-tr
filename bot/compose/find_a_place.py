@@ -272,26 +272,26 @@ NO_MAP = (
 )
 # The same, for a line that names no thing of its own ("where do i get the part", after a tap).
 NO_MAP_UNNAMED = (
-    "No map on this side, so I can't point you at anywhere near you. A map app with the name of "
-    "the thing and your town is the quickest way, and a phone call settles whether they keep it.",
-    "I can't see what's near you, so any shop I named would be a guess. Search it in a map app "
-    "with your town added, and ring first: that saves the trip if they haven't got it.",
+    "Bu tarafta harita yok, o yüzden yakınında bir yeri gösteremem. Şeyin adı ve şehrinle bir "
+    "harita uygulaması en hızlı yol ve bir telefon ellerinde olup olmadığını netleştirir.",
+    "Yakınında ne olduğunu göremiyorum, o yüzden adını verdiğim her dükkân tahmin olurdu. Şehrini "
+    "ekleyerek bir harita uygulamasında ara ve önce ara: ellerinde yoksa yolu kurtarır.",
 )
 # Somebody to do the job: the bot has no way to know who is near, still trading, or any good.
 A_HAND = (
-    "I can't recommend anyone - I've no way to see who's near you or how their work turns out. "
-    "Two neighbours who've had the same job done is the best source for a name, then check it on "
-    "the trade's register (Gas Safe for anything gas) before you book.",
-    "Nobody I can name for that, and I won't guess with somebody's livelihood. Ask on a local "
-    "group or two neighbours, check the name on the trade body's list, and get the price in "
-    "writing before they start.",
+    "Kimseyi öneremem — yakınında kimin olduğunu ya da işlerinin nasıl sonuçlandığını görmemin bir "
+    "yolu yok. İsim için en iyi kaynak aynı işi yaptırmış iki komşudur, sonra rezervasyondan önce "
+    "adı meslek sicilinde kontrol et (gaz işleri için yetkili servis).",
+    "O iş için adını verebileceğim kimse yok ve birinin geçimini tahminle riske atmam. Yerel bir "
+    "grupta ya da iki komşuya sor, adı meslek kuruluşunun listesinde kontrol et ve başlamadan önce "
+    "fiyatı yazılı al.",
 )
 # A place that is open now or on a day: the hours are the thing that changes, so they have to look.
 THE_HOURS = (
-    "No live opening times here. A map app will show today's hours for the ones near you, and for "
-    "a pharmacy the NHS pharmacy finder lists which are open.",
-    "I can't see what's open near you today. A map app with \"open now\" in the search is the "
-    "quick way, and the branch's own page is the one that's kept right.",
+    "Burada canlı açılış saati yok. Bir harita uygulaması yakınındakiler için bugünkü saatleri "
+    "gösterir, bir eczane için eczane bulucu hangilerinin açık olduğunu listeler.",
+    "Bugün yakınında neyin açık olduğunu göremiyorum. Aramaya \"şu an açık\" ekleyen bir harita "
+    "uygulaması hızlı yoldur ve doğru tutulan şube kendi sayfasıdır.",
 )
 
 
