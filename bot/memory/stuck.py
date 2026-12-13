@@ -206,80 +206,75 @@ _SELF = re.compile(
 # A death is the one that has no step to take today, so its pool says that first and offers the
 # talk instead of a plan.
 DEATH = (
-    "Nothing has to be decided today. When something does, it is usually one dull thing - a "
-    "phone call, a form - so take whichever is in front of you and let the rest wait.",
-    "There's no right order for this, and no rush to find one. Pick the smallest thing that "
-    "has to happen this week and leave the rest of it.",
-    "The next step is usually paperwork, and it keeps. If it helps more, tell me about them "
-    "instead.",
+    "Bugün hiçbir şeye karar vermek zorunda değilsin. Bir şey gerektiğinde genellikle tek bir "
+    "sıkıcı şey olur — bir telefon, bir form — önündekini al, gerisini beklet.",
+    "Bunun doğru bir sırası yok, sıra aramaya da acele yok. Bu hafta olması gereken en küçük "
+    "şeyi seç, gerisini bırak.",
+    "Sıradaki adım genellikle evraktır ve bekleyebilir. Daha iyi gelirse, onun yerine ondan "
+    "bahset.",
 )
 ENDING = (
-    "Then start with tonight rather than the whole thing: somewhere to sleep, and what you say "
-    "to the people who will ask.",
-    "Nothing about the why has to be settled now. The next day or two is the only real "
-    "question - where you stay, what you eat, who you ring.",
-    "Take it in the order it hurts least: a roof and money first, the rest after. Is either of "
-    "those already sorted?",
+    "Öyleyse bütün mesele yerine bu geceden başla: uyuyacak bir yer ve soracak olanlara ne "
+    "diyeceğin.",
+    "Nedeni hakkında şimdi bir şey netleşmek zorunda değil. Gerçek soru önümüzdeki bir iki gün — "
+    "nerede kalacaksın, ne yiyeceksin, kimi arayacaksın.",
+    "En az acıtan sırayla al: önce bir çatı ve para, gerisi sonra. Bunlardan biri zaten "
+    "halledildi mi?",
 )
 JOB = (
-    "Money has dates, so start there: what the last pay and any notice money come to, and when "
-    "they land.",
-    "One small thing tomorrow, one the day after - a CV refreshed, a single application. "
-    "Momentum does more than a plan here.",
-    "First find out what you are owed and when: final pay, holiday, notice. Work out the next "
-    "month before the next year.",
+    "Paranın tarihleri var, o yüzden oradan başla: son maaş ve varsa ihbar parası ne tutuyor, "
+    "ne zaman yatıyor.",
+    "Yarın küçük bir şey, ertesi gün bir tane daha — bir özgeçmiş tazelemesi, tek bir başvuru. "
+    "Burada ivme plandan çok iş yapar.",
+    "Önce ne kadar alacaklı olduğunu ve ne zaman alacağını öğren: son maaş, izin, ihbar. "
+    "Önümüzdeki yılı değil, önümüzdeki ayı hesapla.",
 )
 MONEY = (
-    "Start with whatever has a deadline - the rent, or the bill that is actually overdue - then "
-    "ring the people owed it. They are used to that call.",
-    "Free advice beats guessing: StepChange or Citizens Advice will work it out with you for "
-    "nothing. Ring one of them this week.",
-    "Do the sums in one sitting - what comes in, what has to go out, what is left - and ring "
-    "whoever you owe before they ring you.",
+    "Son tarihi olan şeyden başla — kira ya da gerçekten gecikmiş fatura — sonra borçlu olduğun "
+    "kişileri ara. O telefonu alışıklar.",
+    "Ücretsiz danışmanlık tahminden iyidir: StepChange ya da tüketici dernekleri bunu seninle "
+    "birlikte, bedavaya çözer. Bu hafta birini ara.",
+    "Hesabı tek oturumda yap — giren ne, çıkması gereken ne, kalan ne — ve borçlular seni "
+    "aramadan sen onları ara.",
 )
 ILLNESS = (
-    "The next thing is a question for the doctor rather than for you: what happens next, and "
-    "what to do if. Write those two down before the appointment.",
-    "Nothing has to be understood today. Take one practical thing - the appointment, the form, "
-    "who drives you - and let the rest wait.",
-    "Ask what the treatment is for and what it is meant to do, and take someone with you to "
-    "write the answers down.",
+    "Sıradaki şey senin değil doktorun sorusu: bundan sonra ne olacak ve şu olursa ne yapılır. "
+    "Bu ikisini randevudan önce yaz.",
+    "Bugün hiçbir şeyin anlaşılması gerekmiyor. Tek bir pratik şeyi al — randevu, form, seni "
+    "kimin götüreceği — gerisini beklet.",
+    "Tedavinin ne için olduğunu ve ne yapmasının beklendiğini sor; cevapları yazsın diye yanına "
+    "birini al.",
 )
 FEELING = (
-    "Then take the smallest thing that would ease it - one call made, one thing dropped, half "
-    "an hour of nothing. Which is easiest?",
-    "You don't have to sort the whole week. Pick the one thing that would make today lighter "
-    "and do only that.",
-    "Start with the basics - food, sleep, one thing off the list - and let the rest wait until "
-    "tomorrow.",
+    "Öyleyse bunu hafifletecek en küçük şeyi al — bir telefon edilmiş, bir şey bırakılmış, "
+    "yarım saat hiçbir şey. Hangisi en kolay?",
+    "Bütün haftayı düzene sokmak zorunda değilsin. Bugünü hafifletecek tek şeyi seç ve yalnızca "
+    "onu yap.",
+    "Temellerle başla — yemek, uyku, listeden bir şey — gerisi yarına kalsın.",
 )
 PLAN = (
-    "Then pick the smallest first move - one website, one phone call, one list - and do only "
-    "that today.",
-    "Start with the piece you can finish in an hour: a list of what it costs, or the one call "
-    "you have been putting off.",
-    "Do the boring first step, whatever it is - the form, the quote, the phone call. The rest "
-    "gets clearer after it.",
+    "Öyleyse en küçük ilk adımı seç — bir site, bir telefon, bir liste — ve bugün yalnızca onu "
+    "yap.",
+    "Bir saatte bitirebileceğin parçadan başla: neye mal olduğunun listesi ya da sürekli "
+    "ertelediğin o telefon.",
+    "Sıkıcı ilk adımı yap, ne olursa olsun — form, teklif, telefon. Gerisi ondan sonra netleşir.",
     # Not every plan opens with paperwork, and a person who says it twice should not get the
     # form twice: someone who has already done it knows the first week better than a form does.
-    "Find one person who has done it and ask what their first week looked like. Then do the "
-    "smallest thing off that list today.",
+    "Yapmış birini bul ve ilk haftalarının nasıl geçtiğini sor. Sonra o listeden en küçük şeyi "
+    "bugün yap.",
 )
 # A wish to learn something or take up a hobby is neither paperwork nor news: the step is to make
 # the first go small enough to happen, which is not what either pool says.
 SELF = (
-    "Then make the first go small enough to be easy: twenty minutes of it today, and nothing "
-    "promised beyond that.",
-    "Pick the beginner's version and do it once this week, badly. It gets clearer once there is "
-    "something to improve.",
-    "Start with the hour you would actually do it in, not the plan for it. What would that hour "
-    "look like?",
+    "Öyleyse ilk denemeyi kolay olacak kadar küçük yap: bugün yirmi dakika, ötesine bir söz yok.",
+    "Başlangıç sürümünü seç ve bu hafta bir kez, kötü de olsa yap. İyileştirecek bir şey olunca "
+    "netleşir.",
+    "Onun planından değil, gerçekten yapacağın saatten başla. O saat nasıl görünürdü?",
 )
 HARD = (
-    "One thing at a time, then. What is the smallest thing that would make today easier?",
-    "You don't have to have a plan. Pick the single next step and ignore the rest of it for now.",
-    "Start with whatever has a deadline, if anything does; if nothing does, start with eating "
-    "something.",
+    "Öyleyse bir şeyi bir anda. Bugünü kolaylaştıracak en küçük şey ne?",
+    "Bir planın olmak zorunda değil. Tek bir sonraki adımı seç, gerisini şimdilik görmezden gel.",
+    "Son tarihi olan bir şey varsa ondan başla; yoksa bir şeyler yemekle başla.",
 )
 # A pet's death has none of that: "our dog was put down" then "i dont know what to do" was
 # handed "it is usually one dull thing - a phone call, a form", and there is no form.
@@ -287,11 +282,10 @@ _ANIMAL = re.compile(
     r"\b(?:dog|dogs|puppy|pup|cat|cats|kitten|pet|rabbit|bunny|hamster|guinea pig|horse|pony|"
     r"budgie|parrot|ferret|tortoise|goldfish|fish)\b")
 PET_LOSS = (
-    "Nothing has to be decided today, and nothing has to be tidied away either. What is the "
-    "house like without them?",
-    "There is no step to take today. If it helps, tell me about them - what they were like.",
-    "The quiet is the hard part, and it takes the time it takes. Take today as slowly as it "
-    "comes.",
+    "Bugün hiçbir şeye karar vermek zorunda değilsin, bir şeyi toplamak da zorunda değilsin. "
+    "Onsuz ev nasıl bir yer?",
+    "Bugün atılacak bir adım yok. İyi gelirse ondan bahset — nasıl biriydi.",
+    "Sessizlik işin zor kısmı ve ne kadar sürerse sürsün. Bugünü geldiği kadar yavaş geçir.",
 )
 
 # The answer just given said to get seen today: "ring 111 or your GP first thing", "go to A&E".
@@ -305,12 +299,12 @@ EMERGENCY = re.compile(
     r"urgent care|walk-in cent(?:re|er))\b", re.I)
 
 URGENT_ALREADY_GIVEN = (
-    "The advice you just had is the first thing to do. Nothing else needs a plan until someone "
-    "has seen you.",
-    "What you were just told to do is the whole of the list today - the rest keeps until "
-    "someone has seen you.",
-    "Get seen first. Nothing on the list is worth doing before that, and it will all still be "
-    "there afterwards.",
+    "Az önce aldığın tavsiye ilk yapılacak şey. Biri seni görmeden başka hiçbir şeyin plana "
+    "ihtiyacı yok.",
+    "Az önce sana yapılması söylenen şey bugünün bütün listesi — gerisi biri seni görene kadar "
+    "bekler.",
+    "Önce seni görmelerini sağla. Ondan önce listedeki hiçbir şey yapmaya değmez, hepsi sonra da "
+    "orada olacak.",
 )
 
 
@@ -329,11 +323,10 @@ A_CONDITION_IN_FRONT = re.compile(r"\b(?:if|unless|when|whether|in case)\b", re.
 # read as a guess at a life nobody described) and it does not pretend to a first step before it
 # knows one thing about the situation.
 FIRST_LINE = (
-    "Nothing looks like a first step when it is all in one heap. Say the situation in a line and "
-    "we'll find the smallest piece of it.",
-    "It is usually one thing pretending to be ten. What is the part that keeps coming back?",
-    "The fog is normal with this much on. Name one thing that happened today and we will start "
-    "there.",
+    "Her şey tek bir yığındayken hiçbir şey ilk adım gibi görünmez. Durumu bir satırda söyle, "
+    "en küçük parçasını bulalım.",
+    "Genellikle on gibi davranan tek bir şeydir. Sürekli geri gelen kısım hangisi?",
+    "Bu kadar şey varken sis normaldir. Bugün olan tek bir şeyi söyle, oradan başlayalım.",
 )
 
 
