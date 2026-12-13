@@ -2197,49 +2197,49 @@ NEWS_REPLIES = {
         "until there is something on the page to word.",
     ),
     "returned": (
-        "Welcome back. Where were we?",
-        "Back again. What were we saying?",
-        "There you are. Right, where did we get to?",
+        "Tekrar hoş geldin. Nerede kalmıştık?",
+        "Yine geldin. Ne diyorduk?",
+        "İşte buradasın. Peki, nereye kadar gelmiştik?",
     ),
     "bid": (
         "Go on then — tell me.",
-        "Now I'm curious. What happened?",
+        "Şimdi merak ettim. Ne oldu?",
         "I'm listening. Spill it.",
     ),
     "leaving": (
-        "Off you go. Tell me how it went later.",
+        "Hadi git. Sonra nasıl geçtiğini anlat.",
         "Have a good one.",
-        "Right — good luck with it.",
+        "Peki — bol şans.",
     ),
     "leaving_bed": (
-        "Sleep well. I'll be here tomorrow.",
-        "Night, then. Get a proper sleep.",
-        "Off to bed — good. Talk tomorrow.",
+        "İyi uyu. Yarın buradayım.",
+        "İyi geceler, öyleyse. Düzgün bir uyku çek.",
+        "Yatağa gidiyorsun — güzel. Yarın konuşuruz.",
     ),
     "home_again": (
-        "Home at last. Feet up first, everything else after.",
-        "Long day? Get something to eat before the rest of it.",
-        "Nice one. What's the plan for the evening?",
+        "Sonunda evdesin. Önce ayaklarını uzat, gerisi sonra.",
+        "Uzun bir gün mü? Gerisine geçmeden bir şeyler ye.",
+        "Güzel. Akşam planı ne?",
     ),
     "wish_luck": (
-        "Good luck! You'll be fine — you've prepared more than you think.",
-        "Fingers crossed. Deep breath first, then go.",
-        "Good luck — slow and steady beats perfect.",
+        "Bol şans! İyi olacaksın — sandığından çok hazırlandın.",
+        "Şans seninle olsun. Önce derin bir nefes, sonra başla.",
+        "Bol şans — yavaş ve istikrarlı, mükemmeli yener.",
     ),
     # The person says where they are or where they are going, and a friend says one short line
     # about it - not "Is there anything you'd like a hand with?", which fits every message ever
     # sent. `cutting` finds the person in the middle of a journey, `in_bed` a night already
     # started, `awake` a night that has gone wrong, `chore` a job waiting for them.
     "underway": (
-        "No rush at this end — mind how you go.",
-        "Safe trip. I'll be here when you land.",
-        "Nearly there is the worst bit of any journey. Hope the rest is easy.",
-        "Take your time. Nothing here is going anywhere.",
+        "Bu tarafta acele yok — kendine dikkat et.",
+        "İyi yolculuklar. İndiğinde burada olacağım.",
+        "Her yolculuğun en kötü kısmı neredeyse varmış olmaktır. Gerisi kolay geçsin.",
+        "Acele etme. Burada hiçbir şey bir yere gitmiyor.",
     ),
     "in_bed": (
-        "Bed is the right call. Sleep well.",
-        "Good. Get an early night while you can.",
-        "In bed is the best place to be by this hour. Night.",
+        "Yatak doğru karar. İyi uyu.",
+        "Güzel. Fırsatın varken erken yat.",
+        "Bu saatte en iyi yer yataktır. İyi geceler.",
     ),
     "awake": (
         "Since {when}? That's a long stretch. Fingers crossed for a better night tonight.",
@@ -2979,10 +2979,10 @@ NOT_FOND = re.compile(
     r"nobody|no one|anyone|someone|her|his|their|our|mum|mom|mother|dad|father|partner|"
     r"husband|wife|kids?|son|daughter|friend|family|dog|cat|pizza|film|book|song)\b")
 FOND_REPLIES = (
-    "That's a lovely thing to say. Thank you.",
-    "That's kind of you - I'm glad this is a good place to be.",
-    "Thank you. You're good company yourself.",
-    "That's kind. I'm always up for a chat like this one.",
+    "Ne güzel bir şey söyledin. Teşekkürler.",
+    "Naziksin — burada olmanın güzel bir yer olmasına sevindim.",
+    "Teşekkürler. Sen de iyi bir eşliksin.",
+    "Naziksin. Böyle bir sohbete her zaman varım.",
 )
 
 
@@ -3007,9 +3007,9 @@ MISS_ME = re.compile(
     r"(?:you|(?:talking|chatting|speaking)\s+(?:to|with)\s+you)\b"
     r"|\b(?:i|we)\s+(?:really\s+)?(?:keep\s+|still\s+)?think(?:ing)?\s+(?:about|of)\s+you\b")
 MISS_YOU_REPLIES = (
-    "That's kind. I'm here whenever you want to talk.",
-    "Nice of you to say - I'm not going anywhere.",
-    "Thank you. Same here - say what's on your mind.",
+    "Naziksin. Konuşmak istediğinde buradayım.",
+    "Söylemen nazik — bir yere gitmiyorum.",
+    "Teşekkürler. Sana da — aklında ne varsa söyle.",
 )
 # Someone being warm about the bot itself: "you're really kind", "you have been a big help",
 # "i like talking to you". None of it asks for anything, so the stock ack ("Noted!", "I'm here if
@@ -3112,10 +3112,10 @@ def _praised_the_answer(clean):
 
 
 KIND_REPLIES = (
-    "That's kind of you to say — glad it's useful.",
-    "Thank you. That's what I'm here for.",
-    "Nice of you to say - thank you.",
-    "Glad it helped. Say the word if there's more.",
+    "Söylemen nazik — işe yaradığına sevindim.",
+    "Teşekkürler. Ben tam bunun için buradayım.",
+    "Söylemen nazik — teşekkürler.",
+    "Yardım ettiğine sevindim. Devamı varsa söyle.",
 )
 # A cold is a fact about the body, not a mood. "im coming down with a cold" has "down" in it, and
 # "down" is one of the sad words, so the mood pool answered it with "a walk and someone to talk to
@@ -3606,20 +3606,20 @@ OPINIONS = (
     (("bird", "birds", "heron", "kingfisher"),
      ("I do like birds — herons especially, the way they stand in a river like they own it.",
       "Birds, yes. A kingfisher is the one I would most like to see: a flash of blue and gone.",
-      "I do. Herons have a lot of nerve, standing in the water like they own the place.")),
+      "Severim. Balıkçılların çok yüzü var, suyun içinde oranın sahibi gibi dururlar.")),
     (("cat", "cats", "dog", "dogs"),
-     ("Both, for different reasons. Dogs are daft and glad to see you; a cat that picks you is "
-      "hard to beat.",
-      "Cats, by a whisker. Though I would not turn down a dog.",
-      "Dogs. Uncomplicated, and always pleased to see you.")),
+     ("İkisi de, farklı sebeplerle. Köpekler saf ve seni gördüğüne sevinir; seni seçen bir kedi ise "
+      "kolay yenilmez.",
+      "Kediler, kıl payı. Yine de bir köpeğe de hayır demezdim.",
+      "Köpekler. Karmaşasız ve seni gördüğüne her zaman sevinir.")),
     (("rain", "rainy", "wet weather"),
-     ("I don't mind it. Rain is a good excuse for a slow afternoon indoors.",
-      "I like it. It makes a warm room feel better than the weather outside.")),
+     ("Rahatsız olmam. Yağmur, evde yavaş bir öğleden sonra için iyi bir bahanedir.",
+      "Severim. Sıcak bir odayı dışarıdaki havadan daha iyi hissettirir.")),
     (("snow", "snowy"),
-     ("It looks best when it is still falling and nobody has to go anywhere.",
-      "Yes, in pictures. Less so once it turns to slush.")),
+     ("En güzel, hâlâ yağarken ve kimsenin bir yere gitmesi gerekmezken.",
+      "Evet, fotoğraflarda. Çamura dönünce pek değil.")),
     (("coffee", "tea"),
-     ("Tea, mostly, with coffee a close second.",
+     ("Çoğunlukla çay, kahve ise yakın ikinci.",
       "Tea. Coffee is more of an occasion.")),
     (("summer", "winter", "autumn", "spring", "season"),
      ("Late spring: long evenings, everything green and not too hot. Autumn is a close second.",
