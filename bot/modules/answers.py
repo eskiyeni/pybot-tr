@@ -809,7 +809,7 @@ TIMEISH = re.compile(r"\b\d+\s*(?:seconds?|secs?|minutes?|mins?|hours?|hrs?|days
 
 # Nothing in an answer is a length of time, so the honest line says that rather than repeat it: the
 # steps are the answer to a different question.
-NO_STEP = "what I said there is the steps, not how long they take."
+NO_STEP = "orada söylediğim adımlar, ne kadar sürecekleri değil."
 
 
 # A step said on its own does not open with the word that joined it to the one before: "then go
@@ -3584,9 +3584,9 @@ A_SPEC = re.compile(
 # the answer comes first (STYLE), and a lead-in with a colon in it would be read as a list of
 # options by the memory store.
 CHOICE_TAIL = (
-    "That is the bit that decides it.",
-    "That is the one I would go for.",
-    "That is what to go by.",
+    "Belirleyen kısım o.",
+    "Ben olsam onu seçerdim.",
+    "Ona göre gitmek gerek.",
 )
 
 
@@ -3800,7 +3800,7 @@ def _the_answer_to_a_choice_behind(memory):
         option = _the_option_that_decides(said, reply)
         if not option:
             continue
-        return f"{option[:1].upper()}{option[1:]}. That is the one I would go for."
+        return f"{option[:1].upper()}{option[1:]}. Ben olsam onu seçerdim."
     return None
 
 
@@ -7287,11 +7287,11 @@ REHEAT_ASK = re.compile(r"\b(?:re-?heat|re-?heating|heat (?:it|them|that|this) u
 # through, not a number of minutes, because the time is the portion's size and the shape of the
 # food. Said as a range so it is useful, and with the once-only rule because that part is food
 # safety rather than preference.
-REHEAT_REPLY = ("No fixed time: reheat it until it is piping hot right through, not just warm. "
-                "A portion takes 2 to 4 minutes in the microwave with a splash of water, "
-                "stirring halfway; a whole joint or a big tub needs 15 to 25 minutes covered in "
-                "the oven at 180C. Piping hot means steaming all the way through, and reheat it "
-                "once only.")
+REHEAT_REPLY = ("Sabit bir süre yok: sadece ılık değil, baştan sona buharı çıkana kadar ısıt. "
+                "Bir porsiyon mikrodalgada birkaç kaşık suyla 2-4 dakika, yarısında "
+                "karıştırarak; bütün bir parça ya da büyük bir kap ise fırında 180 derecede "
+                "üstü kapalı 15-25 dakika. Buharı çıkması her yerinden duman çıkması demektir "
+                "ve yalnızca bir kez ısıt.")
 
 
 def _names_another_food(understood, subject):
@@ -7734,13 +7734,13 @@ def _last_rewrite(memory):
 # so the reply says the thing in a way the person can actually send.
 HARD_TO_SAY = (
     (re.compile(r"\b(quit|quits|resign|resigning|resigned|hand in my notice|leave my job)\b"),
-     "I've decided to move on, and I'd like to agree a leaving date.",
-     "Say it out loud first and keep to that one line: the date and a thank you are the parts "
-     "they remember, and the reasons are for the exit interview."),
+     "Yoluma devam etmeye karar verdim ve bir ayrılış tarihi üzerinde anlaşmak istiyorum.",
+     "Önce yüksek sesle söyle ve o tek cümleye bağlı kal: hatırladıkları kısımlar tarih ve "
+     "bir teşekkürdür, gerekçeler çıkış görüşmesi içindir."),
     (re.compile(r"\b(pay me|owe me|my money|the money back|refund|invoice)\b"),
-     "I'd like to sort out what I'm owed, please.",
-     "Put the amount and the date in the message, and say what you will do next if it is not "
-     "settled, once, without heat."),
+     "Hakkım olanı halletmek istiyorum, lütfen.",
+     "Tutarı ve tarihi mesaja koy ve ödenmezse sırada ne yapacağını bir kez, öfkesiz "
+     "söyle."),
 )
 
 
@@ -7784,18 +7784,18 @@ def _rewritten(asked, tones, from_followup=False):
     if "short" in tones:
         body = re.sub(r"\b(just|really|actually|basically|obviously|literally)\b ?", "", body)
         body = re.sub(r"\s+", " ", body).strip()
-    tail = ("Ask for what you want and a date, and leave out the anger: a short, specific message "
-            "gets answered more often than a hot one.")
+    tail = ("İstediğini ve bir tarihi iste, öfkeyi dışarıda bırak: kısa ve belirli bir mesaja "
+            "öfkeli olandan daha sık cevap gelir.")
     if not asking:
-        tail = ("Say it plainly, name the date, and stop there: the calmer and shorter it is, the "
-                "better it lands.")
+        tail = ("Açıkça söyle, tarihi belirt ve orada dur: ne kadar sakin ve kısa olursa o kadar "
+                "iyi oturur.")
     if "formal" in tones:
-        tail = ("Formal but human works best: the request, the date, and one line of reason, with no "
-                "apology for asking.")
+        tail = ("Resmî ama insani olan en iyi işler: istek, tarih ve tek satır gerekçe, sormak "
+                "için özür dilemeden.")
     elif "casual" in tones:
-        tail = ("Keep it short and say it as you would out loud; the subject still has to be clear.")
+        tail = ("Kısa tut ve yüksek sesle söyleyeceğin gibi yaz; konu başlığı yine net olmalı.")
     elif "short" in tones:
-        tail = ("Cut everything that is not the request: the ask and the date are the whole message.")
+        tail = ("İstek olmayan her şeyi kes: istek ve tarih bütün mesajdır.")
     return 'Softer, same point: "%s" %s' % (body, tail)
 
 
@@ -8877,44 +8877,45 @@ LEAD_ASK = re.compile(
 # The words that say what is being booked. A row matches on any one of its words, and the earlier
 # row wins, so "wedding cake" is the cake row before anything general.
 LEAD_ROWS = (
-    (("cake",), "Order a decorated one four to six weeks ahead: the bakery wants the number of "
-                "people and the design about a month out, and the week itself it can turn round. "
-                "A fruit cake is the exception: it is baked well before and fed brandy as it "
-                "sits, and it only gets better."),
-    (("turkey", "goose", "bird"), "Order it by the middle of December, and collect it on the 22nd "
-                                  "or 23rd so it has two days in the fridge. Free-range and big "
-                                  "birds go first, so the middle of the month is the real deadline."),
-    (("invitation", "invite", "save"), "Six to eight weeks before the day, with the reply-by four "
-                "weeks out - eight to twelve if people have to travel or fly. The venue and any "
-                "rooms are the things that go a year ahead, not the cards."),
-    (("passport",), "Ten weeks is the honest allowance for a standard renewal, and quicker costs "
-                    "extra. Check the country you are going to as well: many want six months left "
-                    "on it at the date you arrive, not the date you leave."),
-    (("parking",), "Two to four weeks ahead is plenty and the price is the reason: the on-the-day "
-                   "rate at an airport is several times the booked one, and the cheap car parks go "
-                   "first. The date and the flight time are all they need."),
-    (("hotel", "accommodation", "cottage", "campsite", "room"), "As soon as the dates are fixed. A "
-                "hotel needs nothing from you but a card, and the cheap rooms are the ones that "
-                "sell out first - a refundable rate booked early beats a dearer one late."),
-    (("table", "restaurant"), "Two to four weeks ahead for a Friday or Saturday, and a week or two "
-                              "for a weeknight. Somewhere small or famous you book when you think "
-                              "of it, and a set menu also wants the numbers a few days before."),
-    (("flight", "ferry", "train", "ticket", "travel"), "Six to twelve weeks ahead is the cheapest "
-                "window: a flight is dearest in the last fortnight and a train is best booked the "
-                "day the tickets release, about twelve weeks out. After that the price only climbs."),
-    (("venue", "hall", "church", "marquee"), "A year or more for a Saturday in summer, and two "
-                "years for the popular ones. The venue sets the date, so it is the first thing "
-                "booked and everything else fits round it."),
-    (("flower", "delivery", "bouquet", "gift", "present"), "Three to five days ahead for a delivery "
-                "on a set day, and a fortnight for anything made to order or for Valentine's and "
-                "Mother's Day. Same-day is a different, dearer price."),
+    (("cake",), "Süslü bir pastayı dört altı hafta önceden sipariş et: pastane kişi sayısını "
+                "ve tasarımı yaklaşık bir ay önce ister, son hafta yine yetiştirebilir. "
+                "Meyveli pasta istisnadır: çok önceden pişirilir ve bekledikçe beslenir, sadece "
+                "daha iyi olur."),
+    (("turkey", "goose", "bird"), "Aralık ortasına kadar sipariş et ve 22-23'ünde al ki buzdolabında "
+                                  "iki günü olsun. Serbest gezen ve büyük olanlar önce gider, o yüzden "
+                                  "ay ortası gerçek son tarihtir."),
+    (("invitation", "invite", "save"), "Günden altı sekiz hafta önce, cevap tarihi dört hafta "
+                "önce - insanlar yolculuk edecekse sekiz on iki. Bir yıl önceden ayarlanan şey "
+                "mekân ve odalardır, davetiyeler değil."),
+    (("passport",), "Standart bir yenileme için dürüst süre on haftadır, daha hızlısı ekstra "
+                    "ücrete tabidir. Gideceğin ülkeyi de kontrol et: çoğu, çıkış tarihinde değil "
+                    "varış tarihinde altı ay geçerlilik ister."),
+    (("parking",), "İki dört hafta öncesi fazlasıyla yeter ve sebebi fiyattır: havalimanında o "
+                   "gün verilen ücret önceden alınanın birkaç katıdır ve ucuz otoparklar önce "
+                   "tükenir. Tarih ve uçuş saati onların ihtiyacı olan her şey."),
+    (("hotel", "accommodation", "cottage", "campsite", "room"), "Tarihler netleşir netleşmez. "
+                "Otel senden kart dışında bir şey istemez ve ucuz odalar önce tükenenlerdir - "
+                "erken alınan iade edilebilir bir tarife, geç alınan pahalı bir tarifeyi yener."),
+    (("table", "restaurant"), "Cuma ya da cumartesi için iki dört hafta önce, hafta içi akşam "
+                              "için bir iki hafta. Küçük ya da ünlü bir yer ise aklına geldiğinde "
+                              "ayırtırsın, set menü de birkaç gün önce kişi sayısını ister."),
+    (("flight", "ferry", "train", "ticket", "travel"), "En ucuz pencere altı on iki hafta "
+                "öncesidir: uçak son iki haftada en pahalıdır, tren ise biletlerin satışa "
+                "çıktığı gün, yaklaşık on iki hafta önce alınırsa en iyisidir. Ondan sonra fiyat "
+                "sadece tırmanır."),
+    (("venue", "hall", "church", "marquee"), "Yazın bir cumartesi için bir yıl ya da daha fazla, "
+                "popüler olanlar için iki yıl. Tarihi mekân belirler, o yüzden ilk ayarlanan odur "
+                "ve gerisi onun etrafına oturur."),
+    (("flower", "delivery", "bouquet", "gift", "present"), "Belirli bir güne teslimat için üç beş "
+                "gün önce, siparişe göre yapılan her şey ya da Sevgililer Günü ve Anneler Günü "
+                "için iki hafta. Aynı gün teslimat farklı ve daha pahalı bir fiyattır."),
 )
 LEAD_VERB = re.compile(r"\b(?:order|orders|ordering|book|books|booking|reserve|reserving|hire|"
                        r"hiring|send|sends|sending|renew|renews|renewing|apply|applying|"
                        r"arrange|arranging|sort|sorting|pay|paying|buy|buying|collect|"
                        r"collecting|pick|picking)\b")
-LEAD_ANY = "Sooner than you would think: the price only goes up and the good slots go first, so " \
-           "book it as soon as the date is fixed. Tell me which booking and I will be exact."
+LEAD_ANY = "Sandığından daha erken: fiyat sadece artar ve iyi saatler önce gider, o yüzden " \
+           "tarih netleşir netleşmez ayarla. Hangi rezervasyon olduğunu söyle, kesin konuşayım."
 
 
 def _a_lead_time(text):
@@ -11143,8 +11144,8 @@ def _respond(text, memory):
             # "make it shorter" with nothing after it: the sentence is the one just handed over.
             before = _last_rewrite(memory)
             if before is None:
-                return ("Paste the words you want to send and I'll soften them: who it is going "
-                        "to helps too.")
+                return ("Göndermek istediğin kelimeleri yapıştır, yumuşatayım: kime gittiğini "
+                        "bilmek de yardım eder.")
             asked, tones = before
             return _rewritten(asked, tones | _tone_of(text), from_followup=True)
         return _rewritten(asked, _tone_of(text))
