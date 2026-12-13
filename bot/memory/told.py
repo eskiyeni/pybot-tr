@@ -252,9 +252,9 @@ REMEMBERED = re.compile(
 # remember, and the frame names the notes rather than the thing, because the thing a callback
 # names is often a whole clause ("remember when i said i was quitting my job") and a note put
 # around that clause ("nothing on i was quitting your job") is not a sentence.
-CALLBACK_MISSED = ("I don't have that in this chat's notes — say it again and I'll keep it.",
-                   "Nothing about that in what I've kept here — tell me and it's in.",
-                   "I've only got this conversation to go on, and that isn't in it yet.")
+CALLBACK_MISSED = ("Bunun bu sohbetin notlarında yok \u2014 tekrar söyle, tutayım.",
+                   "Burada tuttuğum şeylerde onunla ilgili bir şey yok \u2014 söyle, girmiş olur.",
+                   "Elimde yalnızca bu konuşma var ve o henüz içinde değil.")
 # The denial a reader hands back when it has nothing. A callback is answered in the words of the
 # notes instead, because it names the thing as a claim rather than asking about it.
 A_DENIAL = re.compile(r"^\W*(?:i haven't kept a note|there's nothing on|nothing on)", re.I)
@@ -331,12 +331,12 @@ A_CLAIM_BEFORE = re.compile(
 # What the bot says to a boundary: short, warm, and it does not ask about the thing. The last
 # word is theirs, so no question goes on the end.
 LEFT_THERE = (
-    "Fair enough - I'll leave that one alone.",
-    "Of course. I won't bring it up again.",
-    "Alright. That's the last I'll say on it.",
-    "No problem - let's leave that one.",
-    "Understood. Nothing more on it from me.",
-    "That's fair. I'll not raise it again.",
+    "Peki \u2014 o konuyu bırakıyorum.",
+    "Tabii. Bir daha açmam.",
+    "Tamam. Bunun üzerine söyleyeceğim son şey bu.",
+    "Sorun değil \u2014 onu bırakalım.",
+    "Anlaşıldı. Benden bu konuda başka bir şey yok.",
+    "Haklısın. Bir daha açmam.",
 )
 
 
@@ -800,17 +800,15 @@ def _no_note(thing, memory):
         # front of it makes a sentence that is not English: "there's nothing on i was quitting
         # in what I keep". A clause is quoted, so what is missing from the notes is said as the
         # thing they said it in.
-        return pick(["Nothing in my notes says \u201c" + thing + "\u201d yet — tell me and "
-                     "I'll keep it.",
-                     "I don't have \u201c" + thing + "\u201d in my notes — say it and I'll "
-                     "hold on to it.",
-                     "\u201c" + thing + "\u201d isn't in what I keep yet — tell me and I'll "
-                     "remember it."],
+        return pick(["Notlarımda henüz \u201c" + thing + "\u201d yazmıyor \u2014 söyle, "
+                     "tutayım.",
+                     "\u201c" + thing + "\u201d notlarımda yok \u2014 söyle, aklımda tutayım.",
+                     "\u201c" + thing + "\u201d henüz tuttuğum şeylerde yok \u2014 söyle, "
+                     "hatırlarım."],
                     memory)
-    return pick(["I haven't kept a note of " + thing + " — tell me and I'll remember it.",
-                 "There's nothing on " + thing + " in what I keep — say it and I'll hold "
-                 "on to it.",
-                 "Nothing on " + thing + " in my notes yet — tell me and I'll keep it."],
+    return pick(["Henüz " + thing + " diye bir not tutmadım \u2014 söyle, hatırlarım.",
+                 "Tuttuğum şeylerde " + thing + " yok \u2014 söyle, aklımda tutayım.",
+                 "Notlarımda henüz " + thing + " yok \u2014 söyle, tutayım."],
                 memory)
 
 
@@ -1349,13 +1347,14 @@ def _the_proof_they_asked_for(named, text, memory):
         asked_line = _the_newest_stated_line(memory, skip=text, a_question_ok=True)
         if not asked_line:
             return None
-        return pick(['All I have from you so far is "' + asked_line + '" — tell me the rest and '
-                     "I'll keep it.",
-                     'What I have is "' + asked_line + '". Say it in your own words and it is in.'],
+        return pick(['Senden şu ana kadar elimde olan tek şey: \u201c' + asked_line +
+                     '\u201d \u2014 gerisini söyle, tutayım.',
+                     'Elimde olan şu: \u201c' + asked_line + '\u201d. Kendi sözlerinle '
+                     'söyle, girmiş olur.'],
                     memory)
-    return pick(['You did — "' + quoted + '" is what I kept.',
-                 '"' + quoted + '" — that one I have.',
-                 'I have it: "' + quoted + '".'], memory)
+    return pick(['Söylemiştin \u2014 \u201c' + quoted + '\u201d tuttuğum şey buydu.',
+                 '\u201c' + quoted + '\u201d \u2014 o bende var.',
+                 'Bende var: \u201c' + quoted + '\u201d.'], memory)
 
 
 def _line_about(memory, what, whole_words=False, skip=""):
