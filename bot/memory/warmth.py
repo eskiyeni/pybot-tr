@@ -167,25 +167,25 @@ _MACHINE = re.compile(
 # person for a compliment and stopping there leaves them holding the conversation.
 PRAISED_REPLIES = (
     "I'll take that. It's a good day for it.",
-    "Ha - thank you. Let's see if I can keep it up.",
-    "That's good to hear. I've no idea what I'm doing, but it's working.",
-    "That's kind of you to say. I'll keep at it.",
-    "Glad it's landing well. Half of it is you saying things plainly.",
+    "Ha — teşekkürler. Bakalım bunu sürdürebilecek miyim.",
+    "Bunu duymak güzel. Ne yaptığım hakkında hiçbir fikrim yok ama işe yarıyor.",
+    "Söylemen nazik. Devam edeceğim.",
+    "İyi karşılandığına sevindim. Yarısı senin açık konuşmandan.",
 )
 
 MACHINE_REPLIES = (
-    "That's right - no feelings to hurt and no life to get back to. I'm still glad of the chat.",
-    "A program, yes. It suits me, and it's a good way to spend a few minutes.",
-    "No person behind it, just rules doing their job. Ask me something and see how they do.",
-    "True enough. I'd rather be useful than real, and I can be useful.",
+    "Doğru — incinecek duygu, dönülecek hayat yok. Yine de sohbete sevindim.",
+    "Bir program, evet. Bana uyuyor ve birkaç dakika geçirmenin iyi bir yolu.",
+    "Arkasında bir kişi yok, sadece işini yapan kurallar. Bir şey sor, nasıl yaptıklarını gör.",
+    "Yeterince doğru. Gerçek olmaktan çok işe yaramayı tercih ederim ve işe yarayabilirim.",
 )
 
 WARM_REPLIES = (
-    "That's kind of you. I like these chats too.",
-    "You're good to me \u2014 I'm glad you're here.",
-    "Thank you. It goes both ways, as far as a program can manage it.",
-    "That's made my day. What shall we do with the rest of it?",
-    "Kind of you. I'll keep the tea on.",
+    "Naziksin. Bu sohbetleri ben de severim.",
+    "Bana iyi davranıyorsun — burada olmana sevindim.",
+    "Teşekkürler. Bir programın yapabildiği kadarıyla karşılıklı.",
+    "Günümü güzelleştirdi. Geri kalanıyla ne yapalım?",
+    "Naziksin. Çayı hazır tutarım.",
 )
 
 # The other direction: the answer missed, or the chat with a machine is the frustration. Each
@@ -246,19 +246,19 @@ _INVENTED = re.compile(
 # and I lost it", and "you didnt answer my question" got "point me back at it", when there was
 # nothing to point at. The complaint is still answered, plainly and in the person's own terms.
 FIRST_LINE_REPLIES = (
-    "Nothing's come before this line, so there's nothing of yours I've dropped - tell me once and "
-    "I'll keep it.",
-    "We've only just started here - tell me what you need and I'll stay on it.",
-    "I've no earlier line of yours to go back to. Put it in one line and I'll take it from there.",
-    "That's the first thing you've said to me, so there's nothing before it to have got wrong - "
-    "what do you need?",
+    "Bu satırdan önce bir şey gelmedi, o yüzden senden düşürdüğüm bir şey yok — bir kez söyle, "
+    "tutayım.",
+    "Burada daha yeni başladık — neye ihtiyacın olduğunu söyle, üstünde kalayım.",
+    "Geri dönecek daha önceki bir satırın yok. Tek satırda söyle, oradan devam edeyim.",
+    "Bana söylediğin ilk şey bu, o yüzden ondan önce yanlış yapmış olabileceğim bir şey yok — neye "
+    "ihtiyacın var?",
 )
 # "are you even reading what i type" is a different first answer: the reading itself is what was
 # doubted, so the first line says plainly that the line was read.
 FIRST_LINE_READING = (
-    "I read every line, and this is the first one - say what you need and I'll take it from there.",
-    "I'm reading, yes: this is your first line, so there's nothing in front of me to have missed. "
-    "Tell me what you need.",
+    "Her satırı okurum ve bu ilki — neye ihtiyacın olduğunu söyle, oradan devam edeyim.",
+    "Okuyorum, evet: bu senin ilk satırın, o yüzden önümde kaçırmış olabileceğim bir şey yok. Neye "
+    "ihtiyacın olduğunu söyle.",
 )
 
 
@@ -279,10 +279,10 @@ def _a_complaint_reply(pool, memory, text, first=None):
 
 
 MISSED_REPLIES = (
-    "Fair enough \u2014 tell me what you were after and I'll have another go.",
-    "That's on me. Say the bit that was off and I'll try it again.",
-    "I'd rather hear that than not. Point me at what you needed and I'll start there.",
-    "Then let's start again. What would have helped?",
+    "Anlaşıldı — neyi aradığını söyle, bir kez daha deneyeyim.",
+    "Bu benim hatam. Yanlış giden kısmı söyle, tekrar deneyeyim.",
+    "Bunu duymayı tercih ederim. Neye ihtiyacın olduğunu göster, oradan başlayayım.",
+    "Öyleyse baştan başlayalım. Ne işe yarardı?",
 )
 
 # Being told the answer missed is one move; being told *how* it missed is the same move with the
@@ -398,33 +398,33 @@ _MUDDLED = re.compile(
     r")" + _MISS_TAIL)
 
 MISSED_ASK_REPLIES = (
-    "You're right \u2014 that wasn't your question. Say it once more and I'll answer that one.",
-    "Fair. I answered something else. What was the question I skipped?",
-    "Then point me back at it, in one line, and I'll stick to that and nothing else.",
-    "My mistake. Ask it once more and I'll take it as it stands.",
+    "Haklısın — senin sorun bu değildi. Bir kez daha söyle, onu cevaplayayım.",
+    "Doğru. Başka bir şeyi cevapladım. Atladığım soru neydi?",
+    "Öyleyse tek satırda bana onu göster; ona bağlı kalayım, başka bir şeye değil.",
+    "Benim hatam. Bir kez daha sor, olduğu gibi alayım.",
 )
 REPEATED_REPLIES = (
-    "So I did. I've nothing new on that one \u2014 which bit is still unanswered?",
-    "You're right, I said it twice. Tell me what's still open and I'll stay on it.",
-    "Fair. I'll stop circling. What would help instead?",
-    "I did repeat myself, sorry. Say the part that's still missing and I'll start there.",
+    "Öyle yapmışım. O konuda yeni bir şeyim yok — hangi kısım hâlâ cevapsız?",
+    "Haklısın, iki kez söyledim. Neyin hâlâ açık olduğunu söyle, üstünde kalayım.",
+    "Doğru. Dönüp durmayı bırakayım. Onun yerine ne işe yarar?",
+    "Kendimi tekrarladım, özür dilerim. Hâlâ eksik olan kısmı söyle, oradan başlayayım.",
 )
 TOLD_BEFORE_REPLIES = (
-    "You did tell me, and I lost it. Say it once more and I'll use it this time.",
-    "So you did. Put the key bit in one line and I'll go from there.",
-    "Right, you said. I'll take it as given \u2014 what do you need on it?",
-    "You did, and I should have kept hold of it. What was the bit I dropped?",
+    "Söyledin ve ben kaçırdım. Bir kez daha söyle, bu sefer kullanayım.",
+    "Öyle yapmışsın. Kilit kısmı tek satırda söyle, oradan devam edeyim.",
+    "Peki, söyledin. Verilmiş sayayım — bu konuda neye ihtiyacın var?",
+    "Söyledin ve onu tutmam gerekirdi. Düşürdüğüm kısım neydi?",
 )
 MUDDLED_REPLIES = (
-    "I do read every line, and I still got that one wrong. Say it again and I'll go slowly.",
-    "That came out muddled \u2014 my fault. Ask me once more and I'll keep it plain.",
-    "Fair, that was a mess. One more go and I'll answer the part you asked about.",
-    "I've read it, it just didn't land. Tell me again in the words you'd use to a friend.",
+    "Her satırı okurum ve yine de onu yanlış anladım. Tekrar söyle, yavaş gideyim.",
+    "Karmakarışık çıktı — benim hatam. Bir kez daha sor, sade tutayım.",
+    "Doğru, ortalık karıştı. Bir kez daha dene, sorduğun kısmı cevaplayayım.",
+    "Okudum, sadece yerine oturmadı. Bir arkadaşına söyleyeceğin kelimelerle tekrar anlat.",
 )
 WRONG_REPLIES = (
-    "Fair enough \u2014 which bit? I'd rather be put right than keep going.",
-    "Then tell me what's right about it and I'll go with that.",
-    "I can only go on what I have. What have I got wrong?",
+    "Anlaşıldı — hangi kısım? Yanlış gideceğime düzeltilmeyi tercih ederim.",
+    "Öyleyse doğru olanı söyle, ona göre gideyim.",
+    "Elimde olanla yetinmek zorundayım. Neyi yanlış yaptım?",
 )
 
 
@@ -472,14 +472,13 @@ _BACK_TO_SOMETHING = re.compile(
     r")" + _SOFT_TAIL)
 
 FIRST_LINE_REPLIES = (
-    "That's the first thing you've said to me, so there's nothing before it - what is it you want "
-    "to go back over?",
-    "You haven't said anything yet, so there's nothing there for me to have missed. Tell me the "
-    "thing itself and I'll take it from there.",
-    "This is the start of our chat - nothing has been said before this line. What did you want to "
-    "ask?",
-    "There's nothing earlier for me to go back to: this is your first line. Say what you need on "
-    "it and I'll pick it up.",
+    "Bana söylediğin ilk şey bu, o yüzden ondan önce bir şey yok — neyi tekrar gözden geçirmek "
+    "istiyorsun?",
+    "Henüz bir şey söylemedin, o yüzden kaçırmış olabileceğim bir şey yok. Şeyin kendisini söyle, "
+    "oradan devam edeyim.",
+    "Bu sohbetimizin başlangıcı — bu satırdan önce bir şey söylenmedi. Ne sormak istiyordun?",
+    "Geri dönecek daha önceki bir şey yok: bu senin ilk satırın. Bu konuda neye ihtiyacın olduğunu "
+    "söyle, oradan alayım.",
 )
 
 
