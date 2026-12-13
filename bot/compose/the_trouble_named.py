@@ -66,40 +66,40 @@ BILL = ("rent", "mortgage", "council", "tax", "bill", "bills", "energy", "debt",
 
 SAY = {
     "supply": (
-        "A supply goes wrong in one of two ways - a bill that has got away from you, or the supply "
-        "itself - and the first step is different for each. Which is it for you?",
-        "With the electric or the gas it is nearly always the bill or the supply, and one is a "
-        "phone call to the supplier while the other is a payment plan. Which is it?",
+        "Bir abonelik iki şekilde ters gider — elinden kaçmış bir fatura ya da aboneliğin kendisi — "
+        "ve ilk adım her biri için farklıdır. Seninki hangisi?",
+        "Elektrik ya da gazda neredeyse her zaman fatura ya da abonelik olur ve biri tedarikçiye "
+        "bir telefon, diğeri bir ödeme planıdır. Hangisi?",
     ),
     "heating": (
-        "Heating trouble is usually either a bill you can't cover or the boiler not doing its job, "
-        "and the first step is different for each. Which is it for you?",
-        "The heating has two ways of becoming the problem - what it costs, or it not coming on - "
-        "and the fix is different for each. Which one is it?",
+        "Isıtma sorunu genelde ya karşılayamadığın bir fatura ya da işini yapmayan kombidir ve ilk "
+        "adım her biri için farklıdır. Seninki hangisi?",
+        "Isıtmanın sorun olmasının iki yolu var — neye mal olduğu ya da çalışmaması — ve çözüm her "
+        "biri için farklıdır. Hangisi?",
     ),
     "water": (
-        "Water in the wrong place is a today job and water that has stopped is the supplier's; the "
-        "first move is different for each. Which is it for you?",
-        "Two different problems wear the same word: a leak, which is a today job, and a supply "
-        "that has gone, which is the water company's. Which one is yours?",
+        "Yanlış yerdeki su bugünün işidir, durmuş su tedarikçinindir; ilk hamle her biri için "
+        "farklıdır. Seninki hangisi?",
+        "İki farklı problem aynı kelimeyi taşır: bugünün işi olan bir sızıntı ve su idaresinin işi "
+        "olan gitmiş bir abonelik. Hangisi seninki?",
     ),
     "vehicle": (
-        "A vehicle goes wrong in two ways that matter - something is not right with it, or what "
-        "putting it right costs - and the first step is different for each. Which is it?",
-        "With a car it is usually the thing itself or the bill to fix it, and only one of those is "
-        "the garage's. Which one is the trouble?",
+        "Bir araç iki önemli şekilde ters gider — onda bir şey doğru değildir ya da düzeltmenin "
+        "neye mal olduğu — ve ilk adım her biri için farklıdır. Hangisi?",
+        "Arabada genelde ya şeyin kendisi ya da tamir faturasıdır ve bunlardan yalnızca biri "
+        "servisindir. Sorun hangisi?",
     ),
     "connection": (
-        "Broadband goes wrong in two ways - the connection dropping, or the bill - and the first "
-        "check is different for each. Which is it?",
-        "A connection problem is either the line or the account, and the supplier's own status page "
-        "answers the first before you ring anybody. Which of the two is it?",
+        "İnternet iki şekilde ters gider — bağlantının kopması ya da fatura — ve ilk kontrol her "
+        "biri için farklıdır. Hangisi?",
+        "Bir bağlantı sorunu ya hattır ya hesap ve tedarikçinin kendi durum sayfası kimseyi "
+        "aramadan önce birincisini cevaplar. İkisinden hangisi?",
     ),
     "bill": (
-        "A bill becomes the problem in one of two ways - too big for the month, or wrong on the "
-        "paper - and the first step is different for each. Which is it?",
-        "It is usually either the amount or the paper, and a bill that is wrong is worth a call "
-        "before a payment plan. Which one is it for you?",
+        "Bir fatura iki şekilde sorun olur — ay için çok büyük ya da kâğıtta yanlış — ve ilk adım "
+        "her biri için farklıdır. Hangisi?",
+        "Genelde ya tutar ya kâğıttır ve yanlış bir fatura ödeme planından önce bir aramaya değer. "
+        "Seninki hangisi?",
     ),
 }
 

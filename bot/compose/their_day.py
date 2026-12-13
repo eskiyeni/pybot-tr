@@ -286,28 +286,27 @@ OWN_POLICY = ("insurance", "policy", "policies", "cover", "covered", "covers", "
 # Nothing here writes any of it down, so the reply says so in words: what the bot cannot see, the
 # thing that has it, and the one question that moves the talk on.
 OWN_FIGURE_LINES = (
-    "I can't see your account, sorry. That figure is on your last statement or in the app for it, "
-    "and the provider will read it out if you ring.",
-    "Nothing of yours is in front of me. Your statement or that provider's app has the exact "
-    "amount; if it looks wrong, they are the ones to ring.",
-    "I've no way to check your own bills. The last email or statement has it, and the payments in "
-    "your banking app usually show it too.",
+    "Hesabını göremem, kusura bakma. O rakam son ekstrende ya da onun uygulamasında ve ararsan "
+    "sağlayıcı okur.",
+    "Senden hiçbir şey önümde yok. Ekstrende ya da o sağlayıcının uygulamasında tam tutar var; "
+    "yanlış görünüyorsa aranacak olan onlar.",
+    "Kendi faturalarını kontrol etmemin yolu yok. Son e-postada ya da ekstrede var, bankacılık "
+    "uygulamandaki ödemeler de genelde gösteriyor.",
 )
 OWN_POLICY_LINES = (
-    "I can't read your policy from here, sorry. What it covers is in the schedule or the policy "
-    "document, and the insurer will confirm it on the phone in a couple of minutes.",
-    "Nothing of yours is in front of me. The policy wording has it under what is covered; a call "
-    "settles it faster than reading it.",
-    "I can't check a policy I can't see. The schedule that came with it lists what is covered and "
-    "what the excess is, and the insurer can read it back to you.",
+    "Poliçeni buradan okuyamam, kusura bakma. Neyi kapsadığı poliçe özetinde ya da belgesinde ve "
+    "sigortacı telefonda birkaç dakikada teyit eder.",
+    "Senden hiçbir şey önümde yok. Poliçe metninde nelerin kapsandığı altında var; bir arama "
+    "okumaktan hızlı netleştirir.",
+    "Göremediğim bir poliçeyi kontrol edemem. Yanında gelen özet nelerin kapsandığını ve muafiyetin "
+    "ne olduğunu listeler, sigortacı da sana okuyabilir.",
 )
 OWN_DATE_LINES = (
-    "I can't see your diary, sorry. It will be in the confirmation email or the text they sent "
-    "when you booked - tell me what it says and I'll help you plan around it.",
-    "No way to see your own dates from here. The booking email or the calendar on your phone has "
-    "it, and whoever you booked with can confirm it in a minute if not.",
-    "I can't look at your own diary. The confirmation email is the first place: it is in there "
-    "nine times out of ten.",
+    "Ajandanı göremem, kusura bakma. Rezervasyon yaptığında gönderdikleri onay e-postasında ya da "
+    "mesajda olur — ne dediğini söyle, ona göre plan yapmana yardım edeyim.",
+    "Kendi tarihlerini buradan görmenin yolu yok. Rezervasyon e-postasında ya da telefonunun "
+    "takviminde var, olmazsa rezervasyon yaptığın yer bir dakikada teyit eder.",
+    "Kendi ajandana bakamam. İlk yer onay e-postasıdır: on seferin dokuzunda oradadır.",
 )
 # The person's own taste, which is theirs for the same reason: "do i like anchovies". Only the
 # four verbs of taste: "do i need a cable for that" and "do i want to go" are questions about a
@@ -327,15 +326,16 @@ _OWN_TASTE = re.compile(
     r"\b(?:do|would|will|am|did)\s+i\s+(?:even\s+)?(?:like|love|hate|enjoy|prefer)\s+"
     r"(?!it\b|that\b|this\b|them\b|those\b|these\b|one\b|him\b|her\b)")
 OWN_LIFE_LINES = (
-    "Only you can say, and I don't want to guess at it for you. What is making you wonder?",
-    "That one is yours to answer. What would make it better for you - more of something, or less "
-    "of something?",
+    "Yalnızca sen söyleyebilirsin ve senin adına tahmin etmek istemem. Seni merak ettiren ne?",
+    "Bunun cevabı senin. Senin için neyi daha iyi yapardı — bir şeyden daha fazlası mı, daha azı "
+    "mı?",
 )
 OWN_TASTE_LINES = (
-    "You know that one better than I do - taste is the one thing nobody can check for you. The "
-    "worst case is one mouthful.",
-    "Only you can say. Have it and see - what you fancy is not something anyone can tell you.",
-    "That is yours to know. Taste changes, too, so the last time is worth trying again.",
+    "Bunu benden iyi biliyorsun — tat, kimsenin senin adına kontrol edemeyeceği tek şeydir. En kötü "
+    "durum bir lokma.",
+    "Yalnızca sen söyleyebilirsin. Al ve gör — canının ne çektiğini kimse sana söyleyemez.",
+    "Bu senin bilmen gereken bir şey. Tat da değişir, o yüzden son seferinkini tekrar denemeye "
+    "değer.",
 )
 # The shapes that ask for advice rather than for a fact: a how-to wants a step, and the modules
 # that give steps answer it. They stand the reading down before anything is bucketed.

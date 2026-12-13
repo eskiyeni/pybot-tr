@@ -45,14 +45,12 @@ ADVICE = "advice"
 # turns on. Every line names the two questions that decide most picks - what it has to do, and
 # what it costs to be wrong - and ends on the person's own detail rather than a pointer.
 PICK_LINES = (
-    "I can't pick for you, but two questions settle most choices like this: which one you would "
-    "still choose in a year, and which is cheaper to undo if it turns out wrong. Which way are "
-    "you leaning?",
-    "There is no right answer I can point you at. What every pick like this comes down to is what "
-    "you will use most, and whether the cheaper one is good enough for that. What are you down to "
-    "choosing between?",
-    "Two ways to choose: the one that is best at the main thing, or the one that is decent at "
-    "everything. Most people regret the second. What would it have to be good at?",
+    "Senin adına seçemem, ama böyle seçimlerin çoğunu iki soru çözer: bir yıl sonra hâlâ hangisini "
+    "seçerdin ve yanlış çıkarsa geri alması hangisinde daha ucuz. Hangi tarafa yatıyorsun?",
+    "İşaret edebileceğim doğru bir cevap yok. Böyle her seçim, en çok neyi kullanacağına ve ucuz "
+    "olanın ona yeterince iyi olup olmadığına dayanır. Ne ile neyin arasında seçim yapıyorsun?",
+    "Seçmenin iki yolu: ana işte en iyi olan ya da her şeyde makul olan. İnsanların çoğu ikincisine "
+    "pişman olur. Nede iyi olması gerekirdi?",
 )
 # When the options are already on the table - "were weighing up a bike or a moped", or the answer
 # above listed three series - asking "what are you down to choosing between" is asking for what the
@@ -62,14 +60,13 @@ PICK_LINES_NAMED = tuple(line for line in PICK_LINES if "choosing between" not i
 # The same choice said as "anything else", "any other ideas": the person is asking for options and
 # the bot has none to offer, so it says what makes a shortlist good and asks for the ingredients.
 OPTIONS_LINES = (
-    "I have no list to hand you, and I would rather not invent one. What makes a shortlist worth "
-    "anything is that the choices are actually different: one cheap, one that lasts, one that is "
-    "least effort. Which of those three are you after?",
-    "Nothing in front of me to suggest from. Tell me the two or three things that are fixed - "
-    "where, when, how much - and I can say what sort of option fits them. Which is the one that "
-    "cannot move?",
-    "I can't give you a list without making it up. The useful question is what you would say no to: "
-    "once that is settled there are usually only two or three options left. What is a no?",
+    "Eline verecek bir listem yok ve uydurmamayı tercih ederim. Bir kısa listeyi değerli kılan, "
+    "seçeneklerin gerçekten farklı olmasıdır: biri ucuz, biri dayanır, biri en az çaba. Bu üçünden "
+    "hangisini arıyorsun?",
+    "Önümde önerecek bir şey yok. Sabit olan iki üç şeyi söyle — nerede, ne zaman, ne kadar — ne "
+    "tür bir seçeneğin onlara uyduğunu söyleyeyim. Hareket edemeyecek olan hangisi?",
+    "Uydurmadan bir liste veremem. İşe yarar soru, neye hayır diyeceğindir: o netleşince genelde "
+    "yalnızca iki üç seçenek kalır. Hayır ne?",
 )
 
 # An amount: a price, a count, a number of weeks off. The rule that holds for all of them is that
@@ -78,64 +75,61 @@ OPTIONS_LINES = (
 # never guesses a figure and it never assumes money, because "how many episodes" and "how much does
 # a plumber charge" read the same to the reader that sent them here.
 AMOUNT_LINES = (
-    "I haven't got a figure for that, and guessing one would be worse than none. A number like this "
-    "is worked out from two or three others rather than looked up - give me those and I will do the "
-    "sums with you. What have you got to go on?",
-    "That is arithmetic more than a fact. Tell me the size of it, how many there are, and what it is "
-    "per one, and I will work the total out with the steps shown so you can check them. Which of "
-    "those do you have?",
-    "No number from me without the figures it comes from - that is what stops it being a guess. "
-    "What numbers do you already have?",
+    "Onda bir rakamım yok ve tahmin etmek hiç yoktan kötü olurdu. Böyle bir sayı bakılmaz, iki üç "
+    "başkasından çıkarılır — onları ver, hesapları seninle yapayım. Elinde ne var?",
+    "Bu bir gerçekten çok aritmetik. Boyutunu, kaç tane olduğunu ve bir tanesinin ne kadar olduğunu "
+    "söyle, adımları göstererek toplamı çıkarayım, kontrol edebilesin. Hangileri elinde?",
+    "Geldiği rakamlar olmadan benden sayı yok — onu tahmin olmaktan çıkaran şey budur. Hangi "
+    "sayılar zaten elinde?",
 )
 
 # A duration: a range is honest, and naming what moves a thing from one end of the range to the
 # other is the part the bot can do without knowing the subject.
 TIME_LINES = (
-    "I don't know the size of the job, so any time I gave you would be a guess. Most things like "
-    "this are minutes for the small version and a day or more for the big one, and which one you "
-    "have is the whole question. How big is it?",
-    "That depends on what somebody finds once they start, which is why nobody will give you a firm "
-    "number before they look. Ask for the usual time and add half again. Who is doing it?",
-    "No honest number from me without knowing the size and who does it. If it is the simple "
-    "version it is quick; if anything has to be taken out first it is not. What has to happen?",
+    "İşin büyüklüğünü bilmiyorum, o yüzden vereceğim her süre tahmin olurdu. Böyle şeylerin çoğu "
+    "küçük versiyon için dakikalar, büyük için bir gün ya da daha fazladır ve hangisine sahip "
+    "olduğun bütün soru. Ne kadar büyük?",
+    "Bu, başlayınca birinin ne bulacağına bağlı, bu yüzden kimse bakmadan kesin bir rakam vermez. "
+    "Olağan süreyi sor ve yarısını ekle. Kim yapıyor?",
+    "Boyutu ve kimin yaptığını bilmeden benden dürüst bir rakam yok. Basit versiyonsa hızlıdır; "
+    "önce bir şeyin çıkarılması gerekiyorsa değil. Ne olması gerekiyor?",
 )
 
 # A yes or a no: the bot cannot give the verdict, and can give the test a friend would use - what
 # it costs if it goes wrong, whether it can be undone, and who else carries it. All three hold for a
 # decision about a person, a purchase or a plan, which is the whole range this catches.
 YESNO_LINES = (
-    "I can't say yes or no to that honestly. The test I would use is the worst that happens if it "
-    "goes wrong, and how easily you could undo it. If both are small, it is worth a try - how bad "
-    "is the worst case?",
-    "That is yours to weigh, and I don't have the details to weigh it for you. It comes down to "
-    "what you would lose, how likely that is, and whether you could put it back. What would you "
-    "lose at worst?",
-    "No verdict from me on this one - I would be guessing. Say what would make you change your "
-    "mind, and if nothing would, that is your answer already. What would change it?",
+    "Buna dürüstçe evet ya da hayır diyemem. Kullanacağım ölçüt, ters giderse olacak en kötü şey ve "
+    "ne kadar kolay geri alabileceğin. İkisi de küçükse denemeye değer — en kötü durum ne kadar "
+    "kötü?",
+    "Bu senin tartacağın ve senin için tartacak ayrıntılarım yok. Neyi kaybedeceğine, bunun ne "
+    "kadar olası olduğuna ve geri koyup koyamayacağına dayanır. En kötü neyi kaybedersin?",
+    "Bunda benden hüküm yok — tahmin etmiş olurdum. Seni fikrinden döndürecek şeyi söyle ve hiçbir "
+    "şey döndürmeyecekse cevabın zaten bu. Neyi değiştirirdi?",
 )
 
 # Why something happens: the bot names the usual causes rather than one, because the way to tell
 # them apart is what else is going on at the same time.
 REASON_LINES = (
-    "I don't know this one well enough to say why, and a made-up reason is worse than none. Cases "
-    "like it usually have two or three causes, and the way to tell which is yours is what else "
-    "happens at the same moment. What else have you noticed?",
-    "No cause I could name honestly. The reliable way to find one is to change a single thing at a "
-    "time and see whether it goes away - two changes at once tells you nothing. What have you "
-    "tried?",
-    "I would be guessing at the reason. Whatever it is, it will have a before and after: what was "
-    "different the first time it happened?",
+    "Bunu nedenini söyleyecek kadar iyi bilmiyorum ve uydurulmuş bir sebep hiç yoktan kötüdür. "
+    "Benzer durumların genelde iki üç sebebi vardır ve seninkinin hangisi olduğunu anlamanın yolu, "
+    "aynı anda başka ne olduğudur. Başka ne fark ettin?",
+    "Dürüstçe adlandırabileceğim bir sebep yok. Bir sebebi bulmanın güvenilir yolu, her seferinde "
+    "tek bir şeyi değiştirip geçip geçmediğine bakmaktır — iki değişiklik birden sana hiçbir şey "
+    "söylemez. Ne denedin?",
+    "Sebep konusunda tahmin etmiş olurdum. Her neyse bir öncesi ve sonrası olacaktır: ilk olduğunda "
+    "ne farklıydı?",
 )
 
 # What the person might do: the bot has no answer, and the shape of the answer is the person's own
 # leaning, which is worth asking for rather than handing back a search.
 ADVICE_LINES = (
-    "I can't tell you what to do here - I haven't got the details, and it is yours to decide. "
-    "Which is the option you keep coming back to? I will argue the other side properly.",
-    "No advice worth the name from me on this. The question that usually settles it is the one you "
-    "would regret not asking. Which is it?",
-    "I don't know enough to say what is right. Put it into one sentence - the choice, and what it "
-    "costs - and I will help you look at it from the outside. What is the choice?",
+    "Burada ne yapacağını söyleyemem — ayrıntılar bende yok ve karar senin. Sürekli geri döndüğün "
+    "seçenek hangisi? Diğer tarafı düzgünce savunayım.",
+    "Bunda adı anılmaya değer bir tavsiyem yok. Genelde bunu çözen soru, sormamaktan pişman "
+    "olacağın sorudur. Hangisi?",
+    "Neyin doğru olduğunu söyleyecek kadar bilmiyorum. Tek cümleye koy — seçim ve neye mal olduğu — "
+    "dışarıdan bakmana yardım edeyim. Seçim ne?",
 )
 
 
@@ -145,11 +139,10 @@ ADVICE_LINES = (
 # say they have lost the thread and ask which bit, which is the one question that can turn the line
 # into something answerable. Each line still ends on that question and says nothing invented.
 VAGUE_LINES = (
-    "Give me a little more and I'll answer that part properly - what are you after?",
-    "Happy to keep going - which part do you want next?",
-    "That one is too open for me to answer well, and a guess would waste your time. Which bit "
-    "matters most?",
-    "One more line and I'll have something useful for you. What are you after now?",
+    "Biraz daha ver, o kısmı düzgünce cevaplayayım — ne arıyorsun?",
+    "Devam etmeye memnunum — sırada hangi kısmı istersin?",
+    "O, iyi cevaplayamayacağım kadar açık ve bir tahmin zamanını harcar. Hangi kısım en çok önemli?",
+    "Bir satır daha, sana işe yarar bir şeyim olsun. Şimdi ne arıyorsun?",
 )
 # Only the forms that carry no subject with them. "where do i start" is not here: main answers that
 # one itself, and a job with parts is the steps shape, not a lost thread.
@@ -197,11 +190,10 @@ _WHICH_I_NEED = re.compile(r"\bwhich\b[^?.!]{0,24}?\b(?:do|would|will|should|sha
 # claims the bot never heard it - the store may have it and its reader may have missed - so each
 # asks for it again and promises to use it.
 RECALL_LINES = (
-    "That is one for between us rather than a search - say it once more and I will answer from "
-    "what you tell me. What was it?",
-    "I would rather have it from you than guess: say it again and I will hold on to it. Which one "
-    "was it?",
-    "Say it once more and I will keep it this time, then answer straight from that. What was it?",
+    "O, arama değil aramızda bir şey — bir kez daha söyle, bana söylediklerinden cevaplayayım. "
+    "Neydi?",
+    "Tahmin etmek yerine senden almayı tercih ederim: tekrar söyle, tutayım. Hangisiydi?",
+    "Bir kez daha söyle, bu sefer tutayım, sonra doğrudan ondan cevaplayayım. Neydi?",
 )
 
 # A date on something of theirs - "and when does it run out" after a renewal, "when does my
@@ -209,12 +201,12 @@ RECALL_LINES = (
 # search is a dead end: the date is printed on the thing itself, in the confirmation or their
 # account. So the reply says where it is and asks what it says, which also keeps the thread.
 PAPERWORK_LINES = (
-    "That one is on the paperwork, not out where I can see it - the renewal date sits near the "
-    "policy number on the letter or in your account online. What does it say?",
-    "The date is in their hands rather than mine: it is on the notice they last sent you, beside "
-    "the reference number. Have you still got it?",
-    "I can't see your own documents, so the date is on the letter or in the app under the plan. "
-    "What date does it give?",
+    "O, görebildiğim bir yerde değil evrakta — yenileme tarihi mektuptaki poliçe numarasının "
+    "yanında ya da çevrimiçi hesabında durur. Ne diyor?",
+    "Tarih benim değil onların elinde: sana en son gönderdikleri bildirimde, referans numarasının "
+    "yanında. Hâlâ sende mi?",
+    "Kendi belgelerini göremem, o yüzden tarih mektupta ya da uygulamada plan altında. Hangi tarihi "
+    "veriyor?",
 )
 _LINES = {
     PICK: PICK_LINES,

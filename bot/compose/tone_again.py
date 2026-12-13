@@ -174,7 +174,7 @@ def _firm(draft):
     said = " ".join(said.split())
     said = SIGN_OFF.sub("", said).strip()
     if not THE_ASK.search(said):
-        said = said.rstrip(" .;,") + ". Please confirm when it will be done"
+        said = said.rstrip(" .;,") + ". Lütfen ne zaman yapılacağını teyit edin"
     said = said.rstrip(" .;,")
     return said if said.endswith(("?", "!", ".")) else said + "."
 
@@ -191,7 +191,7 @@ def _polite(draft):
     elif not THE_ASK.search(said):
         # A draft with no ask in it yet (the bot handed over a statement) still gets one: a
         # message that only says what is wrong is the half that starts the argument.
-        said = said.rstrip(" .;,") + ". Please let me know what happens next"
+        said = said.rstrip(" .;,") + ". Lütfen bundan sonra ne olacağını bana bildirin"
     said = said.rstrip(" .;,")
     if not THANKED.search(said):
         said = said + (" Thank you." if said.endswith(("?", "!")) else ". Thank you")

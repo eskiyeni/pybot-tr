@@ -49,13 +49,13 @@ A_THING_YOU_AGREE_TO = re.compile(
     r"childcare|school place|deal|signing|sign|agreement|terms)\b", re.I)
 
 BEFORE_YOU_AGREE = (
-    "The things people are glad they checked are the money after the first month, what it commits "
-    "you to, and how you get out of it - and all three are written down somewhere before you agree "
-    "to anything. Which of those is the one you are unsure about?",
-    "It is nearly always the small print that decides it: what it costs over time, what you can "
-    "and cannot do, and the notice you have to give. Do you have the paperwork in front of you?",
-    "Ask what happens if it goes wrong, because that is the part nobody mentions until it has. "
-    "What is the thing you would be agreeing to?",
+    "İnsanların kontrol ettiklerine sevindiği şeyler ilk aydan sonraki para, seni neye bağladığı ve "
+    "ondan nasıl çıkacağındır — ve her biri, herhangi bir şeye razı olmadan önce bir yerde "
+    "yazılıdır. Bunlardan hangisinde emin değilsin?",
+    "Neredeyse her zaman ufak yazı belirler: zamanla neye mal olduğu, neyi yapıp yapamayacağın ve "
+    "vermen gereken ihbar. Evrak önünde mi?",
+    "Ters giderse ne olacağını sor, çünkü kimsenin ters gitene kadar bahsetmediği kısım odur. Razı "
+    "olacağın şey ne?",
 )
 
 WHAT_TO_KNOW_FIRST = (

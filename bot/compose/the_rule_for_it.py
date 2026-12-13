@@ -42,15 +42,15 @@ import re
 # spec are worth more than any one figure. The hand-back is the sums, which is the thing a person
 # ringing round three sellers actually wants.
 PRICE_RULE = (
-    "What a figure like that turns on is which one it is, where you buy it and the day, so two "
-    "or three sellers compared all-in will beat any one number you see. The current figures are "
-    "on their own pages, and bring them back and I will work out what they come to a month.",
-    "A job is priced by the quote, not by a list: the same job gets two or three quotes on the "
-    "same spec, in writing, and that is the number worth comparing. A thing on a shelf is the "
-    "seller's own page, all in with delivery - tell me what you find and I will do the sums.",
-    "Prices move by exactly what you are buying and by where, so one number from one seller is "
-    "not an answer to it. Two sellers, what it comes to all in, and then the part I am good at: "
-    "what it leaves you a month.",
+    "Böyle bir rakam hangisi olduğuna, nereden aldığına ve güne bağlı, o yüzden iki üç satıcıyı her "
+    "şey dahil karşılaştırmak gördüğün herhangi tek bir rakamı yener. Güncel rakamlar kendi "
+    "sayfalarında, getir, ayda ne tuttuğunu çıkarayım.",
+    "Bir iş liste değil teklifle fiyatlanır: aynı iş için aynı şartnameyle yazılı iki üç teklif al "
+    "ve karşılaştırmaya değer rakam odur. Raftaki bir şey satıcının kendi sayfasıdır, teslimat "
+    "dahil — ne bulduğunu söyle, hesapları yapayım.",
+    "Fiyatlar tam olarak ne aldığına ve nereden aldığına göre değişir, o yüzden tek satıcıdan tek "
+    "rakam bunun cevabı değildir. İki satıcı, her şey dahil ne tuttuğu, sonra iyi olduğum kısım: "
+    "sana ayda ne bıraktığı.",
 )
 # "how much is a X", "what does X cost", "how much should I be paying for X", "is that a fair
 # price", "can I get it cheaper". A money word is required: "how much protein in chicken" is a
@@ -116,16 +116,16 @@ A_FARE_OR_A_TICKET = re.compile(
 # The fare, as against the thing on the shelf. The number is on the operator's page and it moves
 # with the day, so the useful half is which day and how far ahead, and the sums afterwards.
 FARE_PRICE_RULE = (
-    "The day is what sets that one, not the seller: the same trip off-peak on a Tuesday can be a "
-    "fraction of the peak on a Monday, and booking further ahead is nearly always cheaper than "
-    "booking late. The operator's own page has today's figure - bring it back and I will work out "
-    "what it comes to for you.",
-    "Booked far enough ahead, a fare is a different number from the one a week before, so compare "
-    "the same journey on the day you actually go rather than the first figure you see. Tell me "
-    "the route and the dates and I will do the sums against the money you have.",
-    "That price turns on the day, the time and how far ahead you book, and on a fare it is the "
-    "time of day that moves it most. The figure is on the operator's own page; bring it back "
-    "with what you can spend and I will tell you whether it stacks up.",
+    "Bunu gün belirler, satıcı değil: aynı yolculuk salı günü yoğun olmayan saatte pazartesinin "
+    "yoğun saattekinin çok küçük bir kısmı olabilir ve daha önceden ayırtmak neredeyse her zaman "
+    "geç ayırtmaktan ucuzdur. İşletmenin kendi sayfasında bugünkü rakam var — getir, senin için ne "
+    "tuttuğunu çıkarayım.",
+    "Yeterince önceden alınırsa bir ücret bir hafta öncekinden farklı bir rakamdır, o yüzden "
+    "gördüğün ilk rakam yerine gerçekte gideceğin gün aynı yolculuğu karşılaştır. Güzergâhı ve "
+    "tarihleri söyle, elindeki paraya göre hesapları yapayım.",
+    "O fiyat güne, saate ve ne kadar önceden aldığına bağlı ve bir bilette onu en çok oynatan günün "
+    "saatidir. Rakam işletmenin kendi sayfasında; onu harcayabileceğin parayla birlikte getir, "
+    "tutup tutmadığını söyleyeyim.",
 )
 # A cab is a fare that is not a fare. The meter is the price, so it moves with the clock and the
 # traffic rather than with how far ahead you booked, and a firm will usually fix a quote if you ask
@@ -135,13 +135,12 @@ FARE_PRICE_RULE = (
 A_CAB_OR_A_LIFT = re.compile(
     r"\b(?:taxis?|cabs?|minicabs?|private hire|black cab|ubers?|lyft|a cab|a taxi)\b", re.I)
 CAB_FARE_RULE = (
-    "A cab is metered, so it is the clock and the traffic that set the price, not the seller: the "
-    "same trip at 8 in the morning and at 11 at night are different numbers. Ring the firm with "
-    "the pickup, the drop-off and the time and ask for a fixed quote - most will give one, and "
-    "that quote is the number worth comparing.",
-    "A taxi fare is the meter, so the time of day and the traffic move it; there is nothing to "
-    "book further ahead. Ask two firms for a fixed price for your trip and compare those, and ask "
-    "whether the quote covers waiting and the return.",
+    "Taksi taksimetreyle çalışır, o yüzden fiyatı satıcı değil saat ve trafik belirler: aynı "
+    "yolculuk sabah 8'de ve gece 11'de farklı rakamlardır. Şirketi arayıp binme ve inme yerini ve "
+    "saati söyle, sabit bir fiyat iste — çoğu verir ve karşılaştırmaya değer rakam o fiyattır.",
+    "Taksi ücreti taksimetredir, o yüzden günün saati ve trafik onu oynatır; önceden ayırtılacak "
+    "bir şey yok. İki şirketten yolculuğun için sabit fiyat iste ve onları karşılaştır, fiyatın "
+    "beklemeyi ve dönüşü kapsayıp kapsamadığını da sor.",
 )
 # A verdict asked of a thing names no job and often nothing on a shelf: "are hotels in york dear",
 # "is a tattoo expensive", "is a McDonald's expensive". `PRICE_RULE` carries the job line ("a job
@@ -151,15 +150,15 @@ CAB_FARE_RULE = (
 # holds only what is true of any priced thing, and the verdict arm uses it; the ask arm keeps
 # `PRICE_RULE`, where the line usually does name a job.
 PRICE_VERDICT_RULE = (
-    "Whether that is dear depends on which one and where from: the same thing is a different "
-    "number in two places and on two days. Two prices, all in, is the comparison - bring them "
-    "back and I will tell you which one leaves you better off at the end of the month.",
-    "There is no one price for it. What it comes to turns on the size, the seller and the day, so "
-    "the useful thing is two quotes for the same thing with everything included. Tell me the two "
-    "figures and I will work out what each leaves you.",
-    "That is impossible to call from one number: what it costs moves with which one you pick, "
-    "where you get it and when. Find two prices for the same thing, all in, and the difference "
-    "between them is the part worth acting on.",
+    "Pahalı olup olmadığı hangisi ve nereden olduğuna bağlı: aynı şey iki yerde ve iki günde farklı "
+    "bir rakamdır. Her şey dahil iki fiyat karşılaştırmadır — getir, ayın sonunda hangisinin seni "
+    "daha iyi bıraktığını söyleyeyim.",
+    "Bunun tek bir fiyatı yok. Ne tutacağı boyuta, satıcıya ve güne bağlı, o yüzden işe yarayan şey "
+    "aynı şey için her şey dahil iki tekliftir. İki rakamı söyle, her birinin sana ne bıraktığını "
+    "çıkarayım.",
+    "Bunu tek rakamdan söylemek imkânsız: ne tutacağı hangisini seçtiğine, nereden aldığına ve ne "
+    "zaman aldığına göre değişir. Aynı şey için her şey dahil iki fiyat bul, aralarındaki fark "
+    "harekete geçmeye değer kısımdır.",
 )
 # An occasion is priced by the head and by the day, not by two sellers on the same spec and not by
 # a quote for a job. "is a wedding expensive", "is a funeral expensive" and "is eating out
@@ -173,15 +172,15 @@ A_AN_OCCASION = re.compile(
     r"graduations?|receptions?|eating out|eating away|meals out|meal out|dinner out|"
     r"restaurants?|takeaways?|catering|caterers?)\b", re.I)
 OCCASION_PRICE_RULE = (
-    "That one is priced by the head and by the day rather than by the seller: how many people, "
-    "which day, and what is inside the price - the meal, the drinks, the extras. Two quotes on "
-    "the same numbers is the only comparison worth making; tell me yours and I will do the sums.",
-    "What it comes to turns on the count and the date, so fix the guest list and the day first, "
-    "then ask two or three places for the same thing all in. Bring the figures back and I will "
-    "work out what it leaves you a month.",
-    "Every one of these is quoted per person and moves with the day of the week, so one figure "
-    "from one place says little on its own. The same count and the same extras asked of two "
-    "places is the comparison - and the venue's own page has today's numbers.",
+    "O, satıcıya değil kişi başına ve güne göre fiyatlanır: kaç kişi, hangi gün ve fiyatın içinde "
+    "ne var — yemek, içecekler, ekstralar. Aynı sayılarla iki teklif yapılmaya değer tek "
+    "karşılaştırmadır; seninkileri söyle, hesapları yapayım.",
+    "Ne tutacağı kişi sayısına ve tarihe bağlı, o yüzden önce misafir listesini ve günü sabitle, "
+    "sonra iki üç yerden aynı şey için her şey dahil fiyat iste. Rakamları getir, sana ayda ne "
+    "bıraktığını çıkarayım.",
+    "Bunların her biri kişi başı fiyatlanır ve haftanın günüyle değişir, o yüzden bir yerden tek "
+    "rakam kendi başına az şey söyler. İki yerden aynı sayı ve aynı ekstralarla istenen aynı şey "
+    "karşılaştırmadır — mekânın kendi sayfasında da bugünkü rakamlar var.",
 )
 
 # The lines a price ask is really about something else: their own account, a payment, a rate.
@@ -199,26 +198,23 @@ NOT_ABOUT_A_PRICE = re.compile(
 # which half is the useful part; the figure itself is on the pack, the label or the recipe they
 # already have in their hand, which is also the only place that knows the size of their tin.
 AMOUNT_FEEDING_RULE = (
-    "That one is arithmetic rather than knowledge: a portion each, times how many you are "
-    "feeding, and a little more if it is the only dish. The pack, the butcher or the recipe you "
-    "are using carries the per-head figure - give me the count and I will turn it into a total.",
-    "Work it from the number of people, not from the whole: what one person gets, multiplied, "
-    "and a bit on top if it is the only thing being served. Tell me how many and I will do the "
-    "sum with you.",
-    "How much you need is per head, and whether it is the main thing or one of several decides "
-    "which per-head figure: the pack or the recipe has that half. Bring me the numbers and I "
-    "will work out what to buy.",
+    "O bilgi değil aritmetik: kişi başı bir porsiyon, kaç kişiyi doyurduğunla çarp ve tek yemekse "
+    "biraz daha fazla. Paket, kasap ya da kullandığın tarif kişi başı rakamı taşır — sayıyı söyle, "
+    "toplama çevireyim.",
+    "Tamamından değil kişi sayısından hesapla: bir kişinin aldığı, çarpılmış ve tek servis edilen "
+    "şeyse biraz üstüne. Kaç kişi olduğunu söyle, hesabı seninle yapayım.",
+    "Ne kadar gerektiği kişi başıdır ve ana yemek mi birkaç taneden biri mi olduğu hangi kişi başı "
+    "rakamı belirler: o yarısı pakette ya da tarifte var. Rakamları getir, ne alacağını çıkarayım.",
 )
 AMOUNT_COVER_RULE = (
-    "That one is a coverage sum rather than a fact: how far one pack, tin or scoop goes, times "
-    "the size of the job. How far it goes is on the label, and the size of the job is yours to "
-    "measure - tell me it and I will work out how many you need.",
-    "How much you need comes from how much one of them covers and how big the job is, so start "
-    "with the coverage figure on the label and then it is arithmetic. Give me the measurements "
-    "and I will do the working.",
-    "The label says what one pack covers and the rest is a multiplication: that, times the area "
-    "or the number of loads you are doing. Tell me the two numbers and I will turn them into how "
-    "much to buy.",
+    "O, gerçek değil bir kapsama hesabı: bir paket, kutu ya da kepçe ne kadar gidiyor, çarpı işin "
+    "büyüklüğü. Ne kadar gittiği etikette, işin büyüklüğü senin ölçmen — söyle, kaç tane "
+    "gerektiğini çıkarayım.",
+    "Ne kadar gerektiği bir tanesinin ne kadarını kapladığından ve işin ne kadar büyük olduğundan "
+    "gelir, o yüzden etiketteki kapsama rakamıyla başla ve gerisi aritmetiktir. Ölçüleri ver, "
+    "hesabı yapayım.",
+    "Etiket bir paketin ne kadarını kapladığını söyler ve gerisi çarpmadır: o, çarpı alan ya da "
+    "yaptığın sefer sayısı. İki rakamı söyle, ne kadar alacağına çevireyim.",
 )
 # The whole of an amount ask. Which pool answers it is decided below, by whether people are being
 # fed: "how much mince for a lasagne for four" is portions, "one wash" is coverage. "how long
@@ -266,16 +262,16 @@ MONEY_ON_A_JOB = re.compile(
 # The advice past that line is the safe direction, because the safe direction is the only one the
 # bot may give without seeing the thing.
 STILL_GOOD_RULE = (
-    "Whether it is still good turns on two things: how long it has been and how cold it stayed. "
-    "The date on the pack is the line - past it, or warm for hours, it goes - and I will say what "
-    "I would do with the details: which it is, and when it went in.",
-    "Two things decide that, and neither is on my side of the screen: how long, and how it has "
-    "been kept. The pack's own date is the limit; inside it and cold all along is fine, and past "
-    "it or out for half a day is not worth the risk. The date on it is the one to read, and tell "
-    "me that and when it went in and I will say what I would do.",
-    "That is a keeping question rather than a recipe one: the date to go by is the one on the "
-    "pack, and how it has been kept since decides the rest. Tell me when it went in and how it "
-    "has been stored, and I will say what I would do.",
+    "Hâlâ iyi olup olmadığı iki şeye bağlı: ne kadar zaman geçtiği ve ne kadar soğuk kaldığı. "
+    "Paketteki tarih sınırdır — geçmişse ya da saatlerce sıcak kalmışsa gider — ve ayrıntılarla ne "
+    "yapacağımı söyleyeyim: hangisi ve ne zaman konduğu.",
+    "Bunu iki şey belirler ve ikisi de ekranımın benim tarafımda değil: ne kadar zaman ve nasıl "
+    "saklandığı. Paketin kendi tarihi sınırdır; içindeyse ve baştan soğuksa sorun yok, geçmişse ya "
+    "da yarım gün dışarıdaysa riske değmez. Üzerindeki tarih okunacak olan, onu ve ne zaman "
+    "konduğunu söyle, ne yapacağımı söyleyeyim.",
+    "O bir saklama sorusu, tarif sorusu değil: uyulacak tarih paketin üzerindeki ve o zamandan beri "
+    "nasıl saklandığı gerisini belirler. Ne zaman konduğunu ve nasıl saklandığını söyle, ne "
+    "yapacağımı söyleyeyim.",
 )
 # The phrases that carry the question themselves, with no noun needing naming: something has
 # gone off, or there is a date on it and it is the one that decides. "out of date" and "use by"
@@ -344,15 +340,14 @@ FOOD_OR_PACK = re.compile(
 # more than "I don't know enough to answer that honestly", because it turns the shrug into a
 # sum the person can finish, and the bot can do the sum.
 TIME_RULE = (
-    "A time is a rate times a size: minutes per kilo, hours per coat, days a chapter. Whoever "
-    "sets the rate - the recipe, the course, the trade - says what it is, and give me your size "
-    "and I will do the multiplication.",
-    "How long it takes comes from how big the job is and how fast it goes, so the number to find "
-    "is the rate rather than the total, and the rate is published - on the pack, in the recipe, "
-    "or by whoever does the work. Tell me the two figures and I will work out the time.",
-    "Time is the part I can work out but cannot know: the size of the job, times the rate it goes "
-    "at. Bring me the rate from whoever does it and the size of yours, and I will turn it into a "
-    "finish time you can plan round.",
+    "Bir süre, bir hız çarpı bir büyüklüktür: kilo başına dakika, kat başına saat, bölüm başına "
+    "gün. Hızı belirleyen — tarif, kurs, usta — ne olduğunu söyler, seninkinin büyüklüğünü ver, "
+    "çarpmayı yapayım.",
+    "Ne kadar süreceği işin ne kadar büyük olduğundan ve ne kadar hızlı gittiğinden gelir, o yüzden "
+    "bulunacak rakam toplam değil hızdır ve hız yayımlanmıştır — pakette, tarifte ya da işi yapan "
+    "tarafta. İki rakamı söyle, süreyi çıkarayım.",
+    "Süre, hesaplayabildiğim ama bilemediğim kısımdır: işin büyüklüğü, çarpı gittiği hız. Hızı işi "
+    "yapandan ve seninkinin büyüklüğünü getir, plan yapabileceğin bir bitiş saatine çevireyim.",
 )
 TIME_ASK = re.compile(
     r"\bhow long (?:will|would|does|do|should|shall|can|could|might|must)\b[^?.!]{0,44}?"
@@ -465,12 +460,10 @@ A_MONEY_WORD = re.compile(
 # is and what to bring, not the formula about jobs and rates, and not a shrug either. The cards
 # take this line whenever they know the cut; this pool is what is left when they do not.
 COOKING_TIME_RULE = (
-    "Oven times go by weight and heat: minutes per 500g at a set temperature, and both are on the "
-    "pack or in the recipe. Tell me the weight and the heat and I will work out the clock time for "
-    "you.",
-    "That one is a minutes-per-500g job at a set heat, and the figure for the thing you are "
-    "cooking is on the pack, the recipe or the book. How heavy is it, and what heat are you "
-    "using?",
+    "Fırın süreleri ağırlığa ve ısıya göre gider: belirli bir sıcaklıkta 500 gram başına dakika, ve "
+    "ikisi de pakette ya da tarifte. Ağırlığı ve ısıyı söyle, saat saat süresini çıkarayım.",
+    "O, belirli bir ısıda 500 gram başına dakika işi ve pişirdiğin şeyin rakamı pakette, tarifte ya "
+    "da kitapta. Ne kadar ağır ve hangi ısıyı kullanıyorsun?",
     "The weight and the oven heat decide it, and the rate for that joint or bird is written down "
     "somewhere you already have - the pack, the recipe, or the shop's own guide. Bring me the "
     "weight and I will do the arithmetic.",

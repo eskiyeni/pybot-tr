@@ -144,10 +144,10 @@ A_CONDITION_STATED = (
     "Thanks. What's the part you're working on with your {who} just now?",
 )
 A_CONDITION_WONDERED = (
-    "That's the hard part, the waiting. What have you noticed so far?",
-    "It's rough sitting with a maybe like that. Write down what you see and when - that is what "
-    "anyone you ask will want first. What made you start wondering?",
-    "Not knowing yet is the worst of it. What has made you wonder?",
+    "Zor kısım bu, bekleme. Şimdiye kadar ne fark ettin?",
+    "Böyle bir belirsizlikle oturmak zor. Gördüğünü ve ne zaman olduğunu yaz — soracağın herkesin "
+    "ilk isteyeceği şey budur. Seni merak ettirmeye ne başladı?",
+    "En kötüsü henüz bilmemek. Seni merak ettiren ne oldu?",
 )
 
 # What this file does not answer, however much it looks like the shape. A body part or an illness
@@ -172,15 +172,13 @@ STANDS_DOWN = re.compile(r"""
 # the one question a friend would ask, about the person they are worried about or about what they
 # are carrying themselves. No line says a cause, a diagnosis or what somebody should do.
 POOL = (
-    "That's hard, watching someone you're close to go through it. What's been happening?",
-    "Sorry to hear it. Being the one who notices is its own weight - how are they doing in "
-    "themselves?",
-    "That's a worry to be carrying for someone else. What's going on at the moment?",
-    "Hard when you can see it and can't fix it. Do they know you've noticed?",
-    "That's a lot for them - and for you to watch. What would help most: someone to listen, or "
-    "something practical?",
-    "I'm sorry. It's rough being the one at the side of it. What's the hardest part for you just "
-    "now?",
+    "Zor, yakınındaki birinin bunu geçirmesini izlemek. Neler oluyor?",
+    "Duymak üzücü. Fark eden kişi olmanın kendi ağırlığı var — kendileri nasıl?",
+    "Bu, başkası için taşınan bir endişe. Şu an ne oluyor?",
+    "Görüp de düzeltemediğinde zor. Fark ettiğini biliyorlar mı?",
+    "Bu onlar için çok — ve senin izlemen için de. En çok ne yardım eder: dinleyecek biri mi, yoksa "
+    "pratik bir şey mi?",
+    "Üzgünüm. Onun yanındaki kişi olmak zor. Şu an senin için en zor kısım ne?",
 )
 # The same asked with the person named, which only works where the person is one ("your best
 # friend is", not "your parents are").

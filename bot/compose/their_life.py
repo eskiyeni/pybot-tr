@@ -131,29 +131,29 @@ A_HOW_TO = re.compile(r"\bhow\s+(?:do|does|did|can|could|should)\s+(?:i|you|we)\
 
 PROSE = {
     "taste": (
-        "That one's yours, not mine: I can't know what you like from here. What does your gut say?",
-        "No way for me to know that, sorry - only you can say. What is your instinct telling you?",
-        "I'd only be guessing, and you'd know in a second. What do you reckon?",
+        "O senin, benim değil: buradan neyi sevdiğini bilemem. İçinden ne geçiyor?",
+        "Bunu bilmemin yolu yok, kusura bakma — yalnızca sen söyleyebilirsin. İçgüdün sana ne "
+        "söylüyor?",
+        "Ancak tahmin ederdim ve sen bir saniyede anlardın. Sen ne dersin?",
     ),
     "work": (
-        "I've not met them, so I can't say what they do. What do they do?",
-        "No idea, sorry - nobody has told me. What do they do for a living?",
-        "Not a thing I could know. Tell me about them and I'll keep it straight from here: what "
-        "do they do for a living?",
+        "Onlarla tanışmadım, o yüzden ne yaptıklarını söyleyemem. Ne yapıyorlar?",
+        "Hiçbir fikrim yok, kusura bakma — kimse bana söylemedi. Ne iş yapıyorlar?",
+        "Bilmemin imkânı olan bir şey değil. Onları anlat, buradan doğru tutayım: ne iş yapıyorlar?",
     ),
     "theirs": (
-        "I've never met them, so I've nothing on that one - you'd know better than any page. "
-        "Tell me and I'll keep it for the rest of our chat.",
-        "That's yours to know and mine to be told. What's the answer?",
-        "No idea, sorry - nobody has introduced us. Tell me and it stays here with me.",
+        "Onlarla hiç tanışmadım, o yüzden bunda bir şeyim yok — herhangi bir sayfadan iyi "
+        "bileceksin. Söyle, sohbetin geri kalanında tutayım.",
+        "Bu senin bilmen, benim duymam gereken şey. Cevap ne?",
+        "Hiçbir fikrim yok, kusura bakma — bizi tanıştıran olmadı. Söyle, burada benimle kalsın.",
     ),
     "stay": (
-        "Only the people looking after them can say that - ask the nurse on the ward and they "
-        "will give you a rough day. How are they in themselves?",
-        "Nobody here can say how long they'll keep them in. The staff on the ward can, and the "
-        "desk will ring through for you. How are they doing?",
-        "That's the ward's call, not mine - the nurse looking after them knows, and it is one "
-        "question at the desk. How is she in herself?",
+        "Bunu yalnızca onlara bakanlar söyleyebilir — servisteki hemşireye sor, yaklaşık bir gün "
+        "verir. Kendileri nasıl?",
+        "Onları ne kadar tutacaklarını burada kimse söyleyemez. Servisteki personel söyleyebilir ve "
+        "resepsiyon senin için arar. Nasıllar?",
+        "Bu benim değil servisin kararı — onlara bakan hemşire bilir ve resepsiyonda tek bir soru. "
+        "Kendisi nasıl?",
     ),
 }
 
