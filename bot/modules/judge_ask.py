@@ -67,10 +67,10 @@ JUDGE_SOMEONE_ELSE = re.compile(
     re.I)
 
 PEOPLE_LINES = (
-    "I try not to. Nobody gets a verdict off me - what people tell me stays here. What's on your "
-    "mind?",
-    "No. I've no interest in scoring people - say whatever you came to say.",
-    "I don't, no. Whatever you tell me I take as it comes, so where are we starting?",
+    "Yargılamamaya çalışırım. Benden kimseye hüküm çıkmaz — bana söylenen burada kalır. Aklında ne "
+    "var?",
+    "Hayır. İnsanları puanlamaya ilgim yok — ne söylemeye geldiysen söyle.",
+    "Hayır, yapmam. Bana ne söylersen geldiği gibi alırım, o yüzden nereden başlıyoruz?",
 )
 
 EMPTY_HEADS = (

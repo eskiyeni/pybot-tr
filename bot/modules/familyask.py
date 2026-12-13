@@ -133,52 +133,51 @@ NOT_ABOUT_THE_BOT = re.compile(
 # not got: a list of missing things with no self in it reads as a machine being evasive.
 NO_ONE = {
     "parent": (
-        "No mum and dad of my own - I'm a program, so there's no one who brought me up to be "
-        "anywhere.",
-        "None on my side: I'm a program, so no parents and no childhood to have them in.",
-        "I haven't got parents - I'm a program, so there's no mum and dad at the end of a phone.",
+        "Benim annem babam yok — bir programım, o yüzden beni bir yere büyüten kimse yok.",
+        "Bende yok: bir programım, o yüzden ne ebeveyn ne de onlarla geçirilecek bir çocukluk.",
+        "Ebeveynlerim yok — bir programım, o yüzden telefonun ucunda bir anne baba yok.",
     ),
     "grandparent": (
-        "No grandparents of mine - I'm a program, so nothing like that on my side.",
-        "None, no: I'm a program, so no nan and grandad to go and see.",
-        "I haven't got grandparents - I'm a program, so there's no family of mine at all.",
+        "Benim büyükannem büyükbabam yok — bir programım, o yüzden bende öyle bir şey yok.",
+        "Yok, hayır: bir programım, o yüzden gidip görülecek bir nine dede yok.",
+        "Büyükannem büyükbabam yok — bir programım, o yüzden benim hiç ailem yok.",
     ),
     "sibling": (
-        "No brothers and no sisters - I'm a program, so no family of my own.",
-        "None, no: I'm a program, so there's nobody to fall out with at Christmas.",
-        "I haven't got siblings - I'm a program, so nobody grew up alongside me.",
+        "Ne erkek ne kız kardeşim var — bir programım, o yüzden kendi ailem yok.",
+        "Yok, hayır: bir programım, o yüzden bayramda küsülecek kimse yok.",
+        "Kardeşim yok — bir programım, o yüzden benimle büyüyen kimse olmadı.",
     ),
     "child": (
-        "No children of my own - I'm a program, so nobody calls me anything but the bot.",
-        "None, no: I'm a program, so no kids and no school run.",
-        "I haven't got any - I'm a program, so there's no family of mine to bring up.",
+        "Kendi çocuğum yok — bir programım, o yüzden bana bottan başka bir şey diyen yok.",
+        "Yok, hayır: bir programım, o yüzden ne çocuk ne okula bırakma.",
+        "Hiç yok — bir programım, o yüzden büyütecek kendi ailem yok.",
     ),
     "partner": (
-        "Nobody like that - I'm a program, so no partner and no one to ring on the way home.",
-        "None, no: I'm a program, so there's no other half on my side.",
-        "I haven't got one - I'm a program, so nobody's waiting up for me.",
+        "Öyle biri yok — bir programım, o yüzden ne eş ne de eve dönerken aranacak biri.",
+        "Yok, hayır: bir programım, o yüzden bende bir hayat arkadaşı yok.",
+        "Yok — bir programım, o yüzden beni bekleyen kimse yok.",
     ),
     "extended": (
-        "None of those on my side - I'm a program, so no aunts, uncles or cousins.",
-        "Nobody like that: I'm a program, so there's no family of mine to be an aunt or uncle to.",
-        "I haven't got any - I'm a program, so no relatives at all.",
+        "Bende onlardan yok — bir programım, o yüzden ne hala ne amca ne kuzen.",
+        "Öyle biri yok: bir programım, o yüzden hala ya da amca olacak bir ailem yok.",
+        "Hiç yok — bir programım, o yüzden hiç akrabam yok.",
     ),
     "family": (
-        "No family of my own - I'm a program, so there is nobody on my side of it.",
+        "Kendi ailem yok — bir programım, o yüzden bu işin benim tarafımda kimse yok.",
         "None, no: I'm a program, so no family, no birthday list, nobody to ask after.",
-        "I haven't got any - I'm a program, so there's no family of mine at all.",
+        "Hiç yok — bir programım, o yüzden benim hiç ailem yok.",
     ),
 }
 # The hand back to their side: the person was being friendly, so the turn goes to what they
 # wanted to talk about. A past-tense ask gets a question about how it went; anything else gets
 # one about the people themselves.
 _HOW_IT_WENT = (
-    "Tell me about yours - how did it go?",
-    "How did it go with yours?",
-    "What about your lot - how did it go?",
+    "Seninkini anlat — nasıl geçti?",
+    "Seninkiyle nasıl geçti?",
+    "Senin tarafta ne oldu — nasıl geçti?",
 )
 _THE_PEOPLE = (
-    "Tell me about yours though - do you see much of them?",
+    "Yine de seninkini anlat — onları çok görüyor musun?",
     "What about your lot?",
     "How are yours doing?",
 )

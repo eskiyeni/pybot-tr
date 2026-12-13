@@ -48,7 +48,7 @@ PRIORITY = 100
 # comes back to the same fact twice does not hear the same sentence.
 _PLACES = (
     "{Where} - what's it like there?",
-    "How long have you been there?",
+    "Ne zamandır oradasın?",
     "{Where}, then. Is it handy for what you need?",
 )
 
@@ -58,7 +58,7 @@ _PLACES = (
 # dog rather than in the abstract.
 _ONE_PET = (
     "{Pet} - what's their name?",
-    "How long have they been with you?",
+    "Ne zamandır seninle?",
     "{Pet} - who spoils them most?",
 )
 

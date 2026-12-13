@@ -115,7 +115,7 @@ THEIRS_LOVES_LINES = (
 THEIRS_DOES_LINES = (
     "How long {has} {they} been doing that?",
     "How often {do} {they} do it?",
-    "Do you ever go and watch?",
+    "Gidip izliyor musun hiç?",
     "What is {their} favourite bit of it?",
 )
 # Good at a thing is not the same as doing it in front of people: "my son is good at maths" has no
@@ -124,15 +124,15 @@ THEIRS_GOOD_AT_LINES = (
     "How long {has} {they} been at that?",
     "Is it a class, or something {they} {do} at home?",
     "Where did {they} learn that?",
-    "Do they get much chance to show it off?",
+    "Göstermek için çok fırsat buluyorlar mı?",
 )
 # A visit with a time on it: "my father in law is coming on sunday". The visit is the news, and
 # the one thing anybody asks about a visit is how long it is and where they sleep.
 THEIRS_VISIT_LINES = (
     "{is} {they} staying with you, or nearby?",
-    "Is it a flying visit, or a long one?",
-    "Are you looking forward to it?",
-    "How much of the week is that taking up?",
+    "Kısa bir ziyaret mi, yoksa uzun mu?",
+    "İple çekiyor musun?",
+    "Haftanın ne kadarını alıyor?",
 )
 
 def _starts_a_sentence(line):

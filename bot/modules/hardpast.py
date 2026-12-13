@@ -134,10 +134,10 @@ A_LOSS = re.compile(
 # question about why today: the line already said as much as the person wanted. Each line leaves
 # a door open without asking them to walk through it.
 A_HARD_PAST_SAID = (
-    "That is a heavy thing to have lived with. Say more about it if you want to.",
-    "That is not a small thing to carry. I'm listening if you want to say more.",
-    "That one leaves a mark. Go on if you want to.",
-    "That is a lot to have been through. Tell me as much or as little as you like.",
+    "Bununla yaşamak ağır bir şey. İstersen daha fazlasını anlat.",
+    "Bu, taşınası küçük bir şey değil. Daha fazlasını söylemek istersen dinliyorum.",
+    "Bu iz bırakır. İstersen devam et.",
+    "Bu, geçirilmesi çok olan bir şey. İstediğin kadar az ya da çok anlat.",
 )
 
 # Under every module with an answer for the line and over the greeting's pools. No module raises
