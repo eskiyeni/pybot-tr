@@ -141,14 +141,14 @@ PLACE_VENUES = (
 # #uncertainty): the useful part is that it is already on the page, under visiting, or in the
 # terms if they are staying there.
 PLACE_LINES = (
-    "That is the place's own call, and it is usually written down: their own page lists it under "
-    "visiting or facilities, and somewhere you are staying puts it in the booking terms. One "
-    "phone call settles it either way.",
-    "Whoever runs the place decides that, and it is one of the few things they all publish: their "
-    "own page lists it under visiting or facilities, a phone call in opening hours gets a straight "
-    "answer, and the booking terms cover a room.",
-    "I can't see inside one particular place, so the answer is theirs: it will be on their page "
-    "under visiting, or in the booking terms, and the phone settles anything the page leaves out.",
+    "Bunu yerin kendi kararı verir ve genelde yazılıdır: kendi sayfalarında ziyaret ya da olanaklar "
+    "altında listeler ve konakladığın bir yerse rezervasyon koşullarında yazar. Bir telefon her iki "
+    "durumu da netleştirir.",
+    "Mekânı işleten buna karar verir ve bu, hepsinin yayımladığı az sayıdaki şeyden biridir: kendi "
+    "sayfalarında ziyaret ya da olanaklar altında listeler, açılış saatlerinde bir telefon net "
+    "cevap alır ve rezervasyon koşulları bir odayı kapsar.",
+    "Belirli bir yerin içini göremem, o yüzden cevap onların: sayfalarında ziyaret altında ya da "
+    "rezervasyon koşullarında olur, telefon da sayfanın atladığı her şeyi netleştirir.",
 )
 
 
@@ -202,16 +202,15 @@ PLACE_EVENTS = (
 # The two things the bot does know about a day that moves, said before the pointer: why it moves,
 # and who decides. A bare "check their page" is not a reply (operators, #uncertainty).
 PLACE_ON_A_DAY_LINES = (
-    "Whether it is on that day is the organiser's own call, and it is the last thing they "
-    "change: a wet pitch, a stall that cannot come, a hall that falls through - and a bank "
-    "holiday moves the day a market or a class runs. Their own page or a phone call on the "
-    "morning gives the yes or no.",
-    "That is settled on the day itself, not from here: a market, a match or a class is called "
-    "off late when the weather turns, and a bank holiday can move it to another day. Their own "
-    "page or listing is where the change goes up, and the phone is answered on the morning.",
-    "Nobody could tell you that in advance from this end - whoever runs it decides late, for "
-    "weather, a clash or a hall, and a holiday shifts the day. Their own page or a call on the "
-    "morning is where the yes or no is.",
+    "O gün olup olmadığı organizatörün kendi kararıdır ve en son değiştirdikleri şeydir: ıslak bir "
+    "saha, gelemeyen bir tezgâh, iptal olan bir salon — ve bir resmî tatil bir pazarın ya da kursun "
+    "gününü kaydırır. Kendi sayfaları ya da sabah bir telefon evet ya da hayır verir.",
+    "Bu, buradan değil o günün kendisinde çözülür: bir pazar, bir maç ya da bir kurs hava bozunca "
+    "geç saatte iptal edilir ve bir resmî tatil başka bir güne kaydırabilir. Değişikliğin "
+    "yayımlandığı yer kendi sayfaları ya da ilanlarıdır ve telefon sabah açılır.",
+    "Bunu kimse bu taraftan önceden söyleyemez — işleten, hava, çakışma ya da salon için geç karar "
+    "verir ve bir tatil günü kaydırır. Evet ya da hayırın yeri kendi sayfaları ya da sabah bir "
+    "aramadır.",
 )
 # Whether entry is free is the place's own price, on the day they ask about, and the one thing
 # worth knowing before the pointer is what moves it: what is on, and the season.
@@ -224,15 +223,15 @@ A_FREE_ASK = re.compile(
 # gallery has ("a touring show", "the permanent collection"). The words that stay are the ones
 # true of any price - what is on, who is going, and the season.
 PLACE_FREE_LINES = (
-    "Whether it is free is the place's own rule and it moves with the season: some of what is "
-    "there is charged even when the rest is not, and the free days change through the year. "
-    "Their own site puts the price and any free day under visiting or opening times.",
-    "That varies with what is on and with who is going: an event day, a member's rate and a "
-    "child's rate each carry their own price, and the place sets them. Their own page lists the "
-    "price for the day you are going.",
-    "I can't see a place's prices from here, and they are not fixed - what is on and the time of "
-    "year both change them. Their own page lists the ticket price, the free days and any "
-    "concession, and the desk confirms it on the phone.",
+    "Ücretsiz olup olmadığı yerin kendi kuralıdır ve sezonla değişir: orada olanların bir kısmı "
+    "gerisi ücretsiz olsa da ücretlidir ve ücretsiz günler yıl içinde değişir. Kendi siteleri "
+    "fiyatı ve varsa ücretsiz günü ziyaret ya da açılış saatleri altında verir.",
+    "Bu neyin olduğuna ve kimin gittiğine göre değişir: bir etkinlik günü, bir üye tarifesi ve bir "
+    "çocuk tarifesinin her birinin kendi fiyatı vardır ve yeri onlar belirler. Kendi sayfaları "
+    "gideceğin günün fiyatını listeler.",
+    "Bir yerin fiyatlarını buradan göremem ve sabit de değillerdir — neyin olduğu ve yılın zamanı "
+    "ikisini de değiştirir. Kendi sayfaları bilet fiyatını, ücretsiz günleri ve varsa indirimi "
+    "listeler, gişe de telefonda teyit eder.",
 )
 
 

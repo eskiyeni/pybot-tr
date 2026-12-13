@@ -34,30 +34,29 @@ POSTCODE_LOOKUPS = (
         r"town|city|street))\b"
         r"|\bwho\s+represents\s+me\s+in\s+the\s+(?:scottish\s+parliament|senedd|"
         r"northern\s+ireland\s+assembly)\b"),
-     ("I can't see your postcode, so I can't name your MSP, MS or MLA. theyworkforyou.com "
-      "takes a postcode and names the member for your area, with their office email.",
-      "Nothing here that knows your address, so I can't name the member. Put the postcode into "
-      "theyworkforyou.com and it gives your MSP, MS or MLA and their office.")),
+     ("Posta kodunu göremem, o yüzden bölgenin milletvekilini adlandıramam. e-Devlet'teki "
+      "milletvekili sorgulama ilin ve ilçen ile milletvekilini verir, ofis e-postasıyla birlikte.",
+      "Burada adresini bilen bir şey yok, o yüzden milletvekilini adlandıramam. e-Devlet'te "
+      "milletvekili sorgulamaya ilini gir, milletvekilini ve ofisini verir.")),
     ("assembly", re.compile(
         r"\bwho(?:'s|s| is)?\s+(?:my|our)\s+(?:london\s+)?assembly\s+member\b"
         r"|\bwhich\s+(?:london\s+)?assembly\s+member\s+(?:represents|covers)\s+"
         r"(?:me|my\s+(?:area|constituency|town|city|street)|our\s+(?:area|constituency|"
         r"town|city|street))\b"),
-     ("I can't see your postcode, so I can't name your assembly member. In London the London "
-      "Assembly site lists the member for your constituency; in Scotland, Wales and Northern "
-      "Ireland, theyworkforyou.com takes the postcode.",
-      "Nothing here that knows your address, so I can't name the member. The London Assembly site "
-      "lists London's members by constituency, and theyworkforyou.com covers Scotland, Wales and "
-      "Northern Ireland.")),
+     ("Posta kodunu göremem, o yüzden yerel yönetim temsilcini adlandıramam. Büyükşehirlerde "
+      "belediye meclisi sitesi ilçene göre üyeyi listeler; il belediyelerinde belediyenin kendi "
+      "sayfası ilini kapsar.",
+      "Burada adresini bilen bir şey yok, o yüzden temsilciyi adlandıramam. Belediye meclisi sitesi "
+      "üyeleri ilçeye göre listeler, e-Devlet de ilini kapsar.")),
     ("water hardness", re.compile(
         r"^(?:(?:and|but|so|then|ok|okay|please)\s+)*(?:is|how)\s+(?:my|our)\s+water\s+"
         r"(?:hard|soft)\b"
         r"|\bwhat(?:'s|s| is)?\s+(?:my|our)\s+water\s+(?:hardness|like)\b"
         r"|\bhow\s+hard\s+is\s+(?:my|our)\s+water\b"),
-     ("I can't test your water from here. Your water company's site takes the postcode and gives "
-      "the hardness for your supply; a test strip settles it if you want the number.",
-      "Nothing here that has tested your water. Put the postcode into your water company's site "
-      "and it gives the hardness for your supply, or a test strip gives the figure.")),
+     ("Suyunu buradan test edemem. Su idaresinin sitesi posta kodunu alır ve şebekenin sertliğini "
+      "verir; rakam istersen bir test çubuğu netleştirir.",
+      "Burada suyunu test etmiş bir şey yok. Posta kodunu su idaresinin sitesine gir, şebekenin "
+      "sertliğini verir, ya da bir test çubuğu rakamı verir.")),
     ("radon", re.compile(
         r"\b(?:what(?:'s|s| is)?|how\s+(?:high|much)(?:\s+is)?)\s+(?:my|our)\s+radon"
         r"(?:\s+(?:level|risk|reading))?\b"
@@ -66,21 +65,21 @@ POSTCODE_LOOKUPS = (
         r"|\bis\s+(?:my|our)\s+(?:house|home|area|street|property)\s+(?:in\s+)?(?:a\s+)?"
         r"radon\s+(?:area|zone)\b"
         r"|\bam\s+i\s+in\s+a\s+radon\s+(?:area|zone)\b"),
-     ("I can't see your address, so I can't tell you the radon level. UKradon's map takes the "
-      "postcode and gives the chance for your area; a home test kit is the only way to know the "
-      "level inside.",
-      "Nothing here that knows your address. Put the postcode into UKradon's map for the chance "
-      "in your area, and use a home test kit for the level inside.")),
+     ("Adresini göremem, o yüzden radon seviyesini söyleyemem. AFAD'ın radon haritası posta kodunu "
+      "alır ve bölgendeki olasılığı verir; içerideki seviyeyi bilmenin tek yolu ev test kitidir.",
+      "Burada adresini bilen bir şey yok. Bölgendeki olasılık için posta kodunu radon haritasına "
+      "gir, içerideki seviye için ev test kiti kullan.")),
     ("smoke control", re.compile(
         r"\bam\s+i\s+in\s+a\s+smoke\s+control\s+area\b"
         r"|\bis\s+(?:my|our)\s+(?:house|home|area|street|property)\s+in\s+a\s+"
         r"smoke\s+control\s+area\b"
         r"|\bwhat\s+smoke\s+control\s+area\s+am\s+i\s+in\b"),
-     ("I can't see your address, so I can't say. Your council's smoke control page lists the "
-      "areas, and it decides whether a wood burner or an open fire may emit smoke; its "
-      "environmental health team confirms your street.",
-      "Nothing here that knows your street. The council's smoke control page lists the areas and "
-      "says whether a wood burner or open fire may emit smoke; environmental health confirms it.")),
+     ("Adresini göremem, o yüzden söyleyemem. Belediyenin hava kirliliği/duman kontrolü sayfası "
+      "bölgeleri listeler ve bir soba ya da açık ateşin duman çıkarıp çıkaramayacağına karar verir; "
+      "çevre sağlığı ekibi sokağını teyit eder.",
+      "Burada sokağını bilen bir şey yok. Belediyenin duman kontrolü sayfası bölgeleri listeler ve "
+      "bir sobanın ya da açık ateşin duman çıkarıp çıkaramayacağını söyler; çevre sağlığı teyit "
+      "eder.")),
     ("power cut", re.compile(
         r"\bwho\s+(?:do|should|can)\s+i\s+(?:call|ring|phone|contact)\s+"
         r"(?:about|during|in)\s+a\s+power\s+(?:cut|outage)\b"
@@ -92,12 +91,12 @@ POSTCODE_LOOKUPS = (
         r"(?:a\s+)?power\s+(?:cut|outage)\b"
         r"|\bwho\s+(?:do|should|can)\s+i\s+(?:tell|report\s+(?:it\s+)?to)\s+"
         r"(?:about\s+)?(?:a\s+)?power\s+(?:cut|outage)\b"),
-     ("I can't see your address, so I can't name your network operator. Ring 105 - it is free and "
-      "puts you through to the one that covers your postcode - or use its postcode map. If a line "
-      "has come down, stay well clear and call 105.",
-      "Nothing here that knows your postcode. Ring 105 free and it connects you to the network "
-      "operator for your area, or use its postcode map; a fallen line needs staying clear and "
-      "that call.")),
+     ("Adresini göremem, o yüzden elektrik dağıtım şirketini adlandıramam. 186'yı ara — ücretsizdir "
+      "ve posta kodunu kapsayan şirkete bağlar — ya da posta kodu haritasını kullan. Bir hat "
+      "düşmüşse uzak dur ve 186'yı ara.",
+      "Burada posta kodunu bilen bir şey yok. 186'yı ücretsiz ara, bölgendeki dağıtım şirketine "
+      "bağlar, ya da posta kodu haritasını kullan; düşmüş bir hat uzak durmayı ve o aramayı "
+      "gerektirir.")),
     ("mp", re.compile(
         r"\b(?:who(?:'s|s| is)?|what(?:'s|s| is)?|which)\s+(?:my|our)\s+(?:local\s+)?"
         r"(?:mp|member\s+of\s+parliament|constituency)\b"
@@ -109,10 +108,10 @@ POSTCODE_LOOKUPS = (
         r"ward|town|city|street)|our\s+(?:area|constituency|ward|town|city|street))\b"
         r"|\bwho\s+represents\s+(?:me|my\s+(?:area|constituency|ward|town|city|street)|"
         r"our\s+(?:area|constituency|ward|town|city|street))\b"),
-     ("I can't see your postcode from here. Put it into theyworkforyou.com and it names your MP "
-      "and constituency, with their office email.",
-      "Nothing here that knows your address, so I can't name the MP. theyworkforyou.com takes a "
-      "postcode and gives the MP and the constituency office.")),
+     ("Posta kodunu buradan göremem. e-Devlet'te milletvekili sorgulamaya gir, milletvekilini ve "
+      "seçim çevresini, ofis e-postasıyla birlikte verir.",
+      "Burada adresini bilen bir şey yok, o yüzden milletvekilini adlandıramam. e-Devlet "
+      "milletvekili sorgulaması ilini alır ve milletvekilini ve il ofisini verir.")),
     ("councillor", re.compile(
         r"\b(?:who(?:'s|s| is)?|which)\s+(?:my|our)\s+(?:local\s+)?councill?or\b"
         r"|\b(?:which|what)\s+ward\s+(?:am|do)\s+i\b"
@@ -121,10 +120,10 @@ POSTCODE_LOOKUPS = (
         r"ward|street|road|town|city)|our\s+(?:area|ward|street|road|town|city))\b"
         r"|\bwho\s+is\s+the\s+councill?or\s+for\s+(?:my\s+(?:area|ward|street|road|town|"
         r"city)|our\s+(?:area|ward|street|road|town|city)|this\s+(?:area|ward|street|road))\b"),
-     ("I can't see which ward you are in. Your council's site takes a postcode and names your "
-      "councillors, and writetothem.com does the same in one step.",
-      "Nothing here that knows your ward, sorry. The council's own site, or writetothem.com, "
-      "takes a postcode and gives the councillors for it.")),
+     ("Hangi mahallede olduğunu göremem. Belediyenin sitesi posta kodunu alır ve "
+      "muhtarlarını/meclis üyelerini adlandırır, e-Devlet de tek adımda aynısını yapar.",
+      "Burada mahalleni bilen bir şey yok, kusura bakma. Belediyenin kendi sitesi ya da e-Devlet "
+      "posta kodunu alır ve ona ait temsilcileri verir.")),
     ("poll card", re.compile(
         r"\bwhere(?:'s|s| is)?\s+(?:my|our)\s+poll(?:ing)?\s+card\b"
         r"|\bmy\s+poll(?:ing)?\s+card\b[^.!?]{0,24}"
@@ -132,11 +131,10 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:i|we)\s+(?:have\s?n'?t|havent|haven'?t|did\s?n'?t|didnt)\s+"
         r"(?:had|got|received)\b[^.!?]{0,24}\bpoll(?:ing)?\s+card\b"
         r"|\bwhen\s+(?:will|does|is)\s+(?:my|our)\s+poll(?:ing)?\s+card\b"),
-     ("The poll card is posted a few weeks before the vote, and you can vote without it. If it "
-      "has not come, your council's elections team can confirm you are on the register and tell "
-      "you where to go.",
-      "Nothing here that can look at your post. The card is not needed at the station, so ring "
-      "the council's elections line to check your registration and the polling place.")),
+     ("Seçmen kartı oylamadan birkaç hafta önce postalanır ve onsuz da oy verebilirsin. Gelmediyse "
+      "belediyenin seçim işleri kayıtlı olduğunu teyit edebilir ve nereye gideceğini söyler.",
+      "Burada postana bakabilecek bir şey yok. Sandıkta kart gerekmiyor, o yüzden kaydını ve sandık "
+      "yerini kontrol etmek için belediyenin seçim hattını ara.")),
     ("polling", re.compile(
         r"\bwhere\s+(?:do|can|should|will)\s+i\s+(?:go\s+to\s+)?vote\b"
         r"|\bwhere(?:'s|s| is)?\s+(?:my|our)\s+polling\s+(?:station|place)\b"
@@ -146,11 +144,10 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:which|what)(?:'s|s| is)?\s+(?:my|our)\s+polling\s+district\b"
         r"|\bhow\s+(?:do|can)\s+i\s+find\s+(?:out\s+)?(?:my|our)\s+polling\s+(?:station|place)\b"
         r"|\bhow\s+(?:do|can)\s+i\s+find\s+(?:out\s+)?where\s+(?:to|i)\s+vote\b"),
-     ("I can't look up your polling station from here. Your council's elections page takes a "
-      "postcode and gives the station and its hours, and the poll card through your door names "
-      "it too.",
-      "Nothing here that knows your address. The council's \"where to vote\" page takes a "
-      "postcode; the poll card they send also has the station on it.")),
+     ("Sandık yerini buradan sorgulayamam. Belediyenin seçim sayfası posta kodunu alır ve sandığı "
+      "ve saatlerini verir, kapına gelen seçmen kartında da yazar.",
+      "Burada adresini bilen bir şey yok. Belediyenin \"nerede oy veririm\" sayfası posta kodunu "
+      "alır; gönderdikleri seçmen kartında da sandık yazılıdır.")),
     ("council area", re.compile(
         r"\b(?:which|what)\s+(?:council|local\s+authority)\s+(?:am|do)\s+i\b"
         r"|\b(?:which|what)\s+council\s+area\s+(?:am|do)\s+i\b"
@@ -158,10 +155,10 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:what(?:'s|s| is)?|who(?:'s|s| is))\s+(?:my|our)\s+(?:local\s+)?"
         r"(?:council|local\s+authority)\s*$"
         r"|\bwhich\s+(?:council|local\s+authority)\s+(?:is|does)\s+(?:mine|my|our)\b"),
-     ("I can't tell which council area you are in from here. Gov.uk's \"find your local "
-      "council\" takes a postcode and gives the council with its phone number and website.",
-      "Nothing here that knows where you live. On gov.uk, \"find your local council\" takes a "
-      "postcode and names it.")),
+     ("Hangi belediye sınırında olduğunu buradan söyleyemem. e-Devlet'in \"belediyeni bul\" hizmeti "
+      "posta kodunu alır ve belediyeyi telefonu ve web sitesiyle verir.",
+      "Burada nerede yaşadığını bilen bir şey yok. e-Devlet'te \"belediyeni bul\" posta kodunu alır "
+      "ve adlandırır.")),
     ("water", re.compile(
         r"\bwho\s+(?:is|provides|supplies|are)\s+(?:my|our)\s+(?:water|water\s+company|water\s+supplier)\b"
         r"|\bwho(?:'s|s)\s+(?:my|our)\s+water\b"
@@ -172,11 +169,10 @@ POSTCODE_LOOKUPS = (
         # "how do i find out my water supplier" names no who and no which, so nothing read it.
         r"|\bhow\s+(?:do|can)\s+i\s+(?:find|check|know)\s+(?:out\s+)?(?:my|our)\s+"
         r"water\s+(?:supplier|company|provider)\b"),
-     ("I can't see your postcode, so I can't name your water company. A recent water bill names "
-      "it at the top; if you have just moved in, the letting agent or the previous owner will "
-      "know.",
-      "Nothing here to look at, sorry. The water bill, or any letter from them, has the company "
-      "name on it.")),
+     ("Posta kodunu göremem, o yüzden su idaresini adlandıramam. Son bir su faturası en üstte adını "
+      "yazar; yeni taşındıysan emlakçı ya da önceki sahip bilir.",
+      "Burada bakacak bir şey yok, kusura bakma. Su faturasında ya da onlardan gelen herhangi bir "
+      "mektupta şirket adı yazılıdır.")),
     ("energy", re.compile(
         r"\bwho\s+(?:is|provides|supplies|are)\s+(?:my|our)\s+(?:energy|gas|electric|electricity)"
         r"(?:\s+(?:supplier|company|provider))?\b"
@@ -190,11 +186,10 @@ POSTCODE_LOOKUPS = (
         # The finding form, as with water: "how do i find out my energy supplier".
         r"|\bhow\s+(?:do|can)\s+i\s+(?:find|check|know)\s+(?:out\s+)?(?:my|our)\s+"
         r"(?:energy|gas|electricity)\s+(?:supplier|company|provider)\b"),
-     ("I can't see your meter or your bills. A recent bill names the supplier, and so does the "
-      "supplier's app; if you have just moved in, the letting agent or the previous occupier's "
-      "final bill will say.",
-      "Nothing of yours to look at here, so I can't tell who supplies you. The name is on a "
-      "recent bill or in the supplier's app.")),
+     ("Sayacını ya da faturalarını göremem. Son bir fatura tedarikçiyi adlandırır, tedarikçinin "
+      "uygulaması da; yeni taşındıysan emlakçı ya da önceki oturanın son faturası söyler.",
+      "Burada senin bakılacak bir şeyin yok, o yüzden sana kimin hizmet verdiğini söyleyemem. Ad, "
+      "son bir faturada ya da tedarikçinin uygulamasındadır.")),
     ("flood risk", re.compile(
         r"\b(?:is|are|does|do|am|will|would)\b[^.!?]{0,50}\bflood(?:ing|s)?\b"
         r"[^.!?]{0,30}\b(?:my|our)\s+(?:house|home|area|street|road|property|postcode|"
@@ -202,12 +197,10 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:my|our)\s+(?:house|home|area|street|road|property|postcode|address|"
         r"neighbourhood|neighborhood)\b[^.!?]{0,40}\bflood(?:ing|s)?\b"
         r"|\bam\s+i\s+in\s+a\s+flood\s+(?:zone|area|risk)\b"),
-     ("I can't see your address, so I can't read the flood map. Gov.uk's flood-risk page takes "
-      "a postcode and shows river, sea and surface-water risk for the area, with any warnings "
-      "for it.",
-      "Nothing here that knows where you live. Put the postcode into the flood-risk check on "
-      "gov.uk and it gives the risk for the area; the Environment Agency's warnings show what "
-      "is current.")),
+     ("Adresini göremem, o yüzden sel haritasını okuyamam. e-Devlet'in sel riski sayfası posta "
+      "kodunu alır ve bölge için nehir, deniz ve yüzey suyu riskini, varsa uyarılarla gösterir.",
+      "Burada nerede yaşadığını bilen bir şey yok. Posta kodunu e-Devlet'teki sel riski kontrolüne "
+      "gir, bölgenin riskini verir; AFAD'ın uyarıları güncel olanı gösterir.")),
     ("broadband", re.compile(
         r"\b(?:what|which)\s+broadband\s+(?:can\s+i\s+get|is\s+available|"
         r"(?:packages?|providers?)\s+(?:are\s+)?available)\b"
@@ -216,10 +209,10 @@ POSTCODE_LOOKUPS = (
         r"|\bhow\s+fast\s+is\s+(?:the\s+)?broadband\s+(?:at|on|in)\s+(?:my|our)\b"
         r"|\b(?:is|are)\s+(?:there\s+)?(?:fast\s+|fibre\s+|full\s+fibre\s+)?broadband\s+"
         r"(?:at|on|in)\s+(?:my|our)\b"),
-     ("I can't see your line from here. Ofcom's broadband checker takes a postcode and shows "
-      "the speeds and providers available at that address.",
-      "Nothing here that knows your address. Ofcom's coverage checker takes a postcode and "
-      "lists the broadband there, and the provider's own line checker confirms it.")),
+     ("Hattını buradan göremem. BTK'nın altyapı sorgulaması posta kodunu alır ve o adreste mevcut "
+      "hızları ve sağlayıcıları gösterir.",
+      "Burada adresini bilen bir şey yok. BTK altyapı sorgulaması posta kodunu alır ve oradaki "
+      "interneti listeler, sağlayıcının kendi sorgulaması da teyit eder.")),
     ("mobile coverage", re.compile(
         r"\b(?:which|what)\s+(?:mobile\s+)?network\s+(?:has|gives|gets)\s+(?:the\s+)?"
         r"(?:best|good|strongest|better)\s+(?:signal|coverage|reception)\b"
@@ -233,12 +226,12 @@ POSTCODE_LOOKUPS = (
         r"(?:signal|coverage|reception)\s+(?:at|in|on|around|near)\s+(?:my|our)\b"
         r"|\bhow\s+(?:good|strong)\s+is\s+(?:the\s+)?(?:mobile\s+)?"
         r"(?:signal|coverage|reception)\s+(?:at|in|on|around|near)\s+(?:my|our)\b"),
-     ("I can't see your street, so I can't say which network is best there. Ofcom's mobile "
-      "coverage checker takes a postcode and compares the networks indoors and out; each "
-      "network's own map does the same for its signal.",
-      "Nothing here that knows your address. Ofcom's coverage checker takes a postcode and "
-      "shows the signal each network gives indoors and out, and the networks' own maps do the "
-      "same.")),
+     ("Sokağını göremem, o yüzden orada hangi şebekenin en iyi olduğunu söyleyemem. BTK'nın kapsama "
+      "sorgulaması posta kodunu alır ve şebekeleri içeride ve dışarıda karşılaştırır; her şebekenin "
+      "kendi haritası da sinyali için aynısını yapar.",
+      "Burada adresini bilen bir şey yok. BTK kapsama sorgulaması posta kodunu alır ve her "
+      "şebekenin içeride ve dışarıda verdiği sinyali gösterir, şebekelerin kendi haritaları da "
+      "aynısını yapar.")),
     ("bin day", re.compile(
         r"\b(?:when|what\s+day|which\s+day)\s+(?:is|are|will|do|does)\s+(?:my|our)\s+"
         r"(?:bins?|rubbish|recycling|waste|refuse|garden\s+waste)\b[^.!?]{0,24}"
@@ -256,11 +249,10 @@ POSTCODE_LOOKUPS = (
         # day words but not the finding, so the line reached the search hedge.
         r"|\bhow\s+(?:do|can)\s+i\s+(?:find|check|see)\s+(?:out\s+)?(?:my|our)\s+"
         r"(?:bin|rubbish|recycling|waste)\s+(?:day|collection\s+day|schedule)\b"),
-     ("I can't see your street, so I can't give your bin day. Your council's bin page takes a "
-      "postcode and shows the day for your address, with any change for a bank holiday.",
-      "Nothing here that knows your address. The council's bin-day page takes a postcode and "
-      "gives the day and the bank-holiday changes; the bin itself often has a sticker with it "
-      "too.")),
+     ("Sokağını göremem, o yüzden çöp gününü veremem. Belediyenin çöp sayfası posta kodunu alır ve "
+      "adresinin gününü, resmî tatilde varsa değişiklikle gösterir.",
+      "Burada adresini bilen bir şey yok. Belediyenin çöp günü sayfası posta kodunu alır ve günü ve "
+      "resmî tatil değişikliklerini verir; konteynerin üstünde de genelde bir etiket vardır.")),
     ("epc", re.compile(
         r"\bwhat(?:'s|s| is)?\s+(?:my|our)\s+(?:epc|energy\s+performance\s+certificate)"
         r"(?:\s+(?:rating|score|band))?\b"
@@ -269,11 +261,12 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:which|what)\s+epc\s+(?:rating|band)\s+(?:is|does)\s+(?:my|our)\b"
         r"|\b(?:what|which)\s+is\s+the\s+epc\s+(?:rating|band)\s+of\s+(?:my|our)\s+"
         r"(?:house|home|flat|property|building)\b"),
-     ("I can't see your address, so I can't read your EPC. Gov.uk's energy performance "
-      "certificate register takes a postcode and address and shows the rating and the "
-      "certificate; the seller or letting agent should have it too.",
-      "Nothing here that knows your address. The EPC register on gov.uk takes the postcode and "
-      "address and gives the rating, and a copy is usually in the seller's or agent's pack.")),
+     ("Adresini göremem, o yüzden enerji kimlik belgeni okuyamam. e-Devlet'teki enerji kimlik "
+      "belgesi sorgulaması posta kodu ve adresi alır ve sınıfı ve belgeyi gösterir; satıcıda ya da "
+      "emlakçıda da olmalı.",
+      "Burada adresini bilen bir şey yok. e-Devlet'te enerji kimlik belgesi sorgulaması posta kodu "
+      "ve adresi alır ve sınıfı verir, bir kopyası da genelde satıcının ya da emlakçının "
+      "dosyasındadır.")),
     ("listed", re.compile(
         r"\bis\s+(?:my|our)\s+(?:house|home|building|flat|property|cottage|pub|shop|church)"
         r"\b[^.!?]{0,30}\b(?:a\s+)?listed\s+building\b"
@@ -282,11 +275,11 @@ POSTCODE_LOOKUPS = (
         r"|\bam\s+i\s+in\s+a\s+conservation\s+area\b"
         r"|\bis\s+(?:my|our)\s+(?:house|home|building|flat|property|street|road|area)"
         r"\b[^.!?]{0,30}\bin\s+a\s+conservation\s+area\b"),
-     ("I can't see your address, so I can't say whether it is listed. The national heritage "
-      "list takes the address, and your council's conservation-area map shows whether the "
-      "street is protected.",
-      "Nothing here that knows your building. The national heritage list is searched by address, "
-      "and the council's conservation map covers the streets around it.")),
+     ("Adresini göremem, o yüzden koruma altında olup olmadığını söyleyemem. Kültür varlıkları "
+      "listesi adresi alır, belediyenin koruma alanı haritası da sokağın korunup korunmadığını "
+      "gösterir.",
+      "Burada binanı bilen bir şey yok. Kültür varlıkları listesi adrese göre aranır, belediyenin "
+      "koruma haritası çevredeki sokakları kapsar.")),
     ("roads", re.compile(
         r"\b(?:is|are|will|when\s+(?:is|are|will))\s+(?:my|our)\s+(?:road|street)\b"
         r"[^.!?]{0,30}\b(?:resurfac\w*|roadworks|closed|closure|dug\s+up|tarmac\w*)\b"
@@ -303,10 +296,10 @@ POSTCODE_LOOKUPS = (
         # the best bit?"), which is the wrong way round for a complaint about a closed road.
         r"|(?:^|[.!,;:]|\b(?:and|but|so|now)\b)\s*(?:my|our|the)\s+(?:road|street)\s+"
         r"(?:is|was|will\s+be)\s+(?:closed|shut)\b"),
-     ("I can't see your street from here. Your council's roadworks map takes a postcode, and "
-      "one.network shows planned resurfacing and closures by road name.",
-      "Nothing here on your road's schedule. The council's roadworks or highways page, searched "
-      "by postcode or street, says what is planned, and one.network shows the current works.")),
+     ("Sokağını buradan göremem. Belediyenin yol çalışmaları haritası posta kodunu alır ve "
+      "planlanan asfaltlama ve kapanışları yol adıyla gösterir.",
+      "Burada yolunun programına dair bir şey yok. Belediyenin yol çalışmaları ya da fen işleri "
+      "sayfası, posta kodu ya da sokakla arandığında planlananı söyler.")),
     ("clean air zone", re.compile(
         r"\b(?:is|are)\s+(?:my|our)\s+(?:car|van|vehicle|truck|lorry|motorbike|bike)\b"
         r"[^.!?]{0,40}\b(?:ulez|lez|caz|clean\s+air\s+zone|low\s+emission\s+zone)\b"
@@ -320,22 +313,22 @@ POSTCODE_LOOKUPS = (
         r"(?:ulez|lez|caz|clean\s+air\s+zone|low\s+emission\s+zone)\b"
         r"|\b(?:which|what)\s+(?:ulez|lez|caz|clean\s+air\s+zone|low\s+emission\s+zone)\s+"
         r"(?:am\s+i|is\s+my|are\s+we|do\s+i)\b"),
-     ("I can't see your car or your address, so I can't say whether a charge applies. Gov.uk's "
-      "clean air zone checker takes the number plate and postcode and says whether a charge is "
-      "due; London's ULEZ checker does the same for London.",
-      "Nothing here that knows your vehicle or your street. On gov.uk, the clean air zone "
-      "checker takes the plate and postcode and says whether a charge is due; TfL's ULEZ "
-      "checker covers London.")),
+     ("Arabanı ya da adresini göremem, o yüzden bir ücret uygulanıp uygulanmadığını söyleyemem. "
+      "e-Devlet'teki çevre bölgesi/emisyon sorgulaması plakayı ve posta kodunu alır ve ücret ödenip "
+      "ödenmeyeceğini söyler; İstanbul'da belediyenin kendi sorgulaması da aynısını yapar.",
+      "Burada aracını ya da sokağını bilen bir şey yok. e-Devlet'te emisyon/çevre bölgesi "
+      "sorgulaması plakayı ve posta kodunu alır ve ücret ödenip ödenmeyeceğini söyler; belediyenin "
+      "kendi sorgulaması şehir merkezini kapsar.")),
     ("council tax band", re.compile(
         r"\bwhat(?:'s|s| is)?\s+(?:my|our)\s+council\s+tax\s+band\b"
         r"|\bwhich\s+council\s+tax\s+band\s+(?:am\s+i|is\s+my|are\s+we|do\s+i)\b"
         r"|\bwhat\s+band\s+(?:is|are)\s+(?:my|our)\s+council\s+tax\b"
         r"|\bhow\s+(?:do|can)\s+i\s+(?:find\s+out|check|look\s+up)\s+(?:my|our)\s+"
         r"council\s+tax\s+band\b"),
-     ("I can't look up your band from here. The Valuation Office Agency's checker takes your "
-      "postcode and address and gives the band; your council's bill shows it too.",
-      "Nothing here that knows your address. On gov.uk, the council tax band checker takes the "
-      "postcode and address, and the band is printed on the bill.")),
+     ("Vergi sınıfını buradan sorgulayamam. Tapu ve belediye kayıtları posta kodu ve adresi alır ve "
+      "emlak vergisi sınıfını verir; faturanda da yazılıdır.",
+      "Burada adresini bilen bir şey yok. e-Devlet'te emlak vergisi sorgulaması posta kodu ve "
+      "adresi alır, sınıf da faturada basılıdır.")),
     ("school catchment", re.compile(
         r"\b(?:which|what)\s+school\s+(?:am\s+i|is\s+my\s+(?:child|son|daughter|kid)|will\s+my\s+"
         r"(?:child|son|daughter|kid))\b[^.!?]*\bcatchment\b"
@@ -343,11 +336,10 @@ POSTCODE_LOOKUPS = (
         r"|\b(?:my|our)\s+catchment\s+school\b"
         r"|\bwhat\s+catchment\s+(?:school|area)\b"
         r"|\b(?:which|what)\s+catchment\s+area\b"),
-     ("I can't see your postcode, so I can't say which catchment you are in. Your council's "
-      "school admissions page takes it and shows the catchment school and the last distance "
-      "that got a place.",
-      "Nothing here that knows your address. The council's admissions site has a postcode "
-      "checker with each school's catchment and the last distance offered.")),
+     ("Posta kodunu göremem, o yüzden hangi kayıt bölgesinde olduğunu söyleyemem. Belediyenin okul "
+      "kayıt sayfası posta kodunu alır ve bölge okulunu ve son yerleşen mesafeyi gösterir.",
+      "Burada adresini bilen bir şey yok. Belediyenin kayıt sitesinde posta kodu sorgulaması ve her "
+      "okulun kayıt bölgesi ve son yerleşen mesafe var.")),
     ("school term dates", re.compile(
         r"\b(?:when|what\s+date)\s+(?:does|do|is|are|will)\s+(?:my|our)\s+"
         r"(?:child|son|daughter|kid|children|kids)(?:'s|s')?\s+school\s+"
@@ -365,11 +357,10 @@ POSTCODE_LOOKUPS = (
         r"(?:for|from|to)\s+(?:school|summer|christmas|easter|half[\s-]?term)\b"
         r"|\b(?:where|how)\s+(?:can|do)\s+i\s+find\s+(?:my|our)\s+"
         r"(?:\w+(?:'s|s')?\s+){0,3}(?:term\s+dates|school\s+holidays)\b"),
-     ("I can't see your school's calendar. Your council's school-term-dates page covers its "
-      "schools, and the school's own site or newsletter has the inset days, which differ from "
-      "school to school.",
-      "Nothing here with your school's calendar. The council lists term dates for its schools, "
-      "and the school office has the inset days that are not in the council list.")),
+     ("Okulunun takvimini göremem. Belediyenin okul dönem tarihleri sayfası kendi okullarını "
+      "kapsar, okulun kendi sitesi ya da bülteni de okuldan okula değişen seminer günlerini verir.",
+      "Burada okulunun takvimi yok. Belediye kendi okulları için dönem tarihlerini listeler, okul "
+      "idaresi de belediye listesinde olmayan seminer günlerini verir.")),
 )
 
 

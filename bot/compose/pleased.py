@@ -50,19 +50,19 @@ RESULT_LINE = re.compile(r"^(?:what|such) a (?:result|win|good result|great resu
 NEWS_LINE = re.compile(r"^(?:lovely|great|wonderful|brilliant|smashing|nice) news$")
 
 PLEASED = (
-    "Good to hear. What are you up to today?",
-    "Nice one. Make the most of it - what's the plan?",
-    "That's good. Tell me about it.",
+    "Duymak güzel. Bugün ne yapıyorsun?",
+    "Güzel. En iyisini yap — plan ne?",
+    "Bu güzel. Anlat.",
 )
 OUT_IN_IT = (
-    "Good to hear. Are you getting out in it?",
-    "Lovely. What are you up to today?",
-    "That's the kind of day to be outside. What's the plan?",
+    "Duymak güzel. Dışarı çıkıyor musun?",
+    "Ne güzel. Bugün ne yapıyorsun?",
+    "Dışarıda olunacak türden bir gün. Plan ne?",
 )
 RELIEF = (
-    "That's a weight off. What was it about?",
-    "Good - that's the end of it, then. What changed?",
-    "Phew. What was it in the end?",
+    "Bu bir yükün kalkması. Ne hakkındaydı?",
+    "Güzel — demek sonu bu. Ne değişti?",
+    "Oh. Sonunda neymiş?",
 )
 NEWS = (
     "Good news. What is it?",
@@ -70,9 +70,9 @@ NEWS = (
     "Lovely. What's happened?",
 )
 RESULT = (
-    "Good result. What was it for?",
-    "Nice one. Tell me how it went.",
-    "That's a good one. What happened?",
+    "Güzel sonuç. Ne içindi?",
+    "Güzel. Nasıl geçtiğini anlat.",
+    "Bu iyi bir şey. Ne oldu?",
 )
 
 

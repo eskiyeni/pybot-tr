@@ -161,16 +161,16 @@ def _the_line(ask, kind, place, word=""):
         # A friend does not know either, so the line leads with where it is written down and then
         # asks the one thing that fills the gap. A bare question is not an answer.
         if kind == "health":
-            return ("Nobody has to come with you unless you are having something that needs a lift "
-                    "home - then ask. Is anyone going with you?")
+            return ("Eve dönüş için bir araca ihtiyaç duyduğun bir işlem yaptırmıyorsan kimse "
+                    "seninle gelmek zorunda değil — öyleyse iste. Yanında biri gidiyor mu?")
         if kind == "event":
-            return "Check who is named on the invitation or ticket. Who are you going with?"
+            return "Davetiyede ya da bilete kimin adı yazdığını kontrol et. Kiminle gidiyorsun?"
         if place:
             # Not "a package": somebody who booked their own flights still has passengers on the
             # booking, and the list is the same list either way (@cool-fan's read on #10562).
             return ("The booking lists everyone who is travelling to %s on it. Who are you going "
                     "with?" % place.capitalize())
-        return "The booking lists everyone who is travelling on it. Who are you going with?"
+        return "Rezervasyon, üzerinde seyahat eden herkesi listeler. Kiminle gidiyorsun?"
     if ask == "time":
         if kind == "health":
             where = (" at the %s" % word if word and word not in ("check-up", "scan", "clinic")
@@ -185,28 +185,25 @@ def _the_line(ask, kind, place, word=""):
                 "for the queue." % where)
     if ask == "take":
         if kind == "move":
-            return ("Pack one box of the things you need on day one and keep it with you - what's "
-                    "top of that list?")
+            return ("İlk gün ihtiyacın olan şeylerden bir kutu hazırla ve yanında tut — o listenin "
+                    "en başında ne var?")
         if place:
             return ("The forecast for %s decides most of the bag, so check it the day before. Will "
                     "you be on your feet most of the day?" % place.capitalize())
-        return ("It depends on what you will be doing, more than on the weather: on your feet all "
-                "day, or sitting down?")
+        return ("Havadan çok ne yapacağına bağlı: bütün gün ayakta mı, yoksa oturarak mı?")
     if ask == "first":
         if kind == "move":
-            return ("Meter readings and a change of address are the two that cost money if they "
-                    "slip. Are those done?")
+            return ("Sayaç okumaları ve adres değişikliği, kaçarsa paraya mal olan iki şeydir. "
+                    "Bunlar yapıldı mı?")
         if kind == "health":
-            return ("Write down what you want to ask while you're there - it's easy to forget on "
-                    "the day. What's the main thing?")
+            return ("Oradayken sormak istediklerini yaz — o gün unutmak kolay. Ana şey ne?")
         if kind == "work":
-            return ("Sort the paperwork they asked for and the route there the night before. "
-                    "What time are you due in?")
-        return "Sort the one thing that has a date on it first. What's already booked?"
+            return ("İstedikleri evrakı ve oraya giden yolu bir gece önce hallet. Saat kaçta orada "
+                    "olman gerekiyor?")
+        return "Önce üzerinde tarih olan tek şeyi hallet. Şimdiden ne rezerve edildi?"
     if ask == "missed":
         if kind == "work":
-            return ("Ask one person what changed while you were off - that's the whole catch-up. "
-                    "Who would you ask?")
-        return ("Most of what comes in while you're away sorts itself out. What's the one thing "
-                "with a deadline this week?")
+            return ("Yokken neyin değiştiğini birine sor — bütün yetişme bu. Kime sorardın?")
+        return ("Yokken gelen şeylerin çoğu kendiliğinden hallolur. Bu hafta son tarihi olan tek "
+                "şey ne?")
     return None

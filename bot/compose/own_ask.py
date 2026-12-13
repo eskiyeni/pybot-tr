@@ -140,65 +140,62 @@ def _named_thing(clean):
 
 
 GUILT_LINES = (
-    "There is no fact I can look up here - nobody can tell you whether you ought to feel guilty, "
-    "and the feeling itself is a poor guide. What helps is smaller and more concrete: the one "
-    "thing you would have done differently, and whether any part of it can still be said or put "
-    "right. What was it?",
-    "Guilt is about something you did, and it usually lifts when the thing is dealt with rather "
-    "than when you argue with it. I can't tell you whether you should still feel it - nobody can "
-    "check that - but I can help you find the part that is still open. What happened?",
-    "I can't settle whether you deserve to feel bad about it, and a search would only find "
-    "somebody else's opinion. The useful question is what you would want to have done instead, "
-    "and whether that is still possible in some smaller form. What would it be?",
+    "Burada bakabileceğim bir gerçek yok — sana suçlu hissetmen gerekip gerekmediğini kimse "
+    "söyleyemez ve duygunun kendisi de kötü bir rehber. Yardım eden şey daha küçük ve somut: farklı "
+    "yapacağın o tek şey ve bunun hâlâ söylenebilecek ya da düzeltilebilecek bir kısmı olup "
+    "olmadığı. Ne oldu?",
+    "Suçluluk yaptığın bir şeyle ilgilidir ve genelde onunla tartışınca değil, o şey ele alınınca "
+    "kalkar. Hâlâ hissetmen gerekip gerekmediğini söyleyemem — bunu kimse kontrol edemez — ama hâlâ "
+    "açık olan kısmı bulmana yardım edebilirim. Ne oldu?",
+    "Bundan kötü hissetmeyi hak edip etmediğini çözemem ve bir arama yalnızca başkasının fikrini "
+    "bulur. İşe yarar soru, yerine ne yapmış olmak isteyeceğin ve bunun daha küçük bir biçimde hâlâ "
+    "mümkün olup olmadığı. Ne olurdu?",
 )
 SHAME_LINES = (
-    "Shame is heavier than guilt - guilt is about a thing you did, shame is about who you are - "
-    "and there is nothing to look up that settles it. What shrinks it is being said out loud to "
-    "one person who won't flinch, which is the step most people are given. Is there anyone you "
-    "could say it to?",
-    "Nothing on a screen will make this better, and I would be making it up if I said otherwise. "
-    "The thing that helps with shame is specific and hard: telling one person, in your own words, "
-    "and letting them still be there afterwards. Who could that be?",
+    "Utanç suçluluktan ağırdır — suçluluk yaptığın bir şeyle, utanç kim olduğunla ilgilidir — ve "
+    "bunu çözecek bakılacak bir şey yok. Onu küçülten, sarsılmayacak birine yüksek sesle "
+    "söylenmesidir; insanlara verilen adım da budur. Söyleyebileceğin biri var mı?",
+    "Ekranda hiçbir şey bunu iyileştirmez ve aksini söylesem uydurmuş olurdum. Utanca iyi gelen şey "
+    "belirli ve zordur: kendi kelimelerinle birine söylemek ve sonrasında hâlâ orada olmalarına "
+    "izin vermek. O kim olabilir?",
 )
 FEAR_LINES = (
-    "I can't tell you why it comes for you - that needs somebody who can ask you questions. What "
-    "does help while it is happening is the oldest trick there is: breathe out longer than you "
-    "breathe in, and stay where you are until it passes, because it does pass. Do you know what "
-    "sets it off?",
-    "There's nothing to search that will tell you why this is happening to you, and anyone who "
-    "says they can do it from a webpage is guessing. Two things worth having: while it is "
-    "happening, slow the out-breath and don't fight it; if it keeps coming back, tell your GP, "
-    "because that is a conversation worth having. How often is it happening?",
-    "I can't check what is going on inside you, so I won't pretend to. What I can say is the "
-    "usual first step for this: keep it small while it is happening - long breaths out, feet on "
-    "the floor, one thing at a time - and then write down what came just before it, because the "
-    "pattern is usually the useful part. What came before the last one?",
+    "Neden seni bulduğunu söyleyemem — bu, sana sorular sorabilecek birini gerektirir. Yaşanırken "
+    "yardım eden şey, var olan en eski hile: nefes alışından daha uzun nefes ver ve geçene kadar "
+    "olduğun yerde kal, çünkü geçer. Neyin tetiklediğini biliyor musun?",
+    "Bunun neden sana olduğunu söyleyecek bir arama yok ve bir web sayfasından yapabileceğini "
+    "söyleyen tahmin ediyordur. İki şey işe yarar: yaşanırken nefes verişini yavaşlat ve savaşma; "
+    "tekrar geliyorsa aile hekimine söyle, çünkü bu konuşulmaya değer bir konu. Ne sıklıkla oluyor?",
+    "İçinde ne olduğunu kontrol edemem, o yüzden öyle yapmam. Söyleyebileceğim, bunun için olağan "
+    "ilk adım: yaşanırken küçük tut — uzun nefes verişler, ayaklar yerde, her seferinde tek şey — "
+    "sonra hemen öncesinde ne olduğunu yaz, çünkü işe yarayan kısım genelde desendir. Son olanın "
+    "öncesinde ne oldu?",
 )
 ANGER_LINES = (
-    "Anger usually has something underneath it - hurt, or a line that someone crossed - and there "
-    "is no fact I can look up that gets to it. The question worth asking is what it is protecting. "
-    "What happened just before you felt it?",
-    "I can't tell you whether you are right to be this angry; that depends on things only you "
-    "know. What I can say is that anger is usually the second feeling, and the first one is what "
-    "to look for. What was it that got to you?",
+    "Öfkenin altında genelde bir şey vardır — incinme ya da birinin aştığı bir sınır — ve buna "
+    "ulaşan bakabileceğim bir gerçek yok. Sormaya değer soru, onun neyi koruduğu. Hissetmeden hemen "
+    "önce ne oldu?",
+    "Bu kadar kızmakta haklı olup olmadığını söyleyemem; bu yalnızca senin bildiğin şeylere bağlı. "
+    "Söyleyebileceğim, öfkenin genelde ikinci duygu olduğu ve aranacak olanın birinci olduğu. Sana "
+    "ne dokundu?",
 )
 LOW_LINES = (
-    "I can't tell from out here why you feel like this, and nothing I could look up would know "
-    "either. What usually helps is naming the part that is heaviest and when it started - a GP or "
-    "a friend would ask the same first question. When did it start?",
-    "There's no fact to find on this one, and I'd be guessing if I gave you a reason. The part "
-    "worth having is small and concrete: what has changed lately - sleep, work, somebody, your "
-    "health - because a low patch usually has one of those behind it. Which of them is nearest?",
-    "Why you feel like this isn't something anyone can check from outside, me least of all. But "
-    "it is worth saying out loud: if it has been like this for more than a couple of weeks, that "
-    "is the point where a GP is the right person rather than a website. How long has it been?",
+    "Neden böyle hissettiğini buradan söyleyemem ve bakabileceğim hiçbir şey de bilemezdi. Genelde "
+    "yardım eden, en ağır kısmı ve ne zaman başladığını adlandırmaktır — bir aile hekimi ya da bir "
+    "arkadaş da ilk bu soruyu sorardı. Ne zaman başladı?",
+    "Bunda bulunacak bir gerçek yok ve sana bir sebep versem tahmin etmiş olurdum. İşe yarayan "
+    "kısım küçük ve somut: son zamanlarda ne değişti — uyku, iş, birisi, sağlığın — çünkü kötü bir "
+    "dönemin arkasında genelde bunlardan biri vardır. Hangisi daha yakın?",
+    "Neden böyle hissettiğin dışarıdan kimsenin kontrol edebileceği bir şey değil, en az benim. Ama "
+    "yüksek sesle söylemeye değer: bir iki haftadan fazla böyleyse, doğru kişi bir web sitesi değil "
+    "aile hekimidir. Ne zamandır böyle?",
 )
 WHAT_IS_WRONG_LINES = (
-    "Nothing about you is a fact I can look up, and 'what's wrong with me' is usually a question "
-    "about one part of your life rather than all of you. Which part is it?",
-    "I can't tell you that, and I'd be inventing something if I tried. What I can do is take it "
-    "apart with you - there is usually one thing that is actually wrong, and it is smaller and "
-    "more fixable than the question makes it sound. Where would you start?",
+    "Seninle ilgili hiçbir şey bakabileceğim bir gerçek değil ve 'bende ne var' genelde tüm seninle "
+    "değil hayatının bir kısmıyla ilgili bir sorudur. Hangi kısım?",
+    "Bunu söyleyemem ve denesem bir şey uydurmuş olurdum. Yapabileceğim, onu seninle parçalara "
+    "ayırmak — genelde gerçekte yanlış olan tek şey vardır ve sorunun kulağa getirdiğinden daha "
+    "küçük ve düzeltilebilirdir. Nereden başlardın?",
 )
 
 POOLS = (

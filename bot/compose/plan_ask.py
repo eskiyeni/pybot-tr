@@ -164,8 +164,8 @@ def plan_ask_pool(clean, memory=None):
             if PLAN_DOORS.search(" ".join(settled) + " " + thing)
             else "the hour you have to be there - the booking page has that")
     if booked:
-        tail = "The one thing that runs out is done already, so the hours are all that is left."
-        close = "Fix the hours round it and the day runs itself."
+        tail = "Tükenen tek şey zaten yapıldı, o yüzden geriye yalnızca saatler kaldı."
+        close = "Saatleri onun etrafına sabitle, gün kendiliğinden yürür."
     else:
         tail = "Book %s tonight: the rest is only times." % book
         close = "Get %s settled and the day runs itself." % book

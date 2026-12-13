@@ -145,27 +145,26 @@ SAID_BEFORE = re.compile(r"\b(?:again|remind me|did i say|did i tell you)\b")
 # does. A promise of more would be a lie about the program; a bare "no" would leave the person with
 # nothing to do next, which is what the hedge did.
 NO_OTHER_CHATS = (
-    "No: each chat starts empty for me, so nothing from another conversation comes through. "
-    "Everything you tell me in this one stays with me, though - say it here and I'll use it. "
-    "What was it about?",
-    "I can't open earlier chats - a new one starts with nothing in it. What you and I say in "
-    "this chat I do keep, so tell me here and I'll pick it up from there. What were you trying "
-    "to find?",
-    "There's no history on my side: what we say stays in this conversation, and a new chat "
-    "begins blank. So say it once more here and I'll have it. What was it?",
+    "Hayır: her sohbet benim için boş başlar, o yüzden başka bir konuşmadan hiçbir şey geçmez. Yine "
+    "de bunda bana söylediğin her şey yanımda kalır — burada söyle, kullanırım. Ne hakkındaydı?",
+    "Önceki sohbetleri açamam — yeni bir sohbet hiçbir şeyle başlar. Bu sohbette seninle "
+    "konuştuklarımızı tutarım, o yüzden burada söyle, oradan devam edeyim. Neyi bulmaya "
+    "çalışıyordun?",
+    "Benim tarafta geçmiş yok: söylediklerimiz bu konuşmada kalır ve yeni bir sohbet boş başlar. O "
+    "yüzden burada bir kez daha söyle, bende olsun. Neydi?",
 )
 
 # The two halves of that answer again, in the other direction: nothing is trained as we talk, and
 # what is said here is used here. Every line is a plain account of the program, because that is all
 # there is to say.
 NO_TRAINING = (
-    "No training as we talk: I'm a program with a lot of everyday things in it, and what I pick "
-    "up is only what you say here, while we are in this chat. Nothing you tell me teaches me for "
-    "the next person.",
-    "I don't learn from the chat, no - nothing is fed back in. I'm the same program at the end of "
-    "it as at the start, with everything you said in front of me while we talk.",
-    "Nothing I hear changes what I know: no training, no memory of it afterwards. What you say "
-    "does get used - here, in this conversation, as we go.",
+    "Konuştukça öğrenmiyorum: gündelik şeylerden çok şey içeren bir programım ve aldığım tek şey, "
+    "bu sohbetteyken burada söylediklerin. Bana söylediğin hiçbir şey beni bir sonraki kişi için "
+    "öğretmez.",
+    "Sohbetten öğrenmiyorum, hayır — hiçbir şey geri beslenmez. Sonunda başındaki aynı programım, "
+    "konuşurken söylediklerinin hepsi önümde.",
+    "Duyduğum hiçbir şey bildiklerimi değiştirmez: eğitim yok, sonrasında hatıra yok. Söylediklerin "
+    "yine de kullanılır — burada, bu konuşmada, konuştukça.",
 )
 
 # A chat word is only about the person's chats when it is spoken of as theirs: "my chats", "our
@@ -276,13 +275,14 @@ PAY_WORDS = frozenset(("paid", "payday", "wage", "wages", "salary"))
 # The reply names the one place that settles it and asks for the fact, which is also the move that
 # lets the store keep it. No hour and no date is ever guessed at.
 ON_THE_ROTA = (
-    "Your rota isn't something I can see, so read the hours off it and tell me and I'll keep them.",
-    "That lives on your rota rather than anywhere I can see, so tell me what it says.",
-    "No window on your rota from this end, sorry, so say the hours and I'll remember them.",
+    "Vardiya çizelgeni göremem, o yüzden saatleri ondan oku ve söyle, ben tutayım.",
+    "O, görebildiğim bir yerde değil senin vardiya çizelgende, o yüzden ne yazdığını söyle.",
+    "Bu taraftan vardiya çizelgene bir pencere yok, kusura bakma, o yüzden saatleri söyle, "
+    "hatırlayayım.",
 )
 ON_THE_PAYSLIP = (
-    "A pay date is set in your contract, not known here, so tell me the date and I'll keep it.",
-    "Your pay date is on the contract you signed, so say it once and I'll remember it.",
+    "Maaş günü sözleşmende belirlenir, burada bilinmez, o yüzden tarihi söyle, tutayım.",
+    "Maaş günün imzaladığın sözleşmede, o yüzden bir kez söyle, hatırlayayım.",
 )
 _THE_PLACE = {"rota": ON_THE_ROTA, "payslip": ON_THE_PAYSLIP}
 
@@ -481,8 +481,8 @@ SAID_POOL = (
     "From your own words: \u201c{said}\u201d",
 )
 NOT_A_RECORD = (
-    "You've not said that to me yet, so there's nothing to hand back - tell me and I'll keep it.",
-    "I've nothing on that from you: it's yours to tell me, and then it's kept.",
+    "Bunu bana henüz söylemedin, o yüzden geri verecek bir şey yok — söyle, tutayım.",
+    "Senden buna dair bir şeyim yok: bana söylemek senin işin, sonra da tutulur.",
 )
 # The same honest limit, with the nearest thing they did say on the table: "what did i say i was
 # cooking" after "what about something with lentils" has no line about cooking, but a bare "you've
