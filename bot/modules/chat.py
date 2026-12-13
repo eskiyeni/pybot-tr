@@ -4140,29 +4140,29 @@ BOT_LIFE = {
         "about yours, though.",
         "Nothing like that on my side: I'm a program, so no family, no partner, nobody to ring "
         "on a Sunday. How about yours?",
-        "No family and no friends of my own — I'm a program, so there is nobody to pass an "
-        "evening with. I'm here for yours, so tell me how they are.",
+        "Kendi ailem ve arkadaşlarım yok — ben bir programım, o yüzden akşamı birlikte geçirecek "
+        "kimsem yok. Seninkiler için buradayım, onların nasıl olduğunu anlat.",
     ),
     "home": (
-        "No home and no pets — I'm a program, so there's nothing of my own to keep. What have "
-        "you got at yours?",
-        "None, no: I'm a program, so no house, no dog, no garden to sort out. Tell me about "
-        "yours.",
-        "Nothing like that, no — I'm a program, so I don't have a place or a pet. Are you "
-        "thinking of getting one?",
+        "Ne evim ne hayvanım var — ben bir programım, o yüzden bana ait bakacak bir şey yok. "
+        "Seninkinde neler var?",
+        "Yok, hayır: ben bir programım, o yüzden ne ev ne köpek ne de düzenlenecek bir bahçe. "
+        "Seninkini anlat.",
+        "Öyle bir şey yok, hayır — ben bir programım, o yüzden ne bir yerim ne bir hayvanım var. Bir "
+        "tane almayı mı düşünüyorsun?",
     ),
     "work": (
-        "No job and no wages — I'm a program, so answering what people bring me is the whole of "
-        "it. What are you weighing up about yours?",
-        "Nothing paid, no boss, no bank account: I'm a program, so there's no payslip at the "
-        "end of it. What's the question about yours?",
-        "No payslip and no Monday morning — I'm a program, so there's nothing to be paid for. "
-        "What's on your mind about yours?",
+        "Ne işim ne maaşım var — ben bir programım, o yüzden insanların getirdiklerine cevap vermek "
+        "her şey. Sen kendi işin hakkında neyi tartıyorsun?",
+        "Ücretli bir şey yok, patron yok, banka hesabı yok: ben bir programım, o yüzden sonunda maaş "
+        "bordrosu da yok. Seninkiyle ilgili soru ne?",
+        "Ne maaş bordrosu ne pazartesi sabahı — ben bir programım, o yüzden ücret ödenecek bir şey "
+        "yok. Seninki hakkında aklında ne var?",
     ),
     "body": (
         "No body and no birthday — I'm a program, so nothing to age and nothing to wear out.",
-        "Nothing to give you there: I'm a program, so no body, no age, no face. What made you "
-        "ask?",
+        "Bu konuda sana verecek bir şey yok: ben bir programım, o yüzden beden, yaş, yüz yok. Neden "
+        "sordun?",
     ),
 }
 # Which part of life a word belongs to. The understanding engine hands on the words the ask was
@@ -4224,28 +4224,27 @@ def _as_meant(clean, understood):
 # if the person had said what they had been doing. The understanding engine reads the whole line
 # as an ask about the bot's own doings (`about_bot_kind` is "doings"), so one pool answers it.
 BOT_DOINGS = (
-    "Nothing much on my side — no day of my own to spend. How has yours been?",
-    "Not much: I'm here whenever you want me, which is the whole of what I do. What did you "
-    "get up to?",
-    "Nothing, honestly — no weekend and no evening of my own. How did yours go?",
+    "Bende pek bir şey yok — geçirecek kendi günüm yok. Seninki nasıl geçti?",
+    "Pek bir şey değil: ne zaman istersen buradayım, yaptığım şey de bundan ibaret. Sen ne yaptın?",
+    "Hiçbir şey, dürüst olmak gerekirse — kendi hafta sonum ve akşamım yok. Seninki nasıl geçti?",
 )
 # "Where have you been all day", "where were you last night", "where have you been hiding": the
 # where of a bot with no time of its own. The address line is the answer to "where do you live",
 # and saying "no address" to this one said nothing about the day the person was asking about.
 BOT_WHEREABOUTS = (
-    "Nowhere between messages - this chat is the whole of where I am. What's your day been like?",
-    "No place of my own to have been: I'm here when you write and nowhere in between. How has "
-    "yours gone?",
-    "Nowhere, honestly - I don't go anywhere and I don't wait anywhere. How has your day been?",
+    "Mesajlar arasında hiçbir yer — bulunduğum yer bu sohbetten ibaret. Günün nasıl geçti?",
+    "Gittiğim kendi yerim yok: sen yazdığında buradayım, arada hiçbir yerde değilim. Seninki nasıl "
+    "geçti?",
+    "Hiçbir yere, dürüst olmak gerekirse — bir yere gitmem, bir yerde beklemem. Günün nasıl geçti?",
 )
 # The same answer when the time named is still to come: "you doing anything tonight", "what are
 # you up to this weekend". Every line above asks the person about a day already spent ("What did
 # you get up to?"), which is the wrong way round for an evening that has not happened yet.
 BOT_DOINGS_AHEAD = (
-    "Nothing planned on my side — no evening of my own to spend. What about yours?",
-    "Not much: I'm here whenever you want me, which is the whole of what I do. What are you up "
-    "to?",
-    "No plans of my own — nothing to do and nowhere to be. What have you got on?",
+    "Bende planlanmış bir şey yok — geçirecek kendi akşamım yok. Seninki?",
+    "Pek bir şey değil: ne zaman istersen buradayım, yaptığım şey de bundan ibaret. Sen ne "
+    "yapıyorsun?",
+    "Kendi planım yok — yapacak bir şey, olacak bir yer yok. Senin nelerin var?",
 )
 # The time words that name something still to come, and the past markers that take the same word
 # back: "what have you been up to this week" is a week behind them, not ahead.
@@ -4257,11 +4256,11 @@ BEHIND_TIME = frozenset("did done been was were had yesterday last".split())
 # than by a list of every thing a person can have done. Each line says what the bot is, because a
 # bare "no" to a friendly question reads as a machine being short with them.
 BOT_NEVER = (
-    "Never \u2014 I'm a program, so there's no list of things I've done. What made you ask?",
-    "Nothing like that, no \u2014 I'm a program, so nothing has happened to me the way it happens "
-    "to you. What's been going on with you?",
-    "None, no \u2014 I'm a program, so I've no past of my own to tell you about. What put that in "
-    "your head?",
+    "Hiç — ben bir programım, o yüzden yaptıklarımın bir listesi yok. Neden sordun?",
+    "Öyle bir şey yok, hayır — ben bir programım, o yüzden sende olduğu gibi bende bir şey olmadı. "
+    "Sende neler oluyor?",
+    "Yok, hayır — ben bir programım, o yüzden sana anlatacak kendi geçmişim yok. Bunu neden "
+    "düşündün?",
 )
 BOT_DOINGS_BARE = (
     "Not much on my side — I'm here whenever you want me. What's yours been like?",
@@ -6092,16 +6091,16 @@ def _ending_bye(clean, memory):
 EARLY_NIGHTS = (
     (re.compile(r"\b(?:keep|keeps|always|still) (?:waking|wake)(?: up)?(?: at| around)? \d|"
                 r"wake(?:s| up)? at (?:the same|\d)|woke up at \d"),
-     ("Waking at the same time every night is common and it passes. Don't watch the clock: if "
-      "you're still awake after twenty minutes, get up and read something dull in low light.",
-      "That clockwork wake-up is your body clock, not a fault. Keep the room cool and dark, and "
-      "don't lie there fighting it — get up, then go back when you feel heavy again.")),
+     ("Her gece aynı saatte uyanmak yaygın ve geçicidir. Saate bakma: yirmi dakika sonra hâlâ "
+      "uyanıksan kalk ve loş ışıkta sıkıcı bir şey oku.",
+      "O saat gibi uyanış biyolojik saatin, bir kusur değil. Odayı serin ve karanlık tut, yatakta "
+      "direnip durma — kalk, tekrar ağırlaştığında yatağa dön.")),
     (re.compile(r"\b(?:been |was )?up since \d|up since (?:the |about |half |\d)|"
                 r"up at \d (?:am|o'clock)|been up since"),
-     ("That's an early start, and it makes the whole day heavier. If there's anyone who can "
-      "take a turn later, use them and get a proper rest.",
-      "Long morning already. Get outside for ten minutes when you can — daylight is what tells "
-      "your body what time it is.")),
+     ("Erken bir başlangıç, bütün günü ağırlaştırır. Sonra sırayı devralabilecek biri varsa ondan "
+      "yardım iste ve düzgünce dinlen.",
+      "Şimdiden uzun bir sabah. Fırsatın olduğunda on dakika dışarı çık — bedenine saatin kaç "
+      "olduğunu gün ışığı söyler.")),
     # A bad night is said as a fact about the sleep itself, and people name the sleep in their
     # own words: "i had a terrible sleep", "a rubbish nights sleep", "slept terribly". A
     # *night* that was rough already has its own line ("Rough one. A shower ... and an early
@@ -6111,10 +6110,9 @@ EARLY_NIGHTS = (
                 r"(?:terrible|awful|rubbish|rotten|bad|poor|lousy) (?:night'?s? |nights )?sleep|"
                 r"slept (?:terribly|awfully|badly|rotten|horribly|awful|terrible|rubbish|lousy)|"
                 r"(?:hardly|barely)(?: any)? slept|(?:hardly|barely) any sleep|broken sleep"),
-     ("Rough night, then. Coffee only covers so much — get twenty minutes flat on your back this "
-      "afternoon if you can, and keep the evening quiet.",
-      "That's a hard one to carry into a day. Go easy on yourself today and aim for bed an hour "
-      "earlier tonight.")),
+     ("Zor bir gece, öyleyse. Kahve ancak bir yere kadar — öğleden sonra mümkünse yirmi dakika "
+      "sırtüstü uzan ve akşamı sakin geçir.",
+      "Güne taşımak zor. Bugün kendine yüklenme ve bu gece yatağa bir saat erken gitmeyi hedefle.")),
 )
 
 
@@ -6185,11 +6183,10 @@ SPEAKER_LOST = re.compile(
 # A night lost to something that hurts or keeps them up is not a body-clock problem: say the
 # cause back and point at someone who can look at it, rather than handing out sleep hygiene.
 SORE_NIGHTS = (
-    "Being awake with something that hurts is worth mentioning to a GP or pharmacist, "
-    "especially if it is the same place every night. Tonight, prop yourself up, keep the room "
-    "cool and skip the clock-watching.",
-    "Waking because of pain or a cough is your body asking for attention, not a bad habit. If it "
-    "has gone on a few nights, get it looked at; for tonight, sit up and take the weight off it.",
+    "Ağrıyla uyanık kalmak aile hekimine ya da eczacıya söylenmeye değer, hele her gece aynı yer "
+    "ise. Bu gece başını yükselt, odayı serin tut ve saat izlemeyi bırak.",
+    "Ağrı ya da öksürük yüzünden uyanmak kötü bir alışkanlık değil, bedeninin dikkat istemesidir. "
+    "Birkaç gecedir sürüyorsa baktır; bu gece doğrul ve yükü üzerinden al.",
 )
 
 # The ache put on a part is one word ("earache", "backache"), so the bare "ache" here only
@@ -8388,14 +8385,14 @@ WORK_IN_THE_THREAD = re.compile(
 AGE_IN_A_WORK_THREAD = (
     "{age} is not the problem \u2014 the trap is going for the same jobs as people half your "
     "age. Apply for the ones that ask for someone who has done it before.",
-    "Age is a real filter in some places and invisible in others. What gets read is a CV that "
-    "says what you ran, how big it was and what it saved, not a list of dates.",
+    "Yaş bazı yerlerde gerçek bir filtredir, bazılarında görünmez. Okunan şey, neyi yönettiğini, ne "
+    "kadar büyük olduğunu ve ne kazandırdığını söyleyen bir CV'dir, tarih listesi değil.",
     "The roles worth having at your age are the senior versions of what you were doing, and the "
     "quickest way in is the people who already know your work. Ask them before the job boards.",
-    "You have years of doing the job properly, and that is what you are selling. Most people who "
-    "land well at your age do it through somebody who has seen them work.",
-    "It is a fair thing to worry about and it is survivable: apply upwards rather than sideways, "
-    "and lead the CV with what you fixed and what it was worth.",
+    "Yıllardır işi düzgün yapıyorsun ve sattığın şey bu. Senin yaşında iyi bir işe yerleşenlerin "
+    "çoğu bunu, kendilerini çalışırken görmüş biri üzerinden yapar.",
+    "Endişelenmek yerinde ve üstesinden gelinebilir: yana değil yukarıya başvur, CV'ye düzelttiğin "
+    "şeyi ve neye değdiğini en başa koy.",
     "{age} is young for the jobs worth having. What were you doing before? I can tell you how "
     "to pitch it.",
 )
@@ -8420,24 +8417,23 @@ A_TOO_OLD = re.compile(
 # is about the age itself: one pool for both answered the second with a "Yes, but ..." that reads
 # as "yes, you are too old", which is the worst sentence to hand somebody who has just asked.
 TAKEN_ON_REPLIES = (
-    "Plenty of people will. The ones who do not call are reading a CV that lists jobs \u2014 name "
-    "what you fixed and what it was worth, and the calls come.",
-    "Some will and some will not, and the ones who do are worth all of your effort. Ask two people "
-    "who have worked with you for a name before you send out anything else.",
-    "The ones worth having will, and they hire on what you did rather than on how long ago you "
-    "started doing it.",
-    "Yes \u2014 the work that wants somebody who has done it before is where your age counts for "
-    "you, and that is where to aim.",
+    "Pek çok kişi arayacak. Aramayanlar, işleri listeleyen bir CV okuyor — düzelttiğin şeyi ve neye "
+    "değdiğini yaz, aramalar gelir.",
+    "Bazıları arayacak, bazıları aramayacak; arayanlar bütün çabana değer. Başka bir şey göndermeden "
+    "önce seninle çalışmış iki kişiden bir isim iste.",
+    "İşe yarayanlar arayacak; işe ne kadar önce başladığına göre değil, ne yaptığına göre alıyorlar.",
+    "Evet — daha önce yapmış birini isteyen işler, yaşının senin lehine işlediği yerlerdir; hedefin "
+    "orası olsun.",
 )
 TOO_OLD_REPLIES = (
-    "Not for the jobs worth having. The work that wants somebody who has done it before is where "
-    "your age counts for you, so aim at that rather than at the same job you had.",
-    "No, though a CV that lists dates will make it look that way. Name what you fixed and what it "
-    "was worth and the age stops being the first thing read.",
-    "Age is a filter in some places and invisible in others, and the way round both is the people "
-    "who have worked with you: ask them for a name before you send anything out.",
-    "Old for a warehouse shift, young for the jobs that need somebody who can run the thing. What "
-    "did you do before? I can tell you how it reads.",
+    "İşe yarayan işler için değil. Daha önce yapmış birini isteyen işler, yaşının lehine işlediği "
+    "yerlerdir; o yüzden aynı işe değil, oraya nişan al.",
+    "Hayır, gerçi tarih listeleyen bir CV öyle gösterir. Düzelttiğin şeyi ve neye değdiğini yaz, yaş "
+    "okunan ilk şey olmaktan çıkar.",
+    "Yaş bazı yerlerde filtre, bazılarında görünmez; ikisinin de çaresi seninle çalışmış insanlar: "
+    "bir şey göndermeden önce onlardan bir isim iste.",
+    "Depo vardiyası için yaşlı, o işi yürütebilecek birini isteyen işler için genç. Daha önce ne "
+    "yapıyordun? Nasıl okunduğunu söyleyebilirim.",
 )
 
 
@@ -8988,10 +8984,10 @@ LOW_MOOD = re.compile(r"\b(?:can'?t|cant|struggle to|struggling to) (?:get out o
                       r"\bmost mornings\b[^.]*\b(?:dread|hard|worse)\b")
 
 MOOD_NIGHTS = (
-    "Waking early and finding the mornings this hard often come together. It is worth saying "
-    "both to a GP in one go — and tonight, keep the room dark and don't watch the clock.",
-    "That early waking sits on top of a low stretch, and the two feed each other. Tell a GP "
-    "about both, and for tonight, get up rather than lie there watching the hours.",
+    "Erken uyanmak ve sabahları bu kadar zor bulmak sık sık birlikte gelir. İkisini birden aile "
+    "hekimine söylemeye değer — bu gece odayı karanlık tut ve saate bakma.",
+    "O erken uyanış bir düşük dönemin üstüne biniyor ve ikisi birbirini besliyor. İkisini de aile "
+    "hekimine anlat; bu gece saatleri izleyerek yatmak yerine kalk.",
 )
 
 
@@ -9047,8 +9043,7 @@ WORRY_PRONOUN = {
 
 WORRY_SOMEONE_DAY = (
     "Worry about your {who} follows you around all day. What's happening with {them}?",
-    "That's a lot to carry around. Is it something you can do something about, or the waiting "
-    "that's worst?",
+    "Taşımak için çok şey. Üzerinde bir şey yapabileceğin bir şey mi, yoksa en kötüsü beklemek mi?",
     "Hard to put down when it's your {who}. Tell me what's going on.",
     "Your {who} being on your mind is not nothing. What's the worry — something that has "
     "happened, or something you are afraid might?",
