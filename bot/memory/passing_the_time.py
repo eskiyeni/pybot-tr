@@ -160,67 +160,67 @@ _NOT_A_PLACE = re.compile(
     r"funeral|wake|christening)\b", re.I)
 
 WAITING_REPLIES = (
-    "Queues are the worst of it. This is as good a way to spend one as any.",
-    "Nothing to do but wait, then. What are you waiting on?",
-    "That kind of wait always runs longer than they tell you. Hope it moves.",
-    "Hope it goes quickly. I'm here if you want company while it does.",
+    "Kuyruklar en kötüsüdür. Bunu geçirmenin de bir başka yolu yok sayılmaz.",
+    "Öyleyse beklemekten başka yapacak bir şey yok. Neyi bekliyorsun?",
+    "Böyle beklemeler söylediklerinden hep daha uzun sürer. Umarım biter.",
+    "Umarım çabuk geçer. Geçerken biriyle konuşmak istersen buradayım.",
 )
 MOVING_REPLIES = (
-    "A journey is a good place for a chat. What's on your mind?",
-    "Nothing like a ride for thinking things through. Ask away.",
-    "Journeys are mostly waiting with a view. Where are you off to?",
-    "Mind how you go - I'll be here when you get there.",
+    "Yol sohbet için iyi bir yerdir. Aklında ne var?",
+    "Bir şeyleri düşünmek için yolculuk gibisi yok. Sor bakalım.",
+    "Yolculuklar çoğunlukla manzaralı beklemedir. Nereye gidiyorsun?",
+    "Dikkatli git — oraya vardığında ben burada olacağım.",
 )
 IN_THE_CAR_REPLIES = (
-    "Eyes on the road - I'll be here when you stop.",
-    "No reading and driving. Park up and I'll answer anything you like.",
-    "I'll keep. Get where you're going first, then ask me whatever it is.",
+    "Gözün yolda olsun — durduğunda ben buradayım.",
+    "Araba kullanırken okuma olmaz. Dur da, ne istersen cevaplarım.",
+    "Ben beklerim. Önce vardığın yere git, sonra ne soracaksan sor.",
 )
 SLOW_REPLIES = (
-    "Then take it slow. That is what those days are for.",
-    "A lazy day with nothing in it is a good day. Enjoy it.",
-    "A slow one can be a good one. What would make it better?",
-    "Quiet days are underrated. I'm here if you want something to fill it.",
+    "Öyleyse yavaştan al. O günler bunun için vardır.",
+    "İçinde hiçbir şey olmayan tembel bir gün iyi bir gündür. Tadını çıkar.",
+    "Yavaş geçen bir gün iyi geçebilir. Onu ne daha iyi yapar?",
+    "Sessiz günlerin kıymeti bilinmez. Doldurmak için bir şey istersen buradayım.",
 )
 IN_BED_REPLIES = (
-    "No rush to get up. What is the rest of the day looking like?",
-    "Enjoy the duvet. Anything on your mind?",
-    "A warm bed and nowhere to be. Fair enough.",
-    "Five more minutes is always the right answer. I'm here when you're up.",
+    "Kalkmak için acele yok. Günün geri kalanı nasıl görünüyor?",
+    "Yorganın tadını çıkar. Aklında bir şey var mı?",
+    "Sıcak bir yatak ve gidilecek bir yer yok. Peki.",
+    "Beş dakika daha her zaman doğru cevaptır. Kalktığında buradayım.",
 )
 SOFA_REPLIES = (
-    "That sounds like the right place to be. I'm here when you want something.",
-    "Nothing wrong with taking it easy. Ask away if something comes up.",
-    "Comfortable, then. Anything you want a hand with while you're there?",
-    "A slow afternoon done properly. What are you thinking about?",
+    "Orası doğru yer gibi görünüyor. Bir şey istersen buradayım.",
+    "Rahat etmenin bir zararı yok. Bir şey aklına gelirse sor.",
+    "Demek rahatsın. Orada otururken yardım istediğin bir şey var mı?",
+    "Yavaş bir öğleden sonra, hakkıyla. Ne düşünüyorsun?",
 )
 BREAK_REPLIES = (
-    "Break earned. What are you doing with it?",
-    "Enjoy it \u2014 half an hour goes faster than you think.",
-    "A proper break, then. Anything you want a second opinion on?",
+    "Mola hak edildi. Onu neyle geçiriyorsun?",
+    "Tadını çıkar — yarım saat sandığından hızlı geçer.",
+    "Demek düzgün bir mola. İkinci bir görüş isteyeceğin bir şey var mı?",
 )
 AT_WORK_REPLIES = (
-    "Work can wait for this. What is it?",
-    "Right, you're on the clock. What do you need?",
-    "Go on \u2014 I'll keep it short.",
+    "İş bunun için bekleyebilir. Neydi?",
+    "Peki, mesai saatindesin. Neye ihtiyacın var?",
+    "Devam et — kısa tutarım.",
 )
 AT_THE_GYM_REPLIES = (
-    "Good stuff. Cardio or the weights?",
-    "Nice. What are you working on today?",
-    "Go on then \u2014 what do you need between sets?",
-    "Better than sitting down. What's the question?",
+    "Güzel. Kardiyo mu, ağırlık mı?",
+    "İyi. Bugün ne çalışıyorsun?",
+    "Öyleyse devam — setler arasında neye ihtiyacın var?",
+    "Oturmaktan iyidir. Soru neydi?",
 )
 AT_A_DOCTOR_REPLIES = (
-    "Waiting rooms are the worst of it. What do you need while you're there?",
-    "That's a long morning whatever it's for. How long have you been there?",
-    "Hope it goes quickly. What's on your mind?",
-    "Hospital or not, I'm here. What do you need?",
+    "Bekleme odaları en kötüsüdür. Orada neye ihtiyacın var?",
+    "Ne için olursa olsun uzun bir sabah. Ne zamandır oradasın?",
+    "Umarım çabuk geçer. Aklında ne var?",
+    "Hastane olsun ya da olmasın, buradayım. Neye ihtiyacın var?",
 )
 AT_A_PLACE_REPLIES = (
-    "What are you up to there?",
-    "Noted \u2014 what do you need while you're there?",
-    "Right you are. Anything you want a second opinion on?",
-    "I'll let you get on. What's on your mind?",
+    "Orada ne yapıyorsun?",
+    "Not aldım — oradayken neye ihtiyacın var?",
+    "Peki öyleyse. İkinci bir görüş isteyeceğin bir şey var mı?",
+    "Seni işine bırakayım. Aklında ne var?",
 )
 
 
