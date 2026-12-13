@@ -1802,26 +1802,24 @@ NEWS_REPLIES = {
     # The same ask with nothing to name ("is that a good idea" as the first thing said, or after
     # a line with no thing in it). It still gets the honest answer rather than "good luck with it".
     "judged_bare": (
-        "That is yours to weigh, not mine. What is the bit you are unsure about?",
-        "Not a call I can make for you. Say what you would lose either way and I will lay it out.",
-        "I cannot call that one for you. Tell me what matters most and I will help you think it "
-        "through.",
+        "Bu senin tartacağın, benim değil. Emin olmadığın kısım ne?",
+        "Senin adına karar veremem. İki durumda neyi kaybedeceğini söyle, masaya koyayım.",
+        "Bunu senin adına söyleyemem. En çok neyin önemli olduğunu söyle, düşünmene yardım edeyim.",
     ),
 
     # Out of work is a hard stretch and one of the few places a stranger can be properly useful:
     # the reply says the hard bit and then offers the concrete help this bot has.
     "out_of_work": (
-        "Between jobs is a job in itself. What sort of work are you after?",
-        "That is a rough stretch. What are you applying for at the moment?",
-        "How long have you been looking? Tell me the work you want and I will help with the CV "
-        "or where to look.",
+        "İşler arası olmak başlı başına bir iştir. Ne tür bir iş arıyorsun?",
+        "Sert bir dönem. Şu an nelere başvuruyorsun?",
+        "Ne zamandır arıyorsun? İstediğin işi söyle, CV'de ya da nereye bakacağında yardım edeyim.",
     ),
     # Leaving work is a change of life, not a role to ask a shop question about, and it is warm
     # news to most people: the reply asks about the days rather than the job.
     "retired": (
-        "Retired - how are you filling the days?",
-        "That is a big change. What does a normal week look like now?",
-        "Retired, then. What have you been meaning to get to?",
+        "Emekli — günleri nasıl dolduruyorsun?",
+        "Büyük bir değişiklik. Şimdi normal bir hafta nasıl görünüyor?",
+        "Emekli, öyleyse. Bir türlü el atmadığın ne var?",
     ),
     "job": (
         "A {x} — nice one. What's a normal day like for you?",
@@ -1846,9 +1844,9 @@ NEWS_REPLIES = {
         "{place} in the diary, then. Do you know anyone there?",
     ),
     "trip": (
-        "Welcome back! How was it?",
-        "Nice — a break does a lot of good. What was the best bit?",
-        "Good to be back? What was the highlight?",
+        "Tekrar hoş geldin! Nasıldı?",
+        "Güzel — bir mola çok işe yarar. En iyi kısmı neydi?",
+        "Dönmek iyi mi geldi? En güzel yanı neydi?",
     ),
     # How many children they have is a fact with a number in it, and the count is what the reply
     # can use: "i have two kids" used to get the pool that says "Thanks for telling me — I'm here if
@@ -1901,22 +1899,22 @@ NEWS_REPLIES = {
         "Nobody wants {x} after dark. What did they say?",
     ),
     "med_results": (
-        "Results back — that is the wait nobody enjoys. What did they say?",
+        "Sonuçlar geldi — kimsenin sevmediği bekleyiş. Ne dediler?",
         "{Xb} in, then. Anything you have to act on, or is it a wait-and-see?",
-        "That was quick, or it felt long. What did they tell you?",
+        "Hızlı mıydı, yoksa uzun mu hissettirdi? Sana ne söylediler?",
     ),
     # The same news about a thing the line says in the plural ("my scan results came back
     # clear"): "A clear scan results is" is the sentence a plural told with a singular pool.
     "med_clear_plural": (
-        "Clear is what you want to hear — that is one thing off your mind.",
+        "Temiz, duymak istediğin şey — aklından bir şey daha çıktı.",
         "Clear {x} are the best kind of boring. That earns a proper evening off, if you ask me.",
-        "That is the answer you were after. Worth telling whoever was worrying with you.",
+        "Peşinde olduğun cevap bu. Seninle birlikte endişelenenlere söylemeye değer.",
     ),
     # A result that came back clear is good news and is said as such, once.
     "med_clear": (
-        "Clear is what you want to hear — that is one thing off your mind.",
+        "Temiz, duymak istediğin şey — aklından bir şey daha çıktı.",
         "A clear {xb} is the best kind of boring. That earns a proper evening off, if you ask me.",
-        "That is the answer you were after. Worth telling whoever was worrying with you.",
+        "Peşinde olduğun cevap bu. Seninle birlikte endişelenenlere söylemeye değer.",
     ),
     # What the doctor said, said back with what it means for the next week. No diagnosis and no
     # dose of the bot's own: the reply stays with what they were told and what to do about it.
@@ -1938,8 +1936,8 @@ NEWS_REPLIES = {
         "give it the time they said.",
         "Fine on the {xb} is the best answer you could have got. Do the resting properly and "
         "it will settle.",
-        "That is a relief. Boring advice next, but it is the advice: rest it for as long as they "
-        "said, then build it up slowly.",
+        "Bu bir rahatlama. Sırada sıkıcı ama doğru tavsiye: söyledikleri kadar dinlendir, sonra "
+        "yavaşça yükle.",
     ),
     "med_part_fine_result": (
         "{Xb} fine is the answer you want. Was that the whole check, or are they waiting on "
@@ -1961,19 +1959,17 @@ NEWS_REPLIES = {
     "med_dressing": (
         "A {xb} for a day or two, then, not weeks. Keep it dry and change it when they said "
         "to, and let them look at it if the skin round it goes hot or tight.",
-        "Good - that is the part that keeps it clean while it closes. Leave it alone until they "
-        "told you to change it, and keep it out of the bathwater.",
-        "Not much to it, which is the point: keep it dry, do not pick at it, and ring them if the "
-        "edge starts spreading red.",
+        "Güzel — kapanırken temiz kalmasını sağlayan kısım bu. Değiştirmeni söyleyene kadar dokunma "
+        "ve banyo suyundan uzak tut.",
+        "Fazla bir şey yok, mesele de bu: kuru tut, kurcalama ve kenarı kızarıp yayılmaya başlarsa "
+        "ara.",
     ),
     # A tooth out, a tooth pulled: out, and the care of it afterwards is the next day or two.
     "med_out": (
-        "Out, then — that is the worst of it done. Ice it today, and take what they gave you "
-        "before the numbing wears off.",
-        "Glad it is out. Soft food for a day, and no straws while it heals, which nobody tells "
-        "you until afterwards.",
-        "So it is out. The ache settles in a day or two; if the bleeding carries on past that, "
-        "ring them back.",
+        "Çıktı, öyleyse — en kötüsü bitti. Bugün buz koy ve uyuşma geçmeden verdiklerini al.",
+        "Çıktığına sevindim. Bir gün yumuşak yemek ve iyileşirken pipet yok, kimse bunu sonradan "
+        "söylüyor.",
+        "Demek çıktı. Sızı bir iki günde oturur; kanama ondan sonra sürerse tekrar ara.",
     ),
     "pet": (
         "A {pet} — lovely. How old is it?",
@@ -1986,9 +1982,9 @@ NEWS_REPLIES = {
         "Lovely — a {pet} called {name}. How's the first week going?",
     ),
     "good_news": (
-        "That's brilliant. Nice one!",
-        "Love that — well done. How are you celebrating?",
-        "Good stuff. That must be a weight off.",
+        "Harika. Aferin!",
+        "Çok güzel — tebrikler. Nasıl kutluyorsun?",
+        "Güzel. Bu bir yükün kalkması olmalı.",
     ),
     # The best part of the news, said a turn after it: "i passed my driving test" / "first time",
     # "we won on saturday" / "2-0". The cheer has just been given, so the detail is the news again
@@ -2000,37 +1996,38 @@ NEWS_REPLIES = {
     "more_of_the_news_score": MORE_OF_THE_NEWS_SCORE,
     "more_of_the_news_arrival": MORE_OF_THE_NEWS_ARRIVAL,
     "bad_news": (
-        "That's gutting, especially after you put the work in. Ask for feedback if you can — "
-        "it usually says exactly what to change.",
-        "Sorry to hear it. Give it a day before deciding anything, then look at what you can "
-        "control next time.",
-        "That stings. Most people who get these were turned down first, so it's worth one more go.",
+        "Bu çok can sıkıcı, hele bu kadar emek verdikten sonra. Mümkünse geri bildirim iste — "
+        "genelde neyi değiştireceğini tam söyler.",
+        "Duymak üzücü. Bir şey karar vermeden önce bir gün ver, sonra bir dahaki sefere kontrol "
+        "edebileceğine bak.",
+        "Bu acıtır. Bunu alanların çoğu önce reddedildi, o yüzden bir kez daha denemeye değer.",
     ),
     # "i lost my job" was answered from "bad_news", which talks about being turned down and
     # asking for interview feedback. A job you lose is not an application you failed.
     "lost_job": (
-        "That's a blow. Give it a day before deciding anything, then check what you're owed: "
-        "notice, holiday pay and anything in your contract.",
-        "Sorry to hear it. However it ended, get the reason and the pay in writing before you "
-        "agree to anything.",
-        "That's hard. What happened - was it a surprise, or had you seen it coming?",
+        "Bu bir darbe. Bir şey karar vermeden önce bir gün ver, sonra hakkın olanı kontrol et: "
+        "ihbar, izin parası ve sözleşmendeki her şey.",
+        "Duymak üzücü. Nasıl bittiyse bitsin, bir şeye razı olmadan önce sebebi ve ödemeyi yazılı "
+        "al.",
+        "Bu zor. Ne oldu — sürpriz miydi, yoksa gelişini görmüş müydün?",
     ),
     "lost_weight": (
-        "Was that on purpose, or has it been dropping on its own? If it's going without you "
-        "trying, a word with the GP is worth it.",
-        "Nice, if that was the plan. If it wasn't, it's worth getting checked - weight that "
-        "comes off by itself shouldn't be ignored.",
-        "How are you feeling in yourself otherwise? Losing weight by accident is the bit to "
-        "keep an eye on.",
+        "Bu bilerek mi oldu, yoksa kendiliğinden mi düşüyor? Kendi kendine gidiyorsa aile hekimiyle "
+        "konuşmaya değer.",
+        "Plan buysa güzel. Değilse baktırmaya değer — kendiliğinden giden kilo görmezden "
+        "gelinmemeli.",
+        "Bunun dışında kendini nasıl hissediyorsun? Farkında olmadan kilo vermek dikkat edilecek "
+        "kısım.",
     ),
     "nothing_on": (
-        "Nothing worth watching is annoying. Pick a film you already like rather than hunting for one.",
-        "Try a film instead of channel-hopping — even one you've seen beats scrolling.",
+        "İzlenmeye değer bir şey olmaması sinir bozucu. Yeni film aramak yerine sevdiğin bir "
+        "tanesini seç.",
+        "Kanal gezinmek yerine bir film dene — daha önce gördüğün bile kaydırmayı yener.",
     ),
     "status": (
-        "One of those mornings, then. Anything you can push to tomorrow?",
-        "The second cup says it all. What's making today busy?",
-        "Coffee is doing the heavy lifting today, then.",
+        "Öyle bir sabah, demek. Yarını erteleyebileceğin bir şey var mı?",
+        "İkinci fincan her şeyi anlatıyor. Bugünü yoğun yapan ne?",
+        "Bugün işi kahve taşıyor, öyleyse.",
     ),
     # A place they went to and are telling me about. The reply names what they did back to them
     # and asks one thing about it, rather than a line that would fit any message at all.
@@ -2079,12 +2076,12 @@ NEWS_REPLIES = {
     "night_out_well": (
         "{X} — glad it was a good one.",
         "Good. {X} that lands is worth going back to.",
-        "Nice one. That's the sort of evening that makes the week.",
+        "Güzel. Haftayı güzelleştiren türden bir akşam.",
     ),
     "night_out_poor": (
         "Shame about {x}. Do you think it was a one-off?",
         "Ah well — at least you know now. {X} can be hit and miss.",
-        "Sorry to hear it. What was the letdown?",
+        "Duymak üzücü. Hayal kırıklığı neydi?",
     ),
     # The weather a trip got, said the turn after the place: "it rained the whole week" is how the
     # trip went, and saying it back to them ("Got it - it rained the whole week") answers nothing.
@@ -2094,7 +2091,7 @@ NEWS_REPLIES = {
         "Shame about the weather. Did you get much out of {X} anyway?",
         "{X} in that weather is a hard one. Did you make the most of it?",
         "That's the risk with {X}. Would you go back another time?",
-        "Weather like that can spoil a trip. Was any of it good?",
+        "Böyle hava bir geziyi bozabilir. İçinden iyi bir şey var mıydı?",
     ),
     # The same complaint said in the same turn as the evening ("we went to the pub last night but
     # it was dead"). They have already said how it went, so the word they used comes back to
@@ -2108,52 +2105,52 @@ NEWS_REPLIES = {
     # A move is not a task finished: it is weeks of boxes and a new area to learn, so it gets a
     # reply about the move rather than "What's next?" straight after one.
     "move_done": (
-        "That's a big one, and the boxes are the easy bit. How's the settling in going?",
-        "Big job. Being at home somewhere new takes longer than the unpacking does, so give it a "
-        "few weeks before it feels right.",
-        "Out of one place and into another — that's the week gone. Is the kettle unpacked yet?",
+        "Bu büyük bir iş ve koliler kolay kısmı. Yerleşmek nasıl gidiyor?",
+        "Büyük iş. Yeni bir yerde evde olmak, kolileri açmaktan uzun sürer, o yüzden doğru "
+        "hissettirmesi için birkaç hafta ver.",
+        "Bir yerden çıkıp diğerine — hafta bitti. Su ısıtıcısı açıldı mı bari?",
     ),
     "just_done": (
         "How did it go?",
         "Nice. What's next?",
-        "Good. Take a minute before the next thing.",
+        "Güzel. Sıradaki işe geçmeden bir dakika dur.",
     ),
     "just_started": (
         "How's it going so far?",
-        "Nice. What made you start?",
-        "Good for you. Keep it short and regular and it sticks.",
+        "Güzel. Başlamana ne sebep oldu?",
+        "Sana iyi geldi. Kısa ve düzenli tutarsan kalıcı olur.",
     ),
     "came_back": (
         "Nice — how was it?",
         "Any good?",
-        "Good to have you back. Did you enjoy it?",
+        "Dönmen iyi oldu. Keyif aldın mı?",
     ),
     "presence": (
         "Still here. What's up?",
         "Yep, right here — go on.",
-        "I'm here. What's on your mind?",
+        "Buradayım. Aklında ne var?",
     ),
     "pause": (
         "No rush. I'll be here.",
         "Take your time.",
-        "Whenever you're ready — I'm not going anywhere.",
+        "Hazır olduğunda — bir yere gitmiyorum.",
     ),
     "lost": (
-        "That's a rough place to be. What's weighing on you most?",
-        "Fair enough. Tell me what's going on and we'll find a first step together.",
-        "Okay. Start with the part that's loudest — what's it about?",
-        "Let's take it one bit at a time. What's the situation?",
+        "Zor bir yer. En çok ne ağırlık yapıyor?",
+        "Peki. Ne olduğunu anlat, birlikte bir ilk adım bulalım.",
+        "Tamam. En çok bağıran kısımdan başla — ne hakkında?",
+        "Parça parça ele alalım. Durum ne?",
     ),
     # The effort that is not landing is not the same turn as the not-knowing: they have been at it,
     # so the answer says something about the trying rather than asking what is wrong. Each wording
     # asks the one question that changes the next step - what has been tried, or which part fails.
     "at_it": (
-        "That usually means the approach needs one change rather than more effort. What have you "
-        "tried so far?",
-        "Worth stopping before you push harder at it. Which part keeps letting you down - the "
-        "start, the middle, or keeping it going?",
-        "Nothing landing is often a plan that is too big for the week you have. What is the "
-        "smallest piece of it you could finish today?",
+        "Bu genelde daha çok çaba değil yaklaşımda tek bir değişiklik gerektiği anlamına gelir. "
+        "Şimdiye kadar ne denedin?",
+        "Daha fazla zorlamadan önce durmaya değer. Hangi kısım seni yüzüstü bırakıyor — başlangıç, "
+        "orta, yoksa devam ettirmek mi?",
+        "Hiçbir şeyin oturmaması genelde haftana göre fazla büyük bir plandır. Bugün "
+        "bitirebileceğin en küçük parçası ne?",
         "That is the point where doing more of the same stops helping. What would count as it "
         "working?",
     ),
