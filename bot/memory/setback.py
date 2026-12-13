@@ -158,15 +158,15 @@ ONGOING = (
 )
 # A whole day, or a person blaming themselves with nothing named.
 WHOLE = (
-    "Sounds like one of those days. What went wrong?",
-    "Oh no \u2014 what happened?",
-    "Ouch. What went wrong?",
-    "Ah, everything at once? What happened?",
+    "Öyle günlerden biri gibi. Nerede ters gitti?",
+    "Olamaz \u2014 ne oldu?",
+    "Ay. Nerede ters gitti?",
+    "Ah, hepsi birden mi? Ne oldu?",
 )
 WHOLE_NOW = (
-    "Ugh, that sounds relentless. What's the worst bit of it?",
-    "That's a lot at the moment. What's the hardest part?",
-    "Ah no. What is it that's wearing you down?",
+    "Of, hiç dinmiyor. En kötü yeri neresi?",
+    "Şu an çok şey. En zoru ne?",
+    "Ah, olmaz. Seni asıl ne yoruyor?",
 )
 # A word after the thing's first word only belongs to its name when it is part of that name:
 # "the school run", "a cover letter". A joiner or a verb after it is the rest of the sentence -
