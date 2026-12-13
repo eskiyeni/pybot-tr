@@ -120,36 +120,36 @@ TOGETHER_AT = (
 )
 TOGETHER_REPLIES = {
     "drink": (
-        "I can't come along, but that sounds like a good idea. Where do you go for it?",
-        "Wish I could join you. Somewhere near you, or the place you always go?",
+        "Gelemem, ama bu iyi bir fikir gibi. Nereye gidiyorsun?",
+        "Keşke katılabilsem. Yakınında bir yer mi, yoksa hep gittiğin yer mi?",
     ),
     "meal": (
-        "I can't make it, but that sounds good. Is it a treat, or an ordinary weeknight?",
-        "Wish I could be there. Somewhere new, or the place you always end up in?",
+        "Gelemem, ama bu iyi gibi. Bir ödül mü, yoksa sıradan bir hafta içi akşamı mı?",
+        "Keşke orada olabilsem. Yeni bir yer mi, yoksa hep gittiğin yer mi?",
     ),
     "walk": (
-        "I can't come with you, but that sounds like a good idea. Is there a route you like, or "
-        "somewhere new to try?",
-        "Wish I could join you. It clears the head more than people expect - where do you go?",
+        "Seninle gelemem, ama bu iyi bir fikir gibi. Sevdiğin bir güzergâh mı var, yoksa deneyecek "
+        "yeni bir yer mi?",
+        "Keşke katılabilsem. Kafayı insanların sandığından çok açar — nereye gidiyorsun?",
     ),
     "screen": (
-        "I can't come along, but that is a good shout. What is on?",
-        "Wish I could be there. Something you have been meaning to see, or picking on the night?",
+        "Gelemem, ama bu iyi bir fikir. Ne var?",
+        "Keşke orada olabilsem. Görmek istediğin bir şey mi, yoksa o akşam mı seçeceksin?",
     ),
     "shopping": (
-        "I can't come along, but that sounds like a good afternoon. Is it a browse, or are you "
-        "after something in particular?",
-        "Wish I could be there. Do you know what you want, or will it find you?",
+        "Seninle gelemem, ama bu güzel bir öğleden sonra gibi. Gezmek mi, yoksa belirli bir şey mi "
+        "arıyorsun?",
+        "Keşke orada olabilsem. Ne istediğini biliyor musun, yoksa kendiliğinden mi çıkacak?",
     ),
     "out": (
-        "I can't come along, but that sounds like a good day out. Where are you thinking?",
-        "Wish I could be there. Have you been before, or would it be the first time?",
+        "Seninle gelemem, ama bu güzel bir gün gezisi gibi. Nereyi düşünüyorsun?",
+        "Keşke orada olabilsem. Daha önce gittin mi, yoksa ilk kez mi olacak?",
     ),
     "do": (
-        "I can't be there - I'm words on a screen - but it sounds a good do. What do you need "
-        "help with for it: what to take, what to wear, or what to say to the host?",
-        "No legs on this end, so I can't make it, sorry. Tell me how many are going and what you've "
-        "got to sort out, and I'll do the planning side of it.",
+        "Orada olamam — ekrandaki kelimelerim — ama bu güzel bir davet gibi. Ne konusunda yardım "
+        "istersin: ne götüreceğin, ne giyeceğin ya da ev sahibine ne söyleyeceğin?",
+        "Bu tarafta bacak yok, o yüzden gelemem, kusura bakma. Kaç kişi gidiyor ve neyi halletmen "
+        "gerektiğini söyle, planlama tarafını ben yapayım.",
     ),
 }
 
@@ -157,12 +157,12 @@ TOGETHER_REPLIES = {
 # me there", "will you be at the hospital with me". The refusal is one clause, and the rest is the
 # work the bot can actually do for the day, so the line is never a bare no and never a pointer.
 PRESENCE_REPLIES = (
-    "I can't be there in person - nothing here leaves the chat - but tell me the plan and I'll do "
-    "the useful half: what to take, what to cook, how to get there.",
-    "No body on this end, so coming along isn't mine, sorry. Say what the day looks like and I'll "
-    "help with the bits that are words - the list, the timing, what to say.",
-    "I'd be there if I could. I'm not, so let me help from here: how many are coming, and what have "
-    "you got left to sort?",
+    "Bizzat orada olamam — buradan hiçbir şey sohbetten çıkmaz — ama planı söyle, işe yarar "
+    "yarısını yapayım: ne götüreceğin, ne pişireceğin, nasıl gideceğin.",
+    "Bu tarafta beden yok, o yüzden gelmek benim işim değil, kusura bakma. Gün nasıl görünüyor "
+    "söyle, kelimeyle olan kısımlarda yardım edeyim — liste, zamanlama, ne söyleneceği.",
+    "Gelebilsem orada olurdum. Olamıyorum, o yüzden buradan yardım edeyim: kaç kişi geliyor ve "
+    "halletmen gereken ne kaldı?",
 )
 
 

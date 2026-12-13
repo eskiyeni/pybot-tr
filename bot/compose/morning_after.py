@@ -105,13 +105,13 @@ A_QUESTION_ABOUT_IT = re.compile(
 # today or what the rest of it looks like. Every line reads right whether the night was good or
 # bad, because none of them congratulates them and none of them scolds.
 A_MORNING_AFTER = (
-    "Ha - how is your head today?",
-    "Water, something plain to eat and an early night is most of the cure. How is today going?",
-    "That is a long night. Are you feeling it today, or did you get away with it?",
-    "How are you this morning? A pint of water, food and time, in that order.",
-    "How bad is it - banging head, or just tired and skint?",
-    "That sounds like one of those nights. Are you able to take it easy today?",
-    "Right. How are you feeling now?",
+    "Ha — bugün kafan nasıl?",
+    "Su, sade bir şeyler yemek ve erken yatmak tedavinin çoğudur. Bugün nasıl gidiyor?",
+    "Uzun bir gece. Bugün hissediyor musun, yoksa ucuz atlattın mı?",
+    "Bu sabah nasılsın? Bir bardak su, yemek ve zaman, bu sırayla.",
+    "Ne kadar kötü — kafa mı zonkluyor, yoksa sadece yorgun ve bitkin misin?",
+    "O gecelerden biri gibi görünüyor. Bugün rahat edebiliyor musun?",
+    "Tamam. Şimdi nasıl hissediyorsun?",
 )
 
 

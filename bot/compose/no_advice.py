@@ -217,12 +217,12 @@ def pool_name(text):
 # it is listening and asks for the rest. These would fit any message, which is right here - the
 # message is about the turn and not about a subject - but they are never offered on another line.
 HEARD = (
-    "Fair enough - I'll keep the advice to myself. Tell me the rest of it.",
-    "Understood. I'm listening - how are you doing with it?",
-    "Right, no fixing from me then. What's on your mind?",
-    "That's fair. Say it all and I'll just listen.",
-    "No advice, then. Go on - I'm here.",
-    "Okay - no advice from me. Where are you with it all?",
+    "Peki — tavsiyeyi kendime saklarım. Gerisini anlat.",
+    "Anlaşıldı. Dinliyorum — bununla nasıl gidiyorsun?",
+    "Tamam, benden düzeltme yok öyleyse. Aklında ne var?",
+    "Haklısın. Hepsini anlat, sadece dinleyeceğim.",
+    "Tavsiye yok, öyleyse. Devam et — buradayım.",
+    "Tamam — benden tavsiye yok. Hepsiyle neredesin?",
 )
 
 # The same turn when what they asked for instead is a view: "not looking for a solution, just want
@@ -230,10 +230,10 @@ HEARD = (
 # is to ask for the situation and promise the view. The person asked for an opinion, and saying
 # "no advice" back to them would be the same refusal they came in with.
 A_VIEW = (
-    "Then tell me the whole of it and I'll say what I think - no fixing, just my honest view.",
-    "Okay - the situation as it is, and I'll give you my straight view of it.",
-    "I'll tell you what I think, then. What's the situation?",
-    "Fair enough. Lay it out and I'll tell you honestly what I make of it.",
+    "Öyleyse hepsini anlat, ne düşündüğümü söyleyeyim — düzeltme yok, sadece dürüst görüşüm.",
+    "Tamam — durum olduğu gibi, ben de ona dair net görüşümü vereyim.",
+    "Öyleyse ne düşündüğümü söyleyeyim. Durum ne?",
+    "Peki. Anlat, sana dürüstçe ne düşündüğümü söyleyeyim.",
 )
 
 

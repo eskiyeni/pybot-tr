@@ -135,85 +135,81 @@ STAND_DOWN = re.compile(
 # The quote against the replacement: the garage or the repair shop gives the first free, and what
 # else is likely to go is what usually turns "fix it" into "not worth it".
 A_FIX_REPLY = (
-    "Whether it is worth fixing comes down to the quote against what a replacement would cost, "
-    "and a garage, a repair shop or the engineer for that trade will give you that figure "
-    "for nothing. Ask them what else is "
-    "likely to go in the next year or two as well - that is usually what decides it. How old is "
-    "it, and what else has gone wrong lately?",
-    "That one is the quote against a new one, and nobody can call it without the quote. Every "
-    "garage, repair shop or engineer for that trade will price the work for free, and it is "
-    "worth asking what they would "
-    "check next while it is in. What would you do with it if you did not fix it?",
+    "Değip değmeyeceği teklifin yenisinin maliyetiyle karşılaştırılmasına kalıyor ve o daldaki bir "
+    "tamirci, servis ya da mühendis bu rakamı sana bedava verir. Onlara önümüzdeki bir iki yılda "
+    "başka neyin gidebileceğini de sor — genelde belirleyen budur. Kaç yaşında ve son zamanlarda "
+    "başka nesi bozuldu?",
+    "O, teklifin yenisiyle karşılaştırılması ve teklif olmadan kimse karar veremez. Her tamirci, "
+    "servis ya da o daldaki mühendis işi bedava fiyatlandırır ve içerideyken sırada neyi kontrol "
+    "edeceklerini de sormaya değer. Tamir ettirmezsen onunla ne yapardın?",
 )
 # A small thing: the shelf price of a new one against the part or the cleaner and an hour.
 A_SMALL_THING_REPLY = (
-    "These are the ones where the two sums sit close together: a new one off the shelf against "
-    "the part or the cleaner and an hour of your own time. The shop's page has the new price, and "
-    "the maker's page or a repair video for that exact model names what the part is. How old is "
-    "it, and does it still do the job apart from that?",
-    "Nothing here can price either side of that, and for something this size the two prices are "
-    "usually nearer than people expect: the shelf price of a new one against the part and an "
-    "hour of your own time. The shop's page has the one; the maker's page or a parts site has "
-    "the other. What is it doing wrong?",
+    "Bunlar iki hesabın birbirine yakın durduğu durumlar: raftaki yeni bir tane ile parça ya da "
+    "temizleyici artı kendi bir saatini karşılaştırmak. Mağaza sayfasında yeni fiyat var, "
+    "üreticinin sayfası ya da o tam model için bir tamir videosu parçanın ne olduğunu adlandırır. "
+    "Kaç yaşında ve bunun dışında işini hâlâ görüyor mu?",
+    "Burada hiçbir şey bunun iki tarafını da fiyatlandıramaz ve bu büyüklükteki bir şey için iki "
+    "fiyat genelde insanların sandığından yakındır: yenisinin raf fiyatı ile parça artı kendi bir "
+    "saatin. Mağaza sayfasında biri var; üreticinin sayfası ya da bir parça sitesinde öbürü. Neyi "
+    "yanlış yapıyor?",
 )
 # For a trip with nothing named: the listings for the day have the times and the prices, and the
 # newest reviews say whether each one was worth the trip.
 A_DAY_OUT_REPLY = (
-    "I cannot see what is on near you, so the listings for the day are the first stop - the "
-    "venue's own page has the times and whether it needs booking, and the newest reviews say "
-    "whether people thought it was worth the trip. What sort of day are you after - a walk, "
-    "something indoors, or food?",
-    "Nothing here can see what is on there, and a guess at a name would be worthless. Start from "
-    "what is on that day and check each place's own page for the price and the hours; the recent "
-    "reviews are what tell you if it was worth the trip. Outside or indoors?",
+    "Yakınında neyin olduğunu göremem, o yüzden ilk durak günün etkinlik listeleri — mekânın kendi "
+    "sayfasında saatler ve rezervasyon gerekip gerekmediği var, en yeni yorumlar da insanların "
+    "yolculuğa değdiğini düşünüp düşünmediğini söyler. Nasıl bir gün arıyorsun — bir yürüyüş, "
+    "kapalı bir şey, yoksa yemek mi?",
+    "Burada hiçbir şey orada ne olduğunu göremez ve bir isim tahmini değersiz olurdu. O gün ne "
+    "olduğundan başla ve her yerin kendi sayfasında fiyatı ve saatleri kontrol et; yolculuğa değip "
+    "değmediğini söyleyen son yorumlardır. Dışarı mı, içerisi mi?",
 )
 # The quotes, in writing, on the same job.
 A_TRADE_REPLY = (
-    "That comes down to the quotes: two or three of them, in writing, for the same job, and what "
-    "each one leaves out. Ask what is not included as well as what is, since that is where the "
-    "cheap quote earns its money back. How big is the job?",
-    "Nobody here can price work in your area, and one quote is a price rather than a market. Two "
-    "or three written quotes for the same job, and the same question to each about what they would "
-    "not do, tells you what it is worth. What needs doing?",
+    "Bu tekliflere kalıyor: aynı iş için yazılı iki üç teklif ve her birinin neyi dışarıda "
+    "bıraktığı. Ne dahil olduğu kadar neyin dahil olmadığını da sor, ucuz teklif parasını oradan "
+    "geri kazanır. İş ne kadar büyük?",
+    "Burada kimse bölgendeki işi fiyatlandıramaz ve tek teklif pazar değil bir fiyattır. Aynı iş "
+    "için iki üç yazılı teklif ve her birine neyi yapmayacaklarına dair aynı soru, neye değdiğini "
+    "söyler. Ne yapılması gerekiyor?",
 )
 # The ticket price against how long you would stay.
 A_VISIT_REPLY = (
-    "Only you can weigh that, and it comes down to the ticket price against how long you would "
-    "stay. The place's own page has the price and the opening times, and the newest reviews are "
-    "the ones that say how long people actually spend inside. What else is on the list that day?",
-    "That is the price against the time, and nothing here can see either. Its own page carries "
-    "the ticket price and the hours; the recent reviews say whether people were in and out in an "
-    "hour. Are you going for the place itself, or to fill a day?",
+    "Bunu yalnızca sen tartabilirsin ve bilet fiyatının ne kadar kalacağınla karşılaştırılmasına "
+    "kalıyor. Yerin kendi sayfasında fiyat ve açılış saatleri var, insanların içeride gerçekte ne "
+    "kadar kaldığını söyleyen en yeni yorumlardır. O gün listede başka ne var?",
+    "Bu, fiyatın zamana karşılığı ve burada hiçbir şey ikisini de göremez. Kendi sayfası bilet "
+    "fiyatını ve saatleri taşır; son yorumlar insanların bir saatte girip çıkıp çıkmadığını söyler. "
+    "Yerin kendisi için mi gidiyorsun, yoksa bir günü doldurmak için mi?",
 )
 # The price against the use.
 A_PURCHASE_REPLY = (
-    "Whether it is worth it comes down to the price against how much you would use it, and that "
-    "part is yours. The shop's or the maker's page has the price and the spec; reviews from the "
-    "last few months are the ones that say what it is like once the newness wears off. What would "
-    "you use it for most?",
-    "Nobody can price that for you from here. What decides it is the price against the use: its "
-    "own page has the figure, and the recent reviews are where the faults show up. How often "
-    "would you use it?",
+    "Değip değmeyeceği fiyatın onu ne kadar kullanacağınla karşılığına kalıyor ve o kısım senin. "
+    "Mağazanın ya da üreticinin sayfasında fiyat ve teknik özellikler var; yeniliği geçince nasıl "
+    "olduğunu söyleyen son birkaç ayın yorumlarıdır. En çok ne için kullanacaksın?",
+    "Buradan kimse bunu senin için fiyatlandıramaz. Belirleyen, fiyatın kullanıma karşılığı: kendi "
+    "sayfasında rakam var, kusurların ortaya çıktığı yer son yorumlardır. Ne sıklıkla "
+    "kullanacaksın?",
 )
 # Money named against a thing with a used market: the figure is what that thing sells for, and
 # the sold ones are the only figures that say. Asking prices are what people hope for.
 A_VALUATION_REPLY = (
-    "What a thing like that is worth is set by the ones that actually sold, not the ones still "
-    "up for sale: condition, age and whatever needs doing all move it, and sold or completed "
-    "listings for the same model are the figures that count, with a dealer's trade-in price as "
-    "the other end of it. What is it, and what sort of state is it in?",
-    "That figure is a market rather than a fact, so the ones that sold are what answers it - the "
-    "same model, close to the same condition, on the sold or completed listings, and a second "
-    "source such as a dealer's trade-in offer to check it against. What condition is it in?",
+    "Böyle bir şeyin değerini hâlâ satışta olanlar değil gerçekten satılanlar belirler: durum, yaş "
+    "ve yapılması gereken her şey onu oynatır, aynı model için satılmış ya da tamamlanmış ilanlar "
+    "geçerli rakamlardır, bir galericinin takas fiyatı da diğer uçtur. Ne o ve ne durumda?",
+    "O rakam bir gerçek değil bir pazardır, o yüzden cevaplayan satılanlardır — aynı model, yakın "
+    "durumda, satılmış ya da tamamlanmış ilanlarda ve karşılaştırmak için bir galericinin takas "
+    "teklifi gibi ikinci bir kaynak. Ne durumda?",
 )
 # A refusal they could argue with: the cost is the time, and the letter says how.
 AN_APPEAL_REPLY = (
-    "There is little to lose but the time, and the letter itself says how to ask for a review and "
-    "by when - that date is the thing to find first. Citizens Advice will go through the ground "
-    "you have for free, and they are quicker than the appeal is. What reason did they give?",
-    "That is usually worth the letter it takes, and the decision letter says how to challenge it "
-    "and by when. Citizens Advice or the scheme named at the bottom of the letter will check "
-    "whether you have a ground for it, free. What did they say the reason was?",
+    "Zamandan başka kaybedecek az şey var ve mektubun kendisi nasıl ve ne zamana kadar itiraz "
+    "edileceğini söyler — önce bulunacak şey o tarihtir. Tüketici dernekleri dayanağını ücretsiz "
+    "gözden geçirir ve itirazdan hızlıdır. Neden olarak ne verdiler?",
+    "Bu genelde götürdüğü mektuba değer ve karar mektubu nasıl ve ne zamana kadar itiraz "
+    "edileceğini söyler. Tüketici dernekleri ya da mektubun altında adı geçen kurum bir dayanağın "
+    "olup olmadığını ücretsiz kontrol eder. Neden olarak ne söylediler?",
 )
 
 

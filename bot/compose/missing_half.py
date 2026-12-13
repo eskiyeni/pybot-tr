@@ -91,21 +91,20 @@ BOTH_MISSING = (
 # keeps this turn free, because half an age is no answer, and it is not the half that was asked
 # about. What is said is the truth about the two halves and the one thing that would finish it.
 NOBODY_ELSE = (
-    "Nothing beside your own age is here to put it against. Give me theirs and I'll say which of "
-    "you is older.",
-    "One number is not a comparison, and yours is the only one here. Tell me theirs and the answer "
-    "is one line.",
+    "Burada kendi yaşının yanında koyacak bir şey yok. Onunkini ver, hanginizin daha büyük olduğunu "
+    "söyleyeyim.",
+    "Bir sayı karşılaştırma değildir ve burada olan tek sayı seninki. Onunkini söyle, cevap tek "
+    "satır.",
 )
 # Two made things, with no person in the line. Their ages are years of manufacture, and where a
 # year is written is the same kind of place for a fridge and for a guitar - so the line says that
 # much and no more. It used to name a laptop and a phone, which is a wrong instruction for every
 # other pair in the world.
 TWO_THINGS = (
-    "Those are two made things, so what settles it is the year each one was made - on the thing "
-    "itself, on its rating label, or in its manual. Give me the two years and I'll say which is "
-    "older.",
-    "The age of a made thing is the year it was made, and nothing you've told me has either one. "
-    "The label or the manual will have it; two years and the comparison takes one line.",
+    "Bunlar iki yapılmış şey, o yüzden belirleyen her birinin yapım yılı — şeyin kendisinde, "
+    "etiketinde ya da kılavuzunda. İki yılı ver, hangisinin daha eski olduğunu söyleyeyim.",
+    "Yapılmış bir şeyin yaşı yapım yılıdır ve bana söylediklerinde ikisi de yok. Etikette ya da "
+    "kılavuzda olur; iki yıl ve karşılaştırma tek satır sürer.",
 )
 # One person it can only be, and their age in hand, but no age of the person's own.
 THEIR_AGE_ONLY = (
@@ -121,10 +120,10 @@ THEIR_AGE_ONLY = (
 # about "him", and saying her age back reads as if the bot thought it was. What the bot says is
 # that it cannot tell who the line means, which is the true half.
 HIM_OR_HER = (
-    "I've an age here and no way to tell who you mean. Say who it is and I'll put the two side by "
-    "side.",
-    "Nothing in the line says who that is, so there's no second age for me to reach. Name the "
-    "person and the comparison takes one line.",
+    "Bende bir yaş var ama kimi kastettiğini anlamanın yolu yok. Kim olduğunu söyle, ikisini yan "
+    "yana koyayım.",
+    "Satırda bunun kim olduğu yazmıyor, o yüzden ulaşacağım ikinci bir yaş yok. Kişiyi adlandır, "
+    "karşılaştırma tek satır sürer.",
 )
 # A pronoun and one person it can only mean: the sum is the sum the store does, and saying it beats
 # asking again. "am i older than her" with a mum at 70 in the store is not a question. The line

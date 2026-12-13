@@ -46,14 +46,16 @@ LIVE_DECIDE = (
 # word for the kind so the decision line can name what the bot cannot see. One row per pool in
 # `fallback.LIVE_KINDS`; a kind with no row here keeps the note alone.
 LIVE_CHECK = {
-    "weather": ("A weather app has the next few days in one tap, with the feels-like temperature.",
+    "weather": ("Bir hava uygulamasında önümüzdeki birkaç gün tek dokunuşla, hissedilen sıcaklıkla "
+                "birlikte.",
                 "weather"),
-    "hours": ("The venue's own page or its map listing has today's hours, holiday changes and "
-              "all.", "opening times"),
-    "prices": ("What it costs turns on which one it is, where you buy it and the day, and the "
-               "seller's own site has today's figure.", "prices"),
-    "news": ("A news site has the latest.", "news"),
-    "travel": ("The operator's app or a journey planner has the next one and any disruption.",
+    "hours": ("Mekânın kendi sayfası ya da harita kaydı bugünkü saatleri, tatil değişiklikleriyle "
+              "birlikte verir.", "opening times"),
+    "prices": ("Ne tutacağı hangisi olduğuna, nereden aldığına ve güne bağlı, satıcının kendi "
+               "sitesinde bugünkü rakam var.", "prices"),
+    "news": ("Bir haber sitesinde en son hâli var.", "news"),
+    "travel": ("İşletmenin uygulaması ya da bir ulaşım planlayıcısı sıradakini ve olası aksaklığı "
+               "verir.",
                "times or delays"),
 }
 # What makes the line a decision rather than an ask for the reading: the shapes a person uses to

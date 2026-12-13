@@ -93,29 +93,30 @@ THE_BOT = re.compile(r"(?<![a-z])(?:you|your|yours|yourself|u|ur)(?![a-z])", re.
 # A question about a thing that has already happened is answered with the one question a friend
 # asks, and the one thing the bot can honestly say: it only has the person's words.
 PAST = (
-    "You'll have to tell me - I only get what you type. How did it go?",
-    "I wasn't there, so you're the one who knows. How did it go?",
-    "Nothing of it reached me here, so tell me: how did it go?",
-    "You tell me - how did it go? I only get what you type.",
+    "Bunu sen söyleyeceksin — yalnızca yazdıklarını alıyorum. Nasıl geçti?",
+    "Ben orada değildim, o yüzden bilen sensin. Nasıl geçti?",
+    "Bundan hiçbir şey buraya ulaşmadı, o yüzden söyle: nasıl geçti?",
+    "Sen söyle — nasıl geçti? Ben yalnızca yazdıklarını alıyorum.",
 )
 # The same for a thing that is still going on ("how are the kids", "how is work"), where the
 # answer is how they are, not how they went.
 STILL_PLURAL = (
-    "You'll have to tell me - I only get what you type. How are they doing?",
-    "I'm not there for any of it, so you're the one who knows. How are they?",
-    "Nothing of that reaches me here. So how are they?",
+    "Bunu sen söyleyeceksin — yalnızca yazdıklarını alıyorum. Nasıllar?",
+    "Hiçbir anında orada değilim, o yüzden bilen sensin. Nasıllar?",
+    "Bundan hiçbir şey buraya ulaşmıyor. Peki nasıllar?",
 )
 STILL_SINGLE = (
-    "You'll have to tell me - I only get what you type. How is it going?",
-    "I'm not there for any of it, so you're the one who knows. How is it going?",
-    "Nothing of that reaches me here. So how is it going?",
+    "Bunu sen söyleyeceksin — yalnızca yazdıklarını alıyorum. Nasıl gidiyor?",
+    "Hiçbir anında orada değilim, o yüzden bilen sensin. Nasıl gidiyor?",
+    "Bundan hiçbir şey buraya ulaşmıyor. Peki nasıl gidiyor?",
 )
 # A thing that has been through something difficult: a bright "how did it go?" is the wrong
 # tone, so these say they hope it went as well as it could.
 CAREFUL = (
-    "I only know what you tell me. I hope it went as well as it could - how are you doing now?",
-    "Nothing of that reaches me, so I only have what you say. How did it go?",
-    "I hope it went as well as it could. Tell me how you are doing with it.",
+    "Yalnızca bana söylediklerini biliyorum. Umarım olabileceği kadar iyi geçmiştir — şimdi "
+    "nasılsın?",
+    "Bundan hiçbir şey bana ulaşmıyor, o yüzden yalnızca söylediklerin var. Nasıl geçti?",
+    "Umarım olabileceği kadar iyi geçmiştir. Bununla nasıl olduğunu anlat.",
 )
 # More than one. Said as a list plus the words that really do end in "s", because the reverse -
 # "it ends in s, so it is plural" - is one word away from "how is the business" -> "How are they?",
@@ -249,24 +250,24 @@ LEAD_STRIP = re.compile("^" + LEAD)
 # "better than i feared" and "not as bad as i expected" are reliefs, where "sorry" is the wrong
 # way round, and "worse than i hoped" is not the place for a cheer.
 BETTER = (
-    "Good - better than you expected is the best way round for it to go.",
-    "That's a nice surprise. What made the difference?",
-    "Pleased to hear it. What was better about it than you thought?",
+    "Güzel — beklediğinden iyi olması, işlerin gidebileceği en iyi yöndür.",
+    "Güzel bir sürpriz. Farkı ne yarattı?",
+    "Duymak güzel. Sandığından daha iyi olan neydi?",
 )
 WORSE = (
-    "Sorry - that's a let-down when you had hoped for more.",
-    "Ah, I'm sorry. What was off about it?",
-    "That's a shame. Do you know what changed?",
+    "Üzgünüm — daha fazlasını umut ederken hayal kırıklığı olur.",
+    "Ah, üzgünüm. Nesi eksikti?",
+    "Yazık oldu. Neyin değiştiğini biliyor musun?",
 )
 RELIEF = (
-    "That's a relief, then. What was it actually like?",
-    "Good - the dread is usually worse than the thing itself.",
-    "Pleased it was not the ordeal you had braced for.",
+    "O zaman bu bir rahatlama. Gerçekte nasıldı?",
+    "Güzel — korku genelde şeyin kendisinden kötüdür.",
+    "Hazırlandığın çile olmadığına sevindim.",
 )
 NO_SURPRISES = (
-    "No surprises then. Is there anything you would do differently next time?",
-    "Fair enough - it did what you expected of it.",
-    "So it went the way you thought it would. Nothing to fix.",
+    "Demek sürpriz yok. Bir dahaki sefere farklı yapacağın bir şey var mı?",
+    "Haklısın — ondan beklediğini yaptı.",
+    "Demek düşündüğün gibi gitti. Düzeltilecek bir şey yok.",
 )
 WANTED_IT = (
     "Good - {0} is exactly what you were after.",

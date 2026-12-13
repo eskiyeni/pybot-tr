@@ -62,10 +62,10 @@ ITS_OWN_NEWS = re.compile(
     r"husband|wife|mum|mother|dad|father|parents))\b", re.I)
 
 MANY = (
-    "Big thing to have ahead of you. Where to, and are you glad to be going?",
-    "That's a big change. Is it a move you wanted, or one that has to happen?",
-    "Moving is a lot of work. Where are you off to, and how are you feeling about it?",
-    "A move is never just a move. Where to, and is it a good thing for you?",
+    "Önünde büyük bir şey var. Nereye ve gitmekten memnun musun?",
+    "Bu büyük bir değişiklik. İstediğin bir taşınma mı, yoksa olması gereken mi?",
+    "Taşınmak çok iş. Nereye gidiyorsun ve bununla ilgili ne hissediyorsun?",
+    "Bir taşınma asla sadece bir taşınma değildir. Nereye ve senin için iyi bir şey mi?",
 )
 
 
