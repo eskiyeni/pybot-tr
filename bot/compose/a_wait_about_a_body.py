@@ -146,12 +146,12 @@ RULED_OUT_TAIL = re.compile(
 # The wait about their own body. Nothing is known yet, so the answer is about the wait and the one
 # thing worth doing in it - and it takes no view of what the answer will be.
 THE_WAIT = (
-    "That wait between a test and an answer is the worst part of it, and nothing is known until "
-    "somebody tells you. What have they actually said so far?",
-    "Sitting with a maybe is harder than sitting with an answer, even a bad one. Try not to spend "
-    "the wait on the worst version of it. When do you hear?",
-    "That is a frightening thing to be carrying around. Write your questions down before the "
-    "appointment - they go out of your head in the room. Who is going with you?",
+    "Bir test ile cevap arasındaki o bekleme en kötü kısmı ve biri söyleyene kadar hiçbir şey "
+    "bilinmiyor. Şimdiye kadar gerçekte ne dediler?",
+    "Bir belirsizlikle oturmak, kötü de olsa bir cevapla oturmaktan zordur. Beklemeyi onun en kötü "
+    "versiyonuna harcamamaya çalış. Ne zaman öğreneceksin?",
+    "Bu, taşınması korkutucu bir şey. Sorularını randevudan önce yaz — odada aklından çıkıyor. "
+    "Yanında kim gidiyor?",
 )
 # A routine blood test is a wait, not a fright, so the line about being frightened is kept for a
 # line that names a condition. The other two are true of any wait: a test booked for Thursday.
@@ -159,38 +159,38 @@ THE_WAIT_AFTER_A_TEST = THE_WAIT[:2]
 # The same wait about somebody they love: the person asked about stays in it, and the last line
 # asks after the asker, because that is who the bot is talking to.
 THEIR_WAIT = (
-    "Waiting on somebody else's results is a helpless feeling, and nothing is known until they are "
-    "back. What have they been told about when they will know?",
-    "Sitting with a maybe about someone you love is harder than sitting with an answer. Try not to "
-    "plan around the worst version of it. Who is with them?",
-    "That is frightening, and it is a lot to carry around. What has actually been said so far - and "
-    "who is looking after you in it?",
+    "Başkasının sonuçlarını beklemek çaresiz bir histir ve sonuçlar gelene kadar hiçbir şey "
+    "bilinmiyor. Ne zaman öğrenecekleri konusunda onlara ne söylendi?",
+    "Sevdiğin biri hakkında bir belirsizlikle oturmak, bir cevapla oturmaktan zordur. Onun en kötü "
+    "versiyonuna göre plan yapmamaya çalış. Yanında kim var?",
+    "Bu korkutucu ve taşınması çok olan bir şey. Şimdiye kadar gerçekte ne söylendi — ve bunda sana "
+    "kim bakıyor?",
 )
 # The news itself, which is not a wait and not a bad day either: a line written for a setback calls
 # it "frustrating".
 THE_NEWS = (
-    "I'm sorry. That is a hell of a thing to be told, and there is no right way to take it. "
-    "Who is with you today?",
-    "That is the kind of news that stops the week. How are you doing with it so far?",
-    "You don't have to make sense of it today. Do you want to talk about it, or shall I ask about "
-    "something else for a while?",
-    "That's a heavy word to hear about yourself. Who is looking after you in it?",
-    "I'm sorry. Do you want to tell me what they said?",
+    "Üzgünüm. Duyulması çok zor bir şey ve bunu karşılamanın doğru bir yolu yok. Bugün yanında kim "
+    "var?",
+    "Bu, haftayı durduran türden bir haber. Şimdiye kadar bununla nasıl gidiyorsun?",
+    "Bugün buna bir anlam vermek zorunda değilsin. Bunun hakkında konuşmak ister misin, yoksa bir "
+    "süre başka bir şey mi sorayım?",
+    "Kendinle ilgili duymak için ağır bir kelime. Bunda sana kim bakıyor?",
+    "Üzgünüm. Ne dediklerini anlatmak ister misin?",
 )
 # The condition itself going, which is the best news there is and was met with "I'm sorry - that's
 # frustrating", a line for a bus that did not come.
 THE_ILLNESS_GOING = (
-    "That is the best kind of news to hear, and it is worth saying out loud today. How did they tell "
-    "you?",
-    "Gone is a good word to hear about it. What does that leave for you - a check in a few months, "
-    "or the whole thing behind you?",
-    "That is a weight off. Do the people who were worried with you know yet?",
+    "Bu, duyulabilecek en güzel türden haber ve bugün yüksek sesle söylemeye değer. Sana nasıl "
+    "söylediler?",
+    "Geçti duymak güzel bir kelime. Bu sana ne bırakıyor — birkaç ay sonra bir kontrol mü, yoksa "
+    "hepsi arkanda mı?",
+    "Bu bir yükün kalkması. Seninle birlikte endişelenenler henüz duydu mu?",
 )
 # The good direction, which is news and not a wait.
 THE_THING_RULED_OUT = (
-    "Then it is not that, and that is the news you were after. What did they say it is instead?",
-    "Ruled out. That is a weight off, whatever else came with it. How are you doing?",
-    "Good. Not that, then. Did they say what it is?",
+    "Demek o değil ve peşinde olduğun haber de bu. Peki yerine ne olduğunu söylediler?",
+    "Elenmiş. Yanında başka ne gelirse gelsin bu bir yükün kalkması. Nasılsın?",
+    "Güzel. Demek o değil. Ne olduğunu söylediler mi?",
 )
 
 

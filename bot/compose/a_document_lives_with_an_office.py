@@ -111,58 +111,56 @@ THE_KINDS = (
 # practical step, so the reply answers first and does not become a leaflet.
 THE_OFFICE = {
     "deeds": (
-        "The deeds are the title register, and HM Land Registry holds it for England and Wales "
-        "(Registers of Scotland north of the border). Their own service will sell you a copy "
-        "from the property's address, and that copy is the one that counts.",
-        "What people call the deeds is now the title register at HM Land Registry, so there is "
-        "nothing to ask a solicitor for first: search their service by the property's address, "
-        "pay a few pounds, and the copy comes as a download.",
+        "Tapu, tapu sicil kaydıdır ve onu Türkiye'de Tapu ve Kadastro Genel Müdürlüğü (TKGM) tutar. "
+        "Kendi hizmetleri, taşınmazın adresinden sana bir kopya satar ve geçerli olan o kopyadır.",
+        "İnsanların tapu dediği şey artık TKGM'deki tapu kaydıdır, o yüzden önce bir avukattan "
+        "isteyecek bir şey yok: hizmetlerinde taşınmazın adresine göre ara, küçük bir ücret öde, "
+        "kopya indirme olarak gelir.",
     ),
     "logbook": (
-        "The log book is the V5C and the DVLA issues it - no shop has one. If yours is lost or "
-        "damaged, apply for a replacement on gov.uk with the car's details and the green slip "
-        "you kept from the sale.",
-        "That one comes from the DVLA, not a counter in town: a replacement V5C is applied for "
-        "on gov.uk, and the car's registration number plus the details of the keeper is what "
-        "the form asks for.",
+        "Ruhsat, araç tescil belgesidir ve onu Trafik Tescil Şube Müdürlüğü verir — hiçbir dükkânda "
+        "yoktur. Seninki kaybolduysa ya da hasar gördüyse, aracın bilgileriyle ve satıştan "
+        "sakladığın belgeyle e-Devlet üzerinden yenisini iste.",
+        "O, kasabadaki bir gişeden değil Trafik Tescil'den gelir: yeni tescil belgesi e-Devlet "
+        "üzerinden istenir ve form aracın plakasını ve sahibinin bilgilerini ister.",
     ),
     "will": (
-        "The will itself is with whoever drew it up or kept it - usually the solicitor - and "
-        "once probate is granted a copy goes on the public record at the Probate Service. Ask "
-        "the solicitor first, then search the Probate Service's own record.",
-        "Start with the solicitor named on it, or the person who kept the original, because a "
-        "will is not registered anywhere while the person is alive. After probate it is a "
-        "public document and the Probate Service will sell you a copy.",
+        "Vasiyetin kendisi onu düzenleyen ya da saklayan kişidedir — genelde avukat — ve veraset "
+        "ilamı çıktıktan sonra bir kopyası Sulh Hukuk Mahkemesi'nin kamuya açık kaydına girer. Önce "
+        "avukata sor, sonra mahkemenin kendi kaydında ara.",
+        "Üzerinde adı yazılı avukattan ya da aslını saklayan kişiden başla, çünkü kişi hayattayken "
+        "vasiyet hiçbir yere tescil edilmez. Veraset ilamından sonra kamuya açık bir belgedir ve "
+        "mahkeme sana bir kopya satar.",
     ),
     "lease": (
-        "The lease is held by the landlord or their managing agent, and if you bought the "
-        "flat your solicitor will have kept a copy - that is usually a phone call and an email. "
-        "A managing agent will send one for a small fee if the solicitor cannot find it.",
-        "Ask the landlord or the managing agent for a copy, and check your own paperwork first: "
-        "anyone who has bought a leasehold flat was sent one at completion, and the solicitor "
-        "who did the buying keeps it on file.",
+        "Kira sözleşmesi ev sahibinde ya da yönetim acentesinde tutulur ve daireyi satın aldıysan "
+        "avukatın bir kopyasını saklamıştır — bu genelde bir telefon ve bir e-postadır. Avukat "
+        "bulamazsa yönetim acentesi küçük bir ücretle gönderir.",
+        "Ev sahibinden ya da yönetim acentesinden bir kopya iste ve önce kendi evrakına bak: "
+        "kiralık daire satın alan herkese tapu devrinde bir tane gönderilmiştir ve satın alma "
+        "işlemini yapan avukat dosyasında tutar.",
     ),
     "certificate": (
         "A certificate comes from the register office for the district where the birth, "
         "marriage or death was registered, or from the General Register Office for older ones. "
         "Their own site takes the order - have the date and the place ready.",
-        "The register office for the district where it happened holds it, and the General "
-        "Register Office holds the older records. Order through their own site with the date "
-        "and the place, and the certificate comes by post.",
+        "Olayın olduğu ilçenin nüfus müdürlüğü tutar, daha eski kayıtları ise İl Nüfus ve "
+        "Vatandaşlık Müdürlüğü/arşiv tutar. Tarih ve yerle kendi sitelerinden sipariş ver, belge "
+        "postayla gelir.",
     ),
     "probate": (
-        "A grant of probate comes from the Probate Service, through gov.uk, and it is the "
-        "court's copy rather than the will. An estate with a house, shares or a disagreement in "
-        "it is worth a solicitor doing that part.",
-        "Probate is the Probate Service's, applied for on gov.uk, and it is worth checking "
-        "whether the estate is small enough for the simpler form. If there is property or a "
-        "will being argued over, hand it to a solicitor.",
+        "Veraset ilamı Sulh Hukuk Mahkemesi'nden, e-Devlet üzerinden gelir ve vasiyetin değil "
+        "mahkemenin kopyasıdır. İçinde bir ev, hisse ya da bir anlaşmazlık olan bir terekeye o "
+        "kısmı bir avukata vermek değer.",
+        "Veraset işi Sulh Hukuk Mahkemesi'nindir, e-Devlet üzerinden başvurulur ve terekenin basit "
+        "form için yeterince küçük olup olmadığını kontrol etmeye değer. Ortada bir taşınmaz ya da "
+        "tartışılan bir vasiyet varsa bir avukata ver.",
     ),
     "records": (
-        "Your medical records sit with the GP surgery you are registered at, and you can ask "
-        "for a copy in writing - the surgery has to answer, usually within a month.",
-        "Ask the GP surgery that has you registered: a written request gets you a copy of the "
-        "records, and the reception will say what they need from you to prove it is you.",
+        "Tıbbi kayıtların, kayıtlı olduğun aile hekimliğinde durur ve yazılı olarak bir kopya "
+        "isteyebilirsin — aile hekimliği genelde bir ay içinde cevap vermek zorundadır.",
+        "Seni kayıtlı tutan aile hekimliğine sor: yazılı bir talep kayıtların kopyasını verir ve "
+        "resepsiyon senin olduğunu kanıtlamak için senden ne gerektiğini söyler.",
     ),
 }
 

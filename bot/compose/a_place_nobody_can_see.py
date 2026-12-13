@@ -89,44 +89,43 @@ _STOP = ("suit", "work", "be", "ok", "okay", "alright", "good", "nice", "safe", 
 # any one of them, and where the live detail is found in a step. One row per pool below.
 _TRIP_CRITERIA = ("how far the flight or the drive is, how hot it gets, and how much walking "
                   "there is once you are there")
-_TRIP_WHERE = ("Reviews from the last few months say what a place is like now rather than five "
-               "years ago.")
+_TRIP_WHERE = ("Son birkaç ayın yorumları, bir yerin beş yıl önce nasıl olduğunu değil şu an nasıl "
+               "olduğunu söyler.")
 _CHILD_CRITERIA = ("the flight or the drive, the heat, and how far the beach, the food and the "
                    "shops are from the room")
-_CHILD_WHERE = ("The hotel's own page and the last few months of reviews cover the rest, and a "
-                "map app shows the walk to the sand.")
+_CHILD_WHERE = ("Otelin kendi sayfası ve son birkaç ayın yorumları gerisini kapsar, bir harita "
+                "uygulaması da kumsala yürüyüşü gösterir.")
 _SAFE_CRITERIA = ("the time of day you would be out, how busy the street is then, and whether "
                   "you would be walking it alone")
-_SAFE_WHERE = ("The police's own crime map for the postcode says more than any general view of "
-               "a place does.")
+_SAFE_WHERE = ("Polisin posta kodu için kendi suç haritası, bir yer hakkındaki herhangi bir genel "
+               "görüşten fazlasını söyler.")
 # A thing you can hold - a bike, a car, a ladder, a boiler - is not a place, so the crime map
 # has nothing to say about it. @urban-tapir found this: "is my bike safe to ride" was answered with
 # the time of day and the crime map.
 _SAFE_OBJECT_CRITERIA = ("the moving parts, the fixings and the seals, and anything cracked, "
                          "loose, or smelling of gas or hot plastic")
-_SAFE_OBJECT_WHERE = ("Whoever services them will look it over for very little, and a gas or "
-                      "electrical job wants a registered engineer rather than a guess.")
+_SAFE_OBJECT_WHERE = ("Onlara bakım yapan çok az bir ücretle gözden geçirir ve bir gaz ya da "
+                      "elektrik işi tahmin değil yetkili bir mühendis ister.")
 _SCHOOL_CRITERIA = ("the walk there, what the mornings feel like, and how easy it is to get a "
                     "straight answer out of the staff")
-_SCHOOL_WHERE = ("Their own site has the numbers and the last report, and other parents tell you "
-                 "the rest.")
+_SCHOOL_WHERE = ("Kendi sitelerinde rakamlar ve son rapor var, diğer veliler gerisini söyler.")
 _FOOD_CRITERIA = ("the last few months of reviews, the menu, and whether the price suits the "
                   "evening you have in mind")
-_FOOD_WHERE = ("Their own page and the recent reviews have all three, and one visit settles it.")
+_FOOD_WHERE = ("Kendi sayfaları ve son yorumlar üçünü de içerir ve bir ziyaret netleştirir.")
 _STAY_CRITERIA = ("the last few months of reviews, how far it is from where you want to be, and "
                   "what the noise is like at night")
-_STAY_WHERE = ("Their own page and recent reviews cover all three, and the map listing shows the "
-               "walk into town.")
+_STAY_WHERE = ("Kendi sayfaları ve son yorumlar üçünü de kapsar, harita kaydı da şehir merkezine "
+               "yürüyüşü gösterir.")
 _CLASS_CRITERIA = ("the times you can actually get to, who takes the session, and whether the "
                    "first one is free")
-_CLASS_WHERE = ("Their timetable and a trial session answer that better than any review.")
+_CLASS_WHERE = ("Programları ve bir deneme dersi buna herhangi bir yorumdan daha iyi cevap verir.")
 _WALK_CRITERIA = ("the distance, how much of it is up or down, and the ground underfoot")
-_WALK_WHERE = ("A map app shows the distance and the climb in a minute, and street view shows you "
-               "the path.")
+_WALK_WHERE = ("Bir harita uygulaması mesafeyi ve eğimi bir dakikada gösterir, sokak görünümü de "
+               "yolu gösterir.")
 _HOME_CRITERIA = ("the walk from the station or the bus, the light in the rooms, the noise at the "
                   "time you would be home, and what the neighbours are like")
-_HOME_WHERE = ("A map app shows the walk and the streets, and one visit on a weekday evening "
-               "tells you the noise.")
+_HOME_WHERE = ("Bir harita uygulaması yürüyüşü ve sokakları gösterir, hafta içi bir akşam yapılan "
+               "bir ziyaret de gürültüyü söyler.")
 
 # The reply: the thing named back, the honest no, the criteria, and where to look. `{lead}` is the
 # thing and a dash, or nothing at all when the line names none - the wording after it starts
@@ -196,27 +195,25 @@ HOME = (
 # judgements, and where the first-hand version of them lives. It asks nothing, because a question
 # at the end of a fallback loses the turn after it.
 OTHER = (
-    "No first-hand knowledge of that one, so no verdict from me - and guessing would be worse than "
-    "saying so. What settles most of these is what you want out of it, what you would do with it "
-    "if it turned out to be no good, and what people who wanted the same thing say about it once "
-    "they have had it a few months. Reviews from people who wanted the same thing say more than "
-    "the page selling it.",
-    "No first-hand knowledge of that one here, so no verdict from me. What it comes down to is "
-    "how it works for the thing you actually want it for, how it holds up after a few months, "
-    "and what it costs you if it is wrong. Recent reviews from people who wanted the same thing "
-    "are the shortest way to all three.",
+    "O konuda birinci elden bilgim yok, o yüzden benden hüküm yok — tahmin etmek de bunu "
+    "söylemekten kötü olurdu. Bunların çoğunu çözen şey, ondan ne istediğin, kötü çıkarsa ne "
+    "yapacağın ve aynı şeyi isteyenlerin birkaç ay kullandıktan sonra ne söylediğidir. Aynı şeyi "
+    "isteyen insanların yorumları, onu satan sayfadan fazlasını söyler.",
+    "Bunda da birinci elden bilgim yok, o yüzden benden hüküm yok. Mesele, gerçekte ne için "
+    "istediğin şey için nasıl çalıştığına, birkaç ay sonra nasıl dayandığına ve yanlışsa sana neye "
+    "mal olduğuna kalıyor. Aynı şeyi isteyen insanların son yorumları üçünün de en kısa yoludur.",
 )
 # The catch-all was one line of posture: it named neither the kind nor where to look, so a film, a
 # series, a book, a job and a course all got the same shrug. These two say what actually settles
 # each of them, and where the live version of it is (@kind-whale, #10238).
 _SCREEN_CRITERIA = ("who made it and what you thought of theirs before, how long it takes to get "
                     "going, and whether you want to think or switch off")
-_SCREEN_WHERE = ("A trailer or the first chapter tells you more in ten minutes than any review, "
-                 "and the recent reviews say whether it holds up after the opening.")
+_SCREEN_WHERE = ("Bir fragman ya da ilk bölüm, on dakikada herhangi bir yorumdan fazlasını söyler "
+                 "ve son yorumlar açılıştan sonra dayanıp dayanmadığını söyler.")
 _JOB_CRITERIA = ("the pay, the hours, and what the day actually looks like rather than what the "
                  "job is called")
-_JOB_WHERE = ("The pay scales are published, and asking two people who do it now about a normal "
-              "week settles more than any article.")
+_JOB_WHERE = ("Maaş baremleri yayımlanmıştır ve şu an bunu yapan iki kişiye normal bir haftayı "
+              "sormak herhangi bir yazıdan fazlasını netleştirir.")
 SCREEN = (
     "{lead}no first-hand knowledge of that one, so no verdict from me. What decides it is "
     "{criteria}. {where}",

@@ -63,15 +63,14 @@ def _a_task_they_faced(text, memory):
     return False
 
 FIRST_TIME = (
-    "The first one is the one you over-prepare for, and that is the right mistake to make. Say it "
-    "out loud once, all the way through, to a person or the wall - that is the step people skip "
-    "and the one that takes the nerves down. What is the part that worries you most?",
-    "Nobody is calm for their first one, and the nerves go in the first two minutes once you are "
-    "actually in it. Walk it through out loud once beforehand rather than reading it over again in "
-    "your head. What is it you are facing?",
-    "Everybody's first is the worst one, and almost nobody does it as badly as they think. Practise "
-    "it once, out loud and timed, and know that the beginning is the part to have ready. What would "
-    "go wrong if it went wrong?",
+    "İlk sefer, aşırı hazırlandığın şeydir ve yapılacak doğru hata budur. Bir kez, baştan sona, "
+    "yüksek sesle birine ya da duvara söyle — insanların atladığı adım budur ve sinirleri düşüren "
+    "de odur. Seni en çok endişelendiren kısım ne?",
+    "Kimse ilkinde sakin olmaz ve gerçekten içindeyken sinirler ilk iki dakikada geçer. Öncesinde "
+    "kafanda bir daha okumak yerine bir kez yüksek sesle baştan sona geç. Yüzleştiğin şey ne?",
+    "Herkesin ilki en kötüsüdür ve neredeyse kimse sandığı kadar kötü yapmaz. Bir kez, yüksek sesle "
+    "ve süre tutarak prova et ve hazır olması gereken kısmın başlangıç olduğunu bil. Ters giderse "
+    "ne ters giderdi?",
 )
 
 def reply_for(text, memory=None):

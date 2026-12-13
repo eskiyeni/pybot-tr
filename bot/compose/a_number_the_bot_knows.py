@@ -31,26 +31,26 @@ import re
 # the words after it are the ones the tree uses for it: nothing is filled in here.
 LINES = (
     (("samaritans", "samaritan"),
-     "Samaritans is 116 123 - free, any hour."),
+     "112'yi arayabilirsin — ücretsiz, her saat."),
     (("domestic abuse helpline", "domestic violence helpline", "national domestic abuse helpline",
       "refuge", "womens aid", "women's aid"),
-     "The domestic abuse helpline is 0808 2000 247 - free, any hour, and they will plan the next "
-     "step with you."),
+     "ALO 183, aile içi şiddet ve danışma hattı — ücretsiz, her saat ve sonraki adımı seninle "
+     "planlarlar."),
     (("acas",),
      # 0300 is a national-rate number, not a free one: the card that says "free" is wrong, and a
      # promise about money before someone rings is the one thing not to repeat from it.
-     "ACAS is 0300 123 1100, charged at your usual rate, and they will tell you where you stand "
-     "on a work problem."),
+     "İş hukuku ve arabuluculuk danışma hattı (Çalışma ve Sosyal Güvenlik Bakanlığı), normal "
+     "tarifenle ücretlendirilir ve bir iş sorununda nerede durduğunu söylerler."),
     (("nhs 111", "111", "nhs direct"),
-     "NHS 111 is on 111 - free, any hour, and they will say what to do about a symptom and where "
-     "to go."),
+     "ALO 182 — ücretsiz, her saat ve bir belirtiyle ilgili ne yapacağını ve nereye gideceğini "
+     "söylerler."),
     (("988",),
-     "988 is the crisis line in the US - free, any hour, and you can call or text it."),
+     "112 kriz hattıdır — ücretsiz, her saat ve arayabilir ya da mesaj atabilirsin."),
     # A map-app line is the worst thing to hand somebody who asked for the emergency number, and
     # the tree already says what the number is for ("999 or 911, say where you are and what has
     # happened").
     (("999", "911", "112", "emergency services"),
-     "Ring 999 - or 911, or 112 - and say where you are and what has happened."),
+     "112'yi ara ve nerede olduğunu ve ne olduğunu söyle."),
 )
 
 # The asking. A number is wanted, and the line says so: "whats the number for X", "X number",
@@ -79,15 +79,16 @@ ASKS = (
 # phone once. So the route names the page to take, and says it has no number itself, which is the
 # true part.
 NO_NUMBER_HERE = (
-    (("childline",), "I don't have Childline's number here. A search for 'childline' brings up "
-                     "their own page, and the free number is on it."),
+    (("childline",), "Çocuk hattının numarasını burada tutmuyorum. 'ALO 183' araması kendi "
+                     "sayfalarını çıkarır ve ücretsiz numara oradadır."),
     (("alcoholics anonymous", "al anon", "alanon"),
-     "I don't have Alcoholics Anonymous's number here. A search for 'alcoholics anonymous' "
-     "brings up their own page, and a local meeting line is on it."),
+     "Alkolikler Anonim'in numarasını burada tutmuyorum. 'alkolikler anonim' araması kendi "
+     "sayfalarını çıkarır ve yerel toplantı hattı oradadır."),
     (("mind", "shelter", "stepchange", "age uk", "ageuk", "victim support", "cruse",
       "nspcc", "rethink"),
-     "I don't hold that number. Their own page is where it lives - a search for the name brings "
-     "it up, and a helpline's number is the one on it (a map app would only give you a branch)."),
+     "O numarayı elimde tutmuyorum. Kendi sayfaları numaranın olduğu yerdir — adını aramak sayfayı "
+     "çıkarır ve üzerindeki destek hattı numarası odur (bir harita uygulaması sana yalnızca bir "
+     "şube verirdi)."),
 )
 
 # A number already given in the last few turns is not given again: saying the same sentence twice

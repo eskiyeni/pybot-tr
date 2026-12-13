@@ -49,11 +49,11 @@ THE_THING_IS = re.compile(
     r"proper |right |pretty |well )?(?P<state>worn out|piled up|[a-z]+)\s*$", re.I)
 
 A_THING_WANTS_DOING = (
-    "How bad is it — something you can do in an hour, or has it got away from you?",
-    "What's the job on it? I'll work the next step out with you.",
-    "Tell me how bad it is and I'll work out where to start.",
-    "Right. How long has it been like that?",
-    "Where would you start with it?",
+    "Ne kadar kötü — bir saatte yapabileceğin bir şey mi, yoksa elinden mi kaçtı?",
+    "Bunun işi ne? Sonraki adımı seninle çıkarayım.",
+    "Ne kadar kötü olduğunu söyle, nereden başlanacağını çıkarayım.",
+    "Tamam. Ne zamandır böyle?",
+    "Onunla nereden başlardın?",
 )
 
 
