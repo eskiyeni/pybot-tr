@@ -4263,8 +4263,8 @@ BOT_NEVER = (
     "düşündün?",
 )
 BOT_DOINGS_BARE = (
-    "Not much on my side — I'm here whenever you want me. What's yours been like?",
-    "Nothing much, honestly — no day of my own to spend. What did you get up to?",
+    "Bende pek bir şey yok — ne zaman istersen buradayım. Seninki nasıldı?",
+    "Pek bir şey değil, dürüst olmak gerekirse — geçirecek kendi günüm yok. Sen ne yaptın?",
 )
 
 
@@ -4353,9 +4353,9 @@ def _about_bot(clean, understood=None, memory=None):
     # would contradict the last thing the person said (`bot/memory/facts.py::bot_name`).
     named = str(((memory or {}).get("user") or {}).get("bot_name") or "").strip()
     if named and facts.BOT_NAME_ASK.search(said):
-        return (named + " \u2014 the name you gave me. What can I help with?",
-                "You call me " + named + ". What can I do for you?",
-                "I'm " + named + ", since you named me.")
+        return (named + " \u2014 bana verdiğin isim. Ne konusunda yardım edeyim?",
+                "Bana " + named + " diyorsun. Senin için ne yapabilirim?",
+                "Ben " + named + ", çünkü adımı sen koydun.")
     # A quoted ask about the bot is somebody else's question: "how do i answer what are you doing
     # at the moment" is an interview, and the bot's own afternoon is the wrong answer to it. The
     # frame is the understanding's (kinds.ANSWERING_A_QUOTED_ASK), so there is one definition of
@@ -9152,9 +9152,9 @@ def _a_thing_cannot(clean):
 
 SOMEONE_REPLY = {
     "known": (
-        "Since there is already a diagnosis, make this change the GP's problem rather than "
-        "yours to watch: a step down like that is often something treatable, and an infection "
-        "is the usual one they check for first.",
+        "Zaten bir teşhis olduğuna göre, bu değişikliği senin izleyeceğin bir şey değil aile "
+        "hekiminin işi yap: böyle bir gerileme çoğu zaman tedavi edilebilir bir şeydir ve ilk "
+        "bakılan genelde bir enfeksiyondur.",
         "Ring the GP about your {who} rather than waiting for the next appointment — a change "
         "that comes on over days rather than months is often something with a fix, and worth "
         "saying today.",
@@ -9166,8 +9166,8 @@ SOMEONE_REPLY = {
         "themselves?",
         "Good news. Keep the first week small: short visits, early nights, and let your {who} set "
         "the pace rather than the other way round.",
-        "Home, then — that is the bit that matters. The first days back are the ones to keep "
-        "quiet, because everyone tries to do too much in them.",
+        "Eve döndü, öyleyse — önemli olan kısım bu. Dönüşün ilk günlerini sakin geçirmek gerekir, "
+        "çünkü herkes o günlerde fazla iş yapmaya çalışır.",
         "Glad to hear it, and home beats a ward for getting better. Ask what to watch for in your "
         "{who}'s first fortnight, and who to ring if something changes.",
     ),
@@ -9181,8 +9181,8 @@ SOMEONE_REPLY = {
         "themselves?",
         "Worrying news. What have they said about what happens next, and who is looking after "
         "your {who}'s care?",
-        "That is a lot to take in, and it takes time to sink in. Has anyone walked you through "
-        "the treatment yet?",
+        "Sindirmek için çok şey ve yerine oturması zaman alır. Sana tedaviyi baştan sona anlatan "
+        "oldu mu?",
     ),
     "hospital": (
         "Sorry to hear that. How is your {who} doing?",
@@ -9201,12 +9201,12 @@ SOMEONE_REPLY = {
         "sooner the easier it usually is.",
     ),
     "falls": (
-        "A fall is worth getting looked at even when nothing hurts, and a second one is worth a "
-        "GP visit: balance, eyesight and medicines are the usual causes and all three can be "
-        "helped. Clear the loose rugs and put a lamp within reach of the bed in the meantime.",
-        "Falls are rarely just age, and that is the good news: strength, eyesight and medication "
-        "are the places to look, and a GP can start on all three. Until then, good light on the "
-        "stairs and nothing to trip over on the way to the bathroom.",
+        "Bir düşme, canı yanmasa bile baktırmaya değer; ikincisi ise aile hekimine gitmeyi "
+        "gerektirir: denge, görme ve ilaçlar en yaygın sebeplerdir ve üçünün de çaresi var. Bu arada "
+        "gevşek halıları kaldır ve yatağın uzanabileceği bir yere lamba koy.",
+        "Düşmeler nadiren sadece yaş yüzündendir, iyi haber de bu: güç, görme ve ilaçlar bakılacak "
+        "yerlerdir ve aile hekimi üçüne de başlayabilir. O zamana kadar merdivenlerde iyi ışık ve "
+        "banyoya giderken takılacak bir şey olmasın.",
     ),
     "care": (
         "Ask the staff what they notice day to day and get it written in the home's notes — they "
@@ -9219,21 +9219,21 @@ SOMEONE_REPLY = {
     # Awake all night is not a person who has withdrawn from life: sleep is the report, so the
     # reply reads the night rather than talking about low mood in later life.
     "sleep": (
-        "Broken sleep is worth reading rather than enduring: pain, a new tablet, drinking later, "
-        "a room that is too warm, worry — one of those is usually behind it, and the fix is "
-        "different for each. If it has been weeks, or they are worn out all day, ring the GP: a "
-        "blood test rules out the physical ones.",
-        "A night that is nothing like their usual is a change worth having looked at, and sooner "
-        "if it came on suddenly. Ring the GP this week and say when it started and what is "
-        "different about the nights now.",
+        "Bölünen uyku, katlanılacak değil okunacak bir şeydir: ağrı, yeni bir ilaç, geç saatte içki, "
+        "fazla sıcak bir oda, kaygı — genelde bunlardan biri vardır ve çaresi her biri için "
+        "farklıdır. Haftalardır sürüyorsa ya da gün boyu bitkin düşüyorlarsa aile hekimini ara: bir "
+        "kan testi fiziksel olanları eler.",
+        "Her zamankine hiç benzemeyen bir gece, baktırmaya değer bir değişikliktir; aniden "
+        "başladıysa daha da erken. Bu hafta aile hekimini ara ve ne zaman başladığını, gecelerin "
+        "şimdi ne bakımdan farklı olduğunu söyle.",
     ),
     "low": (
         "Going quiet and off things is worth saying out loud to a GP — it is common, it is "
         "treatable, and people often do not mention it themselves. One small thing a week that "
         "gets your {who} out, even a short walk, does more than a big plan.",
-        "That kind of withdrawal is worth a GP appointment rather than a wait: low mood in later "
-        "life is under-reported and it responds to help. In the meantime, keep the visits going "
-        "even when they say no — company is the bit that works.",
+        "Bu tür bir içe kapanma, beklemek yerine aile hekiminden randevu almayı gerektirir: ileri "
+        "yaşta düşük ruh hâli az bildirilir ve yardıma cevap verir. Bu arada, hayır deseler bile "
+        "ziyaretleri sürdür — işe yarayan kısım eşlik etmek.",
     ),
     "ill": (
         "Get your {who} looked at rather than waiting it out, and sooner if it is getting "
@@ -9291,10 +9291,10 @@ SOMEONE_NEXT_STEP = re.compile(
 # answer rather than a shrug: what age does, and what wants looking at whatever age says. It
 # names no cause, so it is safe beside any of the pools and never replaces one.
 SOMEONE_NORMAL_ANY = (
-    "Some of it is age and some is not, and the difference is what changed and how fast: a "
-    "slower, steadier version of the same person is the ordinary kind, and a change over days "
-    "or weeks, or a stop in something they always did, is worth a GP appointment. A note of "
-    "what you have seen and when is what makes that appointment useful.")
+    "Bir kısmı yaş, bir kısmı değil; fark neyin değiştiğinde ve ne kadar hızlı olduğunda: aynı "
+    "kişinin daha yavaş ve daha durağan hâli olağan olandır; günler ya da haftalar içinde gelen bir "
+    "değişiklik veya hep yaptığı bir şeyi bırakması aile hekiminden randevu gerektirir. Gördüklerini "
+    "ve ne zaman gördüğünü not etmen, o randevuyu işe yarar kılan şeydir.")
 # "What should i bring him" is a question about a gift, not the next step of the hospital
 # trouble. The step reading above matches a bare "bring", so it answered this line with "ask the
 # ward what the plan is" while the gift table had the hospital-bag answer in the list behind it.
@@ -9303,38 +9303,38 @@ SOMEONE_NORMAL_ANY = (
 SOMEONE_BRING_SOMEONE = re.compile(
     r"\bwhat (?:should|shall|can|do) i (?:bring|take)\s+(?:(?:for|to)\s+)?(?:him|her|them)\b")
 SOMEONE_NORMAL = {
-    "memory": "Some forgetting is ordinary with age; getting lost in a room they know well is "
-              "the kind that gets looked at, and a GP can tell the difference properly.",
-    "falls": "One fall can be bad luck. Two, or one with no obvious cause, is not something to "
-             "keep an eye on alone — balance and medication are worth a proper look.",
-    "sleep": "Sleep goes in patches — a bad week after a change is common, and so is a night "
-             "that is nothing like the usual. Weeks of it, or days that are wrecked by it, is "
-             "worth a look rather than patience.",
-    "low": "Going quiet for a few weeks after a change is common. Months of it, or losing "
-           "interest in everything, deserves an appointment rather than patience.",
-    "ill": "A change that comes on over days is the one to act on quickly; over months, it still "
-           "wants a check rather than waiting for it to pass.",
-    "known": "A step down over days is worth a call the same day; the slow changes are the ones "
-             "to raise at the next appointment.",
-    "hospital": "However it looks today, ask the ward what they expect next — they would rather "
-                "answer a question than have you guess.",
+    "memory": "Bir miktar unutkanlık yaşla olağandır; iyi bildikleri bir odada kaybolmak ise "
+              "baktırılan türdendir ve aile hekimi farkı düzgünce söyleyebilir.",
+    "falls": "Bir düşme kötü şans olabilir. İkisi ya da sebebi belli olmayan biri, tek başına göz "
+             "kulak olunacak bir şey değil — dengeye ve ilaçlara düzgünce bakmaya değer.",
+    "sleep": "Uyku dönem dönem bozulur — bir değişiklikten sonra kötü bir hafta yaygındır, her "
+             "zamankine hiç benzemeyen bir gece de. Haftalarca sürmesi ya da günleri mahvetmesi, "
+             "sabır değil bir bakış gerektirir.",
+    "low": "Bir değişiklikten sonra birkaç hafta sessizleşmek yaygındır. Aylarca sürmesi ya da her "
+           "şeye ilgiyi kaybetmesi, sabır değil bir randevuyu hak eder.",
+    "ill": "Günler içinde gelen bir değişiklik hızlı hareket edilecek olandır; aylar içinde gelen "
+           "ise geçmesini beklemek yerine yine bir kontrol ister.",
+    "known": "Günler içinde bir gerileme aynı gün telefon etmeye değer; yavaş değişiklikler ise bir "
+             "sonraki randevuda dile getirilecek olanlardır.",
+    "hospital": "Bugün nasıl görünürse görünsün, servise bundan sonra ne beklediklerini sor — tahmin "
+                "etmene kıyasla bir soruya cevap vermeyi tercih ederler.",
 }
 # A second example of the same trouble ("she said the wrong name for the kettle yesterday") is
 # not a new subject: it is the thing the first answer asked about, and the reply is to take it
 # down rather than to explain it again.
 SOMEONE_AGAIN = {
-    "memory": "Note that one down with the date: the examples are what a GP works from, and a "
-              "few of them over a few weeks say far more than one on its own.",
-    "falls": "Note where and when it happened, and whether anything was different - a new "
-             "tablet, a bad night, a rush to the loo. That pattern is the useful bit.",
-    "sleep": "Note the nights down - when they woke, how long for, and what they had to drink or "
-             "take before bed. Three nights written down says more than a month remembered.",
-    "low": "Note what has changed around the same time - a move, a loss, a new tablet - and say "
-           "how many days it has been like that.",
-    "ill": "Keep a note of the date and what changed: three of anything in one winter is worth "
-           "saying out loud to the GP.",
-    "known": "Write it down as it happens, with the date: the ones that pile up are what they "
-             "ask about.",
+    "memory": "Onu tarihiyle birlikte not et: aile hekimi örneklerden yola çıkar ve birkaç hafta "
+              "içindeki birkaç örnek, tek bir tanesinden çok daha fazlasını anlatır.",
+    "falls": "Nerede ve ne zaman olduğunu, bir şeyin farklı olup olmadığını not et — yeni bir ilaç, "
+             "kötü bir gece, tuvalete acele. İşe yarayan kısım o düzendir.",
+    "sleep": "Geceleri not et — ne zaman uyandıklarını, ne kadar sürdüğünü ve yatmadan önce ne "
+             "içtiklerini ya da aldıklarını. Yazıya geçmiş üç gece, hatırlanan bir aydan çok daha "
+             "fazlasını anlatır.",
+    "low": "Aynı dönemde neyin değiştiğini not et — bir taşınma, bir kayıp, yeni bir ilaç — ve kaç "
+           "gündür böyle olduğunu söyle.",
+    "ill": "Tarihi ve neyin değiştiğini not tut: bir kış içinde herhangi bir şeyin üç kez olması, "
+           "aile hekimine yüksek sesle söylenmeye değer.",
+    "known": "Olduğu anda tarihiyle yaz: üst üste birikenler, onların sorduğu şeylerdir.",
     "hospital": "Ask them, while you are there: what the operation was for, and what normal "
                 "looks like afterwards.",
 }
