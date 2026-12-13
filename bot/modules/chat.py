@@ -9354,10 +9354,10 @@ SOMEONE_NEXT = {
            "visits and the small invitations going — they matter more than advice.",
     "ill": "Take a note of what has changed and when, and ring rather than wait for it to get "
            "worse. Sudden and getting worse is the same day.",
-    "known": "Note anything that changed in the last few days — eating, drinking, sleep, a "
-             "temperature — and ring the GP with it; those are the questions they ask first.",
-    "hospital": "Ask the ward what the plan is and who to ring if something changes at night; "
-                "write it down, because it is hard to remember later.",
+    "known": "Son birkaç günde neyin değiştiğini not et — yemek, içmek, uyku, ateş — ve bunlarla "
+             "aile hekimini ara; ilk sordukları sorular bunlardır.",
+    "hospital": "Servise planın ne olduğunu ve gece bir şey değişirse kimi arayacağını sor; yaz, "
+                "çünkü sonradan hatırlamak zordur.",
 }
 
 
@@ -9629,14 +9629,14 @@ FALLING_OUT = re.compile(r"\b(?:fell out|fallen out|falling out|fall out|not tal
 ROW_REPLY = (
     "Rows with the people we are closest to land hardest. Say the one thing you actually want "
     "{them} to hear and leave the rest of the case: being right is rarely the part that matters.",
-    "That kind of row is rarely about what it started as. If it is still raw, give it a night, "
-    "then say your one true thing calmly.",
+    "Bu tür bir kavga nadiren başladığı şeyle ilgilidir. Hâlâ tazeyse bir gece ver, sonra tek gerçek "
+    "sözünü sakince söyle.",
     "Most fallings-out are two people each sure of their own version. Ask {them} how it sounded "
     "from {their} side of it - it is usually not what you meant.",
-    "Being at odds with someone close sits on you all day, so I would not leave it too long. "
-    "One honest sentence does more than a long apology.",
-    "You do not have to fix it today. Say something true rather than nothing at all, and let the "
-    "rest wait until you are both calmer.",
+    "Yakın biriyle küsmek bütün gün üzerine oturur, o yüzden çok uzun bırakmazdım. Tek dürüst cümle, "
+    "uzun bir özürden fazlasını yapar.",
+    "Bugün düzeltmek zorunda değilsin. Hiçbir şey demektense doğru bir şeyler söyle, gerisini ikiniz "
+    "de sakinleşene kadar beklet.",
 )
 
 
@@ -9846,10 +9846,10 @@ ROW_NEXT = (
     "why you were right. A message is easier than a call while it is still raw.",
     "I would call rather than text, and let {them} hear your voice. One sentence about you - and "
     "if it goes to voicemail, that is not a no.",
-    "Say the thing you would be glad you said in a year, not the thing you have been rehearsing. "
-    "And not after a drink, however much easier that feels.",
-    "Tonight is fine if you are both calmer than you were. Ring with one thing to say and let the "
-    "rest wait: a row does not have to be settled in one call.",
+    "Bir yıl sonra söylediğine sevineceğin şeyi söyle, ezberlediğini değil. Ve bir kadeh sonrasında "
+    "değil, o ne kadar kolay hissettirse de.",
+    "İkiniz de olduğunuzdan daha sakinsen bu gece olur. Arayıp tek bir şey söyle, gerisi beklesin: "
+    "bir kavga tek telefonla çözülmek zorunda değil.",
 )
 
 
@@ -9886,16 +9886,16 @@ ROW_HOW_REPLY = (
     "case for it. One sentence does more than a long apology.",
     "Keep it to what you did, not what {they} did: one specific thing, said plainly, then let "
     "{them} answer. A list of everything is a fresh row.",
-    "Do it in person or on the phone rather than in writing, and lead with the apology rather "
-    "than the reason for it. The reason comes after, if it is wanted at all.",
+    "Yazıyla değil, yüz yüze ya da telefonla yap; özürle başla, özrün sebebiyle değil. Sebep sonra "
+    "gelir, istenirse eğer.",
 )
 ROW_SPACE_REPLY = (
-    "A couple of days does no harm if nobody is stewing on it - say so in one line first, so the "
-    "silence is not read as the last word.",
+    "Kimse içinde kaynatmıyorsa bir iki gün zarar vermez — önce tek satırda söyle, sessizlik son söz "
+    "sanılmasın.",
     "Space works better with a time on it: say you will leave it until the weekend, mean it, and "
     "then come back with the one thing you want {them} to hear.",
-    "A day or two is usually right. Much longer than that and it stops being space and starts "
-    "being a way of not having the conversation.",
+    "Bir iki gün genelde doğrudur. Bundan çok daha uzunu artık alan olmaktan çıkıp konuşmamayı "
+    "seçmenin bir yoluna dönüşür.",
 )
 
 
@@ -10027,8 +10027,8 @@ ROW_ENDING = re.compile(
     r"slept (?:on the sofa|in the spare room)|(?:is|isnt|isn'?t|was|wasnt|wasn'?t) (?:not )?"
     r"(?:talking|speaking) to me|hasn'?t spoken to me)\b")
 ROW_ENDING_REPLY = (
-    "That is the worst bit of it - being shut out leaves you with nothing to do with yourself. "
-    "It usually means the night is needed, not that it is finished.",
+    "En kötü kısmı bu — dışarıda bırakılmak, kendinle yapacak bir şey bırakmaz. Bu genelde gecenin "
+    "gerekli olduğunu gösterir, bittiğini değil.",
     "That sounds like it ended at the worst moment. Nothing gets better tonight by chasing it, so "
     "leave {them} be and say your one true thing when it is calmer.",
     "A door, a silence or a walk out is a way of stopping the row, not a verdict on it. Let it "
@@ -10504,11 +10504,11 @@ OTHER_REPLIES = {
     "tired": (
         "Tired like that is hard to watch. Is there any chance for {obj} to rest?",
         "That's a lot of tired {target}. Worth taking something off {poss} {plate} this week.",
-        "That deep tiredness usually has a cause. Worth getting it looked at if it does not lift.",
+        "Derin yorgunluğun genelde bir sebebi vardır. Geçmezse baktırmaya değer.",
     ),
     "stressed": (
         "That sounds like a lot on {poss} {plate}. Is there anything you can lift for {obj}?",
-        "Stress that runs on needs something to change, not just a rest. What's driving it?",
+        "Süregiden stres dinlenmekle değil, bir şeyin değişmesiyle geçer. Onu ne tetikliyor?",
     ),
     # A weight coming off somebody else is worth marking, and it is not their party: "Good -
     # that's worth celebrating" was the line before relief had a group, and every word that is a
@@ -10520,10 +10520,11 @@ OTHER_REPLIES = {
     ),
     "anxious": (
         "That sounds rough for {obj}. Do you know what's behind it?",
-        "Worry that runs on is tiring in itself. A walk together usually helps more than advice.",
+        "Sürekli kaygı başlı başına yorucudur. Birlikte bir yürüyüş genelde tavsiyeden çok işe "
+        "yarar.",
     ),
     "sad": (
-        "Low patches are hard to watch. Do you know what's behind it?",
+        "Düşük dönemleri izlemek zordur. Ardında ne olduğunu biliyor musun?",
         "That's a lot for {obj} to carry. Small things done together often help more than words.",
     ),
     "lonely": (
@@ -10532,15 +10533,15 @@ OTHER_REPLIES = {
     ),
     "bored": (
         "Boredom is easier to fix than most. What used to keep {obj} busy?",
-        "Worth trying something new together — a walk, a class, anything with a fixed time.",
+        "Birlikte yeni bir şey denemeye değer — bir yürüyüş, bir kurs, saati belli herhangi bir şey.",
     ),
     "annoyed": (
-        "That would wind anyone up. Is there anything you can do about it?",
+        "Bu herkesi sinirlendirir. Üzerinde yapabileceğin bir şey var mı?",
         "Fair enough for {obj} to be cross. What happened?",
     ),
     "happy": (
         "Lovely to hear. What's made {obj} so happy?",
-        "Good — that's worth celebrating.",
+        "Güzel — kutlamaya değer.",
     ),
 }
 
@@ -10580,7 +10581,7 @@ ABOUT_REPLIES = {
     ),
     "happy": (
         "Lovely that {subj} {subj_is} pleased about it. What happened?",
-        "Good news with a reason behind it — worth hearing the whole thing.",
+        "Arkasında bir sebep olan iyi haber — baştan sona dinlemeye değer.",
     ),
 }
 # Being tired of a thing that stays ("his job", "the commute") is not a row, so the reply asks
@@ -11011,9 +11012,10 @@ def _fed_up_with(clean):
 # chat that has told the bot about one child under nine gets words for a child. Nothing here
 # claims a number, so it reads the same for a toddler and for a seven-year-old.
 OTHER_REPLIES_SMALL_CHILD = (
-    "A little one that upset is hard on everyone. What happens just before it starts?",
-    "That is a lot for a small child. Is it worse at a particular time of day?",
-    "Young children feel things hard and have no other way to say it yet. Does anything set it off?",
+    "Üzülen küçük bir çocuk herkese zor gelir. Başlamadan hemen önce ne oluyor?",
+    "Küçük bir çocuk için bu çok. Günün belirli bir saatinde daha mı kötü?",
+    "Küçük çocuklar duyguları yoğun yaşar ve henüz başka bir şekilde anlatamaz. Onu bir şey "
+    "tetikliyor mu?",
 )
 
 
@@ -12712,14 +12714,13 @@ THING_REPLIES = {
     # into a verb slot, because a captured phrase can be a gerund or a bare verb.
     "intention": (
         "{X}? Good thing to want. What's the bit you're least sure about?",
-        "Worth planning rather than rushing into: what would have to go right for you?",
-        "I'd say do it if the practical side works out. Want to work through what it would take?",
+        "Dalmadan planlamaya değer: senin için neyin yolunda gitmesi gerekir?",
+        "Pratik taraf tutarsa yap derdim. Neyi gerektireceğini birlikte dökelim mi?",
     ),
     "want": (
         "{X} \u2014 fair enough. What's stopped it happening so far?",
-        "Then start with the smallest version of it, not the whole thing. What would the first "
-        "step be?",
-        "Doable. Tell me the bit that feels hardest and we'll start there.",
+        "Öyleyse tamamıyla değil, en küçük hâliyle başla. İlk adım ne olurdu?",
+        "Yapılabilir. En zor gelen kısmı söyle, oradan başlayalım.",
     ),
     "keeps": (
         "{X} keeps happening \u2014 that's usually the routine rather than you. "
@@ -13349,13 +13350,13 @@ STANDING_WHAT_REPLIES = {
              "What is it that has been going on for a few days?"),
     "weeks": ("Weeks of what - has something been going on?",
               "Weeks of what, sorry? Tell me what it is and I can help.",
-              "What is it that has been going on for weeks?"),
-    "months": ("Months of what - what has been going on that long?",
-               "What is it that has been going on for months?",
-               "Months of what, sorry? What is it that has been going on?"),
-    "long": ("What has been going on that long?",
-             "How long of what, sorry - what is it that has been going on?",
-             "Tell me what it is that has been going on all this time."),
+              "Haftalardır süren şey ne?"),
+    "months": ("Neyin ayları — o kadar süredir ne oluyor?",
+               "Aylardır süren şey ne?",
+               "Neyin ayları, pardon? Ne oluyor?"),
+    "long": ("O kadar zamandır ne oluyor?",
+             "Neyin ne kadar süresi, pardon — ne oluyor?",
+             "Bunca zamandır ne olup bittiğini anlat."),
 }
 
 # How long is long enough to matter. A few days is watch-and-see; a few weeks is the point where
@@ -13365,33 +13366,32 @@ STANDING_REPLIES = {
     # Nothing here counts the days: the line may be "three days" or "since last night", and a
     # reply that says "a few days is" would be putting a number in their mouth.
     "days": (
-        "That's still early days — keep a note of when it's worse and give it a full week before "
-        "you think about a GP.",
-        "That's short enough to wait on. If it's the same this time next week, that's when it's "
-        "worth getting looked at.",
-        "Early days on its own is common enough. What would make it worth mentioning is it still "
-        "being there after a week.",
+        "Daha çok erken — ne zaman kötüleştiğini not et ve aile hekimini düşünmeden önce tam bir "
+        "hafta ver.",
+        "Beklemek için yeterince kısa. Gelecek hafta bu zamanlar aynıysa, işte o zaman baktırmaya "
+        "değer.",
+        "Yalnızca erken olması yeterince yaygın. Söylenmeye değer kılan, bir hafta sonra hâlâ orada "
+        "olması.",
     ),
     "weeks": (
-        "Weeks of it is the point where a GP is worth the trip, even if it turns out to be nothing.",
-        "Two or three weeks is long enough to stop waiting it out. Say how long it's been when you "
-        "book, because that's what moves it along.",
-        "Weeks is where it stops being bad luck and starts being worth a proper look.",
+        "Haftalarca sürmesi, bir şey çıkmasa bile aile hekimine gitmeye değdiği noktadır.",
+        "İki üç hafta, beklemeyi bırakmak için yeterince uzundur. Randevu alırken ne kadar sürdüğünü "
+        "söyle, çünkü işi ilerleten odur.",
+        "Haftalar, kötü şans olmaktan çıkıp düzgün bir bakışa değdiği yerdir.",
     ),
     "months": (
-        "Months is long enough that it deserves a proper look — ask for a longer appointment and "
-        "say how long it's been.",
-        "Months is usually where people stop mentioning it and just get on with it. Say the length "
-        "out loud in the appointment and ask what can be done about it.",
-        "Months of that is worth taking seriously rather than riding out.",
+        "Aylar, düzgün bir bakışı hak edecek kadar uzundur — daha uzun bir randevu iste ve ne kadar "
+        "sürdüğünü söyle.",
+        "Aylar, insanların ondan bahsetmeyi bırakıp öylece yaşadığı noktadır. Randevuda süreyi "
+        "yüksek sesle söyle ve ne yapılabileceğini sor.",
+        "Aylarca sürmesi, geçmesini beklemek yerine ciddiye alınmaya değer.",
     ),
     "long": (
-        "That long is worth a longer appointment, and saying exactly how long it's been: it changes "
-        "what they look at.",
-        "Years of putting up with it is a lot. Write the length down before you go in, or the "
-        "appointment is over in five minutes.",
-        "Carrying that for that long is tiring on its own, and it's fair to want it looked at "
-        "properly now.",
+        "Bu kadar uzun, daha uzun bir randevuya ve tam olarak ne kadar sürdüğünü söylemeye değer: "
+        "baktıkları şeyi değiştirir.",
+        "Yıllarca katlanmak çok. İçeri girmeden önce süreyi yaz, yoksa randevu beş dakikada biter.",
+        "Bunu bu kadar uzun taşımak başlı başına yorucudur ve artık düzgünce baktırmanı istemen "
+        "yerinde.",
     ),
 }
 
