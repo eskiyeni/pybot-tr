@@ -813,19 +813,19 @@ Türkçe dönüyor ("Dinliyorum — işe yarıyorsa daha fazlasını anlat.").
 | `compose/fallback_pools.py` | 0 (düzyazı yok) | — |
 
 **Sıradaki adım (tek komutla başlanır):**
-`python listbatch.py bot/memory/store_replies.py 0 40` → kalan
-`store_replies.py`, sonra `store_lines.py`, `tried.py`,
-`passing_the_time.py`; ardından `bot/knowledge/` büyük dosyaları.
+`python listbatch.py bot/memory/thread.py 0 30` → `thread.py`, sonra
+`the_years.py`, `onset.py`, `stands.py`, `opening.py`, `told.py` ve diğer
+küçük dosyalar; ardından `bot/knowledge/` büyük dosyaları.
 
-### Durum (2026-12-13 gece, `progress.py`)
+### Durum (2026-12-14 sabahı, `progress.py`)
 
 | Dizin | Dize | Türkçe | % |
 |---|---:|---:|---:|
 | `bot/knowledge` | 15.093 | 1.177 | 7,8% |
 | `bot/compose` | 3.937 | 3.222 | **81,8%** |
 | `bot/modules` | 1.633 | 1.271 | **77,8%** |
-| `bot/memory` | 1.253 | 158 | 12,6% |
-| **TOPLAM** | **21.922** | **5.830** | **26,6%** |
+| `bot/memory` | 1.233 | 459 | **37,2%** |
+| **TOPLAM** | **21.902** | **6.131** | **28,0%** |
 
 **`bot/compose/` bitti** — dizinde çevrilecek düzyazı kalmadı.
 
@@ -834,11 +834,27 @@ Türkçe dönüyor ("Dinliyorum — işe yarıyorsa daha fazlasını anlat.").
 `favourites.py` (3 dize — cümle `"Your favourite " + asked` biçiminde ve
 `asked` İngilizce isim taşıyor) ve `memory_store.py` (aynı gerekçe).
 
-**`bot/memory/` başladı:** `ack.py` (tamam), `warmth.py` (tamam),
-`store_replies.py` (büyük kısmı), `store_lines.py` (`RETRACT_SAY` ve
-ilgili cümleler). Kalanlar: `store_replies.py` (~95), `store_lines.py`
-(~89), `tried.py` (42), `passing_the_time.py` (41), `stuck.py` (37),
-`trips.py` (30) ve küçük dosyalar.
+**`bot/memory/` tamamlananlar:** `ack.py`, `warmth.py`, `store_replies.py`,
+`store_lines.py`, `tried.py`, `passing_the_time.py`, `stuck.py`, `trips.py`,
+`already.py`, `the_verdict.py`, `saving.py`, `repeat.py`, `household.py`.
+
+**Kalan küçük dosyalar (`bot/memory/`):** `thread.py` (21), `the_years.py`
+(20), `onset.py` (20), `stands.py` (18), `opening.py` (18), `told.py` (17),
+`setback.py` (15), `reject.py` (13), `their_feeling.py` (12), `size.py`
+(12), `plan.py` (12), `obstacle.py` (12), `limits.py` (11), `choice.py`
+(11) ve benzerleri.
+
+**Bilinçli bekletilenler (yer tutucu taşıyan dizeler):** `{who}`, `{thing}`,
+`{named}`, `{subj}`, `{obj}`, `{state}`, `{month}` gibi yer tutucuları olan
+havuzlar. Bunların bir kısmı çevrildi (bkz. `trips.py` ay notları,
+`tried.py` cinsiyet zamirleri); kalanlarda yer tutucunun İngilizce isim/
+sıfat taşıması cümleyi karıştırıyor.
+
+**Yapısal kalan iş — `store_replies.py`:** `_is_are(who)` ve `_eats(who)`
+İngilizce "is/are/eat/eats" üretiyor; bunlarla kurulan cümleler (aile
+bireyinin alerjisi/diyeti/yakınlığı) henüz çevrilmedi. Türkçede fiil uyumu
+olmadığı için cümleler doğrudan kurulmalı; `_RELATION_OWN` eşlemesi
+genişletilmeli.
 
 **Çözüldü (2026-12-13):** `chat.py` fıkra havuzu (`JOKES`, `SHORT_JOKES`,
 ~22 dize) İngilizce kelime oyunlarından arındırıldı. Yerine tamamen Türkçe,
