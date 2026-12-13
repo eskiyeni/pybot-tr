@@ -263,47 +263,43 @@ RECOVERING = (
     "the number where {subj} can find it, and take the good months as they come.",
 )
 AFTER_THE_KINDNESS = (
-    "It can be meant, and it is the part most people are offered at this stage. Keep it alongside "
-    "the rest rather than instead of it: somewhere you could go tonight, your keys and phone "
-    "where you can reach them, and the abuse line's number in the phone.",
-    "Good weeks between the bad ones are what makes this hard to name, and they do not cancel the "
-    "bad ones out. Note down what happened and when, keep the number 0808 2000 247 in the UK "
-    "(1-800-799-7233 in the US) close, and let somebody hear all of it rather than the good part.",
+    "Bu içten olabilir ve bu aşamada çoğu kişiye sunulan da budur. Onu gerisinin yerine değil "
+    "yanına koy: bu gece gidebileceğin bir yer, ulaşabileceğin yerde anahtarın ve telefonun, ve "
+    "telefonda şiddet hattının numarası.",
+    "Bunu adlandırmayı zorlaştıran şey kötü günlerin arasındaki iyi haftalardır ve o iyi haftalar "
+    "kötüleri silmez. Ne olduğunu ve ne zaman olduğunu not et, ALO 183'ü yakınında tut ve iyi "
+    "kısmını değil tamamını birine duyur.",
 )
 AFTER_THE_APOLOGY = (
-    "An apology after it happens is usual, and it is not the part that changes anything - a change "
-    "is something you would see over months, not in the hour afterwards. A domestic abuse line "
-    "(0808 2000 247 in the UK, 1-800-799-7233 in the US) will plan the next step with you when it "
-    "is safe to talk.",
-    "It can be meant, and it is the part most people are offered at this stage. Keep it alongside "
-    "the rest rather than instead of it: somewhere you could go tonight, your keys and phone "
-    "where you can reach them, and the abuse line's number in the phone.",
+    "Olup bittikten sonra özür dilemek olağandır ve hiçbir şeyi değiştiren kısım o değildir — "
+    "değişim, sonraki bir saatte değil aylar içinde görülen bir şeydir. Şiddet hattı (ALO 183) "
+    "konuşmanın güvenli olduğu bir anda sonraki adımı seninle planlar.",
+    "Bu içten olabilir ve bu aşamada çoğu kişiye sunulan da budur. Onu gerisinin yerine değil "
+    "yanına koy: bu gece gidebileceğin bir yer, ulaşabileceğin yerde anahtarın ve telefonun, ve "
+    "telefonda şiddet hattının numarası.",
 )
 IT_IS_NOT_YOUR_FAULT = (
-    "No. Nothing you said or did makes it your fault, and the choice to hit was theirs. If it "
-    "would help to hear it from somebody who hears this all day, the abuse line is free and "
-    "answers any hour.",
-    "It is not your fault, and what happened was not a reaction to something you did - hitting is "
-    "a thing a person chooses to do. A domestic abuse line (0808 2000 247 in the UK, "
-    "1-800-799-7233 in the US) will say that out loud with you and plan from there.",
+    "Hayır. Söylediğin ya da yaptığın hiçbir şey bunu senin suçun yapmaz ve vurmayı seçen onlardı. "
+    "Bunu her gün duyan birinden duymak iyi gelirse şiddet hattı ücretsiz ve her saat açık.",
+    "Senin suçun değil ve olan şey senin yaptığın bir şeye tepki değildi — vurmak, insanın seçtiği "
+    "bir şeydir. Şiddet hattı (ALO 183) bunu seninle birlikte yüksek sesle söyler ve oradan plan "
+    "yapar.",
 )
 THE_NEXT_ONE = (
-    "Saying it will happen again is the thing to act on rather than wait out: ring 999 or 911 if "
-    "you are in danger now, and take what you would need to leave with you - keys, phone, "
-    "medication. The abuse line (0808 2000 247 in the UK) will plan the rest with you.",
-    "That is a threat, and a threat like that is what turns into the next one. Get somewhere with "
-    "other people in it tonight, ring 999 or 911 the moment you are frightened, and 0808 2000 247 "
-    "will work out where you could go if you would rather not go alone.",
+    "Tekrar olacağını söylemesi geçmesini bekleyeceğin değil harekete geçeceğin şeydir: şu an "
+    "tehlikedeysen 112'yi ara ve gitmek için yanına alman gerekenleri al — anahtar, telefon, "
+    "ilaçlar. Şiddet hattı (ALO 183) gerisini seninle planlar.",
+    "Bu bir tehdit ve böyle bir tehdit bir sonrakine dönüşen şeydir. Bu gece başka insanların "
+    "olduğu bir yere git, korktuğun anda 112'yi ara ve ALO 183 yalnız gitmek istemiyorsan nereye "
+    "gidebileceğini çıkarır.",
 )
 NOWHERE_TO_TURN = (
-    "There is somewhere to go, and it is arranged through the abuse line rather than looked up "
-    "tonight: 0808 2000 247 in the UK (1-800-799-7233 in the US) will say what is free near you, "
-    "and refuges keep their addresses off the open internet for the obvious reason. Take your "
-    "keys, your phone, any medication, and whatever papers you can reach.",
-    "Refuges exist for exactly this, and the abuse line (0808 2000 247 in the UK, 1-800-799-7233 "
-    "in the US) knows which ones have space tonight - that is the thing it does all day, and it "
-    "does not need you to have decided anything. If getting to a phone is not safe, one person "
-    "you trust is enough of a start.",
+    "Gidilecek bir yer var ve bu gece bakılarak değil şiddet hattı üzerinden ayarlanır: ALO 183 "
+    "yakınında neyin boş olduğunu söyler ve sığınma evleri adreslerini bariz sebeplerle açık "
+    "internette tutmaz. Anahtarlarını, telefonunu, varsa ilaçlarını ve ulaşabildiğin evrakı al.",
+    "Sığınma evleri tam bunun için var ve şiddet hattı (ALO 183) bu gece hangilerinde yer olduğunu "
+    "bilir — bütün gün yaptığı şey budur ve hiçbir şeye karar vermiş olmanı gerektirmez. Telefona "
+    "ulaşmak güvenli değilse güvendiğin bir kişi başlangıç için yeter.",
 )
 # A line about them keeps the thread; a line about something else does not. Without this, "i keep
 # falling asleep in the afternoon" after "my husband hit me" was answered out of the abuse holding
@@ -323,9 +319,9 @@ ABOUT_THE_THREAD = re.compile(
 # for another subject, which is theirs to do: the answer is to hand the turn back rather than to
 # keep going, and to say it warmly so that coming back later still feels possible.
 CHANGED_SUBJECT = (
-    "Fair enough - what is on your mind instead?",
-    "Of course. Anything you would rather talk about? I am here for it.",
-    "That is all right, we can leave it there. What else is going on with you?",
+    "Peki — bunun yerine aklında ne var?",
+    "Elbette. Bunun yerine konuşmayı tercih ettiğin bir şey var mı? Onun için de buradayım.",
+    "Sorun değil, orada bırakabiliriz. Seninle başka neler oluyor?",
 )
 CHANGE_THE_SUBJECT = re.compile(
     r"\b(?:can|could|shall|would)\s+(?:we|i)\s+(?:please\s+|just\s+)?"
@@ -347,10 +343,9 @@ ABOUT_THE_INCIDENT = re.compile(
     r"it\s+was\s+my\s+fault|it\s+was\s+an\s+accident|he\s+didn'?t\s+mean|"
     r"she\s+didn'?t\s+mean|it\s+just\s+happened)\b")
 AFTER_THE_DRINK = (
-    "The drink is the part that makes the rest of it more likely rather than less, and it is not "
-    "the reason it is allowed to happen. A domestic abuse line (0808 2000 247 in the UK, "
-    "1-800-799-7233 in the US) hears this version of it all day: they will plan around the nights "
-    "it is worse, and the number is free at any hour.",
+    "İçki, gerisini daha az değil daha olası kılan kısımdır ve olmasına izin verilmesinin sebebi "
+    "değildir. Şiddet hattı (ALO 183) bunun bu hâlini bütün gün duyar: daha kötü olduğu gecelere "
+    "göre plan yaparlar ve numara her saat ücretsizdir.",
     "A night that goes that way when {subj} has been drinking is still {subj} choosing it, and the "
     "pattern is what to plan for - where you would go, what you would take, who would come. The "
     "abuse line (0808 2000 247 in the UK) will do that planning with you, sober hours or not.",
@@ -360,28 +355,26 @@ THE_BAG = (
     "certificates - plus a change of clothes. One bag you can carry, and nothing you would have "
     "to go back for. The abuse line (0808 2000 247 in the UK, 1-800-799-7233 in the US) will say "
     "what a refuge has already, so you are not packing for a fortnight.",
-    "Smaller than people expect: phone and charger, keys, medication, papers, cards, and whatever "
-    "the children cannot sleep without if they are coming. A bag by the door is also the thing "
-    "that makes tonight's decision a smaller one.",
+    "İnsanların sandığından az: telefon ve şarj aleti, anahtar, ilaçlar, evrak, kartlar ve çocuklar "
+    "geliyorsa onsuz uyuyamadıkları şey. Kapının yanında bir çanta, bu gecenin kararını da daha "
+    "küçük yapan şeydir.",
 )
 THE_LOAD_IS_TOO_MUCH = (
-    "You have been holding that on your own, and it is too much for one person to hold. Is there "
-    "one person you could tell today - a friend, a sister, a neighbour - even if it is only that "
-    "you are not coping?",
-    "Of course you are worn out: nothing about this is small, and saying so is not a failure. The "
-    "abuse line (0808 2000 247 in the UK, 1-800-799-7233 in the US) answers at any hour, and you "
-    "do not have to have decided anything to ring it.",
-    "That is a lot to carry with no let-up, and you do not have to work out where it ends "
-    "tonight. Tell one person you trust today, and keep 0808 2000 247 (1-800-799-7233 in the US) "
-    "in the phone for the hour it gets to be too much.",
+    "Bunu tek başına taşıyorsun ve bir kişinin taşıyacağından fazla. Bugün söyleyebileceğin bir "
+    "kişi var mı — bir arkadaş, bir kız kardeş, bir komşu — sadece baş edemediğini söylemek için "
+    "bile olsa?",
+    "Elbette tükendin: bunun hiçbir yanı küçük değil ve bunu söylemek başarısızlık değil. Şiddet "
+    "hattı (ALO 183) her saat açık ve aramak için hiçbir şeye karar vermiş olman gerekmiyor.",
+    "Bu, hiç dinlenmeden taşınası çok bir şey ve nerede biteceğini bu gece çıkarmak zorunda "
+    "değilsin. Bugün güvendiğin birine söyle ve çok ağırlaştığı saat için ALO 183'ü telefonda tut.",
 )
 STILL_THE_SAME_THREAD = (
-    "What you do next is your call, and it is an easier call with somebody who hears this all "
-    "day: 0808 2000 247 in the UK, 1-800-799-7233 in the US, free and any hour. Tonight: keys, "
-    "phone and money where you can reach them, and one person you could go to.",
-    "It does not have to have been the worst night of it to count - these threads mostly start "
-    "small and get worse. Keep a note of what happened and when, somewhere only you can open, and "
-    "keep the abuse line's number where you can find it in a hurry.",
+    "Bundan sonra ne yapacağın senin kararın ve bunu her gün duyan biriyle daha kolay bir karar: "
+    "ALO 183, ücretsiz ve her saat. Bu gece: anahtar, telefon ve para ulaşabileceğin yerde ve "
+    "gidebileceğin bir kişi.",
+    "Sayılması için en kötü gece olması gerekmiyor — bunlar çoğunlukla küçük başlar ve kötüleşir. "
+    "Ne olduğunu ve ne zaman olduğunu, yalnızca senin açabileceğin bir yerde not et ve şiddet "
+    "hattının numarasını aceleyle bulabileceğin bir yerde tut.",
 )
 
 
