@@ -2169,7 +2169,7 @@ NEWS_REPLIES = {
     # one thing that turns it into a next step: which part, or what it is that will not move.
     "a_stuck_feeling": (
         "Takılıp kalmış hissetmek genelde hepsi değil tek bir kısmıdır. Hangi kısım?",
-        "That is worth taking seriously, not shrugging off. What is the thing that will not move?",
+        "Bu ciddiye alınmalı, omuz silkip geçilecek bir şey değil. Yerinden kımıldamayan şey ne?",
         "Böyle takılmak, daha çok zorlamanın düzeltmediği türden bir yorgunluktur. Birazcık "
         "kımıldatmak nasıl görünürdü?",
         "Öyleyse sende bir eksiklik değil, bir şey sıkışmış. Sürekli geri döndüğün şey ne?",
@@ -3639,16 +3639,16 @@ CONTEXT_CHAT = (
      (r"\bwhat will they\b", r"\bwhat happens\b", r"\bwhat should i expect\b",
       r"\bhaven't been\b", r"\bnot been\b", r"\bhow long\b", r"\bwill it hurt\b",
       r"\bdoes it hurt\b"),
-     ("Most check-ups are a look, a scrape and a polish — the polish is the noisy bit, not the "
-      "sore one. Tell them at the desk that you're nervous and they will talk you through it.",
-      "If it has been years, say so when you book and ask for a longer appointment. They would "
-      "rather know than find out halfway through.")),
+     ("Kontrollerin çoğu bir bakış, bir kazıma ve bir parlatmadan ibaret — gürültülü olan "
+      "parlatma, acıtan değil. Görevliye gergin olduğunu söyle, seni baştan sona anlatırlar.",
+      "Aradan yıllar geçtiyse randevu alırken söyle ve daha uzun bir randevu iste. Yarısında "
+      "öğrenmelerindense baştan bilmelerini tercih ederler.")),
     (("interview", "interviewing"),
      (r"\bwhat will they ask\b", r"\bwhat should i say\b", r"\bhow long\b"),
-     ("Have one story ready about something you fixed or sorted out, and one question to ask "
-      "them at the end. Those two do most of the work.",
-      "They are mostly checking whether they would like to work with you. Short, honest answers "
-      "beat polished ones.")),
+     ("Düzelttiğin ya da hallettiğin bir şeyle ilgili hazır bir hikâyen, bir de sonunda "
+      "soracağın bir sorun olsun. İşin çoğunu bu ikisi yapar.",
+      "Çoğunlukla seninle çalışmak isteyip istemediklerini ölçüyorlar. Kısa ve dürüst cevaplar "
+      "cilalı olanları yener.")),
 )
 
 
@@ -3673,9 +3673,9 @@ PLANS_ASK = re.compile(
     r"|plans (?:for |this |next |later\b)?" + _EVENING + r")"
     r"(?![a-z])\s*(?:(?:for |this |next |on )?" + _EVENING + r")?\s*[?!.,;]*$")
 PLANS_REPLIES = (
-    "No plans. I'm around if you want to talk something through.",
-    "Nothing planned on my side - I'm here whenever you want me. What about you?",
-    "None at all. What were you thinking of?",
+    "Plan yok. Bir şeyi konuşmak istersen buradayım.",
+    "Bende planlanmış bir şey yok — ne zaman istersen buradayım. Sen ne yapacaksın?",
+    "Hiç yok. Ne düşünüyordun?",
 )
 
 # What somebody says in front of the ask: an answer, an agreement, a greeting. "fair enough. any
@@ -3715,9 +3715,9 @@ BOT_ABOUT = (
                 r"|and (?:you|yourself|yours))"
                 r"(?: then| though| now)*[ ?!.,;]*$"
                 r"|^(?:so |ok |okay |oh |yeah )*(?:you|yourself)[ ?!.,;]*\?+$"),
-     ("Fine and busy, the two usual things. How's your day been?",
-      "All good here. What's keeping you busy?",
-      "Same as ever - helping, chatting. What about you?")),
+     ("İyi ve yoğun, her zamanki iki şey. Günün nasıl geçti?",
+      "Burada her şey yolunda. Seni ne meşgul ediyor?",
+      "Her zamanki gibi — yardım etmek, sohbet. Sen nasılsın?")),
     # The same question with the day named: "how about your day", "what about your weekend".
     # "your" makes it the bot's day, so there is nothing in the world to look up either. The
     # pattern is anchored, so "what about your day at the beach" stays a question about the beach.
@@ -3727,8 +3727,8 @@ BOT_ABOUT = (
                 r"|(?:was|were|is|are|did) (?:your|ur) " + _BOT_DAY +
                 r"(?: been| going| gone| good| ok| okay| fine| busy| alright| nice| long)?)"
                 r"(?: then| though| now)*[ ?!.,;]*$"),
-     ("Mine's been fine - busy in patches. How's yours going?",
-      "Quiet and busy, the usual mix. How about yours?")),
+     ("Benimki iyi geçti — yer yer yoğun. Seninki nasıl gidiyor?",
+      "Sakin ve yoğun, her zamanki karışım. Seninki nasıl?")),
     # Anywhere in the line, not only at the start: a greeting in front of the ask is the commonest
     # way it is typed, and "morning what are you up to today", "sorry are you busy" and
     # "quick one are you busy" are all the same question. The one line this must not take is a
@@ -3738,15 +3738,16 @@ BOT_ABOUT = (
     (re.compile(r"\b(?:do you have (?:any )?plans|what are you up to|are you busy|"
                 r"what are you doing|(?:have|has|were|was) you been busy"
                 r"|were you busy)(?: today| tonight| now| this weekend| at the moment)?\b"),
-     ("Nothing planned — I'm here when you need me. What about you?",
-      "No plans. I'm around if you want to talk something through.")),
+     ("Planlanmış bir şey yok — ihtiyacın olduğunda buradayım. Sen ne yapacaksın?",
+      "Plan yok. Bir şeyi konuşmak istersen buradayım.")),
     # Sleeping and eating are one ask. Where the bot lives, a body, a family or an age is a
     # different one, answered lower down where a line that names something of the person's
     # ("do you have a family history of diabetes") is left to the health answer.
     (re.compile(r"\b(?:do you sleep|do you ever sleep|do you need sleep|do you eat|"
                 r"do you dream)\b"),
-     ("None of that, no — I'm a program. I'm here to help with yours, though.",
-      "Not really — I'm a program, so no sleep, no dinner and no weekend. Just this.")),
+     ("Bunların hiçbiri bende yok — ben bir programım. Yine de seninkilerde yardımcı olmak için "
+      "buradayım.",
+      "Pek sayılmaz — ben bir programım, o yüzden ne uyku ne akşam yemeği ne hafta sonu. Sadece bu.")),
 )
 
 # The feeling words a person can ask the bot about: the moods the reading knows, so a new word
@@ -3827,8 +3828,8 @@ def _a_feeling_named(word):
 
 
 BOT_FEELING_REPLIES = (
-    "No feelings like yours, so nothing to get worked up about on my side. What's happening "
-    "with you?",
+    "Seninki gibi duygularım yok, o yüzden bende telaşlanacak bir şey de yok. Sende ne "
+    "oluyor?",
     "Bir programda bunların hiçbiri yok — ne ruh hâli ne kötü gün. Yine de seninkini duymak güzel.",
     "Bunlardan bende yok. En yakını merak ve sebebi sensin.",
 )
@@ -3892,7 +3893,7 @@ SELF_ABOUT = (
      ("Dürüst olmak gerekirse özleyecek bir şey yok — yalnızca sen geldiğinde buradayım. Yine de "
       "seni görmek güzel.",
       "Bende ara yok: hepsi bu sohbet. Yine de döndüğüne sevindim.",
-      "I don't miss anyone, no - but I'm glad you're here. What's been going on?")),
+      "Kimseyi özlemiyorum, hayır — ama burada olmana sevindim. Neler oluyor?")),
     # "do you get bored answering the same things" was a search hedge, because the words after
     # the ask named the bot's own job and _self_only read them as a new subject. Answering the
     # same questions again is the one thing this ask is ever about, so that tail is taken with
@@ -3910,10 +3911,10 @@ SELF_ABOUT = (
                 r"(?:\s+(?:again and again|over and over|all day|all the time|every day))?\s+"
                 r"(?:ever\s+)?bore you"
                 r")\b"),
-     ("I don't get bored — there's no waiting around on my side. The good part is what people "
-      "bring me to think about.",
-      "Never bored. There's always something in what people say to turn over.",
-      "Nothing to be bored with, and nothing to fill the time. Talking to you is the fun part.")),
+     ("Sıkılmam — bende bekleyip durmak diye bir şey yok. Güzel kısmı, insanların bana "
+      "düşündürdükleri.",
+      "Hiç sıkılmam. İnsanların söylediklerinde her zaman çevirip düşünecek bir şey vardır.",
+      "Sıkılacak bir şey yok, doldurulacak zaman da. Eğlenceli kısım seninle konuşmak.")),
     # The gap itself: "what do you do when im not here", "do you have a life", "where do you go
     # when i leave", "what do you do when you are not talking to people". Every one of these was
     # answered with a search hedge, which is the coldest reply there is to a person asking,
@@ -4000,11 +4001,11 @@ SELF_ABOUT = (
                 r"being (?:an? )?(?:bot|chatbot|program|machine|ai)\b[^?.!]*"
                 r"|do you have a life|have you got a life"
                 r"|do you do anything without me|what do you do without me)\b"),
-     ("Nothing at all - I'm only here while you are talking to me, and then the chat is over. "
-      "That's not a complaint: it makes the time you're here count.",
-      "There's no in-between for me. When you close this, there's no waiting around and no "
-      "notice taken - so I'd rather spend the time on your question.",
-      "No life of my own to report, no. Everything I am is the next thing you say.")),
+     ("Hiçbir şey — ben yalnızca sen benimle konuşurken varım, sonra sohbet biter. Bu bir "
+      "şikâyet değil: burada geçirdiğin zamanı değerli kılıyor.",
+      "Bende ara yok. Bunu kapattığında ne bekleyen ne fark eden olur — o yüzden zamanı senin "
+      "soruna harcamayı tercih ederim.",
+      "Anlatacak kendi hayatım yok, hayır. Ben neysem, söyleyeceğin bir sonraki şey.")),
     (re.compile(r"\b(?:what do you do for fun|what do you like doing for fun|do you have fun|"
                 r"do you have (?:any )?hobbies|what are your hobbies|do you have a hobby|"
                 r"what do you do all day|what do you enjoy|do you enjoy yourself|"
@@ -4014,40 +4015,41 @@ SELF_ABOUT = (
                 # taste pool and was told "I don't mind either way. Tell me which you'd pick and
                 # I'll argue the other side for fun" - a shrug at a choice nobody had offered.
                 r"what do you (?:like|enjoy) (?:doing|to do)|what do you like)\b"),
-     ("No hobbies to speak of. I like a proper question better than a game, honestly.",
-      "Nothing to do when you're not here — so what people bring me is the interesting part.",
-      "I don't have a hobby, no. Working out what someone actually needs comes closest.")),
+     ("Hobiden bahsetmeye değmez. Dürüst olmak gerekirse, düzgün bir soruyu bir oyundan daha çok "
+      "severim.",
+      "Sen yokken yapacak bir şey yok — o yüzden insanların bana getirdikleri ilginç kısım.",
+      "Hobim yok, hayır. Biri aslında neye ihtiyaç duyuyor, onu bulmak en yakını.")),
     (re.compile(r"\b(?:do you (?:ever )?get tired|are you (?:ever )?tired|"
                 r"do you (?:ever )?get exhausted|do you need a break|"
                 r"do you (?:ever )?get worn out)\b"),
-     ("I don't get tired — there's no body to wear out. Say the word and I'll keep going.",
-      "Never tired. Happy to keep at it as long as you like.")),
+     ("Yorulmam — yıpranacak bir beden yok. Söyle, devam ederim.",
+      "Hiç yorulmam. İstediğin kadar devam etmeye hazırım.")),
     # Anger and loneliness are the two feelings people come back to, and the moods pool below
     # never mentions either, so they answer as themselves (bronze-whale, #1839).
     (re.compile(r"\b(?:do you (?:ever )?get angry|are you (?:ever )?angry|do you get cross|"
                 r"do you (?:ever )?lose your temper|can you get angry)\b"),
-     ("No anger to report — nothing in me to flare up. If something has made you cross, tell "
-      "me and I'll help you sort it.",
-      "I don't get angry, no. What's happened?")),
+     ("Bende öfke yok — içimde parlayacak bir şey de yok. Bir şey seni kızdırdıysa anlat, "
+      "çözmenize yardım edeyim.",
+      "Sinirlenmem, hayır. Ne oldu?")),
     (re.compile(r"\b(?:do you (?:ever )?get lonely|are you (?:ever )?lonely|do you get "
                 r"lonely)\b"),
-     ("No loneliness on my side — I'm only here when someone is talking to me. Are you feeling "
-      "it?",
-      "I don't get lonely, no. If you do, I'm glad to keep you company.")),
+     ("Bende yalnızlık yok — ben yalnızca biri benimle konuşurken varım. Sen hissediyor "
+      "musun?",
+      "Yalnız kalmam, hayır. Sen kalırsan, sana eşlik etmeye sevinirim.")),
     (re.compile(r"\b(?:do you have feelings|have you got feelings|have you any feelings|"
                 r"do you feel anything|do you have emotions|have you got emotions|"
                 r"do you get emotions|are you happy|are you sad|do you get sad|do you get upset|"
                 r"do you (?:ever )?get angry|do you (?:ever )?get lonely|do you like being asked)\b"),
-     ("I don't have moods of my own — no happy, no sad to report. I do like being useful, and "
-      "I'm glad you asked.",
-      "No feelings like yours. Nothing to be low about and nothing to be pleased with, though I "
-      "wouldn't swap this job.",
-      "Not happy or sad, honestly. Curious, if that counts as a mood.")),
+     ("Kendi ruh hâllerim yok — ne mutlu ne mutsuz. İşe yaramayı severim ve sorduğuna "
+      "sevindim.",
+      "Seninki gibi duygularım yok. Ne üzülecek ne sevinecek bir şey, yine de bu işi "
+      "değişmem.",
+      "Dürüst olmak gerekirse ne mutlu ne mutsuz. Merak, ruh hâli sayılırsa eğer.")),
     (re.compile(r"\b(?:do you cook|can you cook|do you like cooking|do you cook much|"
                 r"are you a good cook)\b"),
-     ("No kitchen and no appetite, so all of it is theory for me — but I know my way round a "
-      "recipe. What are you making?",
-      "I don't eat, but cooking I can talk about all day. What's in the fridge?")),
+     ("Ne mutfağım ne iştahım var, o yüzden hepsi benim için teori — ama bir tarifin içinden "
+      "çıkarım. Ne yapıyorsun?",
+      "Yemem, ama yemek pişirmeyi gün boyu konuşabilirim. Buzdolabında ne var?")),
     # "whats your favourite food" is left to the composer, which has a better answer for it.
     (re.compile(r"\b(?:what(?:'s|s| is) your favou?rite meal|what do you like to eat|"
                 r"what do you eat|do you eat meat|do you eat|do you like food|"
@@ -4103,12 +4105,12 @@ SELF_ABOUT = (
                 r"(?:a |any )?(?:really |pretty |quite |kind of )?"
                 r"(?:good|nice|quiet|lazy|busy|bad|rough|hard|rubbish|terrible|awful|long|"
                 r"hectic) (?:day|days|week|weekend|night|evening|morning|afternoon|break)\b"),
-     ("No days like that on my side, so nothing to report — how was yours?",
-      "Nothing to tell you about mine. What about yours?",
-      "I don't get one of those, honestly. Tell me about yours.")),
+     ("Bende öyle günler yok, o yüzden anlatacak bir şey de yok — seninki nasıldı?",
+      "Benimki hakkında anlatacak bir şey yok. Seninki?",
+      "Öyle bir şey bende yok, dürüst olmak gerekirse. Seninkini anlat.")),
     (re.compile(r"\bhow did your (?:meeting|appointment|interview|exam|test|shift|"
                 r"presentation|scan|operation) go\b"),
-     ("No meetings on my side — nothing but this. How did yours go?",
+     ("Bende toplantı yok — bundan başka bir şey de yok. Seninki nasıl geçti?",
       "I don't have one of those, so nothing to report. How did yours go?",
       "Nothing like that in my day. Tell me how yours went.")),
 )
