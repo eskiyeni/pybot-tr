@@ -255,53 +255,51 @@ VISIT_PACKING = (
 )
 # A visit for a meal has one thing to bring, and it is not a waterproof.
 VISIT_PACKING_FOR_A_MEAL = (
-    "take a bottle and something for after - a pudding, cheese and biscuits, or a box of chocolates "
-    "- so you are not competing for their oven. Ask what they are cooking, then bring the thing "
-    "that goes with it.",
-    "a bottle for the table and something for after, and ask what they are cooking so what you "
-    "bring goes with it rather than fighting for the oven.",
+    "bir şişe ve ardından yenecek bir şey götür — bir tatlı, peynir ve kraker ya da bir kutu "
+    "çikolata — böylece onların fırını için yarışmazsın. Ne pişirdiklerini sor, sonra ona uyan "
+    "şeyi götür.",
+    "masa için bir şişe ve sonrası için bir şey; ne pişirdiklerini sor ki getirdiğin şey fırın "
+    "için yarışmak yerine onlara uysun.",
 )
 # A visit to somebody with a new baby is its own kind of visit, and the list is not a bottle for
 # the table: what they need is a meal they do not have to cook, and a visit that does not outstay.
 VISIT_PACKING_FOR_A_BABY = (
-    "nothing for the baby - they have more than they can use. Take food: a meal for the freezer "
-    "or something for lunch, and keep the visit to an hour unless they ask you to stay.",
-    "what a house with a new baby wants is a cooked meal and short visits, so take dinner in a "
-    "dish you do not want back, and ask before you hold the baby.",
+    "bebek için hiçbir şey — kullanabileceklerinden fazlası var. Yemek götür: dondurucu için "
+    "bir yemek ya da öğle yemeği için bir şey; kalmak istemedikçe ziyareti bir saatte tut.",
+    "yeni bebekli bir evin istediği pişmiş bir yemek ve kısa ziyaretlerdir; o yüzden yemeği geri "
+    "istemeyeceğin bir kapta götür ve bebeği kucağına almadan önce sor.",
 )
 # How long to stay is the question a visit brings, and the answer is about family rather than
 # about hotels: "how long should we stay" after "we are going to my in laws" was a search hedge.
 A_STAY_LENGTH = re.compile(r"\bhow (?:long|many (?:nights|days)) (?:should|shall|do|would|will) "
                           r"(?:we|i) (?:stay|stop|be there|go for)\b", re.I)
 VISIT_HOW_LONG = (
-    "two nights is the sweet spot for family - long enough to settle in, short enough that you "
-    "are missed.",
-    "one night the first time, two if it is a long drive. Leave while everyone is still enjoying "
-    "it rather than when the conversation has run out.",
-    "a weekend is plenty unless there is something on: arrive Saturday, go home Monday, and say "
-    "when you are leaving before you get there.",
+    "aile için iki gece tam kararıdır — yerleşmeye yetecek kadar uzun, özlenecek kadar kısa.",
+    "ilk seferde bir gece, yol uzunsa iki. Sohbet tükenince değil, herkes hâlâ keyif alırken "
+    "kalk.",
+    "bir hafta sonu yeter, özel bir şey yoksa: cumartesi var, pazartesi dön; ve ayrılacağın "
+    "zamanı oraya varmadan söyle.",
 )
 # How long a visit lasts is a different question from how long a holiday lasts: nobody goes to
 # their in-laws for the beach days. "we are going to my in-laws for a week" was answered "A week
 # gives you time for the beach days and a couple of trips out without rushing." - the week note
 # for a coast - because the visit reading left the length to the holiday notes.
 VISIT_A_WEEK = (
-    "a week with family is a long visit: agree the leaving day before you go, and keep an "
-    "afternoon or two that are just yours.",
-    "a week is plenty to be in somebody else's house - say when you are leaving, and plan one day "
-    "of it that is just yours.",
+    "aileyle bir hafta uzun bir ziyarettir: gitmeden dönüş gününde anlaş, ve yalnızca sana ait bir "
+    "iki öğleden sonra bırak.",
+    "bir hafta başkasının evinde olmak için fazlasıyla yeter — ne zaman ayrılacağını söyle ve "
+    "yalnızca sana ait bir gün planla.",
 )
 VISIT_A_FEW_DAYS = (
-    "a night or two is the easy length for a visit: enough to catch up, short enough that nobody "
-    "is hosting for too long.",
-    "one or two nights is right for family: bring something for the table, and leave while you "
-    "are both still enjoying it.",
+    "bir iki gece ziyaret için kolay uzunluktur: yetişmeye yeter, kimse fazla uzun ev sahipliği "
+    "yapmayacak kadar kısa.",
+    "aile için bir iki gece doğrudur: masa için bir şey götür, ve ikiniz de hâlâ keyif alırken "
+    "kalk.",
 )
 VISIT_A_WEEKEND = (
-    "a weekend is the classic visit - one evening together, one day out, and home before the week "
-    "starts.",
-    "the weekend is enough for most visits: Friday night to Sunday afternoon, and say on the "
-    "Friday when you are heading back.",
+    "hafta sonu klasik ziyarettir — birlikte bir akşam, bir gün gezme, ve hafta başlamadan evde.",
+    "hafta sonu çoğu ziyarete yeter: cuma akşamından pazar öğleden sonraya; ve cuma günü ne zaman "
+    "döneceğini söyle.",
 )
 A_MEAL = re.compile(r"\b(?:dinner|lunch|tea|supper|brunch|barbecue|bbq|roast)\b", re.I)
 A_NEW_BABY = re.compile(r"\b(?:new\s?born|new baby|just had a (?:baby|girl|boy)|had a baby|"
@@ -348,18 +346,18 @@ THE_LENGTH_ASK = re.compile(
 # What a friend says when the plan has no length on it: the question back, and the one reason the
 # nights matter first. Nothing about the place or the month - the chat may have said neither.
 THE_LENGTH_NOT_SAID = (
-    "You haven't said how long - how many nights are you thinking?",
-    "Nothing said about how long yet - how many nights are you thinking?",
-    "How many nights are you thinking? The plan hasn't got the length on it yet.",
+    "Ne kadar süreceğini söylemedin — kaç gece düşünüyorsun?",
+    "Süre hakkında henüz bir şey söylenmedi — kaç gece düşünüyorsun?",
+    "Kaç gece düşünüyorsun? Planda süre henüz yok.",
 )
 THE_LENGTH_NOT_SAID_NAMED = (
-    "You haven't said how long - how many nights are you thinking for {named}?",
-    "How many nights are you thinking for {named}? Nothing said about that yet.",
+    "Ne kadar süreceğini söylemedin — {named} için kaç gece düşünüyorsun?",
+    "{named} için kaç gece düşünüyorsun? Bu konuda henüz bir şey söylenmedi.",
 )
 THE_NIGHTS_FIRST = (
-    "The nights decide what you can book, so it's worth settling that first.",
-    "Once the nights are fixed the place to stay and the packing both follow.",
-    "Get the nights settled and the rest of it falls into place.",
+    "Ne rezervasyon yapabileceğini geceler belirler, o yüzden önce onu netleştirmeye değer.",
+    "Geceler sabitlenince kalacak yer de bavul da arkasından gelir.",
+    "Geceleri netleştir, gerisi yerine oturur.",
 )
 
 # The mode a journey question names, in the words this module answers a detail with.
@@ -377,24 +375,22 @@ BUSY = ("april", "may", "june", "september", "october")
 QUIET = ("november", "december", "january", "february", "march")
 
 PEAK_NOTES = (
-    "{month} is the busiest, priciest few weeks of the year, so book the place to stay now.",
-    "{month} takes the school holidays, so the prices only go one way - book soon.",
-    "that is the height of the season: book the place to stay now, and expect slow roads on the "
-    "way down.",
+    "yılın en kalabalık, en pahalı birkaç haftası bu, o yüzden kalacak yeri şimdi ayarla.",
+    "okulların tatil olduğu dönem bu, o yüzden fiyatlar tek yöne gider — erken ayarla.",
+    "sezonun tam zirvesi: kalacak yeri şimdi ayarla ve yolda trafik olmasını bekle.",
 )
 # The same season, once the place to stay is already booked: what is left to do about it.
 PEAK_BOOKED_NOTES = (
-    "at the height of the season the popular places fill up, so book the big days out now too.",
-    "that is the busiest few weeks of the year, so get the days out booked now as well.",
+    "sezonun zirvesinde popüler yerler dolar, o yüzden büyük günlerin yerini de şimdi ayarla.",
+    "yılın en kalabalık birkaç haftası bu, o yüzden günlerin yerini de şimdi ayarla.",
 )
 BUSY_NOTES = (
-    "it misses the worst of it: cheaper and calmer than August, and the weather is usually "
-    "decent.",
-    "you have timed it well - {month} is quieter and cheaper than the school holidays.",
+    "en kötüsünü atlatıyorsun: ağustostan daha ucuz ve daha sakin, hava da genelde fena değil.",
+    "zamanlaman iyi — okullar tatil olduğu dönemden daha sakin ve daha ucuz.",
 )
 QUIET_NOTES = (
-    "that is out of season, so it will be quiet and cheap, and dark by half four.",
-    "out of season: quiet, cheap, and short days.",
+    "sezon dışı, o yüzden sakin ve ucuz olacak, ama dört buçukta hava kararır.",
+    "sezon dışı: sakin, ucuz ve kısa günler.",
 )
 # The quiet half of the year is quiet only where the season says so. Lanzarote in January is the
 # winter sun people fly for, and the knowledge base's own month picks name it: told "out of season,
@@ -1317,30 +1313,30 @@ STAY_WITHOUT_A_CARD = (
     "wherever you are eating for two - then check the recent reviews for noise.",
 )
 EAT_WITHOUT_A_TOWN = (
-    "Where are you off to? With a town I can point you at an end of it. Without one: set a budget "
-    "a head and how far you will walk, then pick the shortest menu - a short one usually means "
-    "the kitchen is cooking it fresh.",
-    "Tell me the town and I will narrow it down. Failing that: a short menu, and the place that "
-    "is busy at six rather than the one with photos of the food outside.",
+    "Nereye gidiyorsun? Bir kasaba söylersen sana bir ucunu gösterebilirim. Söylemezsen: kişi "
+    "başına bir bütçe ve ne kadar yürüyeceğini belirle, sonra en kısa menüyü seç — kısa menü "
+    "genellikle mutfağın taze pişirdiği anlamına gelir.",
+    "Kasabayı söyle, daraltayım. Olmazsa: kısa bir menü, ve saat altıda kalabalık olan yer, "
+    "dışarıda yemeğinin fotoğrafı olan yer değil.",
 )
 # The same advice with no question in it, for the turn where the bot's own question is still on
 # the table: a second question in a row is the bot interviewing itself, and the advice stands on
 # its own.
 EAT_ADVICE = (
-    "Set a budget per head and how far you will walk, then pick the shortest menu - a short one "
-    "usually means the kitchen is cooking it fresh, and the place with people in it at six beats "
-    "the one with photos of the food outside.",
+    "Kişi başına bir bütçe ve ne kadar yürüyeceğini belirle, sonra en kısa menüyü seç — kısa "
+    "menü genellikle mutfağın taze pişirdiği anlamına gelir; saat altıda insanı olan yer de "
+    "dışarıda yemeğinin fotoğrafı olan yeri yener.",
 )
 STAY_ADVICE = (
-    "Go by the area rather than the stars: near the station if it is one night, near where you "
-    "will spend the evening if it is two, and read reviews from this year rather than the rating.",
+    "Yıldızlara değil semte bak: bir geceyse istasyona yakın, iki geceyse akşamı geçireceğin "
+    "yere yakın; ve puana değil bu yılın yorumlarına bak.",
 )
 STAY_WITHOUT_A_TOWN = (
-    "Where will you be? With a town I can say which area to look in. Without one: near the "
-    "station if it is one night, near where you will eat if it is two, and reviews from this year "
-    "rather than the star rating.",
-    "Tell me where and I will point at an end of it. Failing that: go by the area rather than the "
-    "hotel - the station for one night, the evening's end of town for two.",
+    "Nerede olacaksın? Bir kasaba söylersen hangi semte bakacağını söyleyebilirim. Söylemezsen: "
+    "bir geceyse istasyona yakın, iki geceyse yemek yiyeceğin yere yakın; ve yıldız puanına "
+    "değil bu yılın yorumlarına bak.",
+    "Yeri söyle, sana bir ucunu göstereyim. Olmazsa: otele değil semte bak — bir gece için "
+    "istasyon, iki gece için şehrin akşam tarafı.",
 )
 
 
@@ -1682,7 +1678,7 @@ def _a_new_trip(line, trip, memory):
     if note:
         return said + note
     if booked:
-        return said + "Get the big days out booked now too, and you can take the rest as it comes."
+        return said + "Büyük günlerin yerini de şimdi ayarla, gerisini geldikçe halledersin."
     if not month and day:
         # The day is in the reply already ("A brthday party on Saturday, lovely."), so there is
         # nothing to ask about when it is and nothing to add for a thing we have no notes on.
