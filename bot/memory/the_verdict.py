@@ -181,72 +181,68 @@ MY_MAN = re.compile(r"\b(?:my|our|her|his|their)\s+(?:man|bloke|guy|fella|chap)\
 # What to do with a price on a job: the same three things every time, and the bot can judge the
 # figure itself once it is told.
 TRADE_REPLIES = (
-    "Get it in writing, with the parts and the labour apart, and one more quote before you say "
-    "yes - two prices is the whole trick. Tell me the figure and I'll say whether it's in the "
-    "usual range for the job.",
-    "Ask what the cheapest version is that would still fix it, and what happens if it turns out to "
-    "be something else once it's open. Put the figure to me and I'll tell you whether it's the "
-    "going rate.",
-    "Then ask for it in writing and price the job two ways - the whole lot, and the least that "
-    "would get you through the year. If you give me the number I'll say whether it's fair.",
+    "Yazılı al; parça ve işçilik ayrı ayrı yazılsın ve evet demeden önce bir teklif daha al — "
+    "bütün mesele iki fiyat görmek. Rakamı bana söyle, bu iş için olağan aralıkta mı söyleyeyim.",
+    "Hâlâ sorunu çözecek en ucuz sürümün ne olduğunu ve açıldığında başka bir şey çıkarsa ne "
+    "olacağını sor. Rakamı bana söyle, piyasa fiyatı mı söyleyeyim.",
+    "Öyleyse yazılı iste ve işi iki şekilde fiyatlandır — tamamı, bir de seni bir yıl idare "
+    "edecek en azı. Rakamı söyle, makul mü söyleyeyim.",
 )
 
 # A plan with a date on it: the wait is not the same as doing nothing.
 CARE_REPLIES = (
-    "Ring back before then if it gets worse - you don't have to sit out the wait for the date. "
-    "Keep a short note of what changes day to day so the next appointment is worth having.",
-    "Then go with the plan, and ring the surgery the moment something changes rather than waiting "
-    "for the date. Write down what you want to ask so the ten minutes aren't wasted.",
-    "That's the plan, then. Ask what would make them bring it forward, and keep a note of what "
-    "happens between now and then - that note is what makes the next appointment quick.",
+    "Kötüleşirse o tarihten önce tekrar ara — randevuyu beklemen gerekmez. Günden güne ne "
+    "değiştiğine dair kısa bir not tut, bir dahaki randevu işe yarasın.",
+    "Öyleyse plana uy; bir şey değişirse tarihi beklemek yerine hemen aile hekimliğini ara. Ne "
+    "soracağını yaz ki o on dakika boşa gitmesin.",
+    "Demek plan bu. Onları daha erken çağırmaya neyin yol açacağını sor ve o zamana kadar "
+    "olanları not et — bir dahaki randevuyu hızlı kılan o not.",
 )
 
 # The plan is a thing to watch rather than a date to sit out: "the consultant said to keep an eye
 # on it", "the nurse said the bloods will tell us". None of the care lines above fit, because
 # "before then" points at a date this line does not have.
 CARE_PLAN_REPLIES = (
-    "Then do as they said and keep a short note of what changes - what you noticed, when, and "
-    "what made it better or worse. That note is exactly what they will ask for next time.",
-    "Keep it simple and written down: date, what you noticed, and anything that made a "
-    "difference. If it changes before you are seen again, ring and say so rather than waiting.",
-    "Then watch for the change they named, and write down the first day you see it. A date and a "
-    "description is what turns a worry into something they can act on.",
+    "Öyleyse dediklerini yap ve ne değiştiğine dair kısa bir not tut — neyi fark ettin, ne zaman, "
+    "neyin iyi ya da kötü yaptığını. Bir dahaki sefere tam olarak bu notu isteyecekler.",
+    "Basit tut ve yaz: tarih, neyi fark ettiğin ve fark yaratan ne varsa. Tekrar görülmeden önce "
+    "değişirse beklemek yerine ara ve söyle.",
+    "Öyleyse adını koydukları değişikliği gözle ve gördüğün ilk günü yaz. Bir endişeyi üzerine "
+    "bir şey yapabilecekleri bir şeye çeviren şey, bir tarih ve bir tanımdır.",
 )
 
 # A treatment named, or a change measured, with no date and no plan to follow it. The person has
 # to decide whether to have it done and what it means, so the reply is the two questions that
 # decide it - never a figure, because no figure here knows what their dentist charges.
 CARE_TREATMENT_REPLIES = (
-    "Ask them two things before anything is agreed: what it means in plain words, and what "
-    "happens if you do nothing for a while. If it is treatment, get the price both ways - on the "
-    "NHS band and privately.",
-    "Get it in plain words first: what changes if you have it done, what happens if you wait, and "
-    "what it costs either way. Write the answers down while they are fresh.",
-    "Worth asking what the next step is and when it would need doing by. If money comes into it, "
-    "ask for the price on the NHS and privately before you book anything.",
+    "Bir şeye karar verilmeden önce iki şeyi sor: sade bir dille ne anlama geldiğini ve bir süre "
+    "hiçbir şey yapmazsan ne olacağını. Tedaviyse fiyatı iki şekilde al — devlet hastanesinde ve "
+    "özelde.",
+    "Önce sade bir dille al: yaptırırsan ne değişir, beklersen ne olur ve her iki durumda ne "
+    "kadar tutar. Cevapları tazeyken yaz.",
+    "Bir sonraki adımın ne olduğunu ve ne zamana kadar yapılması gerektiğini sormaya değer. İşin "
+    "içine para giriyorsa, bir şey ayarlamadan önce devlet hastanesi ve özel fiyatını sor.",
 )
 
 # A rule from an office: what their own process wants next, in writing.
 OFFICE_REPLIES = (
-    "Ask for it in writing, and ask what the next step in their own process is - most of these "
-    "have a form or an appeal with a deadline, and whoever answers the phone will say which. "
-    "Tell me what the letter says and I'll help you answer it.",
-    "Get their reason in writing and ask what would change the answer. That reply is what an "
-    "appeal or a second go hangs on, and I'll help you word it.",
-    "Then ask them to confirm it in writing and how long the next step takes. Once you have their "
-    "words I'll help you put your side of it.",
+    "Yazılı iste ve kendi süreçlerindeki sonraki adımın ne olduğunu sor — bunların çoğunda bir "
+    "form ya da son tarihli bir itiraz var; telefona kim çıkıyorsa hangisi olduğunu söyler. "
+    "Mektupta ne yazdığını söyle, cevabını yazmanda yardım edeyim.",
+    "Nedenlerini yazılı al ve cevabı neyin değiştireceğini sor. Bir itiraz ya da ikinci deneme o "
+    "cevaba dayanır; ifadesini birlikte kuralım.",
+    "Öyleyse yazılı teyit iste ve sonraki adımın ne kadar süreceğini sor. Onların sözleri elinde "
+    "olunca kendi tarafını koymanda yardım ederim.",
 )
 
 WAITING_REPLIES = (
-    "Then keep the time clear and have what they need where they can get at it - paperwork, the "
-    "boiler cupboard, the car keys on the table. Ring the office if nobody has turned up by the "
-    "end of the slot; that call is what moves it.",
-    "Put the day aside rather than the hour, and ring the office the moment the slot goes by "
-    "without a word. If it slips again, ask them to hold the next appointment for you there and "
-    "then.",
-    "Then plan as if it happens and ring early if it doesn't - people who chase on the day get "
-    "moved up the list. Have the details they will ask for written down: the job, the reference, "
-    "and your number twice.",
+    "Öyleyse zamanı boş tut ve ihtiyaç duyacakları şeyleri erişebilecekleri bir yere koy — "
+    "evrak, kazan dairesi, arabanın anahtarları masada. Süre bitene kadar kimse gelmezse ofisi "
+    "ara; işi yürüten o telefondur.",
+    "Saati değil günü ayır; süre sessizce geçerse hemen ofisi ara. Yine kayarsa, o anda bir "
+    "sonraki randevuyu senin adına tutmalarını iste.",
+    "Öyleyse olacakmış gibi planla, olmazsa erken ara — gününde peşine düşenler listede öne "
+    "alınır. Soracakları bilgileri yaz: iş, referans ve numaran iki kez.",
 )
 
 # A job or a wait that is measured in weeks is not a slot to be in: "the roofer said it would take
@@ -265,15 +261,15 @@ A_WINDOW = re.compile(r"\b\d{1,2}(?::\d\d)?\s*(?:am|pm)\b|\bbetween\s+\d+|"
 
 # A span of weeks gets the two things that hold it: the start date, and what happens if it slips.
 SPAN_REPLIES = (
-    "Ask when they start, not when they finish - a start date in writing is the only part anyone "
-    "can be held to, and everything after it follows. Then agree what happens if the weather or "
-    "the scaffold puts it back, and keep the last payment until the work is signed off.",
-    "Get the start date and the end date in writing, with what counts as a delay and who pays for "
-    "it. A job that long is worth a short weekly update by text, in one line, so nothing drifts "
-    "without you knowing.",
-    "Then put the dates in your diary and ask them to confirm the start in writing a week before. "
-    "If it slips, ask for a new date there and then rather than ringing back later - the date they "
-    "say out loud is the one that sticks.",
+    "Ne zaman başladıklarını sor, ne zaman biteceğini değil — yazılı bir başlangıç tarihi, "
+    "birinin bağlı tutulabileceği tek kısımdır; gerisi ondan sonra gelir. Sonra hava ya da "
+    "iskele işi geciktirirse ne olacağında anlaş, son ödemeyi iş teslim alınana kadar tut.",
+    "Başlangıç ve bitiş tarihini yazılı al; neyin gecikme sayıldığını ve bedelini kimin "
+    "ödediğini de ekle. O kadar uzun bir iş için haftalık tek satırlık bir mesaj güncellemesi "
+    "değer, böylece senin haberin olmadan hiçbir şey kaymaz.",
+    "Öyleyse tarihleri ajandana yaz ve bir hafta önce başlangıcı yazılı teyit etmelerini iste. "
+    "Kayarsa sonra ararım deme, o anda yeni bir tarih iste — yüksek sesle söyledikleri tarih, "
+    "akılda kalan tarihtir.",
 )
 
 POOLS = ((CARE, CARE_REPLIES), (TRADE, TRADE_REPLIES), (OFFICE, OFFICE_REPLIES))
@@ -378,21 +374,21 @@ ABOUT_SOMEONE_ELSE = re.compile(
 # to sit out, and the thing they can do is ask what it is for and who runs it. Every line is a
 # question to put to the office or the clinic, so none of them states a rule, a penalty or a date.
 CARER_REPLIES = (
-    "Ask what it is for, who does it, and what changes in the meantime - and ask them to put the "
-    "answer in an email so you have it.",
-    "Ask which one they mean and who runs it, then when you would hear - a name and a date stop "
-    "it being a guess.",
-    "Ask what happens if you decide to wait before agreeing to it. That is a fair question and "
-    "they should be able to answer it in plain words.",
+    "Neyin için olduğunu, kimin yaptığını ve bu arada neyin değişeceğini sor — cevabı e-postayla "
+    "göndermelerini de iste, elinde olsun.",
+    "Hangi olandan bahsettiklerini ve onu kimin yürüttüğünü, sonra ne zaman haber alacağını sor "
+    "— bir isim ve bir tarih, bunu tahmin olmaktan çıkarır.",
+    "Kabul etmeden önce beklemeye karar verirsen ne olacağını sor. Bu yerinde bir sorudur ve sade "
+    "bir dille cevaplayabilmeleri gerekir.",
 )
 
 # A date already in the line: the thing to clear is the day, and the questions are the ones to
 # ask before it arrives.
 CARER_ON_THE_DAY_REPLIES = (
-    "Put the date in your phone, and ask now what they need from you beforehand, and who to ring "
-    "if it moves.",
-    "Ask what to bring and whether anything changes between now and then, and keep the number of "
-    "the department that rang you.",
+    "Tarihi telefonuna yaz; şimdiden senden önceden neye ihtiyaçları olduğunu ve değişirse kimi "
+    "arayacağını sor.",
+    "Neyi götürmen gerektiğini ve o zamana kadar bir şeyin değişip değişmeyeceğini sor; seni "
+    "arayan bölümün numarasını sakla.",
 )
 
 
