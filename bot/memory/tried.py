@@ -161,8 +161,8 @@ TRADES = (
 # no machine to ask what it is doing. The answer that did not work is not repeated, so the honest
 # next move is the one a friend makes - find out what has already been ruled out.
 ASK_WHAT_TRIED = (
-    "Which things have you tried? I'll skip those and go at what's left.",
-    "Tell me what you've already done and I'll not send you round it again.",
+    "Neleri denedin? Onları atlayıp geri kalanına bakayım.",
+    "Şimdiye kadar ne yaptığını söyle, seni aynı şeylere tekrar yollamayayım.",
 )
 
 # Said when no trade fits: the fix has been tried, so what matters now is what the thing is
@@ -176,23 +176,22 @@ ASK_WHAT_TRIED = (
 # happens when they try it again, which is the question for a boiler and reads as if the person
 # were operating themselves; what somebody with a bad head is asked is whether it has moved.
 STILL_GOING_ON = (
-    "Still there, then. Any better than it was, or much the same?",
-    "Still with you \u2014 has it eased at all since it started?",
-    "So it hasn't gone. Is it the same as when it started, or worse?",
+    "Demek hâlâ sürüyor. Olduğundan iyi mi, yoksa pek değişmedi mi?",
+    "Hâlâ seninle — başladığından beri hiç hafifledi mi?",
+    "Demek geçmedi. Başladığı günkü gibi mi, daha mı kötü?",
 )
 SAME_STILL = (
-    "Right, so that hasn't shifted. What happens now when you try \u2014 nothing at all, or "
-    "something different from before?",
-    "So it's still going on, then. What have you noticed since \u2014 the same as before, or has "
-    "it changed?",
-    "Then it hasn't moved. Tell me what it does now and I'll take it from there.",
+    "Demek o yerinden oynamadı. Şimdi denediğinde ne oluyor — hiçbir şey mi, yoksa eskisinden "
+    "farklı bir şey mi?",
+    "Yani hâlâ sürüyor. O zamandan beri ne fark ettin — eskisi gibi mi, değişti mi?",
+    "Demek değişmedi. Şimdi ne yaptığını söyle, oradan devam edeyim.",
 )
 ASK_NEXT = (
-    "Then the easy fixes have had their go. Tell me what it's doing now \u2014 still the same, "
-    "different, or worse \u2014 and I'll see where that points.",
-    "Right, so that's not it. What's it doing now: the same as before, or has it changed?",
-    "So the usual thing hasn't touched it. What happens now when you try \u2014 nothing at all, "
-    "or something different from before?",
+    "Demek kolay çözümler denendi. Şimdi ne yaptığını söyle — aynı mı, farklı mı, daha mı kötü — "
+    "nereye işaret ettiğini göreyim.",
+    "Doğru, demek o değil. Şimdi ne yapıyor: eskisi gibi mi, değişti mi?",
+    "Demek her zamanki şey ona işlemedi. Şimdi denediğinde ne oluyor — hiçbir şey mi, yoksa "
+    "eskisinden farklı bir şey mi?",
 )
 
 # Said when a "still ..." line reports a thing that has not moved and nobody has tried anything
@@ -208,10 +207,11 @@ STILL_ASK = (
 # Said when the fix has been tried, the trade has been named and the thing still has not moved:
 # the point of the conversation is that spending more on it is the wrong next step.
 END = (
-    "Then I'd stop spending on it and get someone in to look — that's the point where a "
-    "home fix stops being the cheap option.",
-    "Honestly, at that point I'd have someone look at it properly rather than try a fourth thing.",
-    "Then it's past what a weekend and a how-to video can do. Get it looked at properly.",
+    "O zaman ona para harcamayı bırakıp birini çağırıp baktırırdım — evde çözmenin ucuz "
+    "seçenek olmaktan çıktığı nokta orası.",
+    "Dürüst olmak gerekirse, o noktada dördüncü bir şey denemek yerine birine düzgün "
+    "baktırırdım.",
+    "Demek bir hafta sonu ve bir videoyla çözülecek şeyi geçmiş. Düzgün baktır.",
 )
 
 # How the trade is raised, varied so the same list is not read out twice.
@@ -762,11 +762,11 @@ SAY_ADVICE = re.compile(
 )
 TOLD_THE_BOT = re.compile(r"\b(?:told|said|texted|messaged|emailed|called|asked)\s+you\b")
 ACTED_REPLIES = (
-    "How did it land?",
-    "What did they say?",
-    "Did it come across the way you meant?",
-    "How did that go over?",
-    "Did it help?",
+    "Nasıl karşılandı?",
+    "Ne dediler?",
+    "İstediğin gibi karşılandı mı?",
+    "Nasıl gitti?",
+    "İşe yaradı mı?",
 )
 
 
@@ -1801,28 +1801,28 @@ POINTING = frozenset("""it its it's she she's he he's they they're theyre that t
                         but so is are was were s""".split())
 
 IN_CARE_ASK = (
-    "Still in, then. How is {subj} doing today?",
-    "No change yet, then. How has your {word} been today?",
-    "Still there. The waiting is the worst of it, and no news is not bad news.",
-    "Still in, then. Has anyone there said what happens next?",
-    "Still in. How are you doing with all of it?",
-    "Still in, then. Did you get to see {obj} today?",
+    "Demek hâlâ orada. Bugün nasıl gidiyor?",
+    "Henüz bir değişiklik yok, öyleyse. Bugün nasıl geçti?",
+    "Hâlâ orada. En kötüsü beklemek, haber olmaması kötü haber demek değil.",
+    "Demek hâlâ orada. Orada birileri sırada ne olacağını söyledi mi?",
+    "Hâlâ orada. Bütün bunlarla nasıl baş ediyorsun?",
+    "Demek hâlâ orada. Bugün onu görebildin mi?",
 )
 # The same answer when the place of care is named and nobody is: "im at the hospital with mum" and
 # "my partner is in hospital". There is no word for who they are, so the pool says "they" itself
 # rather than filling {subj} into "How is they doing today?".
 IN_CARE_ASK_UNNAMED = (
-    "Still in, then. How are they doing today?",
-    "No change yet, then. How have they been today?",
-    "Still there. The waiting is the worst of it, and no news is not bad news.",
-    "Still in, then. Has anyone there said what happens next?",
-    "Still in. How are you doing with all of it?",
-    "Still in, then. Did you get to see them today?",
+    "Demek hâlâ oradalar. Bugün nasıllar?",
+    "Henüz bir değişiklik yok, öyleyse. Bugün nasıl geçti?",
+    "Hâlâ orada. En kötüsü beklemek, haber olmaması kötü haber demek değil.",
+    "Demek hâlâ oradalar. Orada birileri sırada ne olacağını söyledi mi?",
+    "Hâlâ orada. Bütün bunlarla nasıl baş ediyorsun?",
+    "Demek hâlâ oradalar. Bugün onları görebildin mi?",
 )
 IN_CARE_SELF = (
-    "Still in, then. How are you doing today?",
-    "Still in. Is someone bringing you the things you need?",
-    "Still in, then. Has anyone said how long they're keeping you in?",
+    "Demek hâlâ oradasın. Bugün nasıl gidiyor?",
+    "Hâlâ oradasın. İhtiyacın olan şeyleri sana biri getiriyor mu?",
+    "Demek hâlâ oradasın. Seni ne kadar tutacaklarını söyleyen oldu mu?",
 )
 
 
