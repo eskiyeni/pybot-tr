@@ -669,15 +669,14 @@ A_RELATION_IN_A_HARD_TIME = re.compile(
 # a place rather than "let me know" - and hand the turn back with a question about them. What the
 # person typing needs is not sympathy for a loss they have not claimed.
 THEIR_HARD_TIME_REPLIES = (
-    "That's a heavy thing for them to carry, and it lands on you too. What helps is a standing "
-    "date they can count on - the same walk or the same coffee each week - rather than \"let me "
-    "know if you need anything\". What do they like doing most?",
-    "The quiet after a death is what does the damage, so keep the invitation concrete and keep "
-    "making it: \"Tuesday, I'll pick you up at ten\" lands where \"I'm here if you need me\" "
-    "does not. Are they eating and sleeping all right?",
-    "Ring rather than text, at the same time each week, and keep asking after a no - that is "
-    "what stops somebody going days without hearing a voice. Is there anyone else close by, or "
-    "are you it?",
+    "Bu onlar için taşınması ağır bir şey ve sana da yükleniyor. Yardım eden şey, \"bir şeye "
+    "ihtiyacın olursa söyle\" değil, güvenebilecekleri sabit bir tarih — her hafta aynı yürüyüş ya "
+    "da aynı kahve. En çok ne yapmaktan hoşlanıyorlar?",
+    "Bir ölümden sonraki sessizliktir asıl zararı veren, o yüzden daveti somut tut ve sürdür: "
+    "\"salı on'da seni alırım\" işe yarar, \"ihtiyacın olursa buradayım\" yaramaz. Yiyip uyuyorlar "
+    "mı?",
+    "Mesaj yerine ara, her hafta aynı saatte ve bir hayırdan sonra da sormaya devam et — birinin "
+    "günlerce bir ses duymamasını engelleyen budur. Yakında başka biri var mı, yoksa tek sen misin?",
 )
 
 # "Whose loss it is: a friend's mum who died is not the user's own loss.
@@ -784,17 +783,16 @@ GRIEF_CUE = re.compile(
 # only when the line names a person (`_a_person_dying`): a phone, a battery and a house plant all
 # die, and none of them wants this.
 SOMEONE_DYING = (
-    "I'm sorry you are facing this. The waiting is the hardest part of it: ask the doctors what to "
-    "expect and what will keep them comfortable, say what you would regret not saying, and let "
-    "people help you - this is not a thing to carry on your own.",
-    "I'm sorry. Being there is most of it: sit with them, keep the room calm, and let them talk "
-    "about it or not. Ask about the pain relief and who you ring at night, so you know what to do "
-    "when the time comes.",
-    "I'm sorry. Spend the time on what they want rather than on what you think you should be "
-    "doing. Tell the people around you what is happening - you will need them, and most of them "
-    "will want to help.",
-    "I'm sorry. Ask the doctor to explain what the next few weeks look like, in plain words, and "
-    "write it down - it is hard to hold in your head. Then let the rest go and be with them.",
+    "Bununla yüzleştiğin için üzgünüm. En zor kısmı beklemek: doktorlara ne bekleneceğini ve onu "
+    "neyin rahat tutacağını sor, söylememekten pişman olacağın şeyleri söyle ve insanların sana "
+    "yardım etmesine izin ver — bu tek başına taşınacak bir şey değil.",
+    "Üzgünüm. Yanında olmak büyük kısmı: otur, odayı sakin tut ve konuşmak isterlerse konuşsunlar, "
+    "istemezlerse konuşmasınlar. Ağrı kesiciyi ve gece kimi arayacağını sor, o an geldiğinde ne "
+    "yapacağını bilesin.",
+    "Üzgünüm. Zamanı yapman gerektiğini düşündüğün şeye değil, onların istediği şeye harca. "
+    "Etrafındakilere ne olduğunu söyle — onlara ihtiyacın olacak ve çoğu yardım etmek isteyecek.",
+    "Üzgünüm. Doktordan önümüzdeki birkaç haftanın nasıl görüneceğini sade sözlerle anlatmasını "
+    "iste ve yaz — akılda tutması zor. Sonra gerisini bırak ve onların yanında ol.",
 )
 
 
@@ -802,18 +800,16 @@ SOMEONE_DYING = (
 # was written for a dog, and the vet's timeline now reaches a cat, a rabbit or a horse as well -
 # a cat is as often "she", and the sex of the animal is not something the chat has to know.
 THE_DAYS_BEFORE = (
-    "I'm sorry the time is coming. Make the days they have left good ones: their favourite food "
-    "and company, their usual routine as far as they can still enjoy it. Ask the vet what will "
-    "keep them comfortable and what the last day will be like - knowing that is what makes it "
-    "bearable.",
-    "I'm sorry. The waiting is the hard part now: ask the vet to walk you through the day itself "
-    "before it comes, so nothing about it is a surprise, and spend the time you have with them.",
-    "I'm sorry you are facing this. Say the things you want to say while they can still hear them, "
-    "spoil them a little, and be there at the end if you can bear it - most people are glad they "
-    "were. Tell the vet now that you want to be there, so nobody has to ask you on the day.",
-    "I'm sorry. You are doing the last kind thing for them, and a day too early is kinder than a "
-    "day too late. Keep them comfortable and close, and tell the vet you want each step explained "
-    "before it happens.",
+    "O anın yaklaşmasına üzgünüm. Kalan günlerini güzel günler yap: en sevdiği yemek ve şirket, "
+    "hâlâ keyif alabildiği kadarıyla her zamanki düzeni. Veterinere onu neyin rahat tutacağını ve "
+    "son günün nasıl olacağını sor — bunu bilmek katlanılır kılan şeydir.",
+    "Üzgünüm. Şimdi zor kısım beklemek: o gün gelmeden önce veterinerden o günü baştan sona "
+    "anlatmasını iste, hiçbir yanı sürpriz olmasın, ve elindeki zamanı onunla geçir.",
+    "Bununla yüzleştiğin için üzgünüm. Söylemek istediklerini hâlâ duyabiliyorken söyle, onu biraz "
+    "şımart ve dayanabiliyorsan sonunda yanında ol — çoğu insan orada olduğu için memnun olur. "
+    "Bugünden veterinere orada olmak istediğini söyle, kimse o gün sana sormak zorunda kalmasın.",
+    "Üzgünüm. Onlar için son iyiliği yapıyorsun ve bir gün erken, bir gün geç olmaktan daha "
+    "merhametlidir. Onu rahat ve yakın tut ve veterinere her adımı önceden açıklamasını söyle.",
 )
 
 # "What do i do now" once the death has happened. The first days are a short practical list, and
@@ -821,31 +817,30 @@ THE_DAYS_BEFORE = (
 # asked to organise things they have never organised before. The register office is one office
 # and Tell Us Once is one code, so the paperwork is less than it looks.
 FIRST_DAYS_PERSON = (
-    "Nothing has to be sorted today. When you are ready it is the register office first - within "
-    "five days in England and Wales - and then the funeral director, who takes it from there and "
-    "tells you what to bring. Ask someone to sit with you for the forms.",
-    "The practical list is shorter than it looks: the doctor or coroner gives you the medical "
-    "certificate, you register the death at the local register office, and the funeral director "
-    "handles what comes next. Tell Us Once covers the tax office, the council and benefits in one "
-    "go. Everything else can wait.",
-    "Take it in the order it comes. Register the death - five days, in England and Wales - and the "
-    "register office gives you the certificates for the bank and the insurers and a Tell Us Once "
-    "code. The rest of it, the house and the belongings and the letters, none of that is this "
-    "week's job.",
+    "Bugün hiçbir şeyin halledilmesi gerekmiyor. Hazır olduğunda önce nüfus müdürlüğü — yasal süre "
+    "içinde — sonra cenaze işlerini yürüten cenaze levazımatçısı, gerisini o alır ve ne "
+    "getireceğini söyler. Formlar için senden biri otursun.",
+    "Pratik liste göründüğünden kısa: doktor ya da adli tabip sana tıbbi belgeyi verir, ölümü yerel "
+    "nüfus müdürlüğünde kaydettirirsin ve gerisini cenaze levazımatçısı yürütür. e-Devlet üzerinden "
+    "tüm kurumlara tek seferde bildirim vergi dairesini, belediyeyi ve yardımları birden kapsar. "
+    "Gerisi bekleyebilir.",
+    "Geldiği sırayla ele al. Ölümü kaydettir — yasal süre içinde — ve nüfus müdürlüğü sana banka ve "
+    "sigortacılar için belgeleri ve tek seferde bildirim kodunu verir. Gerisi, ev, eşyalar ve "
+    "mektuplar, hiçbiri bu haftanın işi değil.",
 )
 
 # The same question about an animal: the vet does the practical part, and the only choice left
 # is what happens to the body, so nothing here asks them to arrange anything today.
 FIRST_DAYS_PET = (
-    "Nothing has to be decided today. Ring the vet when you can face it and they will explain "
-    "cremation or a home burial, and what you can keep - a paw print, a lock of fur. The rest of "
-    "the day can just be quiet.",
-    "The vet does the practical part, so the one thing to think about is what you would like done "
-    "with their body, and whether you want them back home afterwards. Everything else can wait, "
-    "and asking for a paw print or a clipping of fur is worth doing if you might want it.",
-    "There is no rush to decide anything. The vet will talk you through the choices when you ring "
-    "them, and they are used to being asked to wait while you think. Take the day slowly - people "
-    "often find the first one is the hardest.",
+    "Bugün hiçbir şeye karar verilmesi gerekmiyor. Yüzleşebildiğinde veterineri ara, kremasyon ya "
+    "da evde gömme seçeneklerini ve neleri saklayabileceğini açıklar — bir pati izi, bir tutam tüy. "
+    "Günün gerisi sadece sessiz geçebilir.",
+    "Pratik kısmı veteriner yapar, o yüzden düşünülecek tek şey bedenine ne yapılmasını istediğin "
+    "ve sonrasında eve geri gelmesini isteyip istemediğin. Gerisi bekleyebilir ve bir pati izi ya "
+    "da bir tutam tüy isteyebileceksen istemeye değer.",
+    "Hiçbir şeye karar vermek için acele yok. Veterineri aradığında seçenekleri seninle konuşur ve "
+    "sen düşünürken beklemeye alışkındırlar. Günü yavaş geçir — insanlar çoğu zaman ilkinin en zoru "
+    "olduğunu söyler.",
 )
 
 # A life that is ending is often said without the word: "my dad is at the end", "my nan is on her
@@ -1172,25 +1167,23 @@ def _the_give_up_without_a_care_word(tight, who):
 # Its lines say what to do; these two ask the question back, because the person with a dying
 # parent is usually alone in it and the question is what keeps them talking.
 DYING_REPLIES = SOMEONE_DYING + (
-    "I'm sorry. That's a hard thing to be living with - is there help coming in, or is most of it "
-    "on you?",
-    "I'm sorry. It is happening now rather than after, and that is the part nobody prepares you "
-    "for. Who is looking after you while you look after them?",
+    "Üzgünüm. Bununla yaşamak zor bir şey — yardım geliyor mu, yoksa çoğu senin üstünde mi?",
+    "Üzgünüm. Sonradan değil şimdi oluyor ve kimsenin seni hazırlamadığı kısım bu. Sen onlara "
+    "bakarken sana kim bakıyor?",
 )
 
 # A put-down the person says they regret. The feeling first, and then the one next step, because
 # after a pet is put down the cremation, the ashes and the paw print are still theirs to arrange
 # and nobody tells you that. Not a card of options on its own: they did not ask about the body.
 PUT_DOWN_REGRET_REPLIES = (
-    "I'm so sorry. Wanting it back is not the same as having done it wrong, and it is the last "
-    "call anyone wants to make. When you feel up to it the vet can arrange the cremation or a "
-    "home burial, and you can ask them for a paw print.",
-    "I'm sorry. That is the heaviest kind of decision to be carrying. You do not have to sort "
-    "anything today; when you are ready the vet will handle the cremation, and they can take a "
-    "paw print for you.",
-    "I'm really sorry. Regret is what love looks like afterwards, and it does not mean you got "
-    "it wrong. The practical bit can wait a day or two - the vet arranges the cremation, and ask "
-    "them about a paw print if you would want one.",
+    "Çok üzgünüm. Geri istemek, yanlış yaptığın anlamına gelmez ve bu kimsenin vermek istediği son "
+    "karardır. Kendini hazır hissettiğinde veteriner kremasyonu ya da evde gömmeyi ayarlayabilir ve "
+    "onlardan bir pati izi isteyebilirsin.",
+    "Üzgünüm. Bu, taşınacak en ağır türden bir karar. Bugün hiçbir şeyi halletmek zorunda değilsin; "
+    "hazır olduğunda veteriner kremasyonu halleder ve senin için bir pati izi alabilirler.",
+    "Çok üzgünüm. Pişmanlık, sevginin sonradan aldığı hâldir ve yanlış yaptığın anlamına gelmez. "
+    "Pratik kısım bir iki gün bekleyebilir — veteriner kremasyonu ayarlar, isteyeceksen onlara bir "
+    "pati izini sor.",
 )
 
 # "my mum died in march" was answered "It's a hard thing to carry - I'm here if you want to talk
@@ -1203,40 +1196,39 @@ PUT_DOWN_REGRET_REPLIES = (
 # pool is also how the thread is followed (`continues`, `_thread_pool`), so a reply that is not in
 # its pool any more ends the bereavement it was answering.
 LOSS_REPLIES = (
-    "I'm so sorry to hear that. It's a hard thing to carry — I'm here if you want to talk "
-    "about it, or if anything practical would help.",
-    "I'm really sorry. Be gentle with yourself today, and tell me if there's anything you "
-    "want to talk through.",
-    "That's such sad news, I'm sorry. Some days will be heavier than others — I'm here if you "
-    "want to talk about it, or about anything else.",
-    "I'm sorry, that's a real loss. Take today slowly, and shout if there's anything I can "
-    "help you sort out.",
+    "Bunu duyduğuma çok üzgünüm. Taşınması zor bir şey — konuşmak istersen ya da pratik bir şey "
+    "yardım ederse buradayım.",
+    "Çok üzgünüm. Bugün kendine nazik davran ve konuşmak istediğin bir şey varsa söyle.",
+    "Çok üzücü bir haber, üzgünüm. Bazı günler diğerlerinden daha ağır olacak — konuşmak istersen "
+    "ya da başka bir şey hakkında, buradayım.",
+    "Üzgünüm, bu gerçek bir kayıp. Bugünü yavaş geçir ve halletmene yardım edebileceğim bir şey "
+    "varsa seslen.",
 )
 
 # What to say to someone who is dying is its own question, and the pool for someone who has lost
 # them ("say you're sorry ... offer something practical") is an answer about the wrong person.
 DYING_SAY_REPLIES = (
-    "Say the plain things while they can hear them: that you love them, one memory you both "
-    "laugh at, and that you will be all right. Nothing clever is needed.",
-    "Skip the big speech and tell them one specific thing you are grateful for. It is easier to "
-    "say than \"I love you\" out loud, and it is what people remember being told.",
-    "Ask them what they want to talk about, and follow that. If they want the ordinary stuff - "
-    "the garden, the football - that is not avoiding it, that is the visit.",
-    "Bring them something to decide or to hear: how the family is, what the doctor said, the "
-    "small gossip. Being useful is how most people say it.",
+    "Duyabildikleri sürece sade şeyleri söyle: onları sevdiğini, ikinizin de güldüğü bir anıyı ve "
+    "iyi olacağını. Dahice bir şeye gerek yok.",
+    "Büyük nutku atla ve minnettar olduğun belirli bir şeyi söyle. Yüksek sesle \"seni seviyorum\" "
+    "demekten daha kolaydır ve insanların kendilerine söylendiğini hatırladığı şeydir.",
+    "Ne hakkında konuşmak istediklerini sor ve onu takip et. Sıradan şeyleri istiyorlarsa — bahçe, "
+    "futbol — bu kaçmak değil, ziyaretin kendisidir.",
+    "Onlara karar verecek ya da duyacak bir şey götür: ailenin nasıl olduğunu, doktorun ne "
+    "dediğini, küçük dedikoduları. İnsanların çoğu sevgisini işe yarar olarak söyler.",
 )
 
 # Dying is grief that starts early, and it is a different grief from the one after: "is it normal
 # to be like this already" needs the normalising answer, not a condolence.
 DYING_GRIEF_REPLIES = (
-    "Grieving someone who is still here is normal, and it is not a rehearsal for the real thing: "
-    "it is the real thing, starting early. It comes in waves in the same way.",
-    "That heaviness before the death is common - it is called anticipatory grief, and it does not "
-    "make the later grief smaller or bigger, it is just its own thing. Talk to someone about it.",
-    "It is normal to be tired, snappy and forgetful while someone is dying, and it is not a "
-    "failing. If it is stopping you sleeping or eating for more than a fortnight, tell your GP.",
-    "You can be grieving and relieved and guilty in the same hour, and none of that makes you "
-    "bad. Most people who are where you are say the same.",
+    "Hâlâ yanında olan biri için yas tutmak normaldir ve bu gerçek şeyin provası değildir: erkenden "
+    "başlayan gerçek şeyin ta kendisidir. Aynı şekilde dalgalar hâlinde gelir.",
+    "Ölümden önceki bu ağırlık yaygındır — önceden yas tutma denir ve sonraki yası ne küçültür ne "
+    "büyütür, kendi başına bir şeydir. Bunun hakkında biriyle konuş.",
+    "Birisi ölürken yorgun, sinirli ve unutkan olmak normaldir ve bu bir başarısızlık değil. İki "
+    "haftadan fazla uyumanı ya da yemeni engelliyorsa aile hekimine söyle.",
+    "Aynı saat içinde hem yas tutabilir hem rahatlamış hem suçlu hissedebilirsin ve bunların "
+    "hiçbiri seni kötü yapmaz. Senin durumunda olanların çoğu aynısını söyler.",
 )
 
 # How a person gets through the days is its own question, and it is the one that follows a
@@ -1244,58 +1236,56 @@ DYING_GRIEF_REPLIES = (
 # nothing read it: after a death the chat closed and the person got the search hedge, and when
 # the one who had died was a pet the answer was the entry for a dog that is flat after a walk.
 GETTING_THROUGH_REPLIES = (
-    "One piece at a time is the only way anyone does it. Pick the next thing - a shower, a "
-    "sandwich, one phone call - and let the rest wait until that is done.",
-    "Keep the shape of the day: up at the usual time, food at the usual times, bed at night. "
-    "The routine carries you on the days you cannot carry yourself.",
-    "Tell one person how you are actually doing today and let them do one job for you. Most "
-    "people want to help and do not know how to ask.",
-    "The first days are the hardest and they are not a forecast of the rest. If you cannot eat "
-    "or sleep, or you cannot see a way forward, tell your GP - they can help with that.",
+    "Parça parça yapmak, herkesin yaptığı tek yoldur. Sıradaki şeyi seç — bir duş, bir sandviç, bir "
+    "telefon — gerisi o bitene kadar beklesin.",
+    "Günün şeklini koru: her zamanki saatte kalk, her zamanki saatlerde ye, gece yat. Kendini "
+    "taşıyamadığın günlerde seni düzen taşır.",
+    "Bugün gerçekte nasıl olduğunu birine söyle ve bir işi senin için yapmasına izin ver. "
+    "İnsanların çoğu yardım etmek ister ama nasıl isteyeceğini bilmez.",
+    "İlk günler en zorudur ve gerisinin tahmini değildir. Yiyemiyor ya da uyuyamıyorsan, ya da "
+    "ileri bir yol göremiyorsan aile hekimine söyle — bunda yardımcı olabilir.",
 )
 
 # The same question while the death is still ahead: the days are the nursing as well as the
 # grief, so the answer is about rationing what is asked of you.
 GETTING_THROUGH_DYING_REPLIES = (
-    "An hour at a time, and the ordinary things - food, a shower, going to work - are not a "
-    "break from it, they are how you keep going.",
-    "Take one day's jobs and no more, tell people what is happening so it is not all on you, "
-    "and let the visits that do not matter drop.",
-    "You do not have to be all right while this is going on. If you cannot sleep or eat, or you "
-    "are carrying it with nobody to say it to, tell your GP.",
+    "Saat saat, ve sıradan şeyler — yemek, duş, işe gitmek — bundan bir mola değil, devam etme "
+    "biçimindir.",
+    "Bir günlük işleri al, fazlasını değil, insanlara ne olduğunu söyle ki hepsi senin üstünde "
+    "olmasın ve önemsiz ziyaretleri bırak.",
+    "Bu sürerken iyi olmak zorunda değilsin. Uyuyamıyor ya da yiyemiyorsan, ya da bunu söyleyecek "
+    "kimsen yokken taşıyorsan aile hekimine söyle.",
 )
 
 REMEMBER_REPLIES = (
-    "Do it smaller rather than skip it: the same lunch or the same cake, with one or two people, "
-    "and say out loud why you are having it. A day you have planned for is easier than one that "
-    "just arrives.",
-    "Keep the ritual and shrink it: the food they loved, their place at the table, and one story "
-    "about them told to whoever is there. Doing something is what marks the day.",
-    "Pick one thing to do at the time you would normally have spent together - the lunch, a walk, "
-    "a visit - and tell someone you are doing it, so you are not carrying it on your own.",
-    "Cook their dish or get their favourite in, and raise a glass to them: the point is to mark "
-    "the day on purpose instead of letting it hit you sideways.",
-    "Make the day about them: the meal they would have chosen, the people they liked, and the one "
-    "thing you would have told them. If it all feels too heavy, do a small version and stop "
-    "there.",
+    "Atlamak yerine küçült: aynı öğle yemeği ya da aynı pasta, bir iki kişiyle, ve neden yaptığını "
+    "yüksek sesle söyle. Planladığın bir gün, kendiliğinden gelen bir günden daha kolaydır.",
+    "Ritüeli koru ve küçült: sevdiği yemek, masadaki yeri ve orada kim varsa ona anlatılan bir "
+    "hikâye. Günü anlamlı kılan şey bir şey yapmaktır.",
+    "Normalde birlikte geçireceğin saatte yapılacak tek bir şey seç — öğle yemeği, bir yürüyüş, bir "
+    "ziyaret — ve bunu yaptığını birine söyle, tek başına taşımayasın.",
+    "Onun yemeğini pişir ya da en sevdiğini al ve ona bir kadeh kaldır: mesele günün üstüne "
+    "gelmesine izin vermek yerine bile isteye onu anmak.",
+    "Günü onunla ilgili yap: seçeceği yemek, sevdiği insanlar ve ona söyleyeceğin tek şey. Hepsi "
+    "çok ağır geliyorsa küçük bir versiyonunu yap ve orada dur.",
 )
 
 MISLAID_REPLIES = (
-    "Tell a member of staff straight away — shops can call it out over the tannoy and watch the "
-    "doors, which beats searching on your own.",
-    "Go back to the last place you saw them and tell the nearest member of staff what they're "
-    "wearing, so everyone is looking for the same person.",
-    "Ask staff to put a call out and cover the exits. If it's a child, or someone vulnerable, "
-    "ring 999 once it's more than a few minutes.",
+    "Hemen bir görevliye söyle — mağazalar anonsla duyurabilir ve kapıları gözetebilir, bu tek "
+    "başına aramaktan iyidir.",
+    "Onu en son gördüğün yere git ve en yakın görevliye ne giydiğini söyle, herkes aynı kişiyi "
+    "arasın.",
+    "Görevlilerden anons yapmalarını ve çıkışları tutmalarını iste. Bir çocuksa ya da korunmasız "
+    "biri, birkaç dakikayı geçince 112'yi ara.",
 )
 
 SAY_REPLIES = (
-    "Keep it plain and warm: \"I'm so sorry\". Use the person's name, don't rush to fill the "
-    "silence, and offer one concrete thing — a lift, a meal, covering a shift.",
-    "You don't need the perfect words. \"I'm so sorry\" and then listening is most of it; add "
-    "one specific offer of help this week.",
-    "Say you're sorry, name them if you can, and offer something practical. \"I'll bring "
-    "dinner on Thursday\" helps far more than \"let me know if you need anything\".",
+    "Sade ve sıcak tut: \"Çok üzgünüm\". Kişinin adını kullan, sessizliği doldurmaya acele etme ve "
+    "somut tek bir şey öner — bir araba, bir yemek, bir vardiyayı kapatmak.",
+    "Mükemmel kelimelere ihtiyacın yok. \"Çok üzgünüm\" ve sonra dinlemek büyük kısmıdır; bu hafta "
+    "somut tek bir yardım önerisi ekle.",
+    "Üzgün olduğunu söyle, mümkünse adını an ve pratik bir şey öner. \"Perşembe akşam yemeği "
+    "getiririm\" demek, \"bir şeye ihtiyacın olursa söyle\" demekten çok daha fazla işe yarar.",
 )
 
 # The what-to-say pool for a loss the line names ("a friend whose mum died") - the two lines of
@@ -1303,19 +1293,19 @@ SAY_REPLIES = (
 NAMED_LOSS_SAY_REPLIES = (SAY_REPLIES[0], SAY_REPLIES[2])
 
 CARD_REPLIES = (
-    "Keep it short and warm: \"I'm so sorry for your loss. Thinking of you and your family.\" "
-    "If you knew them, add one small memory — that is the part people keep.",
-    "Two or three lines is plenty: name the person, say you are sorry, and add a practical "
-    "offer — a meal, a lift, a hand with the children.",
+    "Kısa ve sıcak tut: \"Başın sağ olsun. Seni ve aileni düşünüyorum.\" Onu tanıyorsan küçük bir "
+    "anı ekle — insanların sakladığı kısım odur.",
+    "İki üç satır yeter: kişinin adını an, üzgün olduğunu söyle ve pratik bir öneri ekle — bir "
+    "yemek, bir araba, çocuklara bir el.",
 )
 
 GRIEF_REPLIES = (
-    "That is normal after a loss, and it eases slowly for most people. If it is still this "
-    "heavy, your GP is the right person to talk to.",
-    "Most people find the same, and it does get easier. Be gentle with yourself — and see your "
-    "GP if it has not lifted.",
-    "That is part of grief for most people. If it stays like this, tell your GP; there is real "
-    "help for it.",
+    "Bir kayıptan sonra bu normaldir ve çoğu insan için yavaşça hafifler. Hâlâ bu kadar ağırsa "
+    "konuşulacak doğru kişi aile hekimindir.",
+    "Çoğu insan aynısını yaşıyor ve gerçekten kolaylaşıyor. Kendine nazik davran — ve "
+    "hafiflemediyse aile hekimine git.",
+    "Bu çoğu insan için yasın bir parçasıdır. Böyle sürerse aile hekimine söyle; bunun için gerçek "
+    "yardım var.",
 )
 
 # "does it get easier", "is this normal": a question about the grief itself. Answered in words
@@ -1335,10 +1325,10 @@ PET_GRIEF_REPLIES = (
 )
 
 FUNERAL_REPLIES = (
-    "Go if you can, even just for the service: turning up matters far more than anything you "
-    "say. Take a card, say the plain thing, and leave when you need to.",
-    "If you can make it, go — families remember who came. You don't have to speak; sitting "
-    "with them is the thing.",
+    "Gidebiliyorsan git, sadece tören için bile: orada bulunmak söylediğin her şeyden çok daha "
+    "önemli. Bir kart al, sade şeyi söyle ve gitmen gerektiğinde git.",
+    "Katılabiliyorsan git — aileler kimin geldiğini hatırlar. Konuşmak zorunda değilsin; yanlarında "
+    "oturmak yeter.",
 )
 
 # What the arrangements cost, asked on its own, is a question for the knowledge base: it has the
@@ -1353,15 +1343,15 @@ FUNERAL_REPLIES = (
 # burial, which is cheaper" - which has an answer of its own: which of the two costs less, and
 # what the difference is made of.
 FUNERAL_COST_COMPARE_REPLIES = (
-    "Cremation usually comes out cheaper than burial: the plot, the grave being dug and often a "
-    "headstone are what the difference is made of. Ask two funeral directors for a written, "
-    "itemised quote and compare the coffin, the cars and the cremation fee as separate lines.",
-    "Cremation, yes - a burial adds the plot, the digging and usually a headstone, and that is "
-    "where the difference is. The rest of the bill is much the same either way, so ask for the "
-    "itemised quote and look at the coffin first.",
-    "A cremation with no service is the cheapest of the lot, and a burial is the dearest: the "
-    "plot and the headstone are the difference. Prices move a lot by area, so get two itemised "
-    "quotes in writing before you decide.",
+    "Kremasyon genelde gömmeye göre daha ucuza gelir: farkı arsa, mezarın kazılması ve çoğu zaman "
+    "bir mezar taşı yapar. İki cenaze levazımatçısından yazılı, kalem kalem teklif iste ve tabutu, "
+    "araçları ve kremasyon ücretini ayrı satırlar olarak karşılaştır.",
+    "Kremasyon, evet — gömmeye arsa, kazı ve genelde bir mezar taşı eklenir, fark oradadır. "
+    "Faturanın gerisi iki durumda da aşağı yukarı aynıdır, o yüzden kalem kalem teklif iste ve önce "
+    "tabuta bak.",
+    "Törensiz kremasyon hepsinin en ucuzu, gömme ise en pahalısı: fark arsa ve mezar taşıdır. "
+    "Fiyatlar bölgeye göre çok değişir, o yüzden karar vermeden önce iki kalem kalem teklifi yazılı "
+    "al.",
 )
 
 # The parts of the day other answers cover: what the flowers cost is a florist's question, and a
@@ -1442,18 +1432,16 @@ FUNERAL_HELP = re.compile(
 HELP_ASK = re.compile(r"\b(?:help|claim|claiming)\b|can'?t afford|cannot afford|cant pay|"
                       r"can'?t pay|no money|nothing to pay")
 FUNERAL_HELP_REPLIES = (
-    "There is help with it: the DWP funeral expenses payment covers part of the bill if you are "
-    "on certain benefits, and you claim it after the funeral, within six months. Keep every "
-    "receipt, and ring the council as well - they have a fund of their own for people who cannot "
-    "pay.",
-    "Claim the DWP funeral expenses payment within six months of the funeral: it covers the "
-    "cremation or burial fees and some of the rest, and it goes to whoever arranged it. If you "
-    "are on a low income, ask the council too - they pay for a funeral when there is no money at "
-    "all.",
-    "You can apply for the funeral expenses payment from the DWP after the funeral - within six "
-    "months, and only on certain benefits - so tell the funeral director to invoice you and keep "
-    "the receipts. The council's bereavement service has a separate fund, and Citizens Advice "
-    "will help you fill the forms in.",
+    "Bunun için yardım var: bazı yardımlardan yararlanıyorsan sosyal yardım vakfının cenaze yardımı "
+    "faturanın bir kısmını karşılar ve cenazeden sonra altı ay içinde başvurursun. Her makbuzu "
+    "sakla ve belediyeyi de ara — ödeyemeyenler için kendi fonları var.",
+    "Cenazeden sonraki altı ay içinde sosyal yardım vakfının cenaze yardımına başvur: kremasyon ya "
+    "da gömme ücretlerini ve gerisinin bir kısmını karşılar ve cenazeyi düzenleyene ödenir. Gelirin "
+    "düşükse belediyeye de sor — hiç para yokken cenazeyi onlar öder.",
+    "Cenaze yardımına cenazeden sonra başvurabilirsin — altı ay içinde ve yalnızca belirli "
+    "yardımlardan yararlanıyorsan — o yüzden cenaze levazımatçısına faturayı sana kesmesini söyle "
+    "ve makbuzları sakla. Belediyenin cenaze hizmetinin ayrı bir fonu var ve tüketici dernekleri "
+    "formları doldurmana yardım eder.",
 )
 # A comparison is a question even when nothing at the front says so. A bare "cost" is not: "the
 # funeral cost a fortune" is somebody telling you what they paid, and the sympathy is the reply.
@@ -2146,12 +2134,13 @@ def acknowledges(reply):
 WHEN_ASK = re.compile(r"\b(what time|what day|what date|which day|when is|when's|whens|"
                       r"how long until|how long till|what time does)\b")
 FUNERAL_WHEN_REPLIES = (
-    "The time and place are on the family's notice or the funeral director's page — ask a family "
-    "member or the funeral director if you can't find it, nobody minds being asked.",
-    "Check the notice the family put out, or ring the funeral director: they will tell you the "
-    "time and where to meet. Ask whether to go straight to the crematorium or meet at the house.",
-    "Ask a relative or the funeral director for the time and the meeting place — most services "
-    "are at the church or chapel first, then the crematorium — and get there a little early.",
+    "Yer ve saat ailenin duyurusunda ya da cenaze levazımatçısının sayfasındadır — bulamıyorsan bir "
+    "aile üyesine ya da levazımatçıya sor, sorulmaktan kimse rahatsız olmaz.",
+    "Ailenin çıkardığı duyuruya bak ya da cenaze levazımatçısını ara: saati ve nerede "
+    "buluşulacağını söylerler. Doğrudan krematoryuma mı gidileceğini, yoksa evde mi buluşulacağını "
+    "sor.",
+    "Saati ve buluşma yerini bir akrabaya ya da cenaze levazımatçısına sor — çoğu tören önce "
+    "kilisede ya da mescitte, sonra krematoryumda olur — ve biraz erken git.",
 )
 
 
@@ -2259,17 +2248,15 @@ WISH_FRAME = re.compile(
 # Two people at the end at once is too much for one of them to hold quietly, so the reply names
 # both, offers a person, and gives the crisis line without assuming the speaker means suicide.
 SPEAKER_TOO_REPLIES = (
-    "You are carrying their ending and your own in the same breath, and that is more than one "
-    "person should hold. Tell someone today - a GP, a friend, or a crisis line on 116 123 in the "
-    "UK or 988 in the US - and let them take a share of it.",
-    "That is two of you at the end at once, and you should not be managing it on your own. Ring a "
-    "crisis line today (116 123 in the UK, 988 in the US), or tell someone close so they can be "
-    "with you while you say the rest.",
-    "I'm sorry. Both at once is more than one person can carry quietly: say it out loud to someone "
-    "today - a friend, your GP, or a crisis line on 116 123 in the UK or 988 in the US - and let "
-    "them help with the next bit.",
-    "You matter in this too, not only the one you are losing. Please tell someone today - a crisis "
-    "line is 116 123 in the UK and 988 in the US - and let them sit with you while you say it.",
+    "Onların sonunu ve kendi sonunu aynı nefeste taşıyorsun ve bu bir kişinin taşıyacağından fazla. "
+    "Bugün birine söyle — aile hekimine, bir arkadaşa ya da güvendiğin birine — ve yükün bir "
+    "kısmını alsınlar.",
+    "İkiniz de aynı anda sona yaklaşıyorsunuz ve bunu tek başına yönetiyor olmamalısın. Bugün "
+    "112'yi ara ya da yakınındaki birine söyle, gerisini söylerken yanında olsunlar.",
+    "Üzgünüm. İkisi birden, bir kişinin sessizce taşıyacağından fazla: bugün yüksek sesle birine "
+    "söyle — bir arkadaşa, aile hekimine ya da 112'yi ara — ve geri kalanında yardım etsinler.",
+    "Kaybettiğin kişi kadar sen de önemlisin. Lütfen bugün birine söyle — Türkiye'de 112'yi "
+    "arayabilirsin — ve bunu söylerken yanında otursunlar.",
 )
 # The owner's own words for the coming goodbye, which are not words for a death anywhere else:
 # "my dog is done", "my cat is ready to go", "i think my dog is telling me its time", "he is 15 and
@@ -2295,30 +2282,28 @@ FEELING_WORDS = {
 }
 FEELING_REPLIES = {
     "guilt": (
-        "Guilt turns up with grief for most people, whether or not there is anything to be "
-        "guilty about. Say the thing you keep going over out loud to someone who knew them; "
-        "it weighs less that way.",
-        "That guilt is a common part of it, and it is rarely fair. Tell one person who knew "
-        "them what you keep turning over — you do not have to carry it on your own.",
+        "Suçluluk, suçlanacak bir şey olsun olmasın çoğu insanda yasla birlikte gelir. Sürekli "
+        "döndüğün şeyi, onu tanıyan birine yüksek sesle söyle; böyle daha hafif olur.",
+        "O suçluluk bunun yaygın bir parçasıdır ve nadiren adildir. Onu tanıyan birine sürekli "
+        "döndüğün şeyi söyle — tek başına taşımak zorunda değilsin.",
     ),
     "anger": (
-        "Anger is part of grief for most people, and it does not have to make sense. Let it "
-        "out somewhere safe, then tell someone who knew them what you are angry about.",
-        "Being angry at them, or at the world, or at whoever was there is common after a "
-        "death. Say it out loud to one person you trust rather than keeping it in.",
+        "Öfke çoğu insanda yasın bir parçasıdır ve mantıklı olmak zorunda değil. Güvenli bir yerde "
+        "bırak, sonra onu tanıyan birine neye kızdığını söyle.",
+        "Bir ölümden sonra ona, dünyaya ya da orada olan herhangi birine kızmak yaygındır. İçinde "
+        "tutmak yerine güvendiğin birine yüksek sesle söyle.",
     ),
     "numb": (
-        "That numb feeling is common early on; it is not coldness. Be gentle with yourself "
-        "today, and tell me or one person close to you if it stays like this.",
-        "Numb is one of the ways grief shows up first. Nothing has to be decided today — "
-        "just keep eating and sleeping, and let someone know how you are.",
+        "Bu hissizlik başlangıçta yaygındır; soğukluk değil. Bugün kendine nazik davran ve böyle "
+        "sürerse bana ya da yakınındaki birine söyle.",
+        "Hissizlik, yasın ilk görünme biçimlerinden biridir. Bugün hiçbir şeye karar verilmesi "
+        "gerekmiyor — yiyip uyumaya devam et ve birine nasıl olduğunu bildir.",
     ),
     "relief": (
-        "Relief after a death is more common than people admit, and it does not cancel the "
-        "grief. Say it to someone who will not judge it — that is usually enough to make it "
-        "sit easier.",
-        "Feeling relief does not make you cold. If they were ill for a long time it is a "
-        "normal thing to feel, and it can sit alongside missing them.",
+        "Bir ölümden sonra rahatlama, insanların kabul ettiğinden daha yaygındır ve yası ortadan "
+        "kaldırmaz. Yargılamayacak birine söyle — bu genelde daha kolay yerleşmesine yeter.",
+        "Rahatlama hissetmek seni soğuk yapmaz. Uzun süre hastaysa bu normal bir histir ve onu "
+        "özlemekle birlikte durabilir.",
     ),
 }
 
@@ -2349,10 +2334,10 @@ HELLO_ON_ITS_OWN = re.compile(
 # to the loss is left open. Only a line that is nothing but a greeting gets here: "hi, its still
 # bleeding" and "hiya, my dad died" carry news and go to the pools below.
 HELLO_AFTER = (
-    "Hello again. I'm still here - how are you doing today?",
-    "Hi. No need to say anything in particular - how are you holding up?",
-    "Hello. I'm here whenever you want to talk about it, or about anything else.",
-    "Hi again. How has the day been?",
+    "Yine merhaba. Hâlâ buradayım — bugün nasılsın?",
+    "Merhaba. Özellikle bir şey söylemene gerek yok — nasıl dayanıyorsun?",
+    "Merhaba. Bunun hakkında ya da başka bir şey hakkında konuşmak istediğinde buradayım.",
+    "Yine merhaba. Gün nasıl geçti?",
 )
 # How long it has been is the whole of what some lines say. "its been a year", "six months now",
 # "nearly two years": inside a bereavement chat that is not small talk, it is the person saying the
@@ -2361,15 +2346,14 @@ HELLO_AFTER = (
 # of these names a duration, so one pool answers all of them: the line is about the size of the
 # gap, not about the number in it.
 TIME_SINCE_REPLIES = (
-    "The calendar is a poor measure of it. However long the gap is, it takes the time it takes.",
-    "Dates like that come round whether you are ready or not. Whatever it is like on the day, it "
-    "is allowed to be like that.",
-    "Most people around you will have stopped counting long before you did. That is not you doing "
-    "it wrong.",
-    "However long it has been, this is not something you are meant to be over by now. Be as "
-    "gentle with yourself about it as you would with anybody else.",
-    "It tends to come back in waves rather than fade in a straight line. What has it been like "
-    "for you lately?",
+    "Takvim bunun zayıf bir ölçüsü. Aradan ne kadar geçerse geçsin, alacağı zamanı alır.",
+    "Böyle tarihler hazır olsan da olmasan da gelir. O gün nasıl olursa öyle olmasına izin var.",
+    "Etrafındaki çoğu insan senden çok önce saymayı bırakmıştır. Bu senin yanlış yaptığın anlamına "
+    "gelmez.",
+    "Ne kadar geçerse geçsin, bu artık bitirmen gereken bir şey değil. Bu konuda kendine başkasına "
+    "göstereceğin kadar nazik davran.",
+    "Düz bir çizgide solmak yerine dalgalar hâlinde geri gelir. Son zamanlarda senin için nasıl "
+    "oldu?",
 )
 # The gap said out loud after an ending rather than a death: "my girlfriend broke up with me" then
 # "its been 3 weeks". Nothing has died, so `reads_as_loss` is right to leave the line alone, and
@@ -2379,12 +2363,11 @@ TIME_SINCE_REPLIES = (
 # gap is answered as the gap. A pool of its own rather than `TIME_SINCE_REPLIES`, because two of
 # those lines are about a date coming back round the year, which is the wrong day for an ending.
 ENDING_SINCE_REPLIES = (
-    "The calendar is not the measure of this. However long it has been, it is not a deadline you "
-    "are behind on.",
-    "Most people are still in pieces at this point and telling nobody. You are not late.",
-    "It does not fade in a straight line, so a bad morning now does not mean you went backwards.",
-    "Being able to say how long it has been is its own kind of progress, even on a day that hurts.",
-    "However long it has been, you are allowed to still mind. That is not you doing it wrong.",
+    "Takvim bunun ölçüsü değil. Ne kadar geçerse geçsin, gerisinde kaldığın bir son tarih değil.",
+    "Çoğu insan bu noktada hâlâ dağınık ve kimseye söylemiyor. Geç kalmadın.",
+    "Düz bir çizgide solmaz, o yüzden şimdi kötü bir sabah geri gittiğin anlamına gelmez.",
+    "Ne kadar geçtiğini söyleyebilmek kendi başına bir ilerlemedir, acıtan bir günde bile.",
+    "Ne kadar geçerse geçsin, hâlâ önemsemenin hakkın. Bu senin yanlış yaptığın anlamına gelmez.",
 )
 # The endings that are two people's, with a person in front of them or the leaving said plainly.
 # A news line ("we split the bill") is not this, so the split is only read with "up", and
@@ -2411,13 +2394,12 @@ A_FEELING_BETTER_ASK = re.compile(
 # The gap named on its own is the shape people use in the second month ("three weeks today"), and
 # the honest answer is that the calendar is not the measure of it.
 ENDING_FEELINGS_REPLIES = (
-    "The worst of it usually eases over a few weeks and then comes back in shorter waves. A bad "
-    "day a month from now is part of it, not a step back.",
-    "There is no set time, and anybody who gives you one is guessing. The mornings usually lift "
-    "before the evenings do, and the odd day still catches you.",
-    "Most people find the sharp edge goes within a few weeks and the flat days last longer than "
-    "the crying ones. If months go by with no good day in them, that is worth talking to someone "
-    "about.",
+    "En kötüsü genelde birkaç haftada hafifler, sonra daha kısa dalgalar hâlinde gelir. Bir ay "
+    "sonraki kötü bir gün bunun parçasıdır, geri adım değil.",
+    "Belirli bir süre yok ve sana bir süre veren tahmin ediyordur. Sabahlar genelde akşamlardan "
+    "önce açılır ve ara sıra bir gün yine yakalar.",
+    "Çoğu insan keskin kenarın birkaç haftada gittiğini, düz günlerin ağlamalı günlerden uzun "
+    "sürdüğünü görür. Aylar geçip de içinde iyi bir gün yoksa bunu biriyle konuşmaya değer.",
 )
 
 # The span itself: "its been a year", "six months now", "nearly two years", "a year this week",
@@ -2486,13 +2468,12 @@ MISS_REPLIES = (
     # here, and a reader that answers the line should not be a step down from it. The other four
     # are the variety a pool is for - no offer of a task, and no line that explains the feeling
     # back to the person who is having it.
-    "Of course you do. It goes in waves, and the waves get further apart.",
-    "The ones we miss are the ones who mattered. Say as much or as little as you like.",
-    "That ache is real, and it doesn't keep office hours. Say more whenever you want to.",
-    "Missing like that makes sense. Those days can be long ones — I'm around if talking would "
-    "help.",
-    "Some days the missing is louder than others. No need to do anything with it here; I'm just "
-    "listening.",
+    "Elbette özlüyorsun. Dalgalar hâlinde gelir ve dalgalar seyrekleşir.",
+    "Özlediğimiz şeyler önemli olanlardır. İstediğin kadar az ya da çok anlat.",
+    "O sızı gerçek ve mesai saati tutmaz. Ne zaman istersen daha fazlasını anlat.",
+    "Böyle özlemek mantıklı. O günler uzun olabilir — konuşmak yardım ederse buralardayım.",
+    "Bazı günler özlem diğerlerinden daha yüksek seslidir. Burada onunla bir şey yapmana gerek yok; "
+    "sadece dinliyorum.",
 )
 # The verb is present tense only ("i miss / i'm missing"), because "i missed my mum" is as often
 # a missed train as a bereavement. What is missed has to be a person or a pet, said with an owner
@@ -2758,46 +2739,45 @@ STILL_SEEING = re.compile(
     r"(?:expect\w*|looking|look|waiting|wait|listening|listen|hearing|hear|seeing|see|"
     r"reaching|reach|saving|saved)\b[^.]{0,30}\b" + THEM + r"\b", re.I)
 THE_ROUTINE_REPLIES = (
-    "The hands keep the routine for a while - the second bowl, the place at the table. That is "
-    "muscle memory, not madness, and you can let it go when it stops being a comfort.",
-    "Laying it out for them is the routine still running. Put it away when you want to, not "
-    "because anyone says it is time.",
-    "Half of it is the small jobs your hands still do. There is nothing wrong with any of them.",
+    "Eller bir süre düzeni sürdürür — ikinci kâse, masadaki yer. Bu kas hafızasıdır, delilik değil "
+    "ve artık teselli vermediğinde bırakabilirsin.",
+    "Onun için sofrayı kurmak hâlâ çalışan düzendir. Ne zaman istersen kaldır, kimse zamanı geldi "
+    "dediği için değil.",
+    "Yarısı ellerinin hâlâ yaptığı küçük işlerdir. Hiçbirinde yanlış bir şey yok.",
 )
 # The jobs that were theirs, still being done. The routine pool names the table, so it is wrong for
 # a phone or a coffee, and these are the three that hold whichever job the line names.
 THE_JOBS_FOR_THEM_REPLIES = (
-    "The jobs you did for them do not stop on the day. The hands keep going for a while, and that "
-    "is not a sign you are stuck.",
-    "Some part of the day is still theirs. Doing the job anyway is how a lot of people get "
-    "through the first year, and there is nothing wrong with it.",
-    "A habit that was for them takes a while to notice as a habit. Do it, or stop, whichever "
-    "comes first - neither is a betrayal of them.",
+    "Onun için yaptığın işler o gün durmaz. Eller bir süre devam eder ve bu takılıp kaldığının "
+    "işareti değil.",
+    "Günün bir kısmı hâlâ onların. İşi yine de yapmak, çoğu insanın ilk yılı atlatma biçimidir ve "
+    "bunda yanlış bir şey yok.",
+    "Onun için olan bir alışkanlığın alışkanlık olduğunu fark etmek zaman alır. Yap ya da bırak, "
+    "hangisi önce gelirse — ikisi de onlara ihanet değil.",
 )
 THE_HOUSE_REPLIES = (
-    "An empty house is the hardest part of the day to fill. It does get less loud, and the quiet "
-    "is not a measure of anything.",
-    "The quiet is the whole of it, and it is worst in the evenings. Nobody gets to tell you there "
-    "is a timetable for that.",
-    "A house with one fewer person in it feels wrong before it feels like anything else. Be slow "
-    "with it.",
+    "Boş bir ev günün doldurulması en zor kısmıdır. Gerçekten daha az gürültülü olur ve sessizlik "
+    "hiçbir şeyin ölçüsü değildir.",
+    "Sessizlik her şeydir ve en kötüsü akşamlarıdır. Bunun bir zaman çizelgesi olduğunu sana kimse "
+    "söyleyemez.",
+    "İçinde bir kişi eksik bir ev, başka bir şey gibi hissettirmeden önce yanlış hissettirir. Yavaş "
+    "ol.",
 )
 THE_CANNOT_STOP_REPLIES = (
-    "Crying over them, or thinking of nothing else, is the plainest way of saying they mattered. "
-    "It comes in waves - let it, and be kind to yourself after.",
-    "If that is all you can do today, it is enough for today. It eases, and it keeps its own "
-    "timetable.",
-    "That is grief doing its work, and it is not something to get on top of. I am here for as "
-    "much of it as you want to say.",
+    "Onun için ağlamak ya da başka bir şey düşünememek, önemli olduklarını söylemenin en sade "
+    "yoludur. Dalgalar hâlinde gelir — izin ver ve sonra kendine nazik davran.",
+    "Bugün yapabildiğin tek şey buysa, bugün için yeter. Hafifler ve kendi takvimini tutar.",
+    "Bu, yasın işini yapmasıdır ve üstesinden gelinecek bir şey değil. Ne kadarını anlatmak "
+    "istersen o kadar buradayım.",
 )
 # The reflex that named them: the eye, the ear, the reaching for the phone.
 THE_HABIT_REPLIES = (
-    "Seeing them out of the corner of your eye is the habit outliving them. Most people who have "
-    "lost someone do it for months, and it says nothing about how you are.",
-    "Seeing them, hearing them, waiting for them - it is a habit that had years to set. It fades "
-    "slowly, and it is not a sign you are losing them.",
-    "That reflex is the shape of them still in your day. There is nothing to do about it, and it "
-    "goes with how much of the day they were in.",
+    "Onu gözünün ucuyla görmek, alışkanlığın ondan uzun yaşamasıdır. Birini kaybedenlerin çoğu bunu "
+    "aylarca yapar ve bu nasıl olduğun hakkında hiçbir şey söylemez.",
+    "Onu görmek, duymak, beklemek — yıllar içinde yerleşmiş bir alışkanlık. Yavaşça solar ve onu "
+    "kaybettiğinin işareti değil.",
+    "O refleks, onların hâlâ günündeki şeklidir. Bunun için yapılacak bir şey yok ve günün ne "
+    "kadarında olduklarıyla birlikte gider.",
 )
 
 
@@ -2869,10 +2849,10 @@ def _a_habit_in(line):
 
 
 AFTER_REPLIES = (
-    "I'm here. Take your time with it — tell me what it has been like, if you want to.",
-    "There's no rush to talk about it. I'm here when you want to say more.",
-    "That sounds heavy to be carrying. I'm listening, however much or little you want to say.",
-    "I'm glad you said that out loud. Say as much or as little as you like — I'm here.",
+    "Buradayım. Acele etme — istersen nasıl olduğunu anlat.",
+    "Konuşmak için acele yok. Daha fazlasını söylemek istediğinde buradayım.",
+    "Taşımak ağır geliyor gibi. İstediğin kadar az ya da çok anlat, dinliyorum.",
+    "Bunu yüksek sesle söylemene sevindim. İstediğin kadar az ya da çok anlat — buradayım.",
 )
 # How people describe it after the first line, when they are still on the same subject. Kept to
 # the words that can only be about a loss: they count wherever they are in the line.
@@ -4555,36 +4535,36 @@ ENDING_ASKED = re.compile(
 # guess into a reading - a normal week, written down - and the vet told to be blunt. No question
 # back, because the person is already in the worst part of it.
 KEEPING_GOING_REPLIES = (
-    "Not cruel, no. Wanting to keep a pet with you is the ordinary way love behaves, and asking "
-    "the question is what someone who is still looking after them does. What helps is a written "
-    "week - did they eat, settle, sleep, enjoy one thing - because a change is easier to see over "
-    "a fortnight than in one bad night.",
-    "That is not selfish, and it is not a vote. Ask the vet what they would do with their own "
-    "animal and ask them to be blunt about pain and appetite, then keep a note of the good days "
-    "against the bad ones - most people find the answer is in that note rather than in the guilt.",
-    "Asking it says most of what needs saying: you have not stopped looking after them. Whether "
-    "keeping on is fair depends on the animal, not on you - eating, drinking, pain, one thing "
-    "still enjoyed. Take that list to the vet and let them tell you what the next weeks look "
-    "like, rather than working it out alone.",
-    "No, not cruel. There is no scoreboard for this, and the person who is doing it for the "
-    "animal's sake is usually the one who feels worst about it. The useful thing is the vet's "
-    "honest view plus a normal week written down: food, drink, sleep, pain, one good thing a day.",
+    "Acımasız değil, hayır. Bir evcil hayvanı yanında tutmak istemek, sevginin olağan davranış "
+    "biçimidir ve bu soruyu sormak, hâlâ ona bakan birinin yaptığı şeydir. Yardım eden şey yazılı "
+    "bir haftadır — yediler mi, yerleşti mi, uyudu mu, bir şeyden keyif aldı mı — çünkü bir "
+    "değişiklik tek kötü gecede değil iki haftada daha kolay görülür.",
+    "Bu bencillik değil ve bu bir oy değil. Veterinere kendi hayvanı olsa ne yapacağını sor ve ağrı "
+    "ile iştah konusunda açık sözlü olmasını iste, sonra iyi günleri kötülerin karşısına not et — "
+    "çoğu insan cevabın suçlulukta değil o notta olduğunu görür.",
+    "Bunu sormak, söylenmesi gerekenin çoğunu söyler: ona bakmayı bırakmadın. Devam etmenin adil "
+    "olup olmadığı sana değil hayvana bağlıdır — yemek, içmek, ağrı, hâlâ keyif alınan bir şey. O "
+    "listeyi veterinere götür ve önümüzdeki haftaların nasıl göründüğünü onlar söylesin, tek başına "
+    "çıkarma.",
+    "Hayır, acımasız değil. Bunun bir puan tablosu yok ve hayvanın hatırı için yapan kişi genelde "
+    "bunun için en kötü hissedendir. İşe yarayan şey, veterinerin dürüst görüşü ve yazılı bir "
+    "normal haftadır: yemek, su, uyku, ağrı, günde bir iyi şey.",
 )
 # The same decision asked as a time: "should i put her to sleep", "when do you know its time".
 # Same subject, so the same first move - the vet's honest view and a written week - but "cruel"
 # is not what was asked, so these never open by answering it.
 IS_IT_TIME_REPLIES = (
-    "There is no single day, and waiting for a sign that everyone agrees on is what makes this "
-    "the hardest part. What people use: more bad days than good, no interest in food or in the "
-    "things they loved, pain the vet cannot get on top of. Ask the vet to go through a "
-    "quality-of-life list with you - it turns a guess into something you can look at.",
-    "Only you and the vet can say, and the vet has done this far more often than you have. Write "
-    "down a normal day for the next week - eating, drinking, moving, sleeping, one thing they "
-    "still enjoy - and take that to the appointment; a fortnight of it usually makes the call "
-    "clearer than any single bad night.",
-    "It is a judgement rather than a date, and the ones that go wrong are the ones made in a "
-    "panic at 2am. Book a talk with the vet about quality of life and ask them plainly: would "
-    "they wait, and what would make them stop waiting?",
+    "Tek bir gün yok ve herkesin üzerinde anlaştığı bir işareti beklemek bu işi en zor kısım yapan "
+    "şeydir. İnsanların kullandığı: iyi günlerden çok kötü gün, yemeğe ya da sevdiği şeylere ilgi "
+    "yokluğu, veterinerin bastıramadığı ağrı. Veterinerden seninle bir yaşam kalitesi listesinden "
+    "geçmesini iste — tahmini bakılabilecek bir şeye çevirir.",
+    "Yalnızca sen ve veteriner söyleyebilirsiniz ve veteriner bunu senden çok daha sık yapmıştır. "
+    "Önümüzdeki hafta için normal bir günü yaz — yemek, su, hareket, uyku, hâlâ keyif aldığı bir "
+    "şey — ve randevuya götür; iki haftalık kayıt, kararı herhangi tek bir kötü geceden daha net "
+    "yapar.",
+    "Bu bir tarih değil bir yargıdır ve yanlış gidenler genelde gece 2'de panikle verilenlerdir. "
+    "Veterinerle yaşam kalitesi hakkında bir görüşme ayarla ve açıkça sor: onlar bekler miydi ve "
+    "neyi beklemeyi bıraktırırdı?",
 )
 
 
