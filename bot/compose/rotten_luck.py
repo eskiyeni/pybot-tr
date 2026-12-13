@@ -136,15 +136,15 @@ _A_REFUSED = re.compile(
 # A no already in hand, and the ask worth one more go with the reason in the same sentence. None
 # of these says what the answer will be: nobody here can know that.
 A_NO_ALREADY = (
-    "Then you know where you stand, and that is worth something. Was the no to that exact ask, "
-    "or to the idea of it?",
-    "Then the answer is no for now. What would have to change for it to be a yes?",
-    "Ask once more with your reason in the same sentence, and take the second no as the answer.",
-    "One no is worth hearing again only if something has changed since. Say what has, in a line, "
-    "and go back with it.",
-    "That is a no to the ask as you put it, which is not a no to you. Change one thing about it "
-    "and try again.",
-    "Go for the smallest version of it that would still help, and build from that if it comes.",
+    "O zaman nerede durduğunu biliyorsun ve bu bir şeye değer. Hayır, o tam isteğe miydi, yoksa "
+    "fikrin kendisine mi?",
+    "Öyleyse şimdilik cevap hayır. Evet olması için neyin değişmesi gerekir?",
+    "Gerekçenle aynı cümlede bir kez daha sor ve ikinci hayırı cevap olarak al.",
+    "Bir hayırı yalnızca o zamandan beri bir şey değiştiyse tekrar dinlemeye değer. Neyin "
+    "değiştiğini tek cümleyle söyle ve onunla geri dön.",
+    "Bu, senin sorduğun şekliyle isteğe bir hayır, sana değil. Hakkında tek bir şeyi değiştir ve "
+    "tekrar dene.",
+    "Hâlâ işe yarayacak en küçük versiyonuna git ve gelirse onun üstüne kur.",
 )
 # The same where the line or the thread names them: "my boss", "the landlord", "she". "my" becomes
 # "your" because it is the person's own words said back with the side changed; a role stays a role.
@@ -184,10 +184,10 @@ RESOLVED = re.compile(
 
 # A thing of theirs damaged, taken or refused: the question is what needs doing about it.
 DAMAGED_OR_TAKEN = (
-    "Rotten luck. What needs sorting first?",
-    "That's a rotten one. How bad is it?",
-    "Ugh, that's the last thing you needed. Is it sorted, or still going on?",
-    "That's a mess to land on you. What's the damage?",
+    "Kötü şans. Önce neyin halledilmesi gerek?",
+    "Bu kötü bir şey. Ne kadar kötü?",
+    "Off, en son ihtiyacın olan şeydi. Halloldu mu, yoksa hâlâ sürüyor mu?",
+    "Bu, başına kalan bir karmaşa. Zayiat ne?",
 )
 # A refusal or a punishment that came from somebody else: the question is what they said.
 # A refusal is the arm where the next line is often a question of its own, and there is a card
@@ -198,24 +198,24 @@ DAMAGED_OR_TAKEN = (
 # you're ready" comes back as a step ("Take your time with the next bit, and take it from
 # there"). These lines state the sympathy and leave the next turn free.
 A_BLOW_FROM_SOMEONE = (
-    "That's a blow. Sorry to hear it.",
-    "Ugh, that's harsh. That's a rotten thing to have land on you.",
-    "That's a rotten thing to land on you.",
+    "Bu bir darbe. Duyduğuma üzüldüm.",
+    "Off, bu sert. Başına gelen kötü bir şey.",
+    "Başına gelen kötü bir şey.",
 )
 # Coming off a bike: the person comes before the thing.
 A_FALL = (
-    "That's a shock. Are you alright?",
+    "Bu bir şok. İyi misin?",
     "Ouch. Are you hurt?",
-    "That would rattle anyone. Are you alright?",
+    "Bu herkesi sarsar. İyi misin?",
 )
 
 # Somebody else came off the bike: "my brother came off his bike yesterday" is not a report about
 # the person in front of the bot, and "Are you alright?" asks the wrong one. "They" is what a
 # friend says about a brother or a sister, and it needs no gender from the line.
 A_FALL_ELSE = (
-    "That's a shock. Are they alright?",
-    "That's a bad one. How are they doing?",
-    "That's a shock to hear. Is everyone alright?",
+    "Bu bir şok. İyiler mi?",
+    "Bu kötü bir şey. Nasıllar?",
+    "Bunu duymak şok edici. Herkes iyi mi?",
 )
 _SOMEONE_ELSE = re.compile(r"\b(?:my|our|his|her|their)\s+(?:brother|sister|son|daughter|mum|mom|"
                            r"dad|husband|wife|partner|mate|friend|neighbour|neighbor|nephew|"
@@ -272,26 +272,26 @@ _A_THING_WITH_NO_BODY = re.compile(
 # Two pools, because "just a bit shaken up" gave no mishap to name and "a car nearly hit me" did:
 # the reply is only allowed to mention the near miss the line itself was about.
 A_FRIGHT = (
-    "Glad you're okay. That stays with you for a while.",
-    "That gets the heart going. Sit down for a minute if you can.",
-    "A fright like that sits in the body for a while. Are you okay now?",
-    "God, that shakes you up. Do you want to sit down for a minute?",
+    "İyi olduğuna sevindim. Bu bir süre üstünde kalır.",
+    "Bu kalbi hoplatır. Mümkünse bir dakika otur.",
+    "Böyle bir korku bedende bir süre kalır. Şimdi iyi misin?",
+    "Tanrım, bu insanı sarsar. Bir dakika oturmak ister misin?",
 )
 A_NEAR_MISS = (
-    "Close one. Are you hurt at all?",
-    "God, a near miss like that shakes you up. Are you alright?",
-    "That gets the heart going. Sit down for a minute if you can.",
-    "Glad you're in one piece. That sort of thing stays with you.",
+    "Kıl payı. Yaralandın mı hiç?",
+    "Tanrım, böyle bir kıl payı insanı sarsar. İyi misin?",
+    "Bu kalbi hoplatır. Mümkünse bir dakika otur.",
+    "Tek parça olduğuna sevindim. Böyle şeyler üstünde kalır.",
 )
 A_FRIGHT_ELSE = (
-    "That shakes anyone up. Are they alright?",
-    "A fright like that stays with you. How are they now?",
-    "That gets the heart going. Is everyone alright?",
+    "Bu herkesi sarsar. İyiler mi?",
+    "Böyle bir korku üstünde kalır. Şimdi nasıllar?",
+    "Bu kalbi hoplatır. Herkes iyi mi?",
 )
 A_NEAR_MISS_ELSE = (
-    "Close call. Is everyone alright?",
-    "Glad they're in one piece. That sort of thing shakes you up.",
-    "That would rattle anyone. Are they hurt at all?",
+    "Kıl payı. Herkes iyi mi?",
+    "Tek parça olduklarına sevindim. Böyle şeyler insanı sarsar.",
+    "Bu herkesi sarsar. Yaralandılar mı hiç?",
 )
 _FROM_SOMEONE = re.compile(r"\b(?:suspended|excluded|expelled|refused|rejected|turned down|"
                            r"declined|denied)\b")
@@ -310,25 +310,25 @@ _FROM_SOMEONE = re.compile(r"\b(?:suspended|excluded|expelled|refused|rejected|t
 # pleasantry about a day that went well. Each wants one question about the thing itself, which is
 # what the pools below ask.
 A_THING_THAT_DID_NOT_WORK = (
-    "That's annoying. What does it do when you try it?",
-    "Ugh, one of those. Where are you up to with it now?",
-    "That's a pain. What have you got in front of you at the moment?",
-    "Rotten. Does it do the same thing every time?",
+    "Bu sinir bozucu. Deneyince ne yapıyor?",
+    "Off, onlardan biri. Şu an neredesin?",
+    "Bu bir dert. Şu an önünde ne var?",
+    "Kötü. Her seferinde aynı şeyi mi yapıyor?",
 )
 A_WAIT_THAT_WENT_ON = (
-    "That's a long time to sit there. Did you get seen in the end?",
-    "Ugh, two hours of that. Was it worth staying for?",
-    "That's a lot of waiting. Did anyone tell you what was going on?",
+    "Orada oturmak için uzun bir zaman. Sonunda görüldün mü?",
+    "Off, iki saat o. Kalmaya değdi mi?",
+    "Bu çok bekleme. Sana ne olduğunu söyleyen oldu mu?",
 )
 A_REMARK_THAT_STUNG = (
-    "That would sting. What did they say?",
-    "Ugh, that's not a kind thing to say. How did you take it?",
-    "That's the sort of thing that sits with you. Did you say anything back?",
+    "Bu canını yakar. Ne dediler?",
+    "Off, söylenecek nazik bir şey değil. Nasıl karşıladın?",
+    "Böyle şeyler insanın üstünde kalır. Bir şey söyledin mi?",
 )
 A_BILL_THAT_SAYS_OTHERWISE = (
-    "That's worth checking before you pay again. What does the bill say?",
-    "Ugh. What does their paperwork say you owe?",
-    "That's easily done on their side. Have you got the receipt?",
+    "Bir daha ödemeden önce kontrol etmeye değer. Fatura ne diyor?",
+    "Off. Evrak ne kadar borçlu olduğunu yazıyor?",
+    "Onların tarafında kolayca olur. Makbuz sende mi?",
 )
 # A meal they went without: "i went without my lunch again", "i skipped lunch again", "i missed
 # lunch again". Not a question, and nothing named that anybody could look up, so every one of them
@@ -336,12 +336,10 @@ A_BILL_THAT_SAYS_OTHERWISE = (
 # "Sounds alright. Anything good in it?" to somebody who has not eaten. Skipping a meal is a small
 # bad day, and the one question worth asking is which kind it was: too busy to stop, or nothing in.
 A_MEAL_THEY_WENT_WITHOUT = (
-    "That's a day with a hole in the middle of it. Is it no time to stop, or nothing in?",
-    "A day with a meal missing in it drags from there on. What stopped you - the day, or the "
-    "cupboard?",
-    "Ugh, that leaves you running on nothing. Get something in you now if you can - even toast "
-    "counts.",
-    "That's a miserable way to get through a day. Get something in you soon, whatever is quickest.",
+    "Bu, ortasında bir delik olan bir gün. Durmaya vakit mi yok, yoksa yiyecek mi yok?",
+    "Öğünü eksik bir gün oradan sonra sürüklenir. Seni ne durdurdu — gün mü, dolap mı?",
+    "Off, bu seni hiçbir şeyle bırakır. Mümkünse şimdi bir şeyler ye — bir tost bile sayılır.",
+    "Bu, bir günü geçirmenin sefil bir yolu. En hızlı neyse yakında bir şeyler ye.",
 )
 # A thing of theirs that needs a job doing to it: "my car needs a new clutch", "the roof needs
 # doing", "the plumber said it needs a new expansion vessel". Nothing here is a question and
@@ -389,20 +387,20 @@ _A_JOB_THAT_IS_SORTED = re.compile(
 # keep off the screen. So a single job gets the move that fits one job - start it, stop at the
 # timer - and the pile lines answer a line that really named a pile.
 A_CHORE_WAITING = (
-    "It is one job rather than a day's work. Ten minutes on it now, and stop when the timer goes - "
-    "starting is the part that was making it feel bigger than it is.",
-    "Give it a quarter of an hour and see where you are. One job of that size fits in an evening, "
-    "and whatever is left of it will keep until tomorrow.",
-    "Put a timer on and do the part you can see. It is one thing, not a verdict on your week, and "
-    "you can stop at ten minutes with it half done.",
+    "Bu bir günlük iş değil tek bir iş. Şimdi ona on dakika ver ve zamanlayıcı çalınca bırak — onu "
+    "olduğundan büyük hissettiren kısım başlamaktı.",
+    "Çeyrek saat ver ve nerede olduğuna bak. O büyüklükte bir iş bir akşama sığar ve kalanı yarına "
+    "kadar durur.",
+    "Zamanlayıcı kur ve görebildiğin kısmı yap. Bu tek bir şey, haftan hakkında bir hüküm değil ve "
+    "yarısında on dakikada bırakabilirsin.",
 )
 A_CHORE_PILE = (
-    "One of those jobs that never gets shorter. Pick the one you would notice most if it were done "
-    "and do that first; the rest will still be there tonight, and that is allowed.",
-    "That sort of pile is normal and it is not a moral failing. Do the smallest one on the list "
-    "now, while the kettle boils, and it stops feeling like a wall.",
-    "Nothing broken, just a pile. Write them down, do the one that takes ten minutes, and leave "
-    "the rest for a day when you have the energy.",
+    "Hiç kısalmayan işlerden biri. Bittiğinde en çok fark edeceğin şeyi seç ve önce onu yap; gerisi "
+    "bu gece de orada olacak ve buna izin var.",
+    "Böyle bir yığın normaldir ve ahlaki bir kusur değil. Su ısınırken listedeki en küçüğünü şimdi "
+    "yap, duvar gibi hissettirmeyi bırakır.",
+    "Bozulan bir şey yok, sadece bir yığın. Yaz, on dakika süreni yap ve gerisini enerjin olduğu "
+    "bir güne bırak.",
 )
 # A pile is more than one job, and the words for that are the plural count and the ones people use
 # for the whole of it: "the washing and the ironing need doing", "the flat is a state", "I've got
@@ -424,12 +422,11 @@ def _a_pile_of_chores(clean):
         return True
     return len(set(_CHORE_THINGS.findall(clean))) > 1
 A_JOB_SOMEBODY_ELSE_DOES = (
-    "That's a job for a trade rather than a guess. Ask for the price in writing first, and what "
-    "it includes.",
-    "Worth two quotes on that one. The written quote that says what is included is the one to "
-    "compare.",
-    "That's a cost to land on you. Have you had a price for it yet, or is that the next step?",
-    "Ugh, one of those. Get what they would do and what it costs in writing before anybody starts.",
+    "Bu, tahmin değil usta işi. Önce fiyatı yazılı iste ve neyi içerdiğini.",
+    "Buna iki teklif almaya değer. Neyin dahil olduğunu söyleyen yazılı teklif karşılaştırılacak "
+    "olandır.",
+    "Bu, başına kalan bir masraf. Henüz fiyat aldın mı, yoksa sıradaki adım o mu?",
+    "Off, onlardan biri. Kimse başlamadan önce ne yapacaklarını ve ne tuttuğunu yazılı al.",
 )
 # An attempt that failed, in the person's own words: "ive tried two cables", "i tried everything",
 # "none of it worked", "still nothing", "no luck". A report of a fix that worked is not one of
@@ -458,10 +455,10 @@ _TRIED_AND_IT_DID_NOT = re.compile(
 _STILL_NO = re.compile(r"\bstill\s+(?:no\s+[a-z]|without\s+[a-z]|not\s+got\b|havent\b|"
                        r"haven'?t\b|waiting\b)")
 A_LACK_THAT_IS_STILL_GOING = (
-    "That's dragging on. How are you holding up with it?",
-    "That's a long stretch of waiting for it. Is anything moving on it at all?",
-    "Still nothing, then. That wears you down - what's the part you can move?",
-    "That's hard going. Is it something you can chase, or does it just take time?",
+    "Bu uzuyor. Bununla nasıl dayanıyorsun?",
+    "Bu, onun için uzun bir bekleme. Hiç ilerleyen bir şey var mı?",
+    "Demek hâlâ hiçbir şey. Bu seni yorar — ilerletebileceğin kısım ne?",
+    "Bu zor. Peşine düşebileceğin bir şey mi, yoksa sadece zaman mı alacak?",
 )
 # A wait the person sat through: "i waited two hours", "we were queueing for ages".
 _A_WAIT = re.compile(
