@@ -797,7 +797,7 @@ gecikebilir.
 | S15 | Köprü sözcük dağarcığı: kriz fiilleri eklendi, genel fiil listesi hâlâ 23 gövde |
 | S17 | `_repaired()` varsayımı; İP-12 bütünlük taramasında yeniden bakılmalı |
 
-### Kaldığımız yer (2026-12-07, gün sonu)
+### Kaldığımız yer (2026-12-13)
 
 **Durum:** `main` = `origin/main`, son commit `fcf4434`, çalışma ağacı temiz.
 `unittest discover` → **37 test OK (1 SKIP)**. Probe: bilinmeyen satırlar artık
@@ -813,8 +813,36 @@ Türkçe dönüyor ("Dinliyorum — işe yarıyorsa daha fazlasını anlat.").
 | `compose/fallback_pools.py` | 0 (düzyazı yok) | — |
 
 **Sıradaki adım (tek komutla başlanır):**
-`python listbatch.py bot/compose/__init__.py 0 60` → `LINGERED_LINE`.
-Sonra `bot/modules/` kalanı, sonra `bot/knowledge/` büyük dosyaları.
+`python listbatch.py bot/modules/chat.py 0 60` → `chat.py` kalanı
+(~280 dize; fıkra havuzu hariç). Sonra `bot/memory/`, sonra
+`bot/knowledge/` büyük dosyaları.
+
+### Durum (2026-12-13 akşamı, `progress.py`)
+
+| Dizin | Dize | Türkçe | % |
+|---|---:|---:|---:|
+| `bot/knowledge` | 15.093 | 1.177 | 7,8% |
+| `bot/compose` | 3.937 | 3.222 | **81,8%** |
+| `bot/modules` | 1.634 | 991 | **60,6%** |
+| `bot/memory` | 1.269 | 7 | 0,6% |
+| **TOPLAM** | **21.939** | **5.399** | **24,6%** |
+
+**`bot/compose/` bitti** — dizinde çevrilecek düzyazı kalmadı.
+
+**`bot/modules/` kalanı:** `chat.py` (~280), `grief.py` bitti,
+`carers_turn.py` bitti, `dreams.py` bitti, `answers.py` bitti.
+Kalan küçük dosyalar: `favourites.py` (3 dize, ertelendi — cümle
+`"Your favourite " + asked` biçiminde ve `asked` İngilizce isim taşıyor),
+`memory_store.py` (3 dize, aynı gerekçe).
+
+**Bilinçli ertelenen:** `chat.py` fıkra havuzu (1063-1084, ~22 dize).
+İngilizce kelime oyunları (nacho cheese, impasta, two-tired) birebir
+çevrilemiyor; Türkçe karşılık yazmak içerik uydurmak olur. Karar
+bekliyor: fıkralar atılsın mı, yoksa Türkçe muadilleriyle mi değişsin?
+
+**Araç notu:** `apply_generic.py` çok satırlı birleşik dizeleri
+(implicit concatenation) bozuyor — o durumda dosya elle düzenlenir.
+`chat.py` bu yüzden parça parça ilerliyor.
 
 **Oturum başında doğrulanacaklar:**
 `git status -sb` (temiz olmalı), `python -m unittest discover -s tests`,
