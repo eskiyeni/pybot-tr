@@ -160,10 +160,10 @@ HARD = re.compile(r"\b(?:died|dying|death|passed away|funeral|burial|cremation|m
                   r"stillborn|hospital|hospice|cancer|diagnosis|suicide)\b", re.I)
 
 CONTACT_REPLIES = (
-    "Then it's with them now - what did they say?",
-    "Right. Did they give you an answer?",
-    "Fair enough. What did they say?",
-    "Good. Have they said anything back yet?",
+    "Demek artık onlarda — ne dediler?",
+    "Peki. Sana bir cevap verdiler mi?",
+    "Anlaşıldı. Ne dediler?",
+    "Güzel. Bir karşılık söylediler mi?",
 )
 # The trouble itself is over, so none of the answer's steps is handed back and nothing about the
 # steps is asked: what a friend asks is what it took and whether it will hold.
@@ -175,10 +175,10 @@ CONTACT_REPLIES = (
 # boiler repair card, which is about a boiler that is broken). A friend says "is the boiler
 # holding?" too, so naming the thing is both the reading and the wording.
 OVER_REPLIES = (
-    "Good - that's the job done. Did somebody come out in the end, or did you sort it yourself?",
-    "That's a relief. What was it in the end?",
-    "Good to hear it. Is it holding, or is it one of those that comes back?",
-    "Right - so that's out of the way. What did it take?",
+    "Güzel — iş hallolmuş. Sonunda biri geldi mi, yoksa kendin mi çözdün?",
+    "Rahatlama bu. Sonunda neymiş?",
+    "Duyduğuma sevindim. Sağlam duruyor mu, yoksa tekrar edenlerden mi?",
+    "Peki — demek bu da aradan çıktı. Neyi gerektirdi?",
 )
 # The words that say a job is done rather than a thing mended: the named pool for those is about
 # the job ("how long did the bedroom take you"), not about whether the thing holds.
@@ -203,29 +203,29 @@ OVER_NAMED_JOB_REPLIES = (
     "Nice one. What was the {thing} like to do?",
 )
 REPAIRED_REPLIES = (
-    "Then that's the first thing done. Is it any better since?",
-    "Right - has it made a difference?",
-    "Good. If it's still the same tomorrow, say and we'll go a step further.",
-    "Then give it a day and tell me if it settles.",
+    "Demek ilk şey halledildi. O zamandan beri biraz daha iyi mi?",
+    "Peki — bir fark yarattı mı?",
+    "Güzel. Yarın hâlâ aynıysa söyle, bir adım daha atalım.",
+    "Öyleyse bir gün ver, yerine oturup oturmadığını söyle.",
 )
 CHANGED_REPLIES = (
-    "Right - has it made any difference yet?",
-    "Early days, then - what has changed so far?",
-    "Good. How are you finding it?",
+    "Peki — henüz bir fark yarattı mı?",
+    "Erken günler, öyleyse — şimdiye kadar ne değişti?",
+    "Güzel. Nasıl buluyorsun?",
 )
 REPORT_REPLIES = (
-    "Right - how did that go?",
-    "Good. What happened when you did?",
-    "Then what came of it?",
+    "Peki — nasıl gitti?",
+    "Güzel. Yaptığında ne oldu?",
+    "Ondan sonra ne çıktı ortaya?",
 )
 # The report of a thing finished where there is nothing left to ask about it: the charger found,
 # the booking made, the hall painted. "How did that go?" is the question for a repair that may
 # not have worked; a thing that is settled gets the line that closes it, and the next turn of the
 # thread is the person's own.
 SETTLED_REPLIES = (
-    "Good \u2014 that's that sorted, then.",
-    "Nice one. One less thing on the list.",
-    "Good. That is that one off your mind.",
+    "Güzel — demek o da halledildi.",
+    "Aferin. Listeden bir şey eksildi.",
+    "Güzel. O da aklından çıktı.",
 )
 
 
