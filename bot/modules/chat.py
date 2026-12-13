@@ -2151,16 +2151,16 @@ NEWS_REPLIES = {
         "orta, yoksa devam ettirmek mi?",
         "Hiçbir şeyin oturmaması genelde haftana göre fazla büyük bir plandır. Bugün "
         "bitirebileceğin en küçük parçası ne?",
-        "That is the point where doing more of the same stops helping. What would count as it "
-        "working?",
+        "Aynı şeyi daha çok yapmanın yardım etmeyi bıraktığı nokta bu. İşe yaradığını nasıl "
+        "anlardın?",
     ),
     # The answer to the first question: the effort is not the problem, so more of it will not help.
     "the_long_haul": (
-        "Then it is not effort you are short of. What have you already ruled out?",
-        "That is a lot of trying for the same result. Which part has moved at all, even a little?",
-        "Everything tried and nothing landing usually means one step is wrong, not you. What does "
-        "it look like when it works?",
-        "So more of the same will not do it. What would tell you it had started to work?",
+        "Öyleyse eksik olan çaba değil. Şimdiye kadar neyi elediysen söyle?",
+        "Aynı sonuç için çok deneme. Hangi kısım hiç olmazsa birazcık kımıldadı?",
+        "Her şey denenip hiçbir şeyin oturmaması genelde tek bir adımın yanlış olduğunu gösterir, "
+        "senin. İşe yaradığında nasıl görünüyor?",
+        "Demek aynısını sürdürmek yetmeyecek. İşe yaramaya başladığını sana ne söylerdi?",
     ),
     # A thing they are writing or filling in and cannot get on with. The next step depends on which
     # part has them stuck, so the reply names the two that exist for every form and every essay:
@@ -2168,33 +2168,32 @@ NEWS_REPLIES = {
     # The feeling with nothing named. Each wording takes the feeling seriously and then asks the
     # one thing that turns it into a next step: which part, or what it is that will not move.
     "a_stuck_feeling": (
-        "Feeling stuck is usually one part of it rather than all of it. Which part is it?",
+        "Takılıp kalmış hissetmek genelde hepsi değil tek bir kısmıdır. Hangi kısım?",
         "That is worth taking seriously, not shrugging off. What is the thing that will not move?",
-        "Stuck like that is tiring in a way that trying harder does not fix. What would shifting it "
-        "even a little look like?",
-        "Then something is jammed rather than you being bad at it. What is the thing you keep "
-        "coming back to?",
+        "Böyle takılmak, daha çok zorlamanın düzeltmediği türden bir yorgunluktur. Birazcık "
+        "kımıldatmak nasıl görünürdü?",
+        "Öyleyse sende bir eksiklik değil, bir şey sıkışmış. Sürekli geri döndüğün şey ne?",
     ),
     # A form is boxes to fill, not words to find. The help is which boxes can be answered from a
     # document they already have, which ones the notes at the top settle, and leaving the rest.
     "on_a_form": (
-        "Forms are mostly copying, not writing. Which boxes can you answer from a paper you "
-        "already have, and which are the ones you are stuck on?",
-        "Read the notes at the top of it before the boxes: they say what the question actually "
-        "wants, and most stuck boxes are a question read the wrong way.",
-        "Fill in the ones you can from a document in front of you - name, dates, the numbers - "
-        "and leave the rest blank for now. The blank ones are the question.",
-        "Which part stops you - a box you cannot answer, or one you are not sure you have read "
-        "right?",
+        "Formlar çoğunlukla yazmak değil kopyalamaktır. Hangi kutuları elindeki bir kâğıttan "
+        "cevaplayabilirsin, hangilerinde takıldın?",
+        "Kutulardan önce üstteki notları oku: sorunun gerçekte ne istediğini söylerler ve takılan "
+        "kutuların çoğu yanlış okunmuş bir sorudur.",
+        "Önündeki bir belgeden cevaplayabildiklerini doldur — ad, tarihler, rakamlar — gerisini "
+        "şimdilik boş bırak. Boş olanlar sorunun kendisidir.",
+        "Seni ne durduruyor — cevaplayamadığın bir kutu mu, yoksa doğru okuduğundan emin olmadığın "
+        "bir tane mi?",
     ),
     "on_the_thing": (
-        "Which bit of it has you stuck - what to put in it, or how it should read?",
-        "Then start with the part you already know the answer to, even the boring one - the "
-        "first line down breaks the back of it.",
-        "Is it the words that will not come, or not knowing what they want from you - those need "
-        "different help.",
-        "Do the facts first - names, dates, the numbers you can look up - and leave the wording "
-        "until there is something on the page to word.",
+        "Nesinde takıldın — ne yazacağında mı, yoksa nasıl okunması gerektiğinde mi?",
+        "Öyleyse cevabını zaten bildiğin kısımdan başla, sıkıcı olanından bile — ilk satır aşağı "
+        "yazılınca işin beli kırılır.",
+        "Kelimeler mi gelmiyor, yoksa senden ne istediklerini mi bilmiyorsun — bunlar farklı yardım "
+        "ister.",
+        "Önce olguları yap — adlar, tarihler, bakabileceğin rakamlar — ve ifadeyi, sayfada ifade "
+        "edilecek bir şey olana kadar bırak.",
     ),
     "returned": (
         "Tekrar hoş geldin. Nerede kalmıştık?",
@@ -3620,10 +3619,10 @@ OPINIONS = (
       "Evet, fotoğraflarda. Çamura dönünce pek değil.")),
     (("coffee", "tea"),
      ("Çoğunlukla çay, kahve ise yakın ikinci.",
-      "Tea. Coffee is more of an occasion.")),
+      "Çay. Kahve daha çok özel bir şey.")),
     (("summer", "winter", "autumn", "spring", "season"),
-     ("Late spring: long evenings, everything green and not too hot. Autumn is a close second.",
-      "Autumn. Cool enough to walk, and the trees do all the work.")),
+     ("İlkbahar sonu: uzun akşamlar, her yer yeşil ve çok sıcak değil. Sonbahar ise yakın ikinci.",
+      "Sonbahar. Yürümeye yetecek kadar serin ve bütün işi ağaçlar yapıyor.")),
 )
 
 # "Ugh, the first day of it is the worst" is for a bug that has just arrived. A line that says
