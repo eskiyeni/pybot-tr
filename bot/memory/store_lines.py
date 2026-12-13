@@ -70,7 +70,7 @@ LIMITS = ("allergies", "diet", "condition")
 
 DENIAL_SAY = {"allergies": "{Thing} back on the table, then.",
               "condition": "Right, no {thing} \u2014 that makes things easier, then.",
-              "diet": "Right \u2014 meat is back on the table, then.",
+              "diet": "Peki \u2014 et yeniden masada, öyleyse.",
               "pets": "Right \u2014 no {thing}, then."}
 
 # A correction that names the right thing as well as the wrong one - "im allergic to soya not
@@ -576,12 +576,12 @@ SMALL_NAMES = ("Pip", "Peanut", "Willow", "Nibbles", "Bramble", "Squeak", "Poppy
 
 # What a friend adds after the names: the part of the choice that lasts.
 NAME_ADVICE = (
-    "Pick the one you would not mind calling across a park at night - that rules more names out "
-    "than anything else.",
-    "Say each one out loud first: a name you shorten anyway is the one you will end up using.",
-    "Two syllables carries best, and use only the chosen one for the first fortnight, so it "
-    "learns its own name quickly.",
-    "The right answer is usually the one everybody in the house can spell and shout.",
+    "Geceleyin parkın karşısından seslenmekten çekinmeyeceğin adı seç — bu, başka her şeyden "
+    "çok isim eler.",
+    "Her birini önce yüksek sesle söyle: zaten kısaltacağın ad, sonunda kullanacağın ad olur.",
+    "İki hece en iyi taşınır; ilk iki hafta yalnızca seçtiğin adı kullan ki kendi adını çabuk "
+    "öğrensin.",
+    "Doğru cevap genellikle evdeki herkesin hem yazabileceği hem bağırabileceği addır.",
 )
 
 RESUME = (
@@ -594,8 +594,8 @@ RESUME = (
 )
 
 # What the store says when it is asked what is coming up and nothing is.
-NO_PLANS_REPLY = ("You haven't told me about anything coming up yet. What's on?",
-                  "Nothing so far — you haven't mentioned anything coming up. What have you got?")
+NO_PLANS_REPLY = ("Bana henüz yaklaşan bir şeyden bahsetmedin. Neler var?",
+                  "Şimdiye kadar bir şey yok — yaklaşan bir şeyden bahsetmedin. Nelerin var?")
 
 # The week in the order it runs, so the day before an event can be named.
 WEEK = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
@@ -786,9 +786,10 @@ FEEDING_SAY = (
 )
 
 STATE_WAS_SAY = (
-    "Noted - I'll take that as something that was, not something now. Tell me what you'd like a "
-    "hand with and I'll pick it up from there.",
-    "Thanks for telling me. I'll keep that in the past rather than reading it as news now.",
+    "Not aldım — bunu şimdi olan bir şey değil, geçmişte kalmış bir şey olarak alıyorum. "
+    "Neye yardım istersen söyle, oradan devam edeyim.",
+    "Anlattığın için teşekkürler. Bunu şimdiki bir haber gibi değil, geçmişte kalmış bir şey "
+    "olarak tutarım.",
 )
 
 # A pet's age is a fact of theirs, the same way a relation's is: "how old is my dog", "how old
@@ -869,10 +870,10 @@ ASKED_LEADS = ("You asked: ", "Your question was: ", "What you said was a questi
 # "There is nothing here yet" is said in more than one way: the same sentence twice running is
 # the one thing STYLE.md rules out, and this line is the answer to a question people ask twice.
 NOTHING_STARTED = (
-    "We haven't really started yet — you go first.",
-    "Nothing yet: there's nothing of yours to look back on. Where would you like to begin?",
-    "So far it's just been hellos, so there's nothing to go back over. What's on your mind?",
-    "We're still at the beginning — you haven't given me anything to hold onto yet.",
+    "Daha gerçekten başlamadık — önce sen başla.",
+    "Henüz bir şey yok: geriye bakacak bir şeyin yok. Nereden başlamak istersin?",
+    "Şimdiye kadar yalnızca selamlaştık, geri dönülecek bir şey yok. Aklında ne var?",
+    "Daha başlangıçtayız — bana tutunacak bir şey vermedin henüz.",
 )
 
 # A line that points back at what was said before, when there is nothing before it: "same as
@@ -881,38 +882,33 @@ NOTHING_STARTED = (
 # into any of that"), which thanks a person for a pointer and answers nothing. What is true is
 # that there is no before to go on, so that is the line, with the thing itself asked for.
 POINTS_BACK_NOTHING = (
-    "There's nothing before this chat for that to be, so I've no 'before' to go on. What is it "
-    "you want?",
-    "We've only just started, so there's nothing before this to point at — say the thing itself "
-    "and I'll answer it.",
-    "Nothing said yet for that to be. Tell me the thing in a word or two and I'll take it from "
-    "there.",
+    "Bu sohbetten önce bir şey yok, o yüzden gidecek bir ‘önce’si yok. Ne istiyorsun?",
+    "Daha yeni başladık, işaret edecek bir şey yok — şeyin kendisini söyle, cevaplayayım.",
+    "Henüz bir şey söylenmedi ki o olsun. Şeyi bir iki kelimeyle söyle, oradan devam edeyim.",
     # A reader said the line this replaces ("That points back at something I haven't got") read
     # like a machine reporting an error. The same thing in a person's words, and a warmer one for
     # "the usual", which is the most conversational of the lines that get this pool.
-    "You haven't said the thing itself yet — what is it?",
-    "‘The usual’ is what you'd say to someone who already knows. I don't yet — what is it?",
+    "Şeyin kendisini henüz söylemedin — neydi?",
+    "‘Her zamanki’ zaten bilen birine söylenir. Ben henüz bilmiyorum — neydi?",
 )
 
 # An ask whose only subject is a pointing word, as the first thing said in a chat: "how do i do
 # it", "how long will it take", "do that again". There is nothing for the word to be, and the
 # answer says so and asks for the thing in the fewest words that will name it.
 POINTING_WORD_NOTHING = (
-    "There's nothing before this chat for that to be. What are we working on?",
-    "I haven't got anything for that to point at yet — give me the thing in a few words and "
-    "I'll answer for it.",
-    "That's the first thing you've said, so I've nothing in hand for it to mean. What is it?",
-    "Nothing said yet for that to be: tell me the thing itself in a word or two and I'll take it "
-    "from there.",
+    "Bu sohbetten önce bir şey yok. Ne üzerinde çalışıyoruz?",
+    "Henüz işaret edecek bir şeyim yok — şeyi birkaç kelimeyle söyle, onun cevabını vereyim.",
+    "Söylediğin ilk şey bu, o yüzden onun anlamı olacak bir şey elimde yok. Neydi?",
+    "Henüz bir şey söylenmedi ki o olsun: şeyi bir iki kelimeyle söyle, oradan devam edeyim.",
 )
 
 # An ask about what they said or were worried about, as the first thing in a chat: "what was it i
 # was worried about". There is nothing to recall, and the honest answer says so instead of taking
 # the line as a worry of theirs and giving advice about worrying.
 WHAT_I_SAID_NOTHING = (
-    "Nothing yet — you haven't told me anything, so there's nothing for that to be. What was on "
-    "your mind?",
-    "You haven't said yet, so I'd be making it up. Tell me what it was and I'll keep it.",
+    "Henüz bir şey yok — bana bir şey söylemedin, o yüzden o olacak bir şey de yok. Aklında ne "
+    "vardı?",
+    "Henüz söylemedin, o yüzden uydurmam gerekirdi. Neydi, söyle, tutayım.",
 )
 
 # A clause that says how to go on with a change rather than in full: the advice's own limit, and
@@ -990,48 +986,50 @@ GRIEF_WORDS = ("died", "passed away", "funeral", "sorry for your loss", "cancer"
                "in hospital", "grief", "miss him", "miss her", "miss them")
 
 CLOSE_PLAIN = (
-    "Fair enough — we'll leave it there. I'm here if you want to come back to it.",
-    "Alright, dropped. Say the word if you pick it up again later.",
-    "That's fine by me. I'm not going anywhere if you change your mind.",
+    "Peki, burada bırakalım. Geri dönmek istersen buradayım.",
+    "Tamam, bıraktık. Sonra yeniden açmak istersen bir söyle.",
+    "Bana da uyar. Fikrini değiştirirsen bir yere gitmiyorum.",
 )
 
 CLOSE_HEAVY = (
-    "Of course. You don't have to talk about it with me — I'm here either way.",
-    "That's alright. It can wait, and so can I.",
-    "Understood. Nothing more from me on it unless you bring it up.",
+    "Elbette. Benimle konuşmak zorunda değilsin — ne olursa olsun buradayım.",
+    "Sorun değil. Bekleyebilir, ben de beklerim.",
+    "Anlaşıldı. Sen açmadıkça ben bu konuda bir şey demem.",
 )
 
 CHANGE_PLAIN = (
-    "Yes. Food, films, or something to do at the weekend — pick one and I'll run with it.",
-    "Sure. Give me a subject — cooking, telly, plans — and I'll take it from there.",
-    "Of course. Tell me what you'd rather chew on: dinner, a film, the weekend?",
+    "Olur. Yemek, film ya da hafta sonu yapılacak bir şey — birini seç, ben devam ederim.",
+    "Tabii. Bana bir konu ver — yemek, dizi, planlar — oradan devam edeyim.",
+    "Elbette. Neyi konuşmayı tercih edersin: akşam yemeği, bir film, hafta sonu?",
 )
 
 CHANGE_HEAVY = (
-    "Yes, gladly. Anything you'd rather think about — a film, dinner, the weekend?",
-    "Of course. We can leave that where it is — something light instead, like dinner or a film?",
-    "Happily. Something light, then — a film, dinner, or the weekend?",
+    "Seve seve. Bunun yerine düşünmeyi tercih edeceğin bir şey — bir film, akşam yemeği, "
+    "hafta sonu?",
+    "Elbette. Bunu olduğu yerde bırakabiliriz — yerine hafif bir şey, akşam yemeği ya da film "
+    "gibi?",
+    "Memnuniyetle. Öyleyse hafif bir şey — bir film, akşam yemeği ya da hafta sonu?",
 )
 
 # The reply when there is nothing to name: the person asked before saying anything, or said it so
 # long ago that reading it back would be a guess about which line they mean.
 CHECK_NOTHING_SAID = (
-    "Nothing came through before that one — say it again and I'll take it from there.",
-    "I don't have a line from you before this one. Go on, and I'll pick it up.",
+    "Ondan önce bir şey gelmedi — tekrar söyle, oradan devam edeyim.",
+    "Bundan önce senden bir satır yok. Devam et, ben alırım.",
 )
 
 # Said back when the thing in hand is not a fact but how they feel, where reading their own words
 # back ("you are so sad") is the machine talking.
 CHECK_A_FEELING = (
-    "Yes — I've got it.",
-    "I heard you, and I'm still here.",
-    "Yes, that came through.",
+    "Evet — anladım.",
+    "Seni duydum ve hâlâ buradayım.",
+    "Evet, o bana ulaştı.",
 )
 
 CHECK_A_QUESTION = (
-    "Yes — I've got the question.",
-    "Yes, I have it — anything else on it?",
-    "Got it, I have your question.",
+    "Evet — soruyu aldım.",
+    "Evet, bende — başka bir şey var mı?",
+    "Anladım, sorun bende.",
 )
 
 CHECK_PLAIN = (
