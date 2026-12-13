@@ -94,18 +94,18 @@ A_TALK_AT_A_TIME_HARM = re.compile(
 # "tomorrow morning", so a line that answers "tonight" contradicts them, and one that answers
 # "tomorrow" claims a diary nothing here keeps.
 A_TALK_AT_A_TIME = (
-    "I can't hold a time or remind you - no diary and no clock on this end. The chat doesn't mind "
-    "when you come back, so start now or whenever suits: what's it about?",
-    "Nothing here books a slot or rings you, so a time is the one thing I can't keep. What I can do "
-    "is talk it through now and pick it up again when you come back. What did you want to say?",
-    "There's no diary on this end, so I can't promise to be there at a set time - but nothing here "
-    "closes either, so the thread keeps its place. What's on your mind?",
-    "I can't put anything in a diary or set a reminder, and I would rather say that than nod along. "
-    "What I can do is start now and keep the thread for whenever you come back. What's up?",
-    "No clock here, so any hour is all the same to me, and the conversation stays where we leave "
-    "it. What did you want to talk about?",
-    "I can't save a slot or bring it up again, sorry - but the chat is here at any hour of the day "
-    "and keeps its place. What's going on?",
+    "Bir saat tutamam ya da seni hatırlatamam — bu tarafta ne ajanda ne saat. Sohbet ne zaman "
+    "dönersen dönsün aldırmaz, o yüzden şimdi ya da sana uygun olduğunda başla: ne hakkında?",
+    "Burada hiçbir şey yer ayırmaz ya da seni aramaz, o yüzden tutamayacağım tek şey bir saat. "
+    "Yapabileceğim, şimdi konuşmak ve döndüğünde oradan devam etmek. Ne söylemek istiyordun?",
+    "Bu tarafta ajanda yok, o yüzden belirli bir saatte orada olacağıma söz veremem — ama burada "
+    "hiçbir şey de kapanmaz, o yüzden konu yerini korur. Aklında ne var?",
+    "Ajandaya bir şey koyamam ya da hatırlatma kuramam ve başımı sallamak yerine bunu söylemeyi "
+    "tercih ederim. Yapabileceğim, şimdi başlamak ve ne zaman dönersen dön konuyu tutmak. Ne var?",
+    "Burada saat yok, o yüzden bana her saat aynı ve konuşma bıraktığımız yerde kalır. Ne hakkında "
+    "konuşmak istiyordun?",
+    "Yer ayıramam ya da tekrar gündeme getiremem, kusura bakma — ama sohbet günün her saatinde "
+    "burada ve yerini korur. Ne oluyor?",
 )
 
 

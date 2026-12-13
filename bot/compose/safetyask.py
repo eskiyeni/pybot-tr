@@ -101,9 +101,9 @@ A_RULING_ALREADY = ("off at the wall", "unplug", "don't use it", "do not use it"
 # off that they had not switched off. The ruling is the whole of it, so the ruling is the whole of
 # the reply.
 A_SAFETY_ALREADY_RULED = (
-    "No - the answer above still stands: it stays off until somebody has looked at it.",
-    "Same answer as before: not used again until it has been checked.",
-    "That has not changed: off, and looked at before it goes back on.",
+    "Hayır — yukarıdaki cevap hâlâ geçerli: biri bakana kadar kapalı kalır.",
+    "Öncekiyle aynı cevap: kontrol edilene kadar bir daha kullanılmaz.",
+    "Bu değişmedi: kapalı, ve tekrar açılmadan önce bakılacak.",
 )
 
 

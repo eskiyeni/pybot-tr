@@ -40,18 +40,16 @@ LEAD = frozenset((
 ))
 # What a reaction to an answer sounds like when the answer was one to act on.
 AWE_REPLIES = (
-    "It sounds like more than it is — the whole thing is usually one step. Which bit do you "
-    "want to start with?",
-    "It is easier once you have done it once. Do you want that as a list you can follow?",
-    "Most of it is one small thing done properly. Shall I say which part matters most?",
-    "That is the whole trick of it, honestly. Anything in there you want me to go over?",
+    "Kulağa olduğundan büyük geliyor — genelde tamamı tek adımdır. Hangi kısımla başlamak istersin?",
+    "Bir kez yapınca kolaylaşır. Takip edebileceğin bir liste olsun ister misin?",
+    "Çoğu, doğru yapılmış küçük bir şeydir. Hangi kısmın en önemli olduğunu söyleyeyim mi?",
+    "Dürüst olmak gerekirse bütün hile bu. İçinde üzerinden geçmemi istediğin bir şey var mı?",
 )
 DOUBT_REPLIES = (
-    "Yes, really — and it is the small part that does the work. Which bit do you want me to go "
-    "over?",
-    "It is true, honestly. Is there a part of it that sounds off to you?",
-    "I know it sounds odd — that is the whole answer though. Which bit would you not bet on?",
-    "It is right, yes. Which part surprised you?",
+    "Evet, gerçekten — ve işi yapan küçük kısımdır. Hangi kısmın üzerinden geçmemi istersin?",
+    "Dürüst olmak gerekirse doğru. Sana tuhaf gelen bir kısmı var mı?",
+    "Tuhaf kulağa geldiğini biliyorum — ama bütün cevap bu. Neye bahse girmezsin?",
+    "Doğru, evet. Hangi kısım seni şaşırttı?",
 )
 # An answer that is an emergency answer, a sympathy answer or an honest "I don't know" is not one
 # to be taken in or doubted: "wow" over "call an ambulance" has no reply in these pools, and the
@@ -105,13 +103,12 @@ A_BODY_LINE = re.compile(
     # is read too.
     r"|\b(?:toothache|headaches?|migraine|tooth|gums|sore throat|backache|stomach ache)\b")
 CARE_REPLIES = (
-    "It is worth getting that looked at rather than waiting on it. Anything in there you want "
-    "me to go over?",
-    "Nothing there is meant to scare you - it is just worth getting it seen. Any part you want "
-    "me to say again?",
-    "Yes - that one is a ring-them-today sort of thing. Do you want me to say what to ask when "
-    "you call?",
-    "That is the size of it, honestly. Shall I say what to mention when you get it looked at?",
+    "Bunu beklemek yerine birine göstermeye değer. İçinde üzerinden geçmemi istediğin bir şey var "
+    "mı?",
+    "Orada seni korkutmak için bir şey yok — sadece birine göstermeye değer. Tekrar söylememi "
+    "istediğin bir kısım var mı?",
+    "Evet — bu bugün arayacak türden bir şey. Aradığında ne sorman gerektiğini söyleyeyim mi?",
+    "Dürüst olmak gerekirse boyutu bu. Baktırdığında neyi belirtmen gerektiğini söyleyeyim mi?",
 )
 
 
@@ -155,14 +152,14 @@ NO_STANCE = re.compile(
 # open for the detail that would change it, because the one thing this answer cannot know is the
 # fact the person has not said yet.
 CHECK_REPLIES = (
-    "Yes, as far as what you have told me goes - and if a detail is different, the answer changes "
-    "with it. Which part are you least sure of?",
-    "I would stand by it as advice. What I cannot check is the part only you know - which bit is "
-    "worrying you?",
-    "It holds up as far as I can tell. Tell me the bit that feels off and I will build the answer "
-    "around it.",
-    "Yes. It is the answer I would give again, and if one thing in it does not fit your side of "
-    "it, say which.",
+    "Evet, bana anlattıkların kadarıyla — ve bir ayrıntı farklıysa cevap da onunla değişir. En az "
+    "emin olduğun kısım hangisi?",
+    "Tavsiye olarak arkasında dururum. Kontrol edemediğim, yalnızca senin bildiğin kısım — seni "
+    "endişelendiren hangisi?",
+    "Anlayabildiğim kadarıyla ayakta duruyor. Tuhaf gelen kısmı söyle, cevabı onun etrafına "
+    "kurayım.",
+    "Evet. Yine vereceğim cevap bu ve içindeki bir şey senin tarafına uymuyorsa hangisi olduğunu "
+    "söyle.",
 )
 
 

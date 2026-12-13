@@ -1184,29 +1184,28 @@ FIGURE_ABOVE = (
 )
 STEPS = {
     "water": {
-        "below": "Put a glass by the kettle and have one with each meal, which is three before "
-                 "you count anything else.",
-        "above": "Past that, more is not better: pale straw is the check, and you are already "
-                 "there.",
+        "below": "Su ısıtıcısının yanına bir bardak koy ve her öğünde bir tane iç, gerisini "
+                 "saymadan üç eder.",
+        "above": "Bunun ötesinde çok daha iyi değildir: kontrol açık saman sarısı ve sen zaten "
+                 "oradasın.",
     },
     "sleep": {
-        "below": "Half an hour earlier to bed, with the same wake-up time even after a bad "
-                 "night, is what closes it.",
-        "above": "Sleeping past it is not a gain - the steady wake-up time is what keeps the "
-                 "good nights coming.",
+        "below": "Bu, yarım saat daha erken yatmak ve kötü bir gecenin ardından bile aynı uyanma "
+                 "saatini tutmaktır.",
+        "above": "Uykuyu uzatmak kazanç değil — iyi geceleri sürdüren şey sabit uyanma saatidir.",
     },
     "move": {
-        "below": "Two ten-minute walks beat one long one, because they are easier to keep up.",
-        "above": "Past it, the gain is in keeping it going rather than adding more.",
+        "below": "İki on dakikalık yürüyüş bir uzun yürüyüşü yener, çünkü sürdürmesi daha kolaydır.",
+        "above": "Bunun ötesinde kazanç artırmakta değil devam ettirmektedir.",
     },
     "portion": {
-        "below": "One at breakfast and one at each main meal gets you to it without a plan.",
-        "above": "Past it, the thing worth holding is the mix rather than the count.",
+        "below": "Kahvaltıda bir tane ve her ana öğünde bir tane, plansız seni oraya götürür.",
+        "above": "Bunun ötesinde korunmaya değer şey sayı değil çeşitliliktir.",
     },
 }
 A_STEP_EITHER_WAY = {
-    "below": "Start at what you can keep up and add a little when it feels easy.",
-    "above": "Being past it is not what needs fixing; keeping it steady is.",
+    "below": "Sürdürebildiğin yerden başla ve kolay gelmeye başlayınca biraz ekle.",
+    "above": "Düzeltilmesi gereken şey bunu aşmak değil, sabit tutmak.",
 }
 
 

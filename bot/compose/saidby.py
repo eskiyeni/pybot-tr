@@ -92,20 +92,21 @@ OWN_FILLER = frozenset("just also only then never always still even actually alr
 
 THEY_SAID = (
     "{Who}'s saying that is a lot to sit with. How are you taking it?",
-    "That's a big thing to have said to you. What's going round your head?",
-    "Hard to be on the end of that one. Do you want to talk it through?",
+    "Sana söylenmiş büyük bir şey. Kafanda ne dönüyor?",
+    "Bunun ucunda olmak zor. Üzerinden konuşmak ister misin?",
 )
 THEY_SAID_AGAIN = (
     "{Who} keeps coming back to it, and that wears you down more than one saying does. What do "
     "you say back?",
-    "Said often enough it stops being about the words. What do you think is behind it?",
+    "Yeterince sık söylenince artık kelimelerle ilgili olmaktan çıkar. Arkasında ne olduğunu "
+    "düşünüyorsun?",
 )
 # A declaration: "he said \"i love you\" and i froze", "my mum said \"i hate you\"". Lighter than
 # the pool above, and it does not assume the person is upset about it.
 THEY_DECLARED = (
-    "That's a big thing to have said to you. What went through your head?",
-    "Words like that change the room. How do you feel about it?",
-    "Hard to know what to do with being told that. What do you want to say back?",
+    "Sana söylenmiş büyük bir şey. Aklından ne geçti?",
+    "Böyle kelimeler odayı değiştirir. Bununla ilgili ne hissediyorsun?",
+    "Bunun söylenmesiyle ne yapılacağını bilmek zor. Ne cevap vermek istersin?",
 )
 # A line that asks about what was said is an ask, and the knowledge base answers those better
 # than a question about the person's own state: "my boss emailed \"i need you to work saturday\"

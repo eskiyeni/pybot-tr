@@ -109,12 +109,12 @@ heal healing recover recovering recoverd over through move moving onwards forwar
 """.split())
 
 NOTHING_NAMED = (
-    "It depends what it is: a cough, a bad patch of sleep and a row at work all run on their own "
-    "clock. Tell me the thing and I will say what usually happens with it.",
-    "Nobody can say how long that lasts without knowing what it is. Which is it - something with "
-    "your body, someone at home, or a job?",
-    "How long that goes on for comes from what it is, and I do not know yet. Say what it refers to "
-    "and I will tell you what usually happens.",
+    "Ne olduğuna bağlı: bir öksürük, kötü bir uyku dönemi ve işte bir tartışma kendi saatleriyle "
+    "ilerler. Şeyi söyle, genelde onunla ne olduğunu söyleyeyim.",
+    "Ne olduğunu bilmeden bunun ne kadar süreceğini kimse söyleyemez. Hangisi — bedeninle ilgili "
+    "bir şey mi, evdeki birisi mi, yoksa bir iş mi?",
+    "Bunun ne kadar süreceği ne olduğundan gelir ve henüz bilmiyorum. Neye işaret ettiğini söyle, "
+    "genelde ne olduğunu söyleyeyim.",
 )
 
 # "how long does it last" needs something to be about: with a feeling in the line it is grief, and
@@ -147,36 +147,35 @@ diagnosis diagnosed hospital hospice chemo stillbirth
 """.split())
 
 CARE_PROSE = (
-    "I'm sorry - that's a heavy thing to be carrying. There is no date for it and I would be "
-    "making one up, but it does come in patches rather than one long slope: a bearable hour, then "
-    "a day that feels like the start again, and the bearable stretches get longer first. What "
-    "helps early on is company and a shape to the day - someone who will sit with you, and one "
-    "thing you do at the same time each day. Cruse takes calls from anyone who has lost someone, "
-    "and your GP will see you about it too.",
-    "That is a lot to hold, and I'm sorry. Nobody can tell you when it will feel lighter, and a "
-    "guess would not help you. What tends to happen is that the good stretches come first, before "
-    "the bad days get shorter, so a bad afternoon after a decent week is not a step back. Keep one "
-    "fixed thing in the week and let people do things for you rather than asking; if it is grief, "
-    "Cruse's line is there for exactly this, and your GP is the other door.",
+    "Üzgünüm — bu taşınması ağır bir şey. Bunun bir tarihi yok ve uydurmuş olurdum, ama tek uzun "
+    "bir inişten çok parçalar hâlinde gelir: katlanılır bir saat, sonra başa dönmüş gibi "
+    "hissettiren bir gün ve önce katlanılır aralıklar uzar. Başlangıçta yardım eden şey şirket ve "
+    "güne bir şekildir — seninle oturacak biri ve her gün aynı saatte yaptığın bir şey. Bir yas "
+    "destek derneği, birini kaybeden herkesin aramasını kabul eder ve aile hekimin de bunun için "
+    "seni görür.",
+    "Taşınması çok olan bir şey ve üzgünüm. Ne zaman hafifleyeceğini kimse söyleyemez ve bir tahmin "
+    "sana yardım etmez. Genelde olan, kötü günler kısalmadan önce iyi aralıkların gelmesidir, o "
+    "yüzden iyi bir haftanın ardından kötü bir öğleden sonra geri adım değil. Haftada tek sabit bir "
+    "şey tut ve insanların sana bir şey yapmasına izin ver, istemeni bekleme; yas ise bir yas "
+    "destek derneğinin hattı tam bunun içindir ve aile hekimin diğer kapıdır.",
 )
 
 PROSE = (
-    "Nobody can put a date on that, and I would be making it up if I did. It tends to lift in "
-    "patches before it lifts properly - an ordinary afternoon, then a day that feels like the "
-    "start again - and a bad day after a good week is not you going backwards. Two things that "
-    "help meanwhile: one fixed thing in the week you would turn up to anyway, and one person who "
-    "hears the honest version. If it is still spoiling your sleep or your appetite after a few "
-    "weeks, that is worth saying to a GP.",
-    "It does ease for most people, but not on a timetable, so any date would be a guess. The bad "
-    "days usually get further apart before they get shorter, which is worth knowing on a day that "
-    "feels like week one again. Until then: keep one routine you do not have to think about, get "
-    "outside most days, and tell one person how it actually is. If there is nobody to tell, your "
-    "GP is the place to start, and so is a group of people who have been through the same thing.",
-    "I can't tell you when, and anyone who can is guessing. What I can say is that it comes in "
-    "patches rather than a steady line, and the patches get shorter - the stretch between bad days "
-    "widens first. What moves it along is usually other people and a bit of structure rather than "
-    "a lot of thinking: a walk with someone, a class, a fixed Sunday call. Your GP is the right "
-    "next stop if it is your mood as much as the loss.",
+    "Buna kimse bir tarih koyamaz ve koysam uydurmuş olurdum. Doğru düzgün açılmadan önce parçalar "
+    "hâlinde açılır — sıradan bir öğleden sonra, sonra yine başa dönmüş gibi bir gün — ve iyi bir "
+    "haftanın ardından kötü bir gün geri gittiğin değildir. Bu arada yardım eden iki şey: haftada "
+    "zaten gideceğin tek sabit şey ve dürüst hâli duyan bir kişi. Birkaç hafta sonra hâlâ uykunu ya "
+    "da iştahını bozuyorsa bunu aile hekimine söylemeye değer.",
+    "Çoğu insan için hafifler, ama bir takvimle değil, o yüzden herhangi bir tarih tahmin olurdu. "
+    "Kötü günler genelde kısalmadan önce seyrekleşir, bunu yine birinci hafta gibi hissettiren bir "
+    "günde bilmeye değer. O zamana kadar: düşünmek zorunda olmadığın tek bir rutini tut, çoğu gün "
+    "dışarı çık ve birine gerçekte nasıl olduğunu söyle. Söyleyecek kimsen yoksa başlangıç yeri "
+    "aile hekimindir, aynı şeyi yaşamış insanlardan oluşan bir grup da.",
+    "Ne zaman olacağını söyleyemem ve söyleyebilen tahmin ediyordur. Söyleyebileceğim, düz bir "
+    "çizgi değil parçalar hâlinde geldiği ve parçaların kısaldığı — kötü günler arasındaki aralık "
+    "önce genişler. Bunu ilerleten genelde çok düşünmek değil başka insanlar ve biraz düzendir: "
+    "biriyle bir yürüyüş, bir kurs, sabit bir pazar telefonu. Kayıp kadar ruh hâlin de söz "
+    "konusuysa sıradaki doğru durak aile hekimindir.",
 )
 
 

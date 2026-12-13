@@ -34,14 +34,13 @@ import re
 from . import fallback
 
 YES_LINES = (
-    "Yes - it is serious, and that is why ringing is the thing to do now rather than something to "
-    "sleep on. Tell me how it goes.",
-    "Yes. Ringing is not an overreaction here: it is the whole point of the line I gave you. Do "
-    "that first, and come back to me after.",
-    "Yes it is, and the number I gave you is what it is for. Make the call, and we can go through "
-    "the rest after.",
-    "Yes - this is not one to wait and see about. Do the call now, and come back to me when you "
-    "have.",
+    "Evet — ciddi ve bu yüzden üzerine yatmak değil şimdi araman gereken şey. Nasıl gittiğini "
+    "söyle.",
+    "Evet. Burada aramak abartı değil: sana verdiğim hattın bütün amacı bu. Önce onu yap ve sonra "
+    "bana dön.",
+    "Evet, öyle ve sana verdiğim numara tam bunun için. Aramayı yap, gerisini sonra birlikte "
+    "geçeriz.",
+    "Evet — bu bekle gör türünden değil. Aramayı şimdi yap ve yaptığında bana dön.",
 )
 
 # The turn that has to be behind the doubt. A continuation of the bot's own ("yes", "thanks",
@@ -66,12 +65,12 @@ _EMERGENCY_CASES = frozenset((
 # The same doubt said after the call is already made, or with help on the way: the yes still holds,
 # but "do the call now" is the one thing that cannot be said to a person whose crew is outside.
 AFTER_THE_CALL_LINES = (
-    "Still yes - and you have made the call, which was the part that mattered. Stay with what they "
-    "tell you, and say if anything changes.",
-    "Still yes, and it is with people who can do something about it now. Do what they say over "
-    "anything I could offer, and tell me how it goes.",
-    "Yes it is, and the call was the thing to do - you have done it. Whatever they told you to do "
-    "next is what matters now.",
+    "Hâlâ evet — ve aramayı yapmışsın, önemli olan kısım buydu. Sana söylediklerine bağlı kal ve "
+    "bir şey değişirse söyle.",
+    "Hâlâ evet ve artık bununla bir şey yapabilecek kişilerin elinde. Benim önerebileceğim her "
+    "şeyin üstünde onların dediğini yap ve nasıl gittiğini söyle.",
+    "Evet, öyle ve arama yapılacak şeydi — yaptın. Artık önemli olan, sana sıradaki olarak ne "
+    "yapmanı söyledikleri.",
 )
 
 # Somebody to ring now: the emergency services, or the helpline a crisis and an abuse card give.

@@ -118,9 +118,9 @@ _A_LEAD_IN_FRONT = re.compile(
 # Each one is a yes and the question that starts it - STYLE.md's one short question - so a person
 # who asked whether they can talk gets to talk.
 INVITED = (
-    "Yes - I'm here whenever you are. What's on your mind?",
-    "Any time. What is it you want to talk about?",
-    "Of course. What's going on, and where do you want to start?",
+    "Evet — sen ne zaman istersen buradayım. Aklında ne var?",
+    "Her zaman. Ne hakkında konuşmak istiyorsun?",
+    "Elbette. Ne oluyor ve nereden başlamak istersin?",
 )
 
 POOL = (
@@ -135,9 +135,9 @@ POOL_CLAUSE = (POOL[0], POOL[3])
 # "can you help me think about my options" is the same yes and a narrower question: the options
 # are what is being weighed, so asking what they are is the whole opening move.
 WEIGHING = (
-    "Yes. What are the options you're weighing, as they stand now?",
-    "Let's lay them out. What's on each side of it?",
-    "Of course. What would you lose with each one?",
+    "Evet. Şu anki hâliyle tarttığın seçenekler ne?",
+    "Hadi masaya koyalım. Her birinin iki yanında ne var?",
+    "Elbette. Her biriyle neyi kaybedersin?",
 )
 WEIGHING_WORDS = frozenset("""
 options option choice choices decision decisions pros cons

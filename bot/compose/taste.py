@@ -227,13 +227,13 @@ A_DISLIKE_MANNER = (
 # paid a compliment, not told about a thing the person owns, so the reply takes it and asks
 # about the taste rather than handing "your hair" back as if it were theirs.
 A_THE_BOT_LIKED = (
-    "That is kind - thank you. What is it about it you like?",
-    "Ha - thanks. What do you like most about it?",
-    "Thank you - nice of you to say. What is it that works for you?",
+    "Naziksin — teşekkürler. Nesini sevdin?",
+    "Ha — sağ ol. En çok nesini seviyorsun?",
+    "Teşekkürler — söylemen naziklik. Sende işe yarayan ne?",
 )
 A_THE_BOT_DISLIKED = (
-    "Fair enough - point taken. What would land better?",
-    "Sorry about that. How would you put it instead?",
+    "Haklısın — noktayı aldım. Daha iyi ne otururdu?",
+    "Bunun için üzgünüm. Yerine nasıl söylerdin?",
 )
 A_WAIT = (
     "{thing} cannot come soon enough. What have you got planned?",

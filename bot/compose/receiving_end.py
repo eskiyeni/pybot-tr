@@ -76,20 +76,21 @@ THE_BRUSH_OFF_REPLIES = (
     # What the bot knows: a shrug is not an answer, and the move that works is the same one every
     # time - in writing, with a date, and a copy kept. Where the rest of it lives is named too,
     # because a question back on its own is not an answer.
-    "That is a brush-off rather than an answer. Nothing to look up here, but the move that works "
-    "is a short email: say what they said, what you want changed, and ask for a reply by a date. "
-    "If the date passes, that email is what you take one rung above them, or to ACAS if it is a "
-    "workplace.",
-    "When the answer is that is just how it is, ask once more in writing - what you want changed "
-    "and by when - and keep the reply. That email is what the next rung reads: ACAS for a "
-    "workplace, or the complaints procedure every school, council and surgery has to follow.",
+    "Bu bir cevap değil baştan savma. Burada bakılacak bir şey yok, ama işe yarayan hamle kısa bir "
+    "e-postadır: ne dediklerini, neyin değişmesini istediğini söyle ve bir tarihe kadar cevap "
+    "isteyin. Tarih geçerse o e-posta, bir üst basamağa çıkardığın şeydir, işyeriyse iş hukuku "
+    "danışmanlığına.",
+    "Cevap \"öyle işte böyle\" olduğunda bir kez daha yazılı sor — neyin değişmesini istediğin ve "
+    "ne zamana kadar — ve cevabı sakla. O e-postayı bir üst basamak okur: işyeri için iş hukuku "
+    "danışmanlığı ya da her okulun, belediyenin ve sağlık kuruluşunun uymak zorunda olduğu şikâyet "
+    "prosedürü.",
     "Nothing to look up here, but do not leave it spoken: put the request in writing with a date "
     "on it and keep a copy. If {role} will not answer that, the next step is one rung above them, "
     "and after that the ombudsman, which is free to use and is where a case finally gets looked "
     "at.",
-    "There is a shape to these answers and it is worth naming: ask for the reason in writing, "
-    "once, with the date you want it by. A recorded refusal is something you can challenge, and "
-    "the complaints procedure is the route - it has to end somewhere, usually with the ombudsman.",
+    "Bu cevapların bir şekli var ve adlandırmaya değer: nedeni yazılı olarak, bir kez ve istediğin "
+    "tarihle sor. Kayda geçmiş bir ret, itiraz edebileceğin bir şeydir ve yol şikâyet prosedürüdür "
+    "— bir yerde bitmek zorundadır, genelde kamu denetçisinde.",
 )
 PERSON_WHO_KEEPS_REPLIES = (
     "Nothing in that to look up, but the step is the same as for any pattern like this: put it in "
@@ -102,9 +103,9 @@ PERSON_WHO_KEEPS_REPLIES = (
     "Keep a short record - the date, what happened, what you asked for. A record is what makes "
     "{role} have to answer, and it is what the next rung reads. Every school, council and GP "
     "surgery has a complaints procedure with named steps, and asking for a copy is the first one.",
-    "That is a pattern rather than one bad day, so put it in writing rather than say it again: "
-    "what you want changed, with dates. Nothing to look up here, but the complaints procedure is "
-    "where this goes next - ask for a copy of it and follow the step it names.",
+    "Bu tek kötü bir gün değil bir gidişat, o yüzden tekrar söylemek yerine yaz: neyin değişmesini "
+    "istediğini tarihlerle. Burada bakılacak bir şey yok, ama bunun sıradaki durağı şikâyet "
+    "prosedürüdür — bir kopyasını iste ve adlandırdığı adımı izle.",
 )
 
 

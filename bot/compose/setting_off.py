@@ -131,24 +131,24 @@ POINTERS = ("searching for it will turn up", "a search should sort you out",
 
 # The hour is fixed and the journey is what is missing.
 NEEDS_THE_HOUR = (
-    "Work back from the hour you have to be there, not forward from now: a journey planner for that "
-    "time of day gives the journey, then ten minutes on top for parking and finding the door, and "
-    "that is when to set off. I can't see today's traffic or the timetables from here - the planner "
-    "or the operator's app has them, live on the morning. What time do you have to be there?",
-    "The hour you have to be there is the bit that decides it, and the journey a planner gives for "
-    "that time of day is the rest, plus ten minutes for parking and getting in. Today's roads and "
-    "delays are the one thing nothing here can see - check the planner just before you go. What "
-    "time is it you need to be there?",
+    "Orada olman gereken saatten geriye doğru çalış, şimdiden ileriye değil: o günün saati için bir "
+    "ulaşım planlayıcısı yolculuğu verir, üstüne park ve kapıyı bulmak için on dakika ekle, yola "
+    "çıkma saatin odur. Bugünün trafiğini ya da tarifelerini buradan göremem — planlayıcıda ya da "
+    "işletmenin uygulamasında, sabah canlı olarak var. Saat kaçta orada olman gerekiyor?",
+    "Belirleyen, orada olman gereken saat ve gerisi planlayıcının o günün saati için verdiği "
+    "yolculuk, üstüne park ve içeri girmek için on dakika. Bugünün yolları ve gecikmeleri burada "
+    "hiçbir şeyin göremediği tek şey — gitmeden hemen önce planlayıcıyı kontrol et. Saat kaçta "
+    "orada olman gerekiyor?",
 )
 
 # The hour is in the line, so the method can be finished off with them.
 THE_HOUR_IS_KNOWN = (
-    "Work back from that hour: a journey planner for that time of day gives the journey and the "
-    "traffic so far, and ten minutes on top covers parking and the walk in. Look at the planner "
-    "again just before you go, because that is when a closure or a cancellation is real.",
-    "Take the hour you have to be there, take the journey a planner gives for that time of day off "
-    "it, and set off ten minutes earlier than that for parking and finding the door. The live part "
-    "- an accident, a cancelled train - is the planner's or the operator's app's on the morning.",
+    "O saatten geriye çalış: o günün saati için bir ulaşım planlayıcısı yolculuğu ve şimdiye "
+    "kadarki trafiği verir, üstüne on dakika park ve içeri yürüyüşü kapatır. Gitmeden hemen önce "
+    "planlayıcıya bir daha bak, çünkü bir kapanış ya da iptal o zaman gerçektir.",
+    "Orada olman gereken saati al, o günün saati için planlayıcının verdiği yolculuğu ondan düş ve "
+    "park ile kapıyı bulmak için on dakika erken yola çık. Canlı kısım — bir kaza, iptal bir tren — "
+    "sabah planlayıcının ya da işletmenin uygulamasındadır.",
 )
 
 # The hour came a line or two back, so the sum can be finished instead of asking for it again.
@@ -163,13 +163,13 @@ THE_HOUR_THEY_SAID = (
 
 # A place is named and the journey to it is the unknown: say so plainly, then the same method.
 A_PLACE_NAMED = (
-    "I can't see today's roads or trains from here, so the journey part has to come off a planner - "
-    "but the working out is the same either way: the hour you have to be there, minus the journey "
-    "for that time of day, minus ten minutes for parking and the walk in. Check the planner on the "
-    "morning, when the traffic is real.",
-    "Nobody here knows what that journey takes today; a journey planner does, and it knows the "
-    "traffic with it. Work back from the hour you have to be there, allow ten minutes for parking "
-    "and getting in, and look at the planner again before you set off.",
+    "Bugünün yollarını ya da trenlerini buradan göremem, o yüzden yolculuk kısmı bir planlayıcıdan "
+    "gelmeli — ama hesap iki durumda da aynı: orada olman gereken saat, eksi o günün saati için "
+    "yolculuk, eksi park ve içeri yürüyüş için on dakika. Sabah, trafik gerçekken planlayıcıyı "
+    "kontrol et.",
+    "Burada kimse o yolculuğun bugün ne kadar sürdüğünü bilmiyor; bir ulaşım planlayıcısı bilir ve "
+    "trafiği de bilir. Orada olman gereken saatten geriye çalış, park ve içeri girmek için on "
+    "dakika ayır ve yola çıkmadan önce planlayıcıya bir daha bak.",
 )
 
 

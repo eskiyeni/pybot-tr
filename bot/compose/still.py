@@ -60,11 +60,13 @@ SYMPATHY_OPEN = ("sorry to hear", "so sorry", "i'm sorry", "im sorry", "that sou
 # repeats a word of the answer: the answer is on the screen, and reading it out again is the fault
 # this module exists to remove.
 STILL_END = (
-    "That's the lot of it from me on that one. Say if you want to go back over any part of it.",
-    "That's everything I have on it, and it is all above. Which bit do you want to unpick?",
-    "That's the whole of it as far as I know. Is there a part of it you are unsure about?",
-    "Nothing more from me on that one - it is all said. Anything in it worth going over?",
-    "That's as far as I can take it. Say the word and we will go back over a piece of it.",
+    "Bende bu konuda söyleyeceklerimin hepsi bu. Bir kısmının üzerinden tekrar geçmek istersen "
+    "söyle.",
+    "Bende olan her şey bu ve hepsi yukarıda. Hangi kısmı açmak istersin?",
+    "Bildiğim kadarıyla tamamı bu. Emin olmadığın bir kısmı var mı?",
+    "Bu konuda benden daha fazlası yok — hepsi söylendi. İçinde üzerinden geçmeye değer bir şey var "
+    "mı?",
+    "Götürebildiğim kadar götürdüm. Söyle, bir parçasının üzerinden tekrar geçelim.",
 )
 
 
@@ -74,14 +76,15 @@ STILL_END = (
 # nothing about the answer at all. Two pools, because "say more about them" is right after a death
 # and wrong after a bad day.
 STILL_AFTER_A_LOSS = (
-    "No rush on any of it. If you want to say more about them, I am here for that.",
-    "Take your time - nothing here needs finishing. Say more about them whenever you like.",
-    "That's all from me, and there is no hurry. I am still here if you want to talk about them.",
+    "Hiçbirinde acele yok. Onlar hakkında daha fazlasını söylemek istersen bunun için buradayım.",
+    "Acele etme — burada bitirilmesi gereken bir şey yok. Ne zaman istersen onlardan daha fazla "
+    "bahset.",
+    "Benden bu kadar ve acele yok. Onlar hakkında konuşmak istersen hâlâ buradayım.",
 )
 STILL_AFTER_A_HARD_DAY = (
-    "No rush with it. I am still here if you want to say more about how things are.",
-    "Nothing to finish here - take your time. Say more whenever you want to.",
-    "That's all from me for now, and no hurry at all. I am here if you want to keep going.",
+    "Acele yok. İşlerin nasıl olduğu hakkında daha fazlasını söylemek istersen hâlâ buradayım.",
+    "Burada bitirilecek bir şey yok — acele etme. Ne zaman istersen daha fazlasını söyle.",
+    "Şimdilik benden bu kadar ve hiç acele yok. Devam etmek istersen buradayım.",
 )
 # The modules that answered a death, and the two that answered an emergency. An emergency is not
 # an invitation to talk it through - the line there is the one that keeps somebody safe.

@@ -120,58 +120,55 @@ _WORK = re.compile(r"\b(?:boss|manager|colleague)s?\b", re.I)
 _SCHOOL = re.compile(r"\b(?:teacher|tutor|head\s+teacher|lecturer|form\s+tutor)s?\b", re.I)
 
 _PARENT_LINES = (
-    "That is a hard thing to hear from your mum or dad, and it says more about the day they are "
-    "having than about you. Is this how they usually talk, or is it new?",
-    "It lands hardest from a parent, whoever else says the same thing. What did they want you to "
-    "be doing differently?",
-    "Parents say the thing that will sting without meaning to. Has it been like this a while, or "
-    "did something happen today?",
+    "Annenden ya da babandan bunu duymak zor ve bu seninle ilgili olduğundan çok geçirdikleri günle "
+    "ilgili bir şey söyler. Hep böyle mi konuşurlar, yoksa yeni mi?",
+    "Aynı şeyi başka kim söylerse söylesin bir ebeveynden gelince en çok batar. Farklı ne yapmanı "
+    "istiyorlardı?",
+    "Ebeveynler incitecek şeyi kastetmeden söyler. Bir süredir mi böyle, yoksa bugün bir şey mi "
+    "oldu?",
 )
 _GRANDPARENT_LINES = (
-    "That is the kind of thing a nan says and then worries about. How did it land - did it come "
-    "out of the blue, or is it a theme?",
-    "Grandparents talk about weight in a way their own generation did, and it still stings coming "
-    "from someone who is supposed to be on your side. What did you say back?",
+    "Bu, bir ninenin söyleyip sonra endişelendiği türden bir şey. Nasıl oturdu — birden mi çıktı, "
+    "yoksa bir tema mı?",
+    "Büyükanne ve büyükbabalar kilodan kendi kuşaklarının biçimiyle bahseder ve yanında olması "
+    "gereken birinden gelince yine de batar. Ne cevap verdin?",
 )
 _SIBLING_LINES = (
-    "Brothers and sisters know exactly where to aim. Is this how they always talk to you, or "
-    "has something changed?",
-    "That is a sibling's line if ever there was one. Do they mean it, or is it the way they talk "
-    "when they are in a mood?",
+    "Kardeşler tam nereye nişan alacağını bilir. Sana hep böyle mi konuşurlar, yoksa bir şey mi "
+    "değişti?",
+    "Bu tam bir kardeş cümlesi. Ciddiler mi, yoksa keyifleri yokken konuşma biçimleri mi?",
 )
 _WORK_LINES = (
-    "That is a rough thing to hear where you are trying to do a job. Was it a fair point about the "
-    "work, or was it a dig?",
-    "Being told you are not up to it at work is a heavy thing to carry home. Has it come up more "
-    "than once?",
-    "A comment like that is easier to carry when you know what it was about. What was the job they "
-    "were talking about?",
+    "Bir işi yapmaya çalıştığın yerde bunu duymak zor. İşle ilgili adil bir nokta mıydı, yoksa bir "
+    "iğneleme mi?",
+    "İşte yeterli olmadığının söylenmesi eve taşınacak ağır bir şey. Birden fazla kez mi gündeme "
+    "geldi?",
+    "Böyle bir yorumun neyle ilgili olduğunu bilince taşımak daha kolay. Hangi işten "
+    "bahsediyorlardı?",
 )
 _SCHOOL_LINES = (
-    "Being marked down by a teacher lands differently from being told it at home. Is it this "
-    "subject, or all of it?",
-    "A teacher saying that is usually about one piece of work, not about the whole person. What "
-    "was it about?",
-    "That is the kind of comment that sticks, and it says as much about their marking as about "
-    "you. Has it been said more than once?",
+    "Bir öğretmenin not kırması, aynı şeyin evde söylenmesinden farklı oturur. Bu ders mi, yoksa "
+    "hepsi mi?",
+    "Bir öğretmenin bunu söylemesi genelde bütün kişiyle değil tek bir çalışmayla ilgilidir. Ne "
+    "hakkındaydı?",
+    "Bu, yapışıp kalan türden bir yorum ve seninle ilgili olduğu kadar onların notlandırmasıyla da "
+    "ilgili bir şey söyler. Birden fazla kez mi söylendi?",
 )
 # Being told what you are like is one thing; being told what you do, or do not do, is a charge,
 # and the reply that lands is the one that asks what is behind it rather than consoling them for
 # something nobody has said about them.
 _ACCUSED_LINES = (
-    "That sounds like an old argument wearing a new coat. What makes her say it?",
-    "Being told you do not care, when you clearly do, is a maddening thing to hear. What set it "
-    "off?",
-    "It is worth asking her straight what she means by it. What would she want you to do "
-    "differently?",
-    "That is a charge, not a small thing. How long has it been going on?",
+    "Bu, yeni bir kılıkta eski bir tartışma gibi. Bunu söylemesine ne sebep oluyor?",
+    "Apaçık önemsiyorken önemsemediğinin söylenmesi insanı çıldırtan bir şey. Neyin tetiklediğini "
+    "düşünüyorsun?",
+    "Bununla ne kastettiğini doğrudan sormaya değer. Farklı ne yapmanı ister?",
+    "Bu bir suçlama, küçük bir şey değil. Ne zamandır sürüyor?",
 )
 _GENERIC_LINES = (
-    "That is a rough thing to be told. What did they want you to do differently?",
-    "Somebody saying that to you says more about them than about you. How did it land - did you "
-    "believe it?",
-    "That is a hard thing to hear, whichever way round it was meant. What do you think is behind "
-    "it?",
+    "Bunu duymak zor. Farklı ne yapmanı istiyorlardı?",
+    "Birinin sana bunu söylemesi seninle ilgili olduğundan çok onunla ilgili bir şey söyler. Nasıl "
+    "oturdu — inandın mı?",
+    "Hangi anlamda söylenmiş olursa olsun bunu duymak zor. Arkasında ne olduğunu düşünüyorsun?",
 )
 
 
@@ -220,13 +217,13 @@ _A_HABIT = re.compile(
     r"constantly|whenever|each\s+time|again\s+and\s+again|keeps?\s+(?:doing|saying|going)|"
     r"again\s+today|it\s+happens|she\s+does\s+it|he\s+does\s+it|they\s+do\s+it)\b", re.I)
 _HABIT_LINES = (
-    "Then it is a pattern, not a comment, and a fresh answer each time is what keeps it going. "
-    "Pick one sentence and use the same one every time, said calmly and early: \"I have heard "
-    "you, and I am not going to argue about it today.\"",
-    "If it comes up again and again, say once at the start that you are not going over it this "
-    "time, and then do not take the bait. Naming it before it lands takes the teeth out of it.",
-    "A remark that comes every time needs a conversation at a calm moment rather than in the "
-    "moment it happens. What would you want to say to her when nothing is going on?",
+    "Öyleyse bu bir gidişat, bir yorum değil ve her seferinde taze bir cevap onu sürdüren şeydir. "
+    "Bir cümle seç ve her seferinde aynısını, sakince ve erken söyle: \"Duydum ve bugün bu konuda "
+    "tartışmayacağım.\"",
+    "Tekrar tekrar gündeme geliyorsa, başta bir kez bu sefer üstünden geçmeyeceğini söyle, sonra "
+    "yemi yutma. Yere düşmeden adlandırmak onun dişlerini söker.",
+    "Her seferinde gelen bir yorum, olduğu anda değil sakin bir anda bir konuşma ister. Ortada bir "
+    "şey yokken ona ne söylemek isterdin?",
 )
 
 
