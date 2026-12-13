@@ -1558,17 +1558,19 @@ SAID_BACK_WORDS = 7
 
 LIMIT_AFTER_THE_LINE = {
     "move": (
-        "So anything I suggest stays short and flat, with somewhere to sit.",
-        "Then nothing I put to you needs hours on your feet, and there is a seat at the end of it.",
+        "O yüzden önerdiğim her şey kısa ve düz kalıyor, oturacak bir yeri de var.",
+        "O zaman sana önerdiğim hiçbir şey saatlerce ayakta kalmayı gerektirmiyor ve sonunda "
+        "oturacak bir yer var.",
     ),
     "money": (
-        "So I'll keep what I suggest to what costs nothing.",
-        "Then nothing I put to you needs paying up front.",
+        "O yüzden önerdiklerimi parasız olanlarla sınırlı tutacağım.",
+        "O zaman sana önerdiğim hiçbir şey peşin ödeme gerektirmiyor.",
     ),
     "move_stay": (
-        "Then it is the downstairs room or a bed moved down, a chair in the shower rather than a "
-        "step over the bath, and the outings one at a time.",
-        "Then book the bed that needs no stairs, and keep the week's outings short and near a seat.",
+        "O zaman alt kattaki oda ya da yatağı aşağı indirmek, banyoya adım atmak yerine duşta bir "
+        "sandalye ve gezmeleri teker teker.",
+        "O zaman merdiven istemeyen yatağı ayarla ve haftanın gezmelerini kısa ve oturacak bir yere "
+        "yakın tut.",
     ),
 }
 
@@ -1788,49 +1790,44 @@ WORK_FROM_HOME = re.compile(r"\bwork(?:ing)? from home\b|\bwork from home\b|\bwf
 # the life those hours make, and none of them is a question, because a question at the end of
 # every reply is the other half of the stock line.
 NIGHT_TAIL = (
-    "Nights turn the week upside down. The sleep in the day is never quite the same as the sleep "
-    "at night, and that is the part people underrate.",
-    "Nights, then. It is a different world at three in the morning, and not many people see it.",
-    "Nights are hard on the body clock. Whatever makes the sleep after a shift work is worth "
-    "protecting.",
+    "Geceler haftayı altüst eder. Gündüz uykusu gece uykusuyla hiçbir zaman tam aynı olmaz; "
+    "insanların hafife aldığı kısım budur.",
+    "Geceler, öyleyse. Sabahın üçü ayrı bir dünyadır ve onu pek az kişi görür.",
+    "Geceler biyolojik saati zorlar. Vardiya sonrası uykuyu işe yarar kılan ne varsa korumaya değer.",
 )
 EARLY_TAIL = (
-    "That is an early start. The night before is where those mornings are won or lost.",
-    "Up at that hour, the whole day is done by lunchtime. It is the evening that has to be "
-    "guarded.",
-    "That is a hard hour to be up, and it gets easier once the going to bed moves with it.",
+    "Erken bir başlangıç. O sabahlar önceki gece kazanılır ya da kaybedilir.",
+    "O saatte kalkan biri için bütün gün öğlene kadar biter. Korumak gereken akşamdır.",
+    "Kalkmak için zor bir saat ve yatma saati de onunla kayınca kolaylaşır.",
 )
 LATE_TAIL = (
-    "Finishing that late means the evening has gone by the time you are out. The wind-down is the "
-    "bit worth protecting.",
-    "That is a long day by the time you are home. The last hour of it is the one to keep for "
-    "yourself.",
-    "Home at that hour, the day turns into the next one. Best to have the food and the quiet "
-    "already waiting.",
+    "O kadar geç bitirmek, dışarı çıktığında akşamın geçmiş olması demek. Korumaya değer kısım "
+    "yavaşça sakinleşmektir.",
+    "Eve vardığında uzun bir gün geride kalmış olur. Kendine saklayacağın, o günün son saatidir.",
+    "O saatte eve gelmek, günün ertesi güne dönüşmesi demek. Yemeğin ve sessizliğin hazır bekliyor "
+    "olması en iyisi.",
 )
 LONG_TAIL = (
-    "Those are long days. Whatever you do for yourself has to be small enough to happen when you "
-    "are wrecked.",
-    "Long shifts like that leave nothing of the day. The food and the sleep are the parts that "
-    "actually matter.",
-    "That is a lot of hours. The days off are not a bonus, they are the half of the week that "
-    "makes the rest work.",
+    "Bunlar uzun günler. Kendin için yaptığın şey, bitkin düştüğünde yapılabilecek kadar küçük "
+    "olmalı.",
+    "Böyle uzun vardiyalar günden bir şey bırakmaz. Gerçekten önemli olan kısımlar yemek ve uykudur.",
+    "Bu çok saat. İzin günleri bir ek değil, haftanın geri kalanını işe yarar kılan yarısıdır.",
 )
 SPREAD_TAIL = (
-    "Shifts that move make the week hard to plan. The few fixed things - sleep, one day off, a "
-    "meal at a set time - are what hold it together.",
-    "A rota like that means no two weeks are the same. Worth putting the things you care about "
-    "in before the rota comes out, not after.",
-    "That kind of week is hard to build anything on. Whatever is regular in it is doing a lot of "
-    "the work.",
+    "Değişen vardiyalar haftayı planlamayı zorlaştırır. Onu bir arada tutan, birkaç sabit şeydir — "
+    "uyku, bir izin günü, belirli bir saatte yemek.",
+    "Böyle bir çizelge, iki haftanın aynı olmaması demek. Önemsediklerini çizelge çıkmadan önce "
+    "yerleştirmeye değer, sonra değil.",
+    "Böyle bir haftanın üstüne bir şey kurmak zordur. İçindeki düzenli olan ne varsa işin çoğunu o "
+    "yapıyor.",
 )
 HOME_TAIL = (
-    "Working from home, the day has no edges unless you put them in. A walk at the end of it "
-    "stands in for the commute.",
-    "That suits a lot of people and it eats a lot of people. The bit that helps is stopping at a "
-    "time rather than when the work runs out.",
-    "Home all day, the work and the rest end up in the same room. A door you can shut, or a walk "
-    "out of it, does more than any system.",
+    "Evden çalışırken, sen koymadıkça günün sınırları olmaz. Gün sonunda bir yürüyüş, işe gidiş "
+    "gelişin yerini tutar.",
+    "Bu birçok kişiye uyar ve birçok kişiyi yer bitirir. İşe yarayan kısım, iş bitince değil, "
+    "belirli bir saatte durmaktır.",
+    "Bütün gün evde olunca iş ve dinlenme aynı odada kalır. Kapatabildiğin bir kapı ya da dışarı bir "
+    "yürüyüş, her türlü sistemden çok işe yarar.",
 )
 # An ask in any of the shapes people type it - "should i nap in the afternoon", "how do i stop
 # waking at four", "is it worth it". The line before a line of hours is what decides whether
@@ -1927,9 +1924,9 @@ WHEN_TODAY_TAIL = (
     "{When} is already here, which makes the part of it you were saving for later today's job.",
 )
 WHEN_TOMORROW_TAIL = (
-    "Tomorrow, so today is the working day: the first step now beats a good plan for the morning.",
-    "That leaves today for it. Do the part you would least like to be doing at the last minute.",
-    "Tomorrow, then. Whatever in that needs two sittings has to have the first of them today.",
+    "Yarın, öyleyse bugün çalışma günü: şimdi atılan ilk adım, sabah için iyi bir plandan iyidir.",
+    "Bugün onun için kalıyor. Son dakikaya bırakmak istemeyeceğin kısmı yap.",
+    "Yarın, öyleyse. İçinde iki oturum gerektiren ne varsa birincisini bugün yapmalı.",
 )
 WHEN_DAYS_TAIL = (
     "{When} is one step a day rather than all of it at once: pick the first step and give it "
@@ -2774,9 +2771,9 @@ OFFERS_A_CHAT = re.compile(
     r"(?:\s+(?:really|honestly|today|tonight|i suppose|before i go))*[\s.!?]*$",
     re.I)
 CHAT_OFFER_REPLY = (
-    "Anytime \u2014 what's on your mind?",
-    "I'm here. Anything you want to talk about, big or small?",
-    "Good, I've got time. What's been going on?",
+    "Ne zaman istersen — aklında ne var?",
+    "Buradayım. Konuşmak istediğin bir şey var mı, büyük ya da küçük?",
+    "Güzel, vaktim var. Neler oluyor?",
     "Any time. What shall we talk about?",
     "Nice \u2014 I'm all yours. What's up?",
 )
