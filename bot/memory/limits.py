@@ -186,32 +186,33 @@ def _the_trip_is_on(clean, memory):
 # The replies. Each says what the limit means for the plan and none of them asks after the person's
 # health; a friend who has just been told this does not go back over it.
 WALK_REPLIES = (
-    "Then plan for benches. One big thing a morning, a sit-down after it, and a taxi or a bus for "
-    "the long hops - two sights close together beats four across town.",
-    "Good to know. Keep the days short and stop before the legs give out rather than after, and "
-    "check the step-free way into the one place you most want to see.",
-    "That shapes the trip more than the sights do: one thing a day, short walks between, and no "
-    "shame in a taxi for the last stretch.",
-    "Then build the day around a sit-down every hour or so, and pick your two must-sees rather "
-    "than a list. Most museums have a step-free entrance if you ask before you go.",
-    "Fair enough - short hops, a stop for a coffee in the middle, and somewhere to sit at the end. "
-    "That is a better trip than a marathon of churches anyway.",
+    "Öyleyse banklara göre planla. Sabah bir büyük şey, ardından bir oturma molası \u2014 ve uzun "
+    "geçişler için taksi ya da otobüs \u2014 yan yana iki yer, şehrin öteki ucundaki dört "
+    "yerden iyidir.",
+    "Bilmek iyi. Günleri kısa tut ve bacaklar tükenmeden dur, tükendikten sonra değil; en çok "
+    "görmek istediğin yerin basamaksız girişini de önceden sor.",
+    "Bu, geziyi görülecek yerlerden çok belirliyor: günde bir şey, aralarda kısa yürüyüşler ve "
+    "son etabı taksiyle gitmekte utanılacak bir şey yok.",
+    "Öyleyse günü saatte bir oturma molası etrafında kur ve listeyi değil, görmen gereken iki "
+    "şeyi seç. Çoğu müzenin basamaksız girişi vardır; gitmeden sorarsan.",
+    "Peki \u2014 kısa geçişler, ortada bir kahve molası ve sonunda oturacak bir yer. Bu, "
+    "kilise maratonundan zaten daha iyi bir gezi.",
 )
 STAIRS_REPLIES = (
-    "Ask about lifts and step-free entrances before you book anything: most big places have them, "
-    "and it is usually not the front door.",
-    "Then ring ahead for the ones you care about - a lift to the good floors and a loo you can get "
-    "to are the two questions worth asking.",
-    "Old towns are the hard part, so keep to the flatter streets and take the bus between the bits "
-    "at the top of the hill.",
+    "Bir şey ayırtmadan önce asansörleri ve basamaksız girişleri sor: çoğu büyük yerde vardır "
+    "ve genelde ön kapıda değildir.",
+    "Öyleyse önemsediklerin için önceden telefon et \u2014 üst katlara asansör ve gidebileceğin "
+    "bir tuvalet, sormaya değer iki şey.",
+    "Zor kısmı eski şehirlerdir; daha düz sokaklarda kal ve tepenin üstündeki kısımlar arasında "
+    "otobüse bin.",
 )
 CHAIR_REPLIES = (
-    "Then ask about the step-free entrance for each place before you go - most big museums have "
-    "one. Cobbles and the oldest streets are the thing to plan around.",
-    "Ring ahead for the ones that matter: step-free entry, a lift to the good floors, and an "
-    "accessible loo. Most places will tell you straight if you ask.",
-    "Plan around the ground rather than the sights: smooth pavements, a bus or a taxi between "
-    "stops, and one thing a day is plenty.",
+    "Öyleyse gitmeden önce her yerin basamaksız girişini sor \u2014 çoğu büyük müzenin vardır. "
+    "Arnavut kaldırımları ve en eski sokaklar, planı etrafında kuracağın şeylerdir.",
+    "Önemlileri için önceden telefon et: basamaksız giriş, üst katlara asansör ve erişilebilir "
+    "bir tuvalet. Çoğu yer sorarsan açıkça söyler.",
+    "Görülecek yerlere göre değil, zemine göre plan yap: düz kaldırımlar, duraklar arasında "
+    "otobüs ya da taksi ve günde bir şey yeter de artar.",
 )
 
 
