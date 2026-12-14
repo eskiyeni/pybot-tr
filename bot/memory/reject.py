@@ -103,9 +103,9 @@ ANOTHER = (
 # The whole list is out, so what the reply needs is the one thing that lets the bot choose again.
 # It asks, and it stays short: a paragraph about how choice works is no better than the echo.
 PICK_AGAIN = (
-    "Fair enough, none of those then. What did you enjoy last? I'll pick something in that vein.",
-    "Right, that list is out. Tell me one you did like and I'll go from there.",
-    "Fair enough. What have you enjoyed lately? I'll keep clear of these three.",
+    "Peki, o zaman bunların hiçbiri. En son neyden keyif almıştın? O tarzda bir şey seçeyim.",
+    "Tamam, o liste elendi. Hoşuna giden birini söyle, oradan devam edeyim.",
+    "Peki. Son zamanlarda neyden keyif aldın? Bu üçünden uzak durayım.",
 )
 
 # "them all" is not a turn-down: the person wants every one of them ("them all please", "all of

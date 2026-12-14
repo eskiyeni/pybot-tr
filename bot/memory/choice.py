@@ -304,10 +304,10 @@ INSISTED = (
 # still decides: what they say is the rule to decide by, not "I don't know enough to answer that
 # honestly" and not a search hedge. Every line here fits a dinner, a film and a week away.
 BY_A_RULE = (
-    "Then take the cheapest one that fits the time you have, and sort the details as you go.",
-    "Go with the one you would be annoyed to lose. The rest is noise.",
-    "Pick the first one you liked the sound of. That instinct is usually right.",
-    "Then choose the one that leaves you the most time. The rest sorts itself out.",
+    "Öyleyse elindeki zamana uyan en ucuzunu al, ayrıntıları yolda halledersin.",
+    "Kaybetmekten rahatsız olacağın şeyi seç. Gerisi gürültü.",
+    "Kulağa ilk hoş geleni seç. O içgüdü genelde doğrudur.",
+    "Öyleyse sana en çok zaman bırakanı seç. Gerisi kendiliğinden yerine oturur.",
 )
 
 

@@ -110,10 +110,10 @@ DONE = (
 # a frame onto the sentence just given ("Of all of that, this is the bit I would not skip: tell me
 # how it goes") is the same fault this module fixes, from the other end.
 FINISHED = (
-    "That is every step I can pick out of it - nothing left of what I can hand you. Tell me how it "
-    "went.",
-    "There is nothing after that I can pick out. Say what happened and we will go from there.",
-    "Nothing more I can pull out of that answer. How did it go?",
+    "Ayırabildiğim her adım bu \u2014 sana verebileceğim bir şey kalmadı. Nasıl geçtiğini "
+    "anlat.",
+    "Bundan sonrasında ayırabileceğim bir şey yok. Ne olduğunu söyle, oradan devam ederiz.",
+    "O cevaptan daha fazla bir şey çekip çıkaramıyorum. Nasıl gitti?",
 )
 
 # Answers that are not a job to work through, however many sentences open on a verb. A condolence
